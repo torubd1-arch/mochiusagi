@@ -29,7 +29,7 @@ function F.install(opts)
       currentColor = { r, g, b, a or 1 }
     end,
     getFont = function() return font end,
-    newFont = function() return font end,
+    newFont = function() log.newFontCount = (log.newFontCount or 0) + 1; return font end,
     setFont = function() end,
     getDimensions = function(screen) if screen == "bottom" then return 320, 240 end return 400, 240 end,
     getWidth = function() return 400 end,

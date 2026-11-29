@@ -487,6 +487,25 @@ test("効果音を鳴らしている（主な音がそろっている）", funct
   Audio.log = nil
 end)
 
+test("3DS ではフォントを新しく作らない（メモリ不足で本体ごと止まるのを防ぐ）", function()
+  local env = boot()
+  local app = env.app
+  env.log.enabled = true
+  for _, name in ipairs({ "title", "menu", "recipe_select", "practice", "collection" }) do
+    app.scenes:go(name, { recipeId = "omurice" }); frame(env, true)
+  end
+  cook(env, { default = "perfect" })
+  eq(env.log.newFontCount or 0, 0, "newFont の呼び出し回数")
+  -- 大きさは print / printf の拡大率で変えている
+  local scaled = false
+  for _, c in ipairs(env.log.calls) do
+    if c.name == "printf" and type(c.args[7]) == "number" and c.args[7] ~= 1 then scaled = true; break end
+  end
+  check(scaled, "文字の拡大・縮小が使われていない")
+  env.log.enabled = false
+  env.log.calls = {}
+end)
+
 print(string.format("\n結果: %d PASS / %d FAIL", passed, failed))
 if failed > 0 then
   for _, n in ipairs(failures) do print("  失敗: " .. n) end

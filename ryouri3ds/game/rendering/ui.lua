@@ -19,21 +19,25 @@ UI.GRAY = { 0.75, 0.72, 0.70 }
 function UI.text(str, x, y, size, color, align, width, outline)
   local g = love.graphics
   local f = fonts.get(size)
-  g.setFont(f)
+  g.setFont(f.font)
+  local s = f.scale
   align = align or "left"
   str = tostring(str)
+  -- 3DS では1つのフォントを拡大・縮小して使う（core/fonts.lua 参照）
+  local function out(px, py)
+    if width then
+      if s == 1 then g.printf(str, px, py, width, align) else g.printf(str, px, py, width / s, align, 0, s, s) end
+    else
+      if s == 1 then g.print(str, px, py) else g.print(str, px, py, 0, s, s) end
+    end
+  end
   if outline then
     A.color(type(outline) == "table" and outline or UI.WHITE)
     local o = size >= 20 and 2 or 1
-    if width then
-      g.printf(str, x - o, y, width, align); g.printf(str, x + o, y, width, align)
-      g.printf(str, x, y - o, width, align); g.printf(str, x, y + o, width, align)
-    else
-      g.print(str, x - o, y); g.print(str, x + o, y); g.print(str, x, y - o); g.print(str, x, y + o)
-    end
+    out(x - o, y); out(x + o, y); out(x, y - o); out(x, y + o)
   end
   A.color(color or UI.INK)
-  if width then g.printf(str, x, y, width, align) else g.print(str, x, y) end
+  out(x, y)
 end
 
 -- 中央ぞろえの1行文字

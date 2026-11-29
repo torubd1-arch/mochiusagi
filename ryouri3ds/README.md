@@ -97,7 +97,7 @@ wsl -d Ubuntu -u root -- bash /mnt/c/mycode/mochiusagi/ryouri3ds/tools/check_all
 - `tests/check_text.py`：画面に出る日本語がすべて JIS X 0208 に入っているか（3DS 本体フォントで文字化けしない目安）と、漢字が小学2年生までのものだけかを確かめます。
 - ビルド後の `.3dsx` に、差し替えたタイトルが入っているかを確かめます。
 
-結果と内容の一覧は [docs/TEST_REPORT.md](docs/TEST_REPORT.md) にあります。2026-11-28 の結果：**25 PASS / 0 FAIL**、文字検査 OK（393 個）、ビルド OK。
+結果と内容の一覧は [docs/TEST_REPORT.md](docs/TEST_REPORT.md) にあります。2026-11-28 の結果：**26 PASS / 0 FAIL**、文字検査 OK（393 個）、ビルド OK。
 
 ### 見た目の確認（PC プレビュー）
 
@@ -115,7 +115,8 @@ python tools/preview/render.py <出力フォルダ>    # Pillow が必要
 この PC には 3DS もエミュレータも無いため、**実機での起動は未確認**です。確認手順は [docs/DEVICE_CHECKLIST.md](docs/DEVICE_CHECKLIST.md) にまとめました。特に次の点は実機で見てください。
 
 - 起動できるか（fused 形式の `.3dsx` が Homebrew Launcher から起動するか）
-- 日本語が本体フォント（`"standard"`）で表示されるか
+- 日本語が本体フォント（LÖVE Potion の既定フォントを拡大・縮小して使用）で表示されるか
+  - 3DS では大きさごとに `newFont("standard", size)` を作ると、1つにつき約3MB の linear メモリを2回使い、メモリ不足で「An exception occurred（data abort）」になる。そのため `core/fonts.lua` でフォントを1つだけ使っている
 - タッチした位置と反応する位置が合っているか
 - 初代3DSで処理落ちしないか（目標60fps）
 - 音が鳴るか、セーブが残るか
