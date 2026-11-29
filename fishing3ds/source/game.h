@@ -79,7 +79,7 @@
 #define LAND_Y                204.0f
 
 // ずかん
-#define ZUKAN_COLS            5       // ずかんの表の列数（5×5）
+#define ZUKAN_COLS            6       // ずかん・釣果表の列数（6×5。魚24種で4行、ゴミ3つで最後の1行）
 #define CAUGHT_TOTAL_MAX      9999    // 釣った数の上限（表示・保存用）
 
 // ----------------------------------------------------------------
@@ -100,6 +100,7 @@ typedef enum {
   SP_KAJIKA, SP_AYU, SP_YAMAME, SP_NIJIMASU, SP_KOI,
   SP_NAMAZU_S, SP_IWANA, SP_RAIGYO, SP_SOUGYO, SP_NISHIKI,
   SP_NAMAZU, SP_CHOUZAME, SP_ITOU, SP_GOLD, SP_BOOT,
+  SP_TIRE, SP_BOTTLE,     // ゴミ（長靴と同じく0点。セーブデータとの互換のため後ろに追加）
   SP_COUNT
 } Species;
 
@@ -242,8 +243,8 @@ typedef struct {
   int       score, high_score;   // high_score = TOP5 の1位の得点
   bool      new_record;          // 今回の得点がこれまでの1位を超えた
   int       casts;        // キャスティング回数
-  int       hooks;        // 釣り上げ成功回数（長靴を含む）
-  int       fish_caught;  // 釣った魚の数（長靴を除く）
+  int       hooks;        // 釣り上げ成功回数（ゴミを含む）
+  int       fish_caught;  // 釣った魚の数（ゴミを除く）
   int       counts[SP_COUNT];
   int       rarest;       // 最も珍しかった魚種（-1=なし）
 
@@ -289,7 +290,8 @@ int       game_success_rate(const Game *g);    // 0..100（%）
 int       game_discovered_count(const Game *g); // いまの人のずかんで発見済みの種類数
 int       game_discovered_count_of(const Game *g, Player p);
 bool      game_is_discovered(const Game *g, Species sp);  // いまの人が発見済みか
-int       game_species_stars(Species sp);  // ずかんのレア度（★1〜5。長靴は0）
+bool      game_is_junk(Species sp);        // 長靴・タイヤ・ペットボトル（0点。釣った魚の数に入れない）
+int       game_species_stars(Species sp);  // ずかんのレア度（★1〜5。ゴミは0）
 void      game_record_score(Game *g, int score, Player p); // TOP5 に記録し、入った順位を top_pos に入れる（0点は記録しない）
 uint32_t  game_rand(Game *g);
 float     game_randf(Game *g);                 // [0,1)

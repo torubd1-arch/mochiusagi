@@ -14,11 +14,13 @@ const int SPECIES_POINTS[SP_COUNT] = {
   60, 60, 70, 70, 80,     // カジカ アユ ヤマメ ニジマス コイ
   90, 120, 120, 130, 150, // ナマズ イワナ ライギョ ソウギョ ニシキゴイ
   200, 300, 350, 500, 0,  // オオナマズ チョウザメ イトウ 黄金の魚 長靴
+  0, 0,                   // タイヤ ペットボトル
 };
-// 「最も珍しかった魚」の比較に使う順位（大きいほど珍しい。並び順＝珍しさ。長靴は最下位）
+// 「最も珍しかった魚」の比較に使う順位（大きいほど珍しい。並び順＝珍しさ。ゴミは最下位）
 const int SPECIES_RARITY[SP_COUNT] = {
    1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13,
   14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,  0,
+   0,  0,
 };
 
 const char *SPECIES_NAME_JP[SP_COUNT] = {
@@ -27,6 +29,7 @@ const char *SPECIES_NAME_JP[SP_COUNT] = {
   "カジカ", "アユ", "ヤマメ", "ニジマス", "コイ",
   "ナマズ", "イワナ", "ライギョ", "ソウギョ", "ニシキゴイ",
   "オオナマズ", "チョウザメ", "イトウ", "黄金の魚", "長靴",
+  "タイヤ", "ペットボトル",
 };
 const char *SPECIES_NAME_EN[SP_COUNT] = {
   "Medaka", "Stone Moroko", "Wakasagi", "Crucian Carp", "Pale Chub",
@@ -34,6 +37,7 @@ const char *SPECIES_NAME_EN[SP_COUNT] = {
   "Sculpin", "Ayu", "Yamame Trout", "Rainbow Trout", "Carp",
   "Catfish", "Char", "Snakehead", "Grass Carp", "Nishikigoi",
   "Giant Catfish", "Sturgeon", "Taimen", "Golden Fish", "Old Boot",
+  "Old Tire", "Plastic Bottle",
 };
 
 // ずかんの説明文（2行ずつ）
@@ -63,6 +67,8 @@ const char *SPECIES_DESC[SP_COUNT][2] = {
   [SP_ITOU]     = { "北の川に すむ 日本一大きな 川魚。", "「まぼろしの魚」と よばれる。" },
   [SP_GOLD]     = { "金色に かがやく なぞの魚。", "釣れたら とっても ラッキー！" },
   [SP_BOOT]     = { "だれかが 落とした 長ぐつ。", "魚じゃないけど ずかんに のせておこう。" },
+  [SP_TIRE]     = { "湖の そこに しずんでいた 古タイヤ。", "重たいけど 釣りあげて 湖を きれいに！" },
+  [SP_BOTTLE]   = { "ぷかぷか ういていた ペットボトル。", "ゴミは かならず 持ち帰ろう。" },
 };
 
 // 魚影サイズの出現確率（%）
@@ -70,15 +76,15 @@ const int SIZE_SPAWN_PCT[SZ_COUNT] = { 50, 35, 15 };
 
 // 魚影サイズ別の魚種抽選（‰。各行の合計は1000）
 const int SPECIES_PERMILLE[SZ_COUNT][SP_COUNT] = {
-  // 小：メダカ250 モツゴ170 ワカサギ140 フナ120 オイカワ80 ブルーギル90 ドジョウ60 タナゴ30 カジカ10 長靴50
-  { 250, 170, 140, 120,  80,   90,  60,   0,  30,   0,   10,   0,   0,   0,   0,
-      0,   0,   0,   0,   0,    0,   0,   0,   0,  50 },
-  // 中：フナ120 ブルーギル150 ウグイ130 バス190 アユ90 ヤマメ70 ニジマス70 コイ50 ナマズ60 イワナ20 長靴50
-  {   0,   0,   0, 120,   0,  150,   0, 130,   0, 190,    0,  90,  70,  70,  50,
-     60,  20,   0,   0,   0,    0,   0,   0,   0,  50 },
-  // 大：バス120 コイ245 ライギョ160 ソウギョ120 ニシキ130 オオナマズ100 チョウザメ40 イトウ25 黄金10 長靴50
-  {   0,   0,   0,   0,   0,    0,   0,   0,   0, 120,    0,   0,   0,   0, 245,
-      0,   0, 160, 120, 130,  100,  40,  25,  10,  50 },
+  // 小：メダカ220 モツゴ170 ワカサギ140 フナ120 オイカワ80 ブルーギル90 ドジョウ60 タナゴ30 カジカ10 長靴50 ペットボトル30
+  { 220, 170, 140, 120,  80,   90,  60,   0,  30,   0,   10,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,    0,   0,   0,   0,  50,    0,  30 },
+  // 中：フナ100 ブルーギル130 ウグイ130 バス190 アユ90 ヤマメ70 ニジマス70 コイ50 ナマズ60 イワナ20 長靴50 タイヤ20 ペットボトル20
+  {   0,   0,   0, 100,   0,  130,   0, 130,   0, 190,    0,  90,  70,  70,  50,
+     60,  20,   0,   0,   0,    0,   0,   0,   0,  50,   20,  20 },
+  // 大：バス120 コイ215 ライギョ160 ソウギョ120 ニシキ130 オオナマズ100 チョウザメ40 イトウ25 黄金10 長靴50 タイヤ30
+  {   0,   0,   0,   0,   0,    0,   0,   0,   0, 120,    0,   0,   0,   0, 215,
+      0,   0, 160, 120, 130,  100,  40,  25,  10,  50,   30,   0 },
 };
 
 const float SIZE_SPEED[SZ_COUNT]          = { 42.0f, 28.0f, 17.0f };  // 遊泳速度 px/秒
@@ -90,8 +96,8 @@ const float SIZE_APPROACH_SPEED[SZ_COUNT] = { 52.0f, 42.0f, 34.0f };  // ウキ�
 const int RANK_MIN_SCORE[4] = { 100, 250, 500, 800 };
 
 // フェイントの回数（最小〜最大）。レアな魚ほど多い（並びは Species と同じ）
-const int FEINT_MIN_COUNT[SP_COUNT] = { 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 0 };
-const int FEINT_MAX_COUNT[SP_COUNT] = { 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 1 };
+const int FEINT_MIN_COUNT[SP_COUNT] = { 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 0, 0, 0 };
+const int FEINT_MAX_COUNT[SP_COUNT] = { 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 1, 1, 1 };
 
 // やりとりの強さ。下の魚ほど巻き上げが遅く・引きが強く・よく暴れ・予兆が短い
 // （珍しさの順に、旧版のフナ〜黄金の魚の値を補間して決めた）
@@ -122,6 +128,8 @@ const FightParam FIGHT_PARAMS[SP_COUNT] = {
   { 0.46f, 0.25f, 1.70f, 1.23f, 1.85f, 0.64f, 0.28f },  // イトウ
   { 0.45f, 0.26f, 1.75f, 1.20f, 1.80f, 0.65f, 0.27f },  // 黄金の魚
   { 0.75f, 0.10f, 0.00f, 9.90f, 9.90f, 0.00f, 0.00f },  // 長靴（重いだけ）
+  { 0.55f, 0.14f, 0.00f, 9.90f, 9.90f, 0.00f, 0.00f },  // タイヤ（とても重い。暴れない）
+  { 1.05f, 0.03f, 0.00f, 9.90f, 9.90f, 0.00f, 0.00f },  // ペットボトル（軽い）
 };
 
 // ----------------------------------------------------------------
@@ -335,9 +343,11 @@ int game_discovered_count_of(const Game *g, Player p) {
 int game_discovered_count(const Game *g) { return game_discovered_count_of(g, g->player); }
 bool game_is_discovered(const Game *g, Species sp) { return g->discovered[g->player][sp]; }
 
+bool game_is_junk(Species sp) { return sp == SP_BOOT || sp == SP_TIRE || sp == SP_BOTTLE; }
+
 int game_species_stars(Species sp) {
   int p = SPECIES_POINTS[sp];
-  if (sp == SP_BOOT) return 0;
+  if (game_is_junk(sp)) return 0;
   return p < 30 ? 1 : p < 60 ? 2 : p < 100 ? 3 : p < 200 ? 4 : 5;
 }
 
@@ -419,7 +429,7 @@ static void land_fish(Game *g, Fish *tf) {
   g->score += tf->points;
   g->counts[sp]++;
   g->hooks++;
-  if (sp != SP_BOOT) g->fish_caught++;
+  if (!game_is_junk(sp)) g->fish_caught++;
   if (g->rarest < 0 || SPECIES_RARITY[sp] > SPECIES_RARITY[g->rarest]) g->rarest = sp;
   g->last_new = !g->discovered[g->player][sp];
   g->discovered[g->player][sp] = true;

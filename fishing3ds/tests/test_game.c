@@ -340,19 +340,24 @@ static void test_species_distribution(void) {
       else CHECK(fabs(p - SPECIES_PERMILLE[s][k]) < 2.0 + SPECIES_PERMILLE[s][k] * 0.02);
     }
   }
-  // 25種類すべてがどこかのサイズで出現する
+  // 27種類すべてがどこかのサイズで出現する
   for (int k = 0; k < SP_COUNT; k++) CHECK(appears[k]);
   // 主要な確率（黄金の魚は大の1%、長靴は各サイズ5%）
   CHECK(SPECIES_PERMILLE[SZ_LARGE][SP_GOLD] == 10);
   CHECK(SPECIES_PERMILLE[SZ_SMALL][SP_GOLD] == 0 && SPECIES_PERMILLE[SZ_MEDIUM][SP_GOLD] == 0);
   for (int s = 0; s < SZ_COUNT; s++) CHECK(SPECIES_PERMILLE[s][SP_BOOT] == 50);
+  // タイヤは中・大、ペットボトルは小・中から出る
+  CHECK(SPECIES_PERMILLE[SZ_SMALL][SP_TIRE] == 0 && SPECIES_PERMILLE[SZ_MEDIUM][SP_TIRE] > 0 && SPECIES_PERMILLE[SZ_LARGE][SP_TIRE] > 0);
+  CHECK(SPECIES_PERMILLE[SZ_SMALL][SP_BOTTLE] > 0 && SPECIES_PERMILLE[SZ_MEDIUM][SP_BOTTLE] > 0 && SPECIES_PERMILLE[SZ_LARGE][SP_BOTTLE] == 0);
 }
 
 static void test_points(void) {
   g_case = "points";
-  CHECK(SP_COUNT == 25);
-  // 得点：長靴は0点、それ以外は並び順に増える（同点はあり）
-  CHECK(SPECIES_POINTS[SP_BOOT] == 0);
+  CHECK(SP_COUNT == 27);
+  // 得点：ゴミ（長靴・タイヤ・ペットボトル）は0点、それ以外は並び順に増える（同点はあり）
+  CHECK(SPECIES_POINTS[SP_BOOT] == 0 && SPECIES_POINTS[SP_TIRE] == 0 && SPECIES_POINTS[SP_BOTTLE] == 0);
+  for (int k = 0; k < SP_COUNT; k++) CHECK(game_is_junk((Species)k) == (k >= SP_BOOT));
+  for (int k = SP_BOOT; k < SP_COUNT; k++) CHECK(SPECIES_RARITY[k] == 0 && FEINT_MAX_COUNT[k] <= 1 && FIGHT_PARAMS[k].rush == 0);
   CHECK(SPECIES_POINTS[SP_MEDAKA] == 10 && SPECIES_POINTS[SP_GOLD] == 500);
   for (int k = 0; k + 1 < SP_GOLD + 1; k++) CHECK(SPECIES_POINTS[k] > 0 && SPECIES_POINTS[k + 1] >= SPECIES_POINTS[k]);
   // 旧版から引き継いだ魚の得点は同じ
@@ -1295,15 +1300,21 @@ static void test_zukan_mode(void) {
   game_update(&g, DT, &u); CHECK(g.zukan_sel == 0);
   // 右・下に動く
   game_update(&g, DT, &r); CHECK(g.zukan_sel == 1 && (g.events & EV_MENU));
-  game_update(&g, DT, &d); CHECK(g.zukan_sel == 6);
+  game_update(&g, DT, &d); CHECK(g.zukan_sel == 1 + ZUKAN_COLS);
   // 右端で止まる（次の行に回り込まない）
   for (int i = 0; i < 10; i++) game_update(&g, DT, &r);
-  CHECK(g.zukan_sel == 9);
-  // 下端で止まる
+  CHECK(g.zukan_sel == 2 * ZUKAN_COLS - 1);
+  // 下端で止まる（6列目は4行目まで。最後の行はゴミ3つ）
   for (int i = 0; i < 10; i++) game_update(&g, DT, &d);
-  CHECK(g.zukan_sel == SP_COUNT - 1);
+  CHECK(g.zukan_sel == 4 * ZUKAN_COLS - 1 && g.zukan_sel == SP_GOLD);
   for (int i = 0; i < 10; i++) game_update(&g, DT, &l);
-  CHECK(g.zukan_sel == 20);
+  CHECK(g.zukan_sel == 3 * ZUKAN_COLS);
+  // 最後の行（ゴミ）：左端から下へ、右は最後のマスで止まる
+  game_update(&g, DT, &d); CHECK(g.zukan_sel == SP_BOOT);
+  for (int i = 0; i < 10; i++) game_update(&g, DT, &r);
+  CHECK(g.zukan_sel == SP_BOTTLE && SP_BOTTLE == SP_COUNT - 1);
+  game_update(&g, DT, &d); CHECK(g.zukan_sel == SP_BOTTLE);
+  game_update(&g, DT, &u); CHECK(g.zukan_sel == SP_BOTTLE - ZUKAN_COLS);
   // マスのタッチ
   GameInput c = none(); c.cmd = CMD_ZUKAN_CELL; c.cell = 23;
   game_update(&g, DT, &c); CHECK(g.zukan_sel == 23);
@@ -1349,7 +1360,7 @@ static void test_zukan_mode(void) {
   // レア度（★）は得点の順。長靴は0
   int prev = 0;
   for (int k = 0; k < SP_COUNT; k++) {
-    if (k == SP_BOOT) { CHECK(game_species_stars((Species)k) == 0); continue; }
+    if (game_is_junk((Species)k)) { CHECK(game_species_stars((Species)k) == 0); continue; }
     int st = game_species_stars((Species)k);
     CHECK(st >= 1 && st <= 5 && st >= prev);
     prev = st;
@@ -1368,7 +1379,7 @@ static void test_save_v1(void) {
   v1[4] = 1; v1[5] = PL_GIRL; v1[6] = 1;
   v1[8] = 120; v1[9] = 0; v1[10] = 0; v1[11] = 0; v1[12] = PL_GIRL;   // TOP5 1件：120点 女の子
   uint8_t *disc = v1 + 8 + TOP_COUNT * 5;
-  disc[PL_GIRL * SP_COUNT + SP_FUNA] = 1;
+  disc[PL_GIRL * SP_COUNT_V2 + SP_FUNA] = 1;
   uint32_t h = 2166136261u;
   for (int i = 0; i < SAVE_SIZE_V1 - 4; i++) { h ^= v1[i]; h *= 16777619u; }
   v1[SAVE_SIZE_V1 - 4] = (uint8_t)h; v1[SAVE_SIZE_V1 - 3] = (uint8_t)(h >> 8);
@@ -1396,6 +1407,35 @@ static void test_save_v1(void) {
   save_encode(&g, buf);
   CHECK(save_decode(&h2, buf, SAVE_SIZE));
   CHECK(h2.caught_total[PL_BOY][SP_KOI] == 3 && h2.caught_total[PL_GIRL][SP_GOLD] == 1234);
+  // タイヤ・ペットボトルも保存される
+  g.discovered[PL_GIRL][SP_TIRE] = true; g.caught_total[PL_GIRL][SP_TIRE] = 2;
+  save_encode(&g, buf);
+  CHECK(save_decode(&h2, buf, SAVE_SIZE) && h2.caught_total[PL_GIRL][SP_TIRE] == 2 && h2.discovered[PL_GIRL][SP_TIRE]);
+
+  // 第2版（25種のころ）のデータも読める。タイヤ・ペットボトルは未発見として読む
+  uint8_t v2[SAVE_SIZE_V2];
+  memset(v2, 0, sizeof(v2));
+  memcpy(v2, "WKFS", 4);
+  v2[4] = 2; v2[5] = PL_BOY; v2[6] = 0;
+  uint8_t *d2 = v2 + 8 + TOP_COUNT * 5;
+  d2[PL_BOY * SP_COUNT_V2 + SP_BOOT] = 1;
+  d2[PL_GIRL * SP_COUNT_V2 + SP_GOLD] = 1;
+  uint8_t *t2 = d2 + PLAYER_COUNT * SP_COUNT_V2;
+  t2[(PL_BOY * SP_COUNT_V2 + SP_BOOT) * 2] = 7;
+  t2[(PL_GIRL * SP_COUNT_V2 + SP_GOLD) * 2] = 3;
+  h = 2166136261u;
+  for (int i = 0; i < SAVE_SIZE_V2 - 4; i++) { h ^= v2[i]; h *= 16777619u; }
+  v2[SAVE_SIZE_V2 - 4] = (uint8_t)h; v2[SAVE_SIZE_V2 - 3] = (uint8_t)(h >> 8);
+  v2[SAVE_SIZE_V2 - 2] = (uint8_t)(h >> 16); v2[SAVE_SIZE_V2 - 1] = (uint8_t)(h >> 24);
+  game_init(&h2, 75);
+  CHECK(save_decode(&h2, v2, SAVE_SIZE_V2));
+  CHECK(h2.discovered[PL_BOY][SP_BOOT] && h2.caught_total[PL_BOY][SP_BOOT] == 7);
+  CHECK(h2.discovered[PL_GIRL][SP_GOLD] && h2.caught_total[PL_GIRL][SP_GOLD] == 3);
+  CHECK(!h2.discovered[PL_BOY][SP_TIRE] && !h2.discovered[PL_BOY][SP_BOTTLE] && h2.caught_total[PL_GIRL][SP_BOTTLE] == 0);
+  CHECK(game_discovered_count_of(&h2, PL_BOY) == 1 && game_discovered_count_of(&h2, PL_GIRL) == 1);
+  // 第2版の長さで版数3 → 読まない
+  v2[4] = 3;
+  CHECK(!save_decode(&h2, v2, SAVE_SIZE_V2));
 }
 
 int main(void) {

@@ -60,6 +60,54 @@ static void draw_boot(void) {
   dr_circle(-17, -12, 1.3f, RGB(0x6FA8DC));
 }
 
+// 古タイヤ（ななめから見た輪。水草がからまっている）
+static void draw_tire(float t) {
+  const u32 ol = RGB(0x111114), rubber = RGB(0x34343A), side = RGB(0x46464E), tread = RGB(0x5A5A64);
+  dr_ellipse(0, 0, 20.5f, 16.0f, 0, 0, TAU_F, ol);
+  dr_ellipse(0, 0, 19.0f, 14.6f, 0, 0, TAU_F, rubber);
+  // 溝（外周のきざみ）
+  for (int i = 0; i < 16; i++) {
+    float a = i * TAU_F / 16;
+    float c = cosf(a), s = sinf(a);
+    dr_line(c * 16.2f, s * 12.4f, c * 18.6f, s * 14.2f, 1.4f, tread);
+  }
+  dr_ellipse(0, 0, 14.0f, 10.6f, 0, 0, TAU_F, side);     // 側面
+  dr_ellipse(0.6f, 0.4f, 8.6f, 6.2f, 0, 0, TAU_F, ol);   // 穴
+  dr_ellipse(0.6f, 0.4f, 7.6f, 5.3f, 0, 0, TAU_F, RGB(0x5E8FB0));
+  dr_ellipse(-0.4f, -0.8f, 7.0f, 4.2f, 0, PI_F, TAU_F, RGB(0x3F6E8F));   // 穴の奥のかげ
+  dr_arc_stroke(0, 0, 17.0f, 13.0f, 0, PI_F * 1.15f, PI_F * 1.55f, 1.4f, RGB(0x7A7A86));   // つや
+  // からまった水草としずく
+  float sw = sinf(t * 3.0f) * 1.5f;
+  dr_quad_stroke(6, 12, 9 + sw, 17, 6 + sw, 21, 1.6f, RGB(0x4E8A3A));
+  dr_quad_stroke(10, 10, 14, 14 + sw, 13 + sw, 19, 1.4f, RGB(0x6AAA4A));
+  dr_circle(-18, 9, 1.4f, RGB(0x6FA8DC));
+  dr_circle(19, -11, 1.2f, RGB(0x6FA8DC));
+}
+
+// ペットボトル（横向き。中に少し水が入っている）
+static void draw_bottle(void) {
+  const u32 ol = RGB(0x4F86A8), body = RGB(0xD8EEF8), water = RGB(0xA9D3EA);
+  // 輪郭
+  dr_round_rect(-22, -9.5f, 37, 19, 5, ol);
+  dr_poly((const float[]){ 13, -9.5f, 20, -4.5f, 20, 4.5f, 13, 9.5f }, 4, ol);
+  dr_rect(19, -4.5f, 5, 9, ol);
+  // 本体
+  dr_round_rect(-21, -8.5f, 35, 17, 4.5f, body);
+  dr_poly((const float[]){ 13, -8.5f, 19, -3.6f, 19, 3.6f, 13, 8.5f }, 4, body);
+  dr_rect(18.5f, -3.6f, 5, 7.2f, body);
+  dr_round_rect(-21, 1.5f, 35, 7, 3.5f, water);            // 下にたまった水
+  // ラベル
+  dr_rect(-9, -8.5f, 14, 17, RGB(0x3FAE5A));
+  dr_rect(-9, -2.2f, 14, 3.2f, RGB(0xFFFFFF));
+  // キャップ
+  dr_round_rect(23, -5.2f, 6, 10.4f, 1.5f, RGB(0x1D4A94));
+  dr_round_rect(23.5f, -4.6f, 5, 9.2f, 1.2f, RGB(0x2F6FD0));
+  for (int i = 0; i < 3; i++) dr_line(24.6f + i * 1.5f, -4, 24.6f + i * 1.5f, 4, 0.6f, RGB(0x1D4A94));
+  // つや・底のでこぼこ
+  dr_line(-18, -6, 10, -6, 1.5f, RGB(0xFFFFFF));
+  dr_line(-21, -4, -21, 4, 1.2f, RGB(0x8FC0DC));
+}
+
 // ナマズ型（丸い尾・平たい大きな頭・長いひげ）
 static void draw_catfish(u32 body, u32 belly, u32 fin, u32 spot, float t) {
   Body b = { 30, 9, body, belly, fin, RGB(0x1E1D16), 1.8f };
@@ -84,6 +132,7 @@ static const float ART_WIDTH[SP_COUNT] = {
   54, 48, 54, 60, 54,   56, 52, 58, 46, 68,
   50, 60, 60, 64, 68,   66, 64, 76, 74, 68,
   78, 88, 78, 66, 40,
+  42, 52,
 };
 float art_width(Species sp) { return ART_WIDTH[sp]; }
 
@@ -323,6 +372,14 @@ void art_draw_fish(Species sp, float cx, float cy, float s, float t) {
       dr_star(20, 10, 2 + (1 - tw) * 2, 0.9f, 4, RGB(0xFFFFFF));
       break;
     }
+
+    case SP_TIRE:
+      draw_tire(t);
+      break;
+
+    case SP_BOTTLE:
+      draw_bottle();
+      break;
 
     case SP_BOOT:
     default:

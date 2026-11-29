@@ -433,18 +433,47 @@ static void draw_angler(void) {
   dr_rect(33, 216, 5, 14, RGB(0x2E4A8A));
   dr_rect(25, 228, 7, 3, RGB(0x3A2A1A));
   dr_rect(32, 228, 7, 3, RGB(0x3A2A1A));
-  // 体
-  dr_round_rect(23, 196 + bob, 18, 22, 4, RGB(0xE5533D));
-  dr_rect(23, 206 + bob, 18, 3, RGB(0xF2F2F2));
+  // 選んだ人で服装を変える（男の子：オレンジのライフジャケット＋麦わら帽子、
+  // 女の子：ピンクのライフジャケット＋ピンクの帽子）
+  bool girl = G.player == PL_GIRL;
+  u32 shirt  = girl ? RGB(0xFFFFFF) : RGB(0x3E7CC8);       // 中に着ているシャツ（腕に見える）
+  u32 vest   = girl ? RGB(0xFF6FA8) : RGB(0xFF8C1A);       // ライフジャケット
+  u32 vest_d = girl ? RGB(0xD9457F) : RGB(0xD9650A);
+  u32 skin   = RGB(0xF5C99B);
+  if (girl) {
+    // 後ろでひとつに結んだ髪（帽子の下から出る）
+    dr_ellipse(25, 193 + bob, 3.2f, 5.0f, 0.3f, 0, TAU_F, RGB(0x6B3A1E));
+    dr_circle(26.5f, 188.5f + bob, 1.4f, RGB(0xFF6FA8));      // 髪どめ
+  }
+  // 体（シャツの上にライフジャケット）
+  dr_round_rect(23, 196 + bob, 18, 22, 4, shirt);
+  dr_round_rect(23, 197 + bob, 18, 19, 4, vest_d);
+  dr_round_rect(24, 197.5f + bob, 16, 17.5f, 3.5f, vest);
+  dr_rect(31.4f, 197.5f + bob, 1.2f, 17.5f, vest_d);           // 前のファスナー
+  dr_rect(24, 204 + bob, 16, 1.6f, RGB(0x2A2A2A));              // ベルト
+  dr_rect(24, 210 + bob, 16, 1.6f, RGB(0x2A2A2A));
+  dr_rect(30.5f, 203.6f + bob, 3, 2.4f, RGB(0xBFC5CC));         // バックル
+  dr_rect(30.5f, 209.6f + bob, 3, 2.4f, RGB(0xBFC5CC));
+  dr_rect(25, 199.5f + bob, 3.5f, 1.2f, RGB(0xFFFFFF));          // 反射テープ
   // 腕
-  dr_line(38, 200 + bob, HAND_X, HAND_Y, 4, RGB(0xE5533D));
-  dr_circle(HAND_X, HAND_Y, 2.5f, RGB(0xF5C99B));
-  // 頭と麦わら帽子
-  dr_circle(32, 189 + bob, 6.5f, RGB(0xF5C99B));
+  dr_line(38, 200 + bob, HAND_X, HAND_Y, 4, shirt);
+  dr_circle(HAND_X, HAND_Y, 2.5f, skin);
+  // 頭
+  dr_circle(32, 189 + bob, 6.5f, skin);
   dr_circle(35, 189 + bob, 1.0f, RGB(0x222222));
-  dr_ellipse(32, 184 + bob, 12, 3.2f, 0, 0, TAU_F, RGB(0xE8C060));
-  dr_ellipse(32, 182 + bob, 6.5f, 4.5f, 0, PI_F, TAU_F, RGB(0xF2D27A));
-  dr_rect(25.5f, 182 + bob, 13, 1.6f, RGB(0xC0392B));
+  if (girl) {
+    dr_circle(36.4f, 191.5f + bob, 1.3f, RGBA(0xFF7A96, 0xA0));  // ほっぺ
+    // ピンクの帽子（つば付き）
+    dr_ellipse(32, 183.6f + bob, 7.2f, 5.4f, 0, PI_F, TAU_F, RGB(0xD9457F));
+    dr_ellipse(32, 183.6f + bob, 6.4f, 4.7f, 0, PI_F, TAU_F, RGB(0xFF8FC0));
+    dr_round_rect(25, 182.6f + bob, 18, 2.6f, 1.2f, RGB(0xD9457F));   // つば（前に長い）
+    dr_rect(25.6f, 181.4f + bob, 12.8f, 1.4f, RGB(0xFFFFFF));          // 白いライン
+  } else {
+    // 麦わら帽子
+    dr_ellipse(32, 184 + bob, 12, 3.2f, 0, 0, TAU_F, RGB(0xE8C060));
+    dr_ellipse(32, 182 + bob, 6.5f, 4.5f, 0, PI_F, TAU_F, RGB(0xF2D27A));
+    dr_rect(25.5f, 182 + bob, 13, 1.6f, RGB(0xC0392B));
+  }
 }
 
 static void draw_rod(float tx, float ty) {
@@ -514,12 +543,12 @@ static void draw_line_and_bobber(void) {
     if (k > 1) k = 1;
     float fx = tx + 6, fy = ty + 22 - k * 6 + sinf(G.anim_t * 20) * 1.5f;
     dr_line(tx, ty, fx, fy - 6, 1.0f, RGBA(0xFFFFFF, 0xC0));
-    if (G.last_species != SP_BOOT) {
+    if (!game_is_junk(G.last_species)) {
       dr_save(); dr_translate(fx, fy); dr_rotate(1.4f + sinf(G.anim_t * 22) * 0.3f);
       art_draw_fish(G.last_species, 0, 0, 0.28f, G.anim_t);
       dr_restore();
     } else {
-      art_draw_fish(SP_BOOT, fx, fy, 0.3f, G.anim_t);
+      art_draw_fish(G.last_species, fx, fy, 0.3f, G.anim_t);   // ゴミはぶら下がるだけ
     }
   } else {
     // 糸を巻いた状態：竿先からぶら下がるウキ
@@ -681,7 +710,7 @@ static void draw_catch_card(void) {
   char buf[48];
   float t = G.state_t;
   Species sp = G.last_species;
-  bool gold = sp == SP_GOLD, boot = sp == SP_BOOT;
+  bool gold = sp == SP_GOLD, boot = game_is_junk(sp);   // boot：ゴミ（長靴・タイヤ・ペットボトル）
   float k = t < 0.2f ? t / 0.2f : 1.0f;
   float s = 0.5f + 0.6f * k - 0.1f * (k >= 1 ? fminf((t - 0.2f) / 0.1f, 1.0f) : 0);
   dr_save();
@@ -862,9 +891,9 @@ static void draw_top(void) {
 // ================================================================
 //  下画面
 // ================================================================
-// 釣果表（5×5）。未発見の魚はシルエットと「？」で隠す
-#define GRID_COLS 5
-#define GRID_CW   61.0f
+// 釣果表（6×5）。未発見の魚はシルエットと「？」で隠す
+#define GRID_COLS ZUKAN_COLS   // 6列（魚24種で4行、ゴミ3つで最後の1行）
+#define GRID_CW   50.0f
 #define GRID_GAP  2.0f
 //  counts: マスに出す数（プレイ中はそのゲームの釣果、ずかんでは累計）、sel: 選択中のマス（-1=なし）
 static void draw_species_grid(float y0, float ch, const int *counts, int sel) {
@@ -875,10 +904,10 @@ static void draw_species_grid(float y0, float ch, const int *counts, int sel) {
     int n = counts[k];
     bool found = game_is_discovered(&G, (Species)k);
     // マスに収まる大きさで魚を描く（横幅と高さの両方で制限）
-    float s = 32.0f / art_width((Species)k);
+    float s = 27.0f / art_width((Species)k);
     float smax = (ch - 3) / 30.0f;
     if (s > smax) s = smax;
-    float ax = x + 21, ay = y + ch / 2;
+    float ax = x + 17, ay = y + ch / 2;
     if (!found) {
       dr_round_rect(x, y, GRID_CW, ch, 4, RGB(0x8FA3B5));
       dr_save();
@@ -886,7 +915,7 @@ static void draw_species_grid(float y0, float ch, const int *counts, int sel) {
       art_draw_fish((Species)k, ax, ay, s, 0);
       dr_clear_tint();
       dr_restore();
-      text_outline("？", x + GRID_CW - 11, ay, ch > 24 ? 15 : 13, RGB(0xFFFFFF), RGB(0x4A5E70), AL_CENTER, BL_MIDDLE);
+      text_outline("？", x + GRID_CW - 9, ay, ch > 24 ? 15 : 13, RGB(0xFFFFFF), RGB(0x4A5E70), AL_CENTER, BL_MIDDLE);
       continue;
     }
     dr_round_rect(x, y, GRID_CW, ch, 4, n ? RGB(0xFFFFFF) : RGB(0xE3ECF3));
@@ -914,7 +943,9 @@ static const char *status_text(void) {
       if (G.rush_phase == RUSH_WARN) return "来るぞ…！";
       return "やりとり中！ 糸の張りを保て！";
     case ST_CAUGHT:        return G.last_species == SP_GOLD ? "すごい！ 黄金の魚だ！" :
-                                  G.last_species == SP_BOOT ? "長靴だった…" : "つれた！";
+                                  G.last_species == SP_BOOT ? "長靴だった…" :
+                                  G.last_species == SP_TIRE ? "タイヤだった… おもい！" :
+                                  G.last_species == SP_BOTTLE ? "ペットボトルだった… 持ち帰ろう" : "つれた！";
     case ST_MISSED:
       switch (G.miss_reason) {
         case MISS_NO_REACTION: return "魚影から 遠すぎたみたい";
@@ -1117,7 +1148,7 @@ static void draw_zukan_top(void) {
     dr_text("？？？", x0, 80, 20, RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
   }
   dr_text("レア度", x0, 120, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
-  if (found && sp != SP_BOOT) draw_stars(x0 + 58, 120, game_species_stars(sp), 6);
+  if (found && !game_is_junk(sp)) draw_stars(x0 + 58, 120, game_species_stars(sp), 6);
   else dr_text(found ? "－" : "？", x0 + 58, 120, 12, RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
   dr_text("とくてん", x0, 139, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
   if (found) snprintf(buf, sizeof(buf), "%d 点", SPECIES_POINTS[sp]);
@@ -1129,6 +1160,7 @@ static void draw_zukan_top(void) {
   dr_text("釣った数", x0, 177, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "%d 匹", total);
   if (sp == SP_BOOT) snprintf(buf, sizeof(buf), "%d 足", total);
+  if (sp == SP_TIRE || sp == SP_BOTTLE) snprintf(buf, sizeof(buf), "%d 本", total);
   dr_text(buf, x0 + 58, 177, 12, total ? RGB(0xE5533D) : RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
 
   // 下：説明

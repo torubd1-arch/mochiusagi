@@ -45,7 +45,8 @@ void save_encode(const Game *g, uint8_t out[SAVE_SIZE]) {
 bool save_decode(Game *g, const uint8_t *buf, size_t len) {
   if (len < 8 || memcmp(buf, MAGIC, 4) != 0) return false;
   int ver = buf[4];
-  size_t size = ver == 1 ? SAVE_SIZE_V1 : ver == SAVE_VERSION ? SAVE_SIZE : 0;
+  size_t size = ver == 1 ? SAVE_SIZE_V1 : ver == 2 ? SAVE_SIZE_V2 : ver == SAVE_VERSION ? SAVE_SIZE : 0;
+  int nsp = ver < 3 ? SP_COUNT_V2 : SP_COUNT;   // データに入っている魚種の数
   if (size == 0 || len != size) return false;
   if (get32(buf + size - 4) != checksum(buf, size - 4)) return false;
   int player = buf[5], count = buf[6];
@@ -62,14 +63,16 @@ bool save_decode(Game *g, const uint8_t *buf, size_t len) {
     top[i].player = (Player)p[4];
   }
   bool disc[PLAYER_COUNT][SP_COUNT];
+  memset(disc, 0, sizeof(disc));
   for (int pl = 0; pl < PLAYER_COUNT; pl++)
-    for (int k = 0; k < SP_COUNT; k++) {
+    for (int k = 0; k < nsp; k++) {
       if (*p > 1) return false;
       disc[pl][k] = *p++ != 0;
     }
   int total[PLAYER_COUNT][SP_COUNT];
+  memset(total, 0, sizeof(total));
   for (int pl = 0; pl < PLAYER_COUNT; pl++)
-    for (int k = 0; k < SP_COUNT; k++) {
+    for (int k = 0; k < nsp; k++) {
       if (ver == 1) { total[pl][k] = disc[pl][k] ? 1 : 0; continue; }
       int n = p[0] | (p[1] << 8);
       p += 2;
@@ -89,7 +92,7 @@ bool save_decode(Game *g, const uint8_t *buf, size_t len) {
 static bool read_one(const char *path, Game *g) {
   FILE *f = fopen(path, "rb");
   if (!f) return false;
-  uint8_t buf[SAVE_SIZE + 1];   // 第1版（短い）も第2版も入る
+  uint8_t buf[SAVE_SIZE + 1];   // 前の版（短い）も入る
   size_t n = fread(buf, 1, sizeof(buf), f);
   fclose(f);
   return save_decode(g, buf, n);
