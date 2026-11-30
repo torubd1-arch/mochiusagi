@@ -17,6 +17,9 @@
 #include "draw.h"
 #include "art.h"
 #include "audio.h"
+#include "save.h"
+#include "music.h"
+#include <sys/stat.h>
 
 #define PI_F  3.14159265f
 #define TAU_F 6.28318531f
@@ -27,6 +30,23 @@
 #define STICK_FULL     140.0f
 
 static Game G;
+
+// ---- セーブ（記録が変わったときだけ SD カードに書く） ----
+static uint8_t save_last[SAVE_SIZE];   // 最後に書いた（読んだ）内容
+static bool    save_failed = false;    // 書き込みに失敗した（SD カードの書き込み禁止など）
+
+static void save_load(void) {
+  mkdir(SAVE_DIR, 0777);               // 既にあれば何もしない
+  save_read(SAVE_PATH, &G);            // 無い・壊れているときは空のまま始める
+  save_encode(&G, save_last);
+}
+static void save_if_changed(void) {
+  uint8_t now[SAVE_SIZE];
+  save_encode(&G, now);
+  if (memcmp(now, save_last, SAVE_SIZE) == 0) return;
+  save_failed = !save_write(SAVE_PATH, &G);
+  memcpy(save_last, now, SAVE_SIZE);   // 失敗しても毎フレーム書き直さない（次の変化で再挑戦）
+}
 
 // ================================================================
 //  エフェクト（描画専用。ゲーム結果には影響しない）
@@ -153,11 +173,63 @@ static void handle_events(u32 ev) {
 }
 
 // ================================================================
+//  BGM（曲は music.c。ここでは画面の状態に合わせて曲を切り替える）
+// ================================================================
+#define BGM_VOL        0.60f   // ふだんの BGM の音量（効果音より少し小さく）
+#define BGM_VOL_CATCH  0.25f   // 釣れたときのジングル中は BGM を小さく
+#define BGM_VOL_GOLD   0.12f
+#define BGM_SPEED_WARN 1.2f    // 残り10秒からテンポを上げる
+static Music M;
+static bool  result_music = false;   // 結果画面のファンファーレを鳴らしたか
+
+static void bgm_note(int wave, double t, double dur, float freq, float vol, double decay) {
+  audio_voice(BUS_BGM, wave == WAVE_SQ ? WAVE_SQUARE : WAVE_TRIANGLE, t, dur, freq, freq, vol, decay);
+}
+
+static void update_music(void) {
+  double now = audio_now();
+  if (G.state == ST_PAUSE) { music_pause(&M, true, now); return; }   // 一時停止中は止める
+  music_pause(&M, false, now);
+  if (G.events & EV_START) { music_stop(&M); M.resume_step[SONG_PLAY] = 0; }   // 新しいゲームは曲の頭から
+  if (G.state != ST_RESULT) result_music = false;
+
+  float vol = BGM_VOL, speed = 1.0f;
+  switch (G.state) {
+    case ST_TITLE:
+    case ST_ZUKAN:
+      music_play(&M, SONG_TITLE, now, false);
+      break;
+    case ST_RESULT:
+      // 「TIME UP!」の間は止めて、結果が出たらファンファーレ（その後はタイトルの曲）
+      if (G.events & EV_TIMEUP) music_stop(&M);
+      if (!result_music && G.state_t >= TIMEUP_LOCK_TIME - 0.1f) {
+        music_play(&M, SONG_RESULT, now, false);
+        result_music = true;
+      }
+      break;
+    case ST_FIGHT:
+      music_play(&M, SONG_FIGHT, now, false);   // やりとりは毎回、頭から
+      break;
+    default:
+      music_play(&M, SONG_PLAY, now, true);     // やりとりが終わったら、続きから
+      if (G.state == ST_CAUGHT) vol = G.last_species == SP_GOLD ? BGM_VOL_GOLD : BGM_VOL_CATCH;
+      break;
+  }
+  if (game_is_playing(&G) && G.time_left <= TIME_WARN_SEC) speed = BGM_SPEED_WARN;
+  music_set_speed(&M, speed);
+  audio_set_bgm_volume(vol);
+  music_update(&M, now, bgm_note);
+}
+
+// ================================================================
 //  共通描画ヘルパー
 // ================================================================
 typedef struct { float x, y, w, h; } Rect;
 
-static const Rect BTN_START   = { 60, 92, 200, 56 };
+static const Rect BTN_START   = { 34, 154, 150, 40 };
+static const Rect BTN_ZUKAN   = { 194, 154, 92, 40 };
+static const Rect BTN_BACK    = { 10, 198, 100, 36 };
+static const Rect BTN_PLAYER[PLAYER_COUNT] = { { 28, 50, 124, 96 }, { 168, 50, 124, 96 } };
 static const Rect BTN_PAUSE   = { 246, 208, 70, 28 };
 static const Rect BTN_RETRY   = { 14, 196, 140, 38 };
 static const Rect BTN_TITLE   = { 166, 196, 140, 38 };
@@ -361,18 +433,47 @@ static void draw_angler(void) {
   dr_rect(33, 216, 5, 14, RGB(0x2E4A8A));
   dr_rect(25, 228, 7, 3, RGB(0x3A2A1A));
   dr_rect(32, 228, 7, 3, RGB(0x3A2A1A));
-  // 体
-  dr_round_rect(23, 196 + bob, 18, 22, 4, RGB(0xE5533D));
-  dr_rect(23, 206 + bob, 18, 3, RGB(0xF2F2F2));
+  // 選んだ人で服装を変える（男の子：オレンジのライフジャケット＋麦わら帽子、
+  // 女の子：ピンクのライフジャケット＋ピンクの帽子）
+  bool girl = G.player == PL_GIRL;
+  u32 shirt  = girl ? RGB(0xFFFFFF) : RGB(0x3E7CC8);       // 中に着ているシャツ（腕に見える）
+  u32 vest   = girl ? RGB(0xFF6FA8) : RGB(0xFF8C1A);       // ライフジャケット
+  u32 vest_d = girl ? RGB(0xD9457F) : RGB(0xD9650A);
+  u32 skin   = RGB(0xF5C99B);
+  if (girl) {
+    // 後ろでひとつに結んだ髪（帽子の下から出る）
+    dr_ellipse(25, 193 + bob, 3.2f, 5.0f, 0.3f, 0, TAU_F, RGB(0x6B3A1E));
+    dr_circle(26.5f, 188.5f + bob, 1.4f, RGB(0xFF6FA8));      // 髪どめ
+  }
+  // 体（シャツの上にライフジャケット）
+  dr_round_rect(23, 196 + bob, 18, 22, 4, shirt);
+  dr_round_rect(23, 197 + bob, 18, 19, 4, vest_d);
+  dr_round_rect(24, 197.5f + bob, 16, 17.5f, 3.5f, vest);
+  dr_rect(31.4f, 197.5f + bob, 1.2f, 17.5f, vest_d);           // 前のファスナー
+  dr_rect(24, 204 + bob, 16, 1.6f, RGB(0x2A2A2A));              // ベルト
+  dr_rect(24, 210 + bob, 16, 1.6f, RGB(0x2A2A2A));
+  dr_rect(30.5f, 203.6f + bob, 3, 2.4f, RGB(0xBFC5CC));         // バックル
+  dr_rect(30.5f, 209.6f + bob, 3, 2.4f, RGB(0xBFC5CC));
+  dr_rect(25, 199.5f + bob, 3.5f, 1.2f, RGB(0xFFFFFF));          // 反射テープ
   // 腕
-  dr_line(38, 200 + bob, HAND_X, HAND_Y, 4, RGB(0xE5533D));
-  dr_circle(HAND_X, HAND_Y, 2.5f, RGB(0xF5C99B));
-  // 頭と麦わら帽子
-  dr_circle(32, 189 + bob, 6.5f, RGB(0xF5C99B));
+  dr_line(38, 200 + bob, HAND_X, HAND_Y, 4, shirt);
+  dr_circle(HAND_X, HAND_Y, 2.5f, skin);
+  // 頭
+  dr_circle(32, 189 + bob, 6.5f, skin);
   dr_circle(35, 189 + bob, 1.0f, RGB(0x222222));
-  dr_ellipse(32, 184 + bob, 12, 3.2f, 0, 0, TAU_F, RGB(0xE8C060));
-  dr_ellipse(32, 182 + bob, 6.5f, 4.5f, 0, PI_F, TAU_F, RGB(0xF2D27A));
-  dr_rect(25.5f, 182 + bob, 13, 1.6f, RGB(0xC0392B));
+  if (girl) {
+    dr_circle(36.4f, 191.5f + bob, 1.3f, RGBA(0xFF7A96, 0xA0));  // ほっぺ
+    // ピンクの帽子（つば付き）
+    dr_ellipse(32, 183.6f + bob, 7.2f, 5.4f, 0, PI_F, TAU_F, RGB(0xD9457F));
+    dr_ellipse(32, 183.6f + bob, 6.4f, 4.7f, 0, PI_F, TAU_F, RGB(0xFF8FC0));
+    dr_round_rect(25, 182.6f + bob, 18, 2.6f, 1.2f, RGB(0xD9457F));   // つば（前に長い）
+    dr_rect(25.6f, 181.4f + bob, 12.8f, 1.4f, RGB(0xFFFFFF));          // 白いライン
+  } else {
+    // 麦わら帽子
+    dr_ellipse(32, 184 + bob, 12, 3.2f, 0, 0, TAU_F, RGB(0xE8C060));
+    dr_ellipse(32, 182 + bob, 6.5f, 4.5f, 0, PI_F, TAU_F, RGB(0xF2D27A));
+    dr_rect(25.5f, 182 + bob, 13, 1.6f, RGB(0xC0392B));
+  }
 }
 
 static void draw_rod(float tx, float ty) {
@@ -442,12 +543,12 @@ static void draw_line_and_bobber(void) {
     if (k > 1) k = 1;
     float fx = tx + 6, fy = ty + 22 - k * 6 + sinf(G.anim_t * 20) * 1.5f;
     dr_line(tx, ty, fx, fy - 6, 1.0f, RGBA(0xFFFFFF, 0xC0));
-    if (G.last_species != SP_BOOT) {
+    if (!game_is_junk(G.last_species)) {
       dr_save(); dr_translate(fx, fy); dr_rotate(1.4f + sinf(G.anim_t * 22) * 0.3f);
       art_draw_fish(G.last_species, 0, 0, 0.28f, G.anim_t);
       dr_restore();
     } else {
-      art_draw_fish(SP_BOOT, fx, fy, 0.3f, G.anim_t);
+      art_draw_fish(G.last_species, fx, fy, 0.3f, G.anim_t);   // ゴミはぶら下がるだけ
     }
   } else {
     // 糸を巻いた状態：竿先からぶら下がるウキ
@@ -609,7 +710,7 @@ static void draw_catch_card(void) {
   char buf[48];
   float t = G.state_t;
   Species sp = G.last_species;
-  bool gold = sp == SP_GOLD, boot = sp == SP_BOOT;
+  bool gold = sp == SP_GOLD, boot = game_is_junk(sp);   // boot：ゴミ（長靴・タイヤ・ペットボトル）
   float k = t < 0.2f ? t / 0.2f : 1.0f;
   float s = 0.5f + 0.6f * k - 0.1f * (k >= 1 ? fminf((t - 0.2f) / 0.1f, 1.0f) : 0);
   dr_save();
@@ -631,6 +732,14 @@ static void draw_catch_card(void) {
   dr_round_rect(-90, -62, 180, 26, 10, head_col);
   dr_rect(-90, -46, 180, 10, head_col);   // 見出しの下側は角を丸めない
   const char *head = gold ? "RARE FISH!!" : (boot ? "ざんねん…" : "つれた！");
+  if (G.last_new) {
+    // 初めて釣った魚：ずかんに登録
+    float pulse = 1 + 0.1f * sinf(G.anim_t * 10.0f);
+    dr_save(); dr_translate(70, -64); dr_rotate(0.25f); dr_scale(pulse, pulse);
+    dr_star(0, 0, 22, 15, 10, RGB(0xFF5A4E));
+    text_outline("NEW!", 0, 0, 13, RGB(0xFFFFFF), RGB(0xB3261E), AL_CENTER, BL_MIDDLE);
+    dr_restore();
+  }
   text_outline(head, 0, -49, 19, RGB(0xFFFFFF), gold ? RGB(0xA0700E) : RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
   float wob = sinf(G.anim_t * 8.0f) * 0.08f;
   dr_save(); dr_translate(0, -6); dr_rotate(wob);
@@ -651,14 +760,43 @@ static void draw_catch_card(void) {
   dr_restore();
 }
 
+// ハイスコア TOP5 の表。hl 番目（今回の記録）を目立たせる
+static void draw_top5(float x, float y, float w, float rh, float px, int hl) {
+  char buf[16];
+  for (int i = 0; i < TOP_COUNT; i++) {
+    float cy = y + i * rh + rh / 2;
+    bool on = i == hl;
+    if (on) {
+      float pulse = 0.5f + 0.5f * sinf(G.anim_t * 6.0f);
+      dr_round_rect(x, y + i * rh + 1, w, rh - 2, 5, lerp_col(RGB(0xFFE9A8), RGB(0xFFD23F), pulse));
+    }
+    // 順位のメダル（1〜3位は金・銀・銅）
+    u32 mc = i == 0 ? RGB(0xF2B01E) : i == 1 ? RGB(0x9AA8B6) : i == 2 ? RGB(0xC98A4B) : RGB(0x6A8AA8);
+    dr_circle(x + 11, cy, rh * 0.36f, shade(mc, -50));
+    dr_circle(x + 11, cy, rh * 0.36f - 1.2f, mc);
+    snprintf(buf, sizeof(buf), "%d", i + 1);
+    dr_text(buf, x + 11, cy, px * 0.8f, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
+    if (i < G.top_count) {
+      art_draw_face(G.top[i].player, x + 36, cy, rh * 0.38f);
+      snprintf(buf, sizeof(buf), "%d 点", G.top[i].score);
+      dr_text(buf, x + w - 8, cy, px, on ? RGB(0xC0392B) : RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
+    } else {
+      dr_text("－－－", x + w - 8, cy, px, RGB(0xA0AAB4), AL_RIGHT, BL_MIDDLE);
+    }
+  }
+}
+
 static void draw_title_top(void) {
   float t = G.anim_t;
-  dr_round_rect(36, 66, 328, 100, 14, RGBA(0x0A2140, 0x80));
+  dr_round_rect(36, 12, 328, 88, 14, RGBA(0x0A2140, 0x80));
   float bounce = sinf(t * 2.5f) * 3;
-  text_outline("わくわくフィッシング", 200, 100 + bounce, 32, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
-  text_outline("Waku Waku Fishing", 200, 136, 16, RGB(0xFFFFFF), RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
-  if (fmodf(t, 1.0f) < 0.65f)
-    text_outline("Aボタン か タッチで スタート", 220, 192, 16, RGB(0xFFFFFF), RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
+  text_outline("わくわくフィッシング", 200, 44 + bounce, 32, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
+  text_outline("Waku Waku Fishing", 200, 80, 16, RGB(0xFFFFFF), RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
+  // ハイスコア TOP5
+  dr_round_rect(128, 108, 216, 124, 12, RGBA(0x1B3A5C, 0xC0));
+  dr_round_rect(131, 111, 210, 118, 10, RGBA(0xFFFBEF, 0xE8));
+  dr_text("ハイスコア TOP5", 236, 123, 13, RGB(0x2E5E8A), AL_CENTER, BL_MIDDLE);
+  draw_top5(138, 132, 196, 19, 13, -1);
 }
 
 static void draw_result_top(void) {
@@ -674,45 +812,50 @@ static void draw_result_top(void) {
   dr_round_rect(28, 10, 344, 220, 14, RGB(0x2E5E8A));
   dr_round_rect(32, 14, 336, 212, 12, RGB(0xFFFBEF));
   text_outline("けっか", 200, 30, 20, RGB(0xFFFFFF), RGB(0x2E5E8A), AL_CENTER, BL_MIDDLE);
+  art_draw_face(G.player, 58, 32, 11);   // あそんだ人
 
-  dr_text("とくてん", 52, 64, 14, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  // 左：今回の成績
+  dr_text("とくてん", 50, 58, 13, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "%d 点", G.score);
-  text_outline(buf, 230, 64, 30, RGB(0xFF8A00), RGB(0x5A3000), AL_RIGHT, BL_MIDDLE);
+  text_outline(buf, 150, 82, 28, RGB(0xFF8A00), RGB(0x5A3000), AL_RIGHT, BL_MIDDLE);
+  if (G.new_record && fmodf(G.anim_t, 0.8f) < 0.55f)
+    text_outline("NEW RECORD!", 100, 104, 12, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
 
   char rank = game_rank(G.score);
   u32 rc = rank == 'S' ? RGB(0xF2B01E) : rank == 'A' ? RGB(0xE5533D) : rank == 'B' ? RGB(0x3E7CC8)
          : rank == 'C' ? RGB(0x4CAF50) : RGB(0x8A96A3);
-  dr_circle(310, 72, 32, shade(rc, -60));
-  dr_circle(310, 72, 29, rc);
-  dr_text("RANK", 310, 52, 11, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
+  dr_circle(188, 76, 26, shade(rc, -60));
+  dr_circle(188, 76, 23.5f, rc);
+  dr_text("RANK", 188, 60, 10, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
   char rs[2] = { rank, 0 };
-  text_outline(rs, 310, 78, 38, RGB(0xFFFFFF), shade(rc, -80), AL_CENTER, BL_MIDDLE);
+  text_outline(rs, 188, 81, 30, RGB(0xFFFFFF), shade(rc, -80), AL_CENTER, BL_MIDDLE);
 
-  const float y0 = 104, dy = 21;
+  const float y0 = 124, dy = 20, vx = 212;
   snprintf(buf, sizeof(buf), "%d 匹", G.fish_caught);
-  dr_text("釣った魚の総数", 52, y0, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
-  dr_text(buf, 260, y0, 14, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
+  dr_text("釣った魚の総数", 50, y0, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  dr_text(buf, vx, y0, 12, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "%d 回", G.casts);
-  dr_text("キャスティング回数", 52, y0 + dy, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
-  dr_text(buf, 260, y0 + dy, 14, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
+  dr_text("キャスティング回数", 50, y0 + dy, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  dr_text(buf, vx, y0 + dy, 12, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "%d %%", game_success_rate(&G));
-  dr_text("釣り上げ成功率", 52, y0 + dy * 2, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
-  dr_text(buf, 260, y0 + dy * 2, 14, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
-  dr_text("最も珍しかった魚", 52, y0 + dy * 3, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
-  if (G.rarest >= 0) {
-    dr_text(SPECIES_NAME_JP[G.rarest], 260, y0 + dy * 3, 14, RGB(0xC0392B), AL_RIGHT, BL_MIDDLE);
-    art_draw_fish((Species)G.rarest, 310, y0 + dy * 3 + 4, 0.7f, G.anim_t);
-  } else {
-    dr_text("なし", 260, y0 + dy * 3, 14, RGB(0x8A96A3), AL_RIGHT, BL_MIDDLE);
-  }
-  snprintf(buf, sizeof(buf), "%d 点", G.high_score);
-  dr_text("ハイスコア", 52, y0 + dy * 4 + 4, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
-  dr_text(buf, 260, y0 + dy * 4 + 4, 14, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
-  if (G.new_record && fmodf(G.anim_t, 0.8f) < 0.55f)
-    text_outline("NEW RECORD!", 318, y0 + dy * 4 + 4, 13, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
+  dr_text("釣り上げ成功率", 50, y0 + dy * 2, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  dr_text(buf, vx, y0 + dy * 2, 12, RGB(0x1B2A3A), AL_RIGHT, BL_MIDDLE);
+  dr_text("いちばんレア", 50, y0 + dy * 3, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  if (G.rarest >= 0)
+    dr_text(SPECIES_NAME_JP[G.rarest], vx, y0 + dy * 3, 12, RGB(0xC0392B), AL_RIGHT, BL_MIDDLE);
+  else
+    dr_text("なし", vx, y0 + dy * 3, 12, RGB(0x8A96A3), AL_RIGHT, BL_MIDDLE);
+
+  // 右：ハイスコア TOP5（今回の記録が入ったら光らせる）
+  dr_rect(223, 50, 1.5f, 146, RGB(0xD6DEE6));
+  dr_text("ハイスコア TOP5", 296, 58, 13, RGB(0x2E5E8A), AL_CENTER, BL_MIDDLE);
+  draw_top5(232, 70, 130, 24, 14, G.top_pos);
+  if (G.top_pos < 0 && G.score > 0)
+    dr_text("TOP5 ならず…", 296, 200, 11, RGB(0x8A96A3), AL_CENTER, BL_MIDDLE);
   dr_text("A：リトライ    B：タイトルへ", 200, 212, 13, RGB(0x4A5A6A), AL_CENTER, BL_MIDDLE);
 }
 
+static void draw_zukan_top(void);
 static void draw_top(void) {
   GameState vs = vis_state();
   draw_background();
@@ -730,6 +873,7 @@ static void draw_top(void) {
   draw_drops();
 
   if (vs == ST_TITLE) { draw_title_top(); return; }
+  if (vs == ST_ZUKAN) { draw_zukan_top(); return; }
   if (vs == ST_RESULT) { draw_result_top(); return; }
   draw_hud();
   if (vs == ST_HIT_WINDOW) draw_hit();
@@ -747,22 +891,43 @@ static void draw_top(void) {
 // ================================================================
 //  下画面
 // ================================================================
-static void draw_species_grid(float y0, float ch) {
+// 釣果表（6×5）。未発見の魚はシルエットと「？」で隠す
+#define GRID_COLS ZUKAN_COLS   // 6列（魚24種で4行、ゴミ3つで最後の1行）
+#define GRID_CW   50.0f
+#define GRID_GAP  2.0f
+//  counts: マスに出す数（プレイ中はそのゲームの釣果、ずかんでは累計）、sel: 選択中のマス（-1=なし）
+static void draw_species_grid(float y0, float ch, const int *counts, int sel) {
   char buf[16];
   for (int k = 0; k < SP_COUNT; k++) {
-    int col = k % 3, row = k / 3;
-    float x = 4 + col * 105.0f, y = y0 + row * (ch + 3);
-    int n = G.counts[k];
-    dr_round_rect(x, y, 102, ch, 6, n ? RGB(0xFFFFFF) : RGB(0xD6E4EE));
-    dr_save();
-    if (!n) dr_set_alpha(0.4f);
-    art_draw_fish((Species)k, x + 18, y + ch / 2 + 1, k == SP_NAMAZU ? 0.38f : 0.45f, n ? G.anim_t : 0);
-    dr_restore();
-    dr_text(SPECIES_NAME_JP[k], x + 36, y + 3, 10, n ? RGB(0x1B2A3A) : RGB(0x7A8896), AL_LEFT, BL_TOP);
-    snprintf(buf, sizeof(buf), "×%d", n);
-    dr_text(buf, x + 98, y + ch - 2, 14, n ? RGB(0xE5533D) : RGB(0x9AA5B1), AL_RIGHT, BL_BOTTOM);
-    snprintf(buf, sizeof(buf), "%d点", SPECIES_POINTS[k]);
-    dr_text(buf, x + 36, y + ch - 2, 9, RGB(0x7A8896), AL_LEFT, BL_BOTTOM);
+    int col = k % GRID_COLS, row = k / GRID_COLS;
+    float x = 4 + col * (GRID_CW + GRID_GAP), y = y0 + row * (ch + GRID_GAP);
+    int n = counts[k];
+    bool found = game_is_discovered(&G, (Species)k);
+    // マスに収まる大きさで魚を描く（横幅と高さの両方で制限）
+    float s = 27.0f / art_width((Species)k);
+    float smax = (ch - 3) / 30.0f;
+    if (s > smax) s = smax;
+    float ax = x + 17, ay = y + ch / 2;
+    if (!found) {
+      dr_round_rect(x, y, GRID_CW, ch, 4, RGB(0x8FA3B5));
+      dr_save();
+      dr_set_tint(RGB(0x4A5E70));
+      art_draw_fish((Species)k, ax, ay, s, 0);
+      dr_clear_tint();
+      dr_restore();
+      text_outline("？", x + GRID_CW - 9, ay, ch > 24 ? 15 : 13, RGB(0xFFFFFF), RGB(0x4A5E70), AL_CENTER, BL_MIDDLE);
+      continue;
+    }
+    dr_round_rect(x, y, GRID_CW, ch, 4, n ? RGB(0xFFFFFF) : RGB(0xE3ECF3));
+    art_draw_fish((Species)k, ax, ay, s, n ? G.anim_t : 0);
+    snprintf(buf, sizeof(buf), "×%d", n > 999 ? 999 : n);
+    dr_text(buf, x + GRID_CW - 2, y + ch - 1, ch > 24 ? 12 : 11, n ? RGB(0xE5533D) : RGB(0x9AA5B1), AL_RIGHT, BL_BOTTOM);
+  }
+  if (sel >= 0 && sel < SP_COUNT) {
+    // 選択中のマスを太い枠で囲む（点滅）
+    float x = 4 + (sel % GRID_COLS) * (GRID_CW + GRID_GAP), y = y0 + (sel / GRID_COLS) * (ch + GRID_GAP);
+    u32 c = fmodf(G.anim_t, 0.8f) < 0.5f ? RGB(0xFF8A00) : RGB(0xFFC04D);
+    dr_rect_stroke(x - 1, y - 1, GRID_CW + 2, ch + 2, 3, c);
   }
 }
 
@@ -778,7 +943,9 @@ static const char *status_text(void) {
       if (G.rush_phase == RUSH_WARN) return "来るぞ…！";
       return "やりとり中！ 糸の張りを保て！";
     case ST_CAUGHT:        return G.last_species == SP_GOLD ? "すごい！ 黄金の魚だ！" :
-                                  G.last_species == SP_BOOT ? "長靴だった…" : "つれた！";
+                                  G.last_species == SP_BOOT ? "長靴だった…" :
+                                  G.last_species == SP_TIRE ? "タイヤだった… おもい！" :
+                                  G.last_species == SP_BOTTLE ? "ペットボトルだった… 持ち帰ろう" : "つれた！";
     case ST_MISSED:
       switch (G.miss_reason) {
         case MISS_NO_REACTION: return "魚影から 遠すぎたみたい";
@@ -840,40 +1007,66 @@ static void draw_bottom_play(void) {
   dr_text(status_text(), 160, 15, 15, vis_state() == ST_HIT_WINDOW ? RGB(0xFFE14D) : RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
   dr_text(hint_text(), 160, 45, 11, RGB(0x2E4A62), AL_CENTER, BL_MIDDLE);
   draw_gauge();
-  draw_species_grid(92, 36);
+  draw_species_grid(92, 21, G.counts, -1);
   dr_rect(0, 206, 320, 34, RGB(0xD6E4EE));
   snprintf(buf, sizeof(buf), "SCORE %d", G.score);
-  dr_text(buf, 8, 216, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  art_draw_face(G.player, 17, 223, 10);   // いまあそんでいる人
+  dr_text(buf, 34, 216, 14, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "HI %d", G.high_score);
-  dr_text(buf, 8, 231, 11, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  dr_text(buf, 34, 231, 11, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "キャスト %d回", G.casts);
-  dr_text(buf, 236, 223, 11, RGB(0x4A5A6A), AL_RIGHT, BL_MIDDLE);
+  dr_text(buf, 236, 216, 11, RGB(0x4A5A6A), AL_RIGHT, BL_MIDDLE);
+  snprintf(buf, sizeof(buf), "ずかん %d/%d", game_discovered_count(&G), SP_COUNT);
+  dr_text(buf, 236, 231, 11, RGB(0x4A5A6A), AL_RIGHT, BL_MIDDLE);
   if (G.state != ST_PAUSE) draw_button(BTN_PAUSE, "PAUSE", RGB(0x5B7C99), false, 12);
 }
 
 static void draw_bottom_title(void) {
   char buf[48];
   dr_rect_vgrad(0, 0, 320, 240, RGB(0xBFE7F5), RGB(0x6EB6DE));
-  text_outline("わくわくフィッシング", 160, 26, 20, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
-  dr_text("魚影をねらって キャスト！ 60秒で 高得点をめざそう", 160, 52, 11, RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
-  draw_button(BTN_START, "スタート", RGB(0xE5533D), fmodf(G.anim_t, 1.0f) < 0.5f, 22);
-  const char *lines[4] = {
-    "スライドパッド/十字キー：ねらう",
-    "A：キャスト・合わせ   B：糸を回収",
-    "START：一時停止",
-    "大きな魚影ほど 高得点！ でも合わせはシビア",
+  text_outline("わくわくフィッシング", 160, 18, 18, RGB(0xFFE14D), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
+  if (save_failed)   // SD カードに書けなかったときは、ここで知らせる
+    text_outline("SDカードに記録を保存できませんでした", 160, 40, 12, RGB(0xFFFFFF), RGB(0xC0392B), AL_CENTER, BL_MIDDLE);
+  else
+    dr_text("だれが あそぶ？ 顔をえらんでね", 160, 40, 12, RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
+  // あそぶ人（顔）をえらぶ
+  static const char *names[PLAYER_COUNT] = { "おとこのこ", "おんなのこ" };
+  for (int p = 0; p < PLAYER_COUNT; p++) {
+    Rect r = BTN_PLAYER[p];
+    bool sel = G.player == (Player)p;
+    float cx = r.x + r.w / 2.0f;
+    if (sel) {
+      dr_round_rect(r.x - 3, r.y - 3, r.w + 6, r.h + 6, 14, RGB(0xFFB300));
+      dr_round_rect(r.x, r.y, r.w, r.h, 12, RGB(0xFFFBEF));
+    } else {
+      dr_round_rect(r.x, r.y, r.w, r.h, 12, RGBA(0xFFFFFF, 0x80));
+    }
+    dr_save();
+    if (!sel) dr_set_alpha(0.6f);
+    float bounce = sel ? -fabsf(sinf(G.anim_t * 4.0f)) * 3 : 0;
+    art_draw_face((Player)p, cx, r.y + 38 + bounce, 22);
+    dr_text(names[p], cx, r.y + 74, 14, sel ? RGB(0xC0392B) : RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
+    snprintf(buf, sizeof(buf), "ずかん %d/%d", game_discovered_count_of(&G, (Player)p), SP_COUNT);
+    dr_text(buf, cx, r.y + 89, 11, RGB(0x4A5A6A), AL_CENTER, BL_MIDDLE);
+    dr_restore();
+  }
+  draw_button(BTN_START, "スタート", RGB(0xE5533D), fmodf(G.anim_t, 1.0f) < 0.5f, 20);
+  draw_button(BTN_ZUKAN, "ずかん", RGB(0x3E9E6E), false, 17);
+  const char *lines[3] = {
+    "←→/タッチ：えらぶ   A：スタート   X：ずかん",
+    "ゲーム中  A：キャスト・合わせ   B：糸を回収",
+    "スライドパッド/十字キー：ねらう   START：一時停止",
   };
-  for (int i = 0; i < 4; i++) dr_text(lines[i], 160, 166 + i * 15, 11, RGB(0x10283E), AL_CENTER, BL_MIDDLE);
-  snprintf(buf, sizeof(buf), "ハイスコア %d", G.high_score);
-  dr_text(buf, 160, 230, 12, RGB(0x10283E), AL_CENTER, BL_MIDDLE);
+  for (int i = 0; i < 3; i++) dr_text(lines[i], 160, 205 + i * 13, 11, RGB(0x10283E), AL_CENTER, BL_MIDDLE);
 }
 
 static void draw_bottom_result(void) {
   char buf[48];
   dr_rect(0, 0, 320, 240, RGB(0xEAF6FB));
   dr_rect(0, 0, 320, 26, RGB(0x1B4965));
-  dr_text("種類別の釣果", 160, 13, 14, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
-  draw_species_grid(32, 40);
+  snprintf(buf, sizeof(buf), "種類別の釣果    ずかん %d/%d", game_discovered_count(&G), SP_COUNT);
+  dr_text(buf, 160, 13, 14, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
+  draw_species_grid(31, 26, G.counts, -1);
   snprintf(buf, sizeof(buf), "合計 %d点   ハイスコア %d点", G.score, G.high_score);
   dr_text(buf, 160, 178, 13, RGB(0x1B2A3A), AL_CENTER, BL_MIDDLE);
   bool ready = G.state_t >= TIMEUP_LOCK_TIME;
@@ -882,6 +1075,127 @@ static void draw_bottom_result(void) {
   draw_button(BTN_RETRY, "リトライ", RGB(0xE5533D), false, 17);
   draw_button(BTN_TITLE, "タイトルへ", RGB(0x3E7CC8), false, 17);
   dr_restore();
+}
+
+// ================================================================
+//  ずかん
+// ================================================================
+#define ZK_Y0  30.0f     // 下画面の表の上端
+#define ZK_CH  30.0f     // 下画面のマスの高さ
+
+// 魚影のサイズのヒント（例：「小・中」）。その大きさの魚影から出ないなら空
+static void size_hint(Species sp, char *buf, size_t n) {
+  static const char *names[SZ_COUNT] = { "小", "中", "大" };
+  buf[0] = 0;
+  for (int z = 0; z < SZ_COUNT; z++) {
+    if (SPECIES_PERMILLE[z][sp] <= 0) continue;
+    if (buf[0]) strncat(buf, "・", n - strlen(buf) - 1);
+    strncat(buf, names[z], n - strlen(buf) - 1);
+  }
+}
+
+static void draw_stars(float x, float y, int n, float r) {
+  for (int i = 0; i < 5; i++)
+    dr_star(x + i * (r * 2.3f), y, r, r * 0.45f, 5, i < n ? RGB(0xF2B01E) : RGB(0xD6DEE6));
+}
+
+static void draw_zukan_top(void) {
+  char buf[64], hint[32];
+  Species sp = (Species)G.zukan_sel;
+  bool found = game_is_discovered(&G, sp);
+  int total = G.caught_total[G.player][sp];
+
+  dr_rect(0, 0, 400, 240, RGBA(0x0A2140, 0x70));
+  dr_round_rect(8, 6, 384, 228, 14, RGB(0x2E5E8A));
+  dr_round_rect(12, 10, 376, 220, 12, RGB(0xFFFBEF));
+  // 見出し
+  dr_round_rect(12, 10, 376, 30, 12, RGB(0x4FA3E0));
+  dr_rect(12, 28, 376, 12, RGB(0x4FA3E0));
+  art_draw_face(G.player, 32, 25, 10);
+  text_outline("さかな ずかん", 200, 25, 17, RGB(0xFFFFFF), RGB(0x1B3A5C), AL_CENTER, BL_MIDDLE);
+  int got = game_discovered_count(&G);
+  snprintf(buf, sizeof(buf), "%d/%d", got, SP_COUNT);
+  dr_text(buf, 376, 25, 14, RGB(0xFFFFFF), AL_RIGHT, BL_MIDDLE);
+
+  // 左：魚の絵（水の中）
+  dr_rect_vgrad(22, 48, 178, 120, RGB(0xBFE7F5), RGB(0x4E9BC9));
+  for (int i = 0; i < 3; i++) {
+    float bx = 40 + i * 58 + 6 * sinf(G.anim_t * 0.8f + i), by = 160 - fmodf(G.anim_t * 18 + i * 37, 100);
+    dr_circle(bx, by, 2.5f, RGBA(0xFFFFFF, 0x90));
+  }
+  float s = 150.0f / art_width(sp);
+  if (s > 2.6f) s = 2.6f;
+  float bob = sinf(G.anim_t * 2.0f) * 3;
+  if (found) {
+    art_draw_fish(sp, 111, 108 + bob, s, G.anim_t);
+  } else {
+    dr_save();
+    dr_set_tint(RGB(0x2E4A62));
+    art_draw_fish(sp, 111, 108 + bob, s, 0);
+    dr_clear_tint();
+    dr_restore();
+    text_outline("？", 111, 108, 40, RGB(0xFFFFFF), RGB(0x2E4A62), AL_CENTER, BL_MIDDLE);
+  }
+
+  // 右：データ
+  const float x0 = 212;
+  snprintf(buf, sizeof(buf), "No.%02d", G.zukan_sel + 1);
+  dr_text(buf, x0, 58, 12, RGB(0x6A8AA8), AL_LEFT, BL_MIDDLE);
+  if (found) {
+    dr_text(SPECIES_NAME_JP[sp], x0, 80, 20, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+    dr_text(SPECIES_NAME_EN[sp], x0, 100, 11, RGB(0x6A8AA8), AL_LEFT, BL_MIDDLE);
+  } else {
+    dr_text("？？？", x0, 80, 20, RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
+  }
+  dr_text("レア度", x0, 120, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  if (found && !game_is_junk(sp)) draw_stars(x0 + 58, 120, game_species_stars(sp), 6);
+  else dr_text(found ? "－" : "？", x0 + 58, 120, 12, RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
+  dr_text("とくてん", x0, 139, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  if (found) snprintf(buf, sizeof(buf), "%d 点", SPECIES_POINTS[sp]);
+  else snprintf(buf, sizeof(buf), "？ 点");
+  dr_text(buf, x0 + 58, 139, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  dr_text("魚影", x0, 158, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  size_hint(sp, hint, sizeof(hint));
+  dr_text(hint, x0 + 58, 158, 12, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  dr_text("釣った数", x0, 177, 12, RGB(0x4A5A6A), AL_LEFT, BL_MIDDLE);
+  snprintf(buf, sizeof(buf), "%d 匹", total);
+  if (sp == SP_BOOT) snprintf(buf, sizeof(buf), "%d 足", total);
+  if (sp == SP_TIRE || sp == SP_BOTTLE) snprintf(buf, sizeof(buf), "%d 本", total);
+  dr_text(buf, x0 + 58, 177, 12, total ? RGB(0xE5533D) : RGB(0x8A96A3), AL_LEFT, BL_MIDDLE);
+
+  // 下：説明
+  dr_rect(22, 188, 356, 1.5f, RGB(0xD6DEE6));
+  if (found) {
+    dr_text(SPECIES_DESC[sp][0], 30, 201, 13, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+    dr_text(SPECIES_DESC[sp][1], 30, 218, 13, RGB(0x1B2A3A), AL_LEFT, BL_MIDDLE);
+  } else {
+    dr_text("まだ 釣ったことのない 魚。", 30, 201, 13, RGB(0x6A7A8A), AL_LEFT, BL_MIDDLE);
+    snprintf(buf, sizeof(buf), "「%s」の 魚影を ねらってみよう！", hint);
+    dr_text(buf, 30, 218, 13, RGB(0x6A7A8A), AL_LEFT, BL_MIDDLE);
+  }
+  // 全部そろったら
+  if (got == SP_COUNT) {
+    dr_save(); dr_translate(330, 66); dr_rotate(0.2f);
+    float pulse = 1 + 0.06f * sinf(G.anim_t * 6);
+    dr_scale(pulse, pulse);
+    dr_star(0, 0, 30, 20, 12, RGB(0xFF5A4E));
+    text_outline("コンプ", 0, -5, 11, RGB(0xFFFFFF), RGB(0xB3261E), AL_CENTER, BL_MIDDLE);
+    text_outline("リート!", 0, 8, 11, RGB(0xFFFFFF), RGB(0xB3261E), AL_CENTER, BL_MIDDLE);
+    dr_restore();
+  }
+}
+
+static void draw_bottom_zukan(void) {
+  char buf[48];
+  dr_rect(0, 0, 320, 240, RGB(0xEAF6FB));
+  dr_rect(0, 0, 320, 26, RGB(0x1B4965));
+  snprintf(buf, sizeof(buf), "ずかん    %d/%d", game_discovered_count(&G), SP_COUNT);
+  dr_text(buf, 160, 13, 14, RGB(0xFFFFFF), AL_CENTER, BL_MIDDLE);
+  art_draw_face(G.player, 16, 13, 8);
+  draw_species_grid(ZK_Y0, ZK_CH, G.caught_total[G.player], G.zukan_sel);
+  draw_button(BTN_BACK, "もどる", RGB(0x3E7CC8), false, 15);
+  dr_text("十字キー/タッチ：えらぶ", 216, 213, 11, RGB(0x2E4A62), AL_CENTER, BL_MIDDLE);
+  dr_text("B：タイトルへ", 216, 228, 11, RGB(0x2E4A62), AL_CENTER, BL_MIDDLE);
 }
 
 static void draw_bottom_pause(void) {
@@ -897,6 +1211,7 @@ static void draw_bottom(void) {
   switch (G.state) {
     case ST_TITLE:  draw_bottom_title(); break;
     case ST_RESULT: draw_bottom_result(); break;
+    case ST_ZUKAN:  draw_bottom_zukan(); break;
     case ST_PAUSE:  draw_bottom_pause(); break;
     default:        draw_bottom_play(); break;
   }
@@ -915,6 +1230,9 @@ static void read_input(GameInput *in) {
   in->start = (kDown & KEY_START) != 0;
   in->up    = (kDown & KEY_UP) != 0;     // 十字キー上 + スライドパッド上
   in->down  = (kDown & KEY_DOWN) != 0;
+  in->left  = (kDown & KEY_LEFT) != 0;     // タイトル画面での人の選択
+  in->right = (kDown & KEY_RIGHT) != 0;
+  in->x     = (kDown & KEY_X) != 0;       // タイトル画面でずかんを開く
 
   // 左右：十字キーを優先し、なければスライドパッドのアナログ値
   if (kHeld & KEY_DLEFT) in->move = -1.0f;
@@ -936,6 +1254,17 @@ static void read_input(GameInput *in) {
     switch (G.state) {
       case ST_TITLE:
         if (in_rect(x, y, BTN_START)) in->cmd = CMD_START;
+        else if (in_rect(x, y, BTN_PLAYER[PL_BOY])) in->cmd = CMD_SEL_BOY;
+        else if (in_rect(x, y, BTN_PLAYER[PL_GIRL])) in->cmd = CMD_SEL_GIRL;
+        else if (in_rect(x, y, BTN_ZUKAN)) in->cmd = CMD_ZUKAN;
+        break;
+      case ST_ZUKAN:
+        if (in_rect(x, y, BTN_BACK)) { in->cmd = CMD_TITLE; break; }
+        if (y >= ZK_Y0 && x >= 4) {
+          int col = (int)((x - 4) / (GRID_CW + GRID_GAP)), row = (int)((y - ZK_Y0) / (ZK_CH + GRID_GAP));
+          int k = row * GRID_COLS + col;
+          if (col < GRID_COLS && row < 5 && k < SP_COUNT) { in->cmd = CMD_ZUKAN_CELL; in->cell = k; }
+        }
         break;
       case ST_RESULT:
         if (in_rect(x, y, BTN_RETRY)) in->cmd = CMD_RETRY;
@@ -966,7 +1295,9 @@ int main(void) {
 
   dr_init();
   audio_init();
+  music_init(&M);
   game_init(&G, (u32)osGetTime() | 1u);
+  save_load();
   fx_rng ^= (u32)osGetTime();
 
   u64 last = osGetTime();
@@ -982,8 +1313,10 @@ int main(void) {
     GameInput in;
     read_input(&in);
     game_update(&G, dt, &in);
+    save_if_changed();
     if (G.quit) break;
     handle_events(G.events);
+    update_music();
 
     if (G.state != ST_PAUSE) {
       update_fx(dt);
