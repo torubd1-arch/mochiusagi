@@ -1,6 +1,6 @@
 // 出題・判定・集計の純粋ロジック（DOM・localStorage に依存しない。テスト対象）
 
-export const SHOT_COUNTS = [10, 20, 30];
+export const SHOT_COUNTS = [5, 10, 20, 30];
 export const MODES = ['random', 'fixed'];
 export const MODE_LABELS = { random: 'ランダム', fixed: '固定' };
 
@@ -281,6 +281,38 @@ export function recentTrend(history, n = 10) {
   return sortHistory(completedSessions(history)).slice(0, n).map((s) => ({
     id: s.id, startedAt: s.startedAt, club: s.club, mode: s.mode, ...summarize(s.shots),
   }));
+}
+
+/**
+ * 折れ線グラフ用：完了セッションの成績を古い順に並べる。
+ * limit を指定すると直近 limit 件だけ（null や 0 なら全件）
+ */
+export function chartPoints(history, limit = null) {
+  const list = recentTrend(history, limit > 0 ? limit : Infinity);
+  return list.reverse();
+}
+
+/**
+ * グラフ右端の値ラベルが重ならないよう、縦位置をずらす。
+ * ys は希望位置、gap は最小間隔、min〜max は置ける範囲。元の順番どおりの位置を返す
+ */
+export function spreadLabels(ys, gap, min, max) {
+  const order = ys.map((y, i) => ({ y, i })).sort((a, b) => a.y - b.y);
+  for (let k = 1; k < order.length; k++) {
+    order[k].y = Math.max(order[k].y, order[k - 1].y + gap);
+  }
+  // 下にはみ出したら下端からさかのぼって詰める
+  if (order.length) order[order.length - 1].y = Math.min(order[order.length - 1].y, max);
+  for (let k = order.length - 2; k >= 0; k--) {
+    order[k].y = Math.min(order[k].y, order[k + 1].y - gap);
+  }
+  if (order.length && order[0].y < min) {
+    const shift = min - order[0].y;
+    order.forEach((o) => { o.y += shift; });
+  }
+  const out = [];
+  for (const o of order) out[o.i] = o.y;
+  return out;
 }
 
 export function deleteSession(history, id) {

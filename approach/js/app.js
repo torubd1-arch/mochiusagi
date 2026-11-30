@@ -3,7 +3,7 @@ import {
   ALL_DISTANCES, CLUBS, MODE_LABELS, RESULT_LABELS, MISS_LABELS, MISS_TYPES_FOR,
   toggleDistance, validateSettings, createSession, currentShot, recordShot, undoShot,
   isFinished, completeSession, abortSession, summarize, summarizeByDistance, summarizeByClub,
-  overallShots, completedSessions, sortHistory, recentTrend, deleteSession, formatRate, distancesLabel,
+  overallShots, completedSessions, sortHistory, recentTrend, chartPoints, spreadLabels, deleteSession, formatRate, distancesLabel,
   formatDateTime, createTapGuard,
 } from './logic.js';
 import { loadAll, saveSettings, saveActive, saveHistory, clearActive, archiveSession } from './store.js';
@@ -18,6 +18,10 @@ const state = {
   pendingResult: null,
   /** 直前に終えたセッション（結果画面の見出しを「今回の結果」にする） */
   lastFinishedId: null,
+  /** 成績推移の表示（'table' / 'graph'） */
+  trendView: 'table',
+  /** グラフの期間（直近の回数。0 は全期間） */
+  graphRange: 10,
 };
 
 // 練習中の判定・ミス原因・1球戻るに共通のガード（二重タップで2球記録しない）
@@ -400,6 +404,160 @@ function bar(value, cls = '') {
   return el('div', { class: `bar ${cls}` }, el('i', { style: `width:${w}%` }));
 }
 
+/** 小さな切り替えボタン列 */
+function segButtons(name, items, current, onPick) {
+  const box = el('div', { class: `seg seg-sm ${name}`, role: 'group' });
+  for (const [value, label] of items) {
+    const b = el('button', { type: 'button', 'aria-pressed': String(value === current), 'data-value': String(value), text: label });
+    b.addEventListener('click', () => onPick(value));
+    box.append(b);
+  }
+  return box;
+}
+
+function trendTable() {
+  const trend = recentTrend(state.history, 10);
+  if (!trend.length) return el('p', { class: 'empty', text: '完了した練習がありません' });
+  return el('div', {}, [
+    el('p', { class: 'meta', text: '直近10回（新しい順）' }),
+    el('table', {}, [
+      el('thead', {}, el('tr', {}, ['日付', '成功率', 'トップ率', ''].map((h) => el('th', { text: h })))),
+      el('tbody', {}, trend.map((t) => el('tr', {}, [
+        el('td', { text: formatDateTime(t.startedAt).slice(5) }),
+        el('td', { text: formatRate(t.successRate) }),
+        el('td', { text: formatRate(t.topRate) }),
+        el('td', { class: 'bar-cell' }, [bar(t.successRate), bar(t.topRate, 'top')]),
+      ]))),
+    ]),
+  ]);
+}
+
+function trendGraph() {
+  const points = chartPoints(state.history, state.graphRange);
+  const range = segButtons('graph-range', [[10, '直近10回'], [30, '直近30回'], [0, '全期間']], state.graphRange, (v) => {
+    state.graphRange = v;
+    renderHistory();
+  });
+  if (!points.length) return el('div', {}, [range, el('p', { class: 'empty', text: '完了した練習がありません' })]);
+  return el('div', {}, [
+    range,
+    el('div', { class: 'legend' }, [
+      el('span', { class: 'legend-item' }, [el('i', { class: 'key key-success' }), '成功率']),
+      el('span', { class: 'legend-item' }, [el('i', { class: 'key key-top' }), 'トップ率']),
+    ]),
+    lineChart(points),
+    el('p', { class: 'meta chart-note', text: `完了した練習 ${points.length}回（左が古い順）。グラフをタップ・なぞると、その回の数値を上に表示します` }),
+  ]);
+}
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+function svg(tag, attrs = {}, text) {
+  const node = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+/** 月/日（先頭の0なし。例：11/7） */
+function monthDay(iso) {
+  const d = new Date(iso);
+  return `${d.getMonth() + 1}/${d.getDate()}`;
+}
+
+/** 成功率・トップ率の折れ線グラフ（0〜100% の1軸） */
+function lineChart(points) {
+  const W = 340, H = 220, L = 36, R = 64, T = 12, B = 28;
+  const pw = W - L - R, ph = H - T - B;
+  const n = points.length;
+  const x = (i) => (n === 1 ? L + pw / 2 : L + (i * pw) / (n - 1));
+  const y = (v) => T + ((100 - v) / 100) * ph;
+
+  const root = svg('svg', {
+    viewBox: `0 0 ${W} ${H}`, class: 'chart', role: 'img', tabindex: '0',
+    'aria-label': '成功率とトップ率の推移。左右キーで各回の数値を表示',
+  });
+
+  // 目盛り（控えめな横線）
+  for (const v of [0, 25, 50, 75, 100]) {
+    root.append(svg('line', { x1: L, x2: L + pw, y1: y(v), y2: y(v), class: v === 0 ? 'axis' : 'grid' }));
+    root.append(svg('text', { x: L - 6, y: y(v) + 4, 'text-anchor': 'end', class: 'tick' }, `${v}%`));
+  }
+  // 横軸：最初・中央・最後の日付
+  const xTicks = n === 1 ? [0] : n === 2 ? [0, 1] : [0, Math.floor((n - 1) / 2), n - 1];
+  xTicks.forEach((i, k) => {
+    const anchor = n === 1 ? 'middle' : k === 0 ? 'start' : k === xTicks.length - 1 ? 'end' : 'middle';
+    root.append(svg('text', { x: x(i), y: H - 8, 'text-anchor': anchor, class: 'tick' }, monthDay(points[i].startedAt)));
+  });
+
+  const series = [
+    { key: 'successRate', cls: 'success', label: '成功' },
+    { key: 'topRate', cls: 'top', label: 'トップ' },
+  ];
+  const showMarkers = n <= 30;
+  for (const sr of series) {
+    if (n > 1) {
+      const d = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p[sr.key]).toFixed(1)}`).join('');
+      root.append(svg('path', { d, class: `line line-${sr.cls}` }));
+    }
+    if (showMarkers || n === 1) {
+      points.forEach((p, i) => {
+        // 成功率は丸、トップ率は四角（色に頼らず区別できるように）
+        root.append(sr.cls === 'success'
+          ? svg('circle', { cx: x(i), cy: y(p[sr.key]), r: 4, class: `dot dot-${sr.cls}` })
+          : svg('rect', { x: x(i) - 4, y: y(p[sr.key]) - 4, width: 8, height: 8, rx: 1, class: `dot dot-${sr.cls}` }));
+      });
+    }
+  }
+  // 右端に最新回の値を直接表示（重ならないようにずらす）
+  const last = points[n - 1];
+  const ys = spreadLabels(series.map((sr) => y(last[sr.key]) + 4), 14, T + 4, T + ph + 4);
+  series.forEach((sr, k) => {
+    root.append(svg('text', { x: L + pw + 8, y: ys[k], class: 'end-label' }, `${sr.label} ${Math.round(last[sr.key])}%`));
+  });
+
+  // 縦線＋吹き出し（タップ・ドラッグ・左右キー）
+  const cross = svg('line', { x1: 0, x2: 0, y1: T, y2: T + ph, class: 'crosshair', visibility: 'hidden' });
+  root.append(cross);
+  const hit = svg('rect', { x: L - 12, y: 0, width: pw + 24, height: H, class: 'hit' });
+  root.append(hit);
+
+  // 選んだ回の数値はグラフの上の欄に出す（指や吹き出しで線を隠さないように）
+  const tip = el('div', { class: 'chart-readout', 'aria-live': 'polite' });
+  const wrap = el('div', { class: 'chart-wrap' }, [tip, root]);
+  let current = -1;
+
+  const show = (i) => {
+    current = Math.max(0, Math.min(n - 1, i));
+    const p = points[current];
+    cross.setAttribute('x1', x(current));
+    cross.setAttribute('x2', x(current));
+    cross.setAttribute('visibility', 'visible');
+    const row = (cls, label, value) => el('div', { class: 'tip-row' }, [
+      el('i', { class: `key key-${cls}` }), el('b', { text: formatRate(value) }), el('span', { text: label }),
+    ]);
+    tip.replaceChildren(
+      el('div', { class: 'tip-head' }, [
+        el('span', { class: 'tip-date', text: formatDateTime(p.startedAt) }),
+        el('span', { class: 'tip-sub', text: `${p.club} / ${MODE_LABELS[p.mode]} / ${p.total}球` }),
+      ]),
+      el('div', { class: 'tip-rows' }, [row('success', '成功率', p.successRate), row('top', 'トップ率', p.topRate)]),
+    );
+  };
+  const indexAt = (clientX) => {
+    const rect = root.getBoundingClientRect();
+    const vx = ((clientX - rect.left) / rect.width) * W;
+    return n === 1 ? 0 : Math.round(((vx - L) / pw) * (n - 1));
+  };
+  hit.addEventListener('pointerdown', (e) => show(indexAt(e.clientX)));
+  hit.addEventListener('pointermove', (e) => show(indexAt(e.clientX)));
+  root.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { show(current < 0 ? n - 1 : current - 1); e.preventDefault(); }
+    if (e.key === 'ArrowRight') { show(current < 0 ? 0 : current + 1); e.preventDefault(); }
+  });
+  show(n - 1); // 最初は最新の回を表示
+  return wrap;
+}
+
 function renderHistory() {
   const body = $('historyBody');
   if (!state.history.length) {
@@ -416,20 +574,12 @@ function renderHistory() {
     rateCards(all),
   ]);
 
-  const trend = recentTrend(state.history, 10);
   const trendCard = el('div', { class: 'card' }, [
-    el('h2', { text: '成績推移（直近10回）' }),
-    trend.length
-      ? el('table', {}, [
-        el('thead', {}, el('tr', {}, ['日付', '成功率', 'トップ率', ''].map((h) => el('th', { text: h })))),
-        el('tbody', {}, trend.map((t) => el('tr', {}, [
-          el('td', { text: formatDateTime(t.startedAt).slice(5) }),
-          el('td', { text: formatRate(t.successRate) }),
-          el('td', { text: formatRate(t.topRate) }),
-          el('td', { class: 'bar-cell' }, [bar(t.successRate), bar(t.topRate, 'top')]),
-        ]))),
-      ])
-      : el('p', { class: 'empty', text: '完了した練習がありません' }),
+    el('div', { class: 'card-head' }, [
+      el('h2', { text: '成績推移' }),
+      segButtons('trend-view', [['table', '表'], ['graph', 'グラフ']], state.trendView, (v) => { state.trendView = v; renderHistory(); }),
+    ]),
+    state.trendView === 'graph' ? trendGraph() : trendTable(),
   ]);
 
   const list = el('ul', { class: 'history-list' }, sortHistory(state.history).map((s) => {
