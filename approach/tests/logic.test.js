@@ -4,7 +4,7 @@ import {
   DEFAULT_SETTINGS, ALL_DISTANCES, normalizeSettings, toggleDistance, validateSettings, buildSequence, distributeCounts,
   createSession, currentShot, recordShot, undoShot, isFinished, completeSession, abortSession, isValidJudgement,
   summarize, summarizeByDistance, summarizeByClub, overallShots, recentTrend, sortHistory, deleteSession,
-  formatRate, createTapGuard, normalizeSession,
+  formatRate, createTapGuard, normalizeSession, chartPoints, spreadLabels, SHOT_COUNTS,
 } from '../js/logic.js';
 
 /** 再現できる乱数（mulberry32） */
@@ -364,4 +364,70 @@ test('保存データの検証：正しいセッションは通し、不正な�
   assert.equal(broken({ shots: [{ ...s.shots[0], result: 'near', missType: 'top' }] }), null);
   assert.equal(broken({ shots: [{ ...s.shots[0], targetDistance: 99 }] }), null);
   assert.equal(normalizeSession(null), null);
+});
+
+// ---- 5球モード ----
+
+test('球数は 5 / 10 / 20 / 30 球から選べる', () => {
+  assert.deepEqual(SHOT_COUNTS, [5, 10, 20, 30]);
+  assert.equal(normalizeSettings({ totalShots: 5 }).totalShots, 5);
+  assert.equal(normalizeSettings({ totalShots: 15 }).totalShots, 30);
+  assert.match(validateSettings(settings({ totalShots: 15 })), /球数/);
+});
+
+test('5球モード：ランダムは均等（3種類なら 2・2・1回）、固定は5球とも同じ距離', () => {
+  for (let seed = 1; seed <= 100; seed++) {
+    const s = createSession(settings({ totalShots: 5 }), { rng: seeded(seed), id: 'r5' });
+    assert.equal(s.distanceSequence.length, 5);
+    const counts = [10, 15, 20].map((d) => countBy(s.distanceSequence).get(d) ?? 0).sort();
+    assert.deepEqual(counts, [1, 2, 2]);
+    for (let i = 1; i < 5; i++) assert.notEqual(s.distanceSequence[i], s.distanceSequence[i - 1]);
+  }
+  let f = createSession(settings({ mode: 'fixed', fixedDistance: 25, totalShots: 5 }), { id: 'f5' });
+  assert.deepEqual(f.distanceSequence, [25, 25, 25, 25, 25]);
+  for (let i = 0; i < 5; i++) f = recordShot(f, 'success');
+  assert.ok(isFinished(f));
+  assert.throws(() => recordShot(f, 'success'));
+  // 保存データとしても読み込める
+  const done = completeSession(f);
+  assert.deepEqual(normalizeSession(JSON.parse(JSON.stringify(done))), done);
+  assert.equal(summarize(done.shots).successRate, 100);
+});
+
+// ---- 折れ線グラフ ----
+
+test('グラフ用データ：完了セッションを古い順に、直近 n 回／全期間で返す', () => {
+  const history = Array.from({ length: 12 }, (_, i) => sessionOf(`s${i}`, {
+    status: i === 5 ? 'aborted' : 'completed',
+    startedAt: new Date(NOW.getTime() + i * 86400000).toISOString(),
+    shots: [[10, i % 2 ? 's' : 'f:top'], [10, 's']],
+  }));
+  const shuffled = [history[3], history[11], history[0], ...history.filter((_, i) => ![0, 3, 11].includes(i))];
+  const all = chartPoints(shuffled, 0);
+  assert.equal(all.length, 11); // 途中終了は含めない
+  assert.deepEqual(all.map((p) => p.id), history.filter((s) => s.status === 'completed').map((s) => s.id));
+  assert.deepEqual(chartPoints(shuffled, null).map((p) => p.id), all.map((p) => p.id));
+  const last10 = chartPoints(shuffled, 10);
+  assert.equal(last10.length, 10);
+  assert.equal(last10[0].id, 's1');
+  assert.equal(last10[9].id, 's11');
+  assert.equal(last10[9].successRate, 100);
+  assert.equal(last10[0].topRate, 0);
+  assert.equal(all[0].topRate, 50);
+  assert.deepEqual(chartPoints([], 10), []);
+});
+
+test('グラフ右端のラベルは最小間隔をあけ、範囲内に収める', () => {
+  assert.deepEqual(spreadLabels([50, 150], 14, 0, 200), [50, 150]); // 離れていれば動かさない
+  const close = spreadLabels([100, 104], 14, 0, 200);
+  assert.ok(Math.abs(close[1] - close[0]) >= 14);
+  assert.equal(close[0], 100);
+  const reversed = spreadLabels([104, 100], 14, 0, 200); // 順番が逆でも元の順で返す
+  assert.ok(reversed[0] - reversed[1] >= 14);
+  const bottom = spreadLabels([198, 199], 14, 0, 200); // 下端で重なる → 上へずらす
+  assert.ok(bottom.every((y) => y <= 200));
+  assert.ok(Math.abs(bottom[1] - bottom[0]) >= 14);
+  const top = spreadLabels([0, 1], 14, 5, 200); // 上端より上 → 下へずらす
+  assert.ok(top.every((y) => y >= 5));
+  assert.ok(Math.abs(top[1] - top[0]) >= 14);
 });

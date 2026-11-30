@@ -11,6 +11,8 @@
   --near: #f0b400;
   --near-text: #1f1800;
   --failure: #c4161c;
+  /* グラフのトップ率（成功率の緑と色覚の違いがあっても見分けやすい色） */
+  --top-rate: #b0207a;
   --danger: #b3141a;
   --safe-top: env(safe-area-inset-top);
   --safe-bottom: env(safe-area-inset-bottom);
@@ -257,7 +259,7 @@ tr:last-child td { border-bottom: 0; }
 .bar-cell { width: 34%; }
 .bar { position: relative; height: 10px; border-radius: 5px; background: #e5e9e5; overflow: hidden; }
 .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--success); }
-.bar.top i { background: var(--failure); }
+.bar.top i { background: var(--top-rate); }
 .bar + .bar { margin-top: 4px; }
 
 .danger-link {
@@ -270,3 +272,51 @@ tr:last-child td { border-bottom: 0; }
   color: var(--danger);
   font-weight: 800;
 }
+
+/* 成績推移：表／グラフ切り替え */
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.card-head h2 { margin: 0; }
+.seg-sm { gap: 6px; }
+.seg-sm button { flex: none; min-height: 44px; padding: 0 14px; border-radius: 10px; font-size: 15px; }
+.card-head .seg-sm { flex: none; }
+.graph-range { margin-bottom: 10px; }
+.graph-range button { flex: 1; }
+
+.legend { display: flex; gap: 16px; margin: 4px 0 2px; font-size: 14px; font-weight: 700; color: var(--sub); }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.key { display: inline-block; width: 18px; height: 0; border-top: 2px solid var(--success); }
+.key-top { border-top: 2px dashed var(--top-rate); }
+
+.chart-wrap { position: relative; }
+.chart { display: block; width: 100%; height: auto; touch-action: pan-y; outline: none; }
+.chart:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+.chart .grid { stroke: #e6e9e6; stroke-width: 1; }
+.chart .axis { stroke: #b9c0ba; stroke-width: 1; }
+.chart .tick { fill: var(--sub); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .line-success { stroke: var(--success); }
+.chart .line-top { stroke: var(--top-rate); stroke-dasharray: 6 4; }
+.chart .dot { stroke: var(--surface); stroke-width: 2; }
+.chart .dot-success { fill: var(--success); }
+.chart .dot-top { fill: var(--top-rate); }
+.chart .end-label { fill: var(--text); font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.chart .crosshair { stroke: var(--sub); stroke-width: 1; }
+.chart .hit { fill: transparent; cursor: crosshair; }
+
+.chart-readout {
+  min-height: 56px;
+  margin: 8px 0 4px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: #f1f4f1;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.tip-head { display: flex; flex-wrap: wrap; gap: 0 10px; }
+.tip-date { font-weight: 800; }
+.tip-sub { color: var(--sub); }
+.tip-rows { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.tip-row { display: inline-flex; align-items: center; gap: 6px; }
+.tip-row b { font-size: 17px; font-variant-numeric: tabular-nums; }
+.tip-row span { color: var(--sub); }
+.chart-note { margin-top: 6px; font-size: 13px; }
