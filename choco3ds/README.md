@@ -23,13 +23,23 @@ Web版（[choco/index.html](../choco/index.html)）を、ニンテンドー3DS�
 | 保存先 | ブラウザの localStorage | SDカード `sdmc:/3ds/chococatch/save.bin`（Web版のデータは引き継げない） |
 | 保存するタイミング | アイテムを取るたび | ゲーム開始時・終了時・アプリ終了時（プレイ中にSDカードへ書き込んで動きが止まらないようにするため） |
 
+## 3DS版だけの機能
+
+- **地面の草花**：地面に草・花・チューリップが咲き、ゆらゆら揺れる（並びは毎回同じ）
+- **ハイスコア ベスト5**：0点より大きいスコアを高い順に5件まで記録し、スコアの横に遊んだキャラ（おんなのこ／おとこのこ）の顔を表示する
+  - 同点のときは先に出した記録が上（結果画面の「しんきろく！」も、それまでの最高スコアを上回ったときだけ出る）
+  - 結果画面で、ベスト5に入ったら「ランクイン！（○い）」と表示し、ハイスコア画面ではその順位が光る
+  - 以前のセーブデータ（第3版）を読み込むと、それまでの「さいこうスコア」を1位として引き継ぐ（キャラは不明なので「?」の顔）
+  - ずかんをリセットしてもベスト5は消えない
+
 ## 操作
 
 | 画面 | ボタン | タッチ（下画面） |
 |---|---|---|
-| タイトル | A：スタート / X：図鑑 / ←→：キャラ選択 / START：アプリ終了 | 各ボタン（それ以外の場所をタッチしてもスタート） |
+| タイトル | A：スタート / X：図鑑 / Y：ハイスコア / ←→：キャラ選択 / START：アプリ終了 | 各ボタン（それ以外の場所をタッチしてもスタート） |
 | プレイ中 | 十字キー・スライドパッド ←→：移動 | 左右の大きなボタン |
-| 結果 | A：もういちど / X：図鑑 | 各ボタン |
+| 結果 | A：もういちど / X：図鑑 / Y：ハイスコア | 各ボタン |
+| ハイスコア | B（または Y）：もどる | もどるボタン |
 | 図鑑 | L/R：タブ切り替え / ←→：ページ / B：もどる | 各ボタン |
 | どこでも | SELECT：音のON/OFF | 右上の Sound ボタン |
 
@@ -43,6 +53,22 @@ wsl -d Ubuntu -u root -- bash -c "source /etc/profile.d/devkit-env.sh && cd /mnt
 ```
 
 作り直すときは `make` の前に `make clean` を実行します。
+
+## テストと画面プレビュー（PC で確認）
+
+実機が無くても確認できるよう、WSL の Ubuntu の gcc で次を動かせます。
+
+```powershell
+# セーブデータ（ベスト5の並び方・旧形式からの引き継ぎ）のテスト
+wsl -d Ubuntu -u root -- bash -c "cd /mnt/c/mycode/mochiusagi/choco3ds && make -C tests"
+
+# 画面プレビュー：tools/preview/out に場面ごとの画像のもと（PPM＋文字一覧）を書き出す
+wsl -d Ubuntu -u root -- bash -c "cd /mnt/c/mycode/mochiusagi/choco3ds/tools/preview && make && ./preview"
+# PNG に合成（Pillow が入った Python で）
+python compose.py out
+```
+
+プレビューは main.c の描画処理をそのまま PC で動かしたものです。文字は PC のフォントで代用しているため、実機と完全には同じになりません。
 
 ## 3DSでの遊び方
 
@@ -61,5 +87,7 @@ wsl -d Ubuntu -u root -- bash -c "source /etc/profile.d/devkit-env.sh && cd /mnt
 | `source/icons.c` | 帽子18種・持ち物18種のアイコン描画 |
 | `source/draw.c` | Canvas 2D と同じ感覚で使える描画関数（citro2d の三角形描画で実装） |
 | `source/audio.c` | BGM・効果音の音源（矩形波・三角波を合成） |
-| `source/save.c` | セーブデータの読み書き |
+| `source/save.c` | セーブデータの読み書き・ハイスコア ベスト5 |
 | `source/data.c` | 色・アイテム名などのデータ |
+| `tests/` | セーブデータのテスト |
+| `tools/preview/` | PC 用の画面プレビュー |

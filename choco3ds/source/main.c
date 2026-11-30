@@ -96,8 +96,7 @@ static const float BGM_NOTES[][2] = {
 // ================================================================
 //  型・ゲーム変数
 // ================================================================
-enum { ST_TITLE, ST_PLAYING, ST_GAMEOVER, ST_COLLECTION };
-enum { CHAR_GIRL, CHAR_BOY };
+enum { ST_TITLE, ST_PLAYING, ST_GAMEOVER, ST_COLLECTION, ST_RANKING };
 
 typedef struct { int cat, base, color; bool rare; float x, y, speed; } Item;
 typedef struct { float x, y, timer; char text[16]; u32 color; } Popup;
@@ -122,6 +121,16 @@ static float special_popup_timer = 0;
 static int   coll_tab = CAT_HAT, coll_page = 0;
 static bool  sound_on = true;
 static bool  confirm_reset = false;
+static int   last_rank = 0;          // 直前のゲームがベスト5の何位に入ったか（0=圏外）
+static bool  last_new_record = false; // 直前のゲームがそれまでの最高スコアを上回ったか
+static int   ranking_from = ST_TITLE; // ハイスコア画面から戻る先
+static int   ranking_highlight = 0;  // ハイスコア画面で光らせる順位（0=なし）
+static float anim_time = 0;          // 草花のゆれなど、常に進む時間（ANIM_PERIOD で一周して戻る）
+// 長時間起動しても float の精度が落ちないよう、anim_time は 4 秒で巻き戻す。
+// ゆれ（4秒で1往復）と点滅（0.8秒周期）はどちらも 4 秒で割り切れるので、巻き戻しても途切れない
+#define ANIM_PERIOD 4.0f
+#define SWAY_SPEED  (TAU_F / ANIM_PERIOD)
+#define BLINK_PERIOD 0.8f
 
 static float full_complete_timer = 0, full_complete_rainbow_timer = 0;
 static bool  full_complete_is_first = false;
@@ -321,6 +330,7 @@ static void reset_game(void) {
   player.leg_angle = 0; player.leg_swing_dir = 1; player.is_moving = false;
   player.has_crown = false; player.hat_base = -1; player.hat_color = -1;
   player.held_base = -1; player.held_color = -1;
+  last_rank = 0; last_new_record = false;
   save.plays++; save_write();
   game_state = ST_PLAYING; play_se(SE_START); play_bgm();
 }
@@ -431,8 +441,11 @@ static void update(float dt, u32 kHeld) {
   time_left -= dt;
   if (time_left <= 0) {
     time_left = 0;
+    // 同点は新記録にしない（ベスト5でも同点は前の記録が上になるのと合わせる）
+    last_new_record = score > 0 && score > save.high_score;
     if (score > save.high_score) save.high_score = score;
     if (score > save.best_score) save.best_score = score;
+    last_rank = save_record_score(score, (u8)character_type);
     save_write();
     game_state = ST_GAMEOVER; stop_bgm(); play_se(SE_GAMEOVER);
     return;
@@ -555,11 +568,110 @@ static void update(float dt, u32 kHeld) {
 // ================================================================
 //  描画：ゲームフィールド（論理座標 800x480）
 // ================================================================
+// ────────────────────────────────────────────────────────────────
+//  地面の草花（並びは起動時に固定の乱数で一度だけ決める）
+// ────────────────────────────────────────────────────────────────
+enum { DECO_TUFT, DECO_DAISY, DECO_TULIP };
+typedef struct { float x, h, phase; int type; u32 color; } Deco;
+#define MAX_DECO 40
+static Deco decos[MAX_DECO];
+static int n_decos = 0;
+
+static void init_decos(void) {
+  static const u32 petal[6] = {
+    RGB(0xFF6B8A), RGB(0xFFD54F), RGB(0xFFFFFF), RGB(0xB388FF), RGB(0xFFA726), RGB(0xFF8FD8),
+  };
+  u32 s = 20261130u;
+  #define NEXT01() (s = s * 1103515245u + 12345u, ((s >> 8) & 0xFFFF) / 65536.0f)
+  float x = 12;
+  n_decos = 0;
+  while (x < CANVAS_W - 8 && n_decos < MAX_DECO) {
+    float r1 = NEXT01(), r2 = NEXT01(), r3 = NEXT01(), r4 = NEXT01();
+    Deco *d = &decos[n_decos++];
+    d->x = x;
+    d->type = r1 < 0.40f ? DECO_TUFT : (r1 < 0.78f ? DECO_DAISY : DECO_TULIP);
+    d->h = 14 + r2 * 14;
+    d->phase = r3 * TAU_F;
+    d->color = petal[(int)(r4 * 6) % 6];
+    x += 22 + r3 * 26;
+  }
+  #undef NEXT01
+}
+
+static void draw_deco(const Deco *d, float base_y) {
+  const u32 stem = RGB(0x2E7D32), leaf = RGB(0x43A047);
+  float h = d->h;
+  dr_save();
+  dr_translate(d->x, base_y);
+  dr_rotate(sinf(anim_time * SWAY_SPEED + d->phase) * 0.08f); // そよそよ揺れる
+  switch (d->type) {
+  case DECO_TUFT:
+    dr_tri(-7, 0, -3, 0, -10, -h * 0.75f, RGB(0x3E8E41));
+    dr_tri(3, 0, 7, 0, 10, -h * 0.7f, RGB(0x3E8E41));
+    dr_tri(-2.5f, 0, 2.5f, 0, 0, -h, RGB(0x5DBB63));
+    break;
+  case DECO_DAISY: {
+    dr_line(0, 0, 0, -h, 2.5f, stem);
+    dr_ellipse(-4, -h * 0.4f, 5, 2.2f, -0.5f, 0, TAU_F, leaf);
+    dr_ellipse(4, -h * 0.6f, 5, 2.2f, 0.5f, 0, TAU_F, leaf);
+    for (int k = 0; k < 5; k++) {
+      float a = k * TAU_F / 5 - PI_F / 2;
+      dr_circle(cosf(a) * 5, -h + sinf(a) * 5, 4, d->color);
+    }
+    // 黄色い花は中心を茶色にして見分けやすくする
+    dr_circle(0, -h, 3.2f, d->color == RGB(0xFFD54F) ? RGB(0x8D5524) : RGB(0xFFC107));
+    break;
+  }
+  case DECO_TULIP: {
+    dr_line(0, 0, 0, -h, 2.5f, stem);
+    dr_ellipse(3, -h * 0.35f, 2.5f, 7, 0.35f, 0, TAU_F, leaf);
+    dr_ellipse(0, -h, 6, 6.5f, 0, 0, TAU_F, d->color);
+    dr_tri(-6, -h - 1, -5, -h - 10, -1, -h - 3, d->color);
+    dr_tri(-2.5f, -h - 3, 0, -h - 11, 2.5f, -h - 3, d->color);
+    dr_tri(1, -h - 3, 5, -h - 10, 6, -h - 1, d->color);
+    dr_ellipse(-2, -h - 1, 1.6f, 3.5f, 0, 0, TAU_F, shade(d->color, 45));
+    break;
+  }
+  }
+  dr_restore();
+}
+
 static void draw_background(void) {
   dr_rect_vgrad(0, 0, CANVAS_W, CANVAS_H, RGB(0x87CEEB), RGB(0xD0EEFF));
   float gt = GROUND_Y + PLAYER_H / 2 + 2;
   dr_rect(0, gt, CANVAS_W, CANVAS_H - gt, RGB(0xA0785A));
   dr_rect(0, gt, CANVAS_W, 8, RGB(0x4CAF50));
+  for (int i = 0; i < n_decos; i++) draw_deco(&decos[i], gt + 4);
+}
+
+// キャラの顔アイコン（原点＝顔の中心、顔の半径 20。肩は y=18〜30）
+static void draw_face_icon(int ch) {
+  if (ch != CHAR_GIRL && ch != CHAR_BOY) {
+    dr_circle(0, 0, 20, RGB(0x555566));
+    dr_text("?", 0, 0, 26, RGB(0xDDDDDD), AL_CENTER, BL_MIDDLE);
+    return;
+  }
+  bool girl = ch == CHAR_GIRL;
+  const float hr = 20;
+  dr_ellipse(0, 30, 20, 12, 0, PI_F, 0, girl ? RGB(0xEE5599) : RGB(0x3355EE)); // 肩
+  if (girl) {
+    dr_circle(-21, -3, 7, RGB(0x774422));
+    dr_circle(21, -3, 7, RGB(0x774422));
+  }
+  dr_circle(0, 0, hr, RGB(0xFFCC88));
+  dr_arc_stroke(0, 0, hr, hr, 0, 0, TAU_F, 1.5f, RGB(0xD4A070));
+  // 髪（プレイヤーと同じく、顔の上の部分）
+  float al = asinf(7.0f / hr);
+  float a0 = PI_F + al, a1 = TAU_F - al;
+  float pts[2 * 17];
+  for (int i = 0; i <= 16; i++) {
+    float t = a0 + (a1 - a0) * i / 16;
+    pts[i * 2] = cosf(t) * hr; pts[i * 2 + 1] = sinf(t) * hr;
+  }
+  dr_poly(pts, 17, girl ? RGB(0x774422) : RGB(0x333333));
+  dr_circle(-8, -3, 3, RGB(0x333333));
+  dr_circle(8, -3, 3, RGB(0x333333));
+  dr_arc_stroke(0, 5, 7, 7, 0, 0.1f, PI_F - 0.1f, 2, RGB(0x333333));
 }
 
 static void draw_falling(const Item *it) {
@@ -829,8 +941,9 @@ static void draw_top_title(void) {
   snprintf(buf, sizeof(buf), "ぼうし %d/90  もちもの %d/90  プレイ %ldかい%s",
            count_got(save.hats), count_got(save.held), (long)save.plays,
            save.full_complete_once ? " ★COMPLETE!" : "");
-  dr_text(buf, 200, 208, 10, RGB(0xAAAAAA), AL_CENTER, BL_MIDDLE);
-  dr_text("v3 - ぼうし90しゅ・もちもの90しゅ", 200, 225, 9, RGB(0x888888), AL_CENTER, BL_MIDDLE);
+  // 地面の草花と重ならない高さに置く
+  dr_text(buf, 200, 189, 10, RGB(0xAAAAAA), AL_CENTER, BL_MIDDLE);
+  dr_text("v3 - ぼうし90しゅ・もちもの90しゅ", 200, 203, 9, RGB(0x888888), AL_CENTER, BL_MIDDLE);
 }
 
 // 名前リストを幅に合わせて折り返して描く（最大 max_lines 行）
@@ -879,8 +992,12 @@ static void draw_top_gameover(void) {
   dr_text(buf, 200, 44, 16, RGB(0xFFD700), AL_CENTER, BL_MIDDLE);
   snprintf(buf, sizeof(buf), "さいこうスコア: %ld てん", (long)save.high_score);
   dr_text(buf, 200, 62, 10, RGB(0x88CCFF), AL_CENTER, BL_MIDDLE);
-  if (score > 0 && score >= save.high_score)
+  if (last_new_record)
     dr_text("しんきろく！", 200, 76, 10, RGB(0xFF6600), AL_CENTER, BL_MIDDLE);
+  else if (last_rank > 0) {
+    snprintf(buf, sizeof(buf), "ベスト5に ランクイン！（%dい）", last_rank);
+    dr_text(buf, 200, 76, 10, RGB(0xFF9933), AL_CENTER, BL_MIDDLE);
+  }
 
   // 取得内訳
   float px = 12, py = 86, pw = 376, ph = 148;
@@ -959,12 +1076,47 @@ static void draw_top_collection(void) {
   }
 }
 
+// ハイスコア ベスト5
+static void draw_top_ranking(void) {
+  dr_reset();
+  dr_save(); dr_scale(WORLD_SCALE, WORLD_SCALE); draw_background(); dr_restore();
+  dr_rect(0, 0, 400, 240, RGBA(0x000014, 175));
+  dr_text("ハイスコア ベスト5", 201, 21, 20, RGB(0xAA5500), AL_CENTER, BL_MIDDLE);
+  dr_text("ハイスコア ベスト5", 200, 20, 20, RGB(0xFFD700), AL_CENTER, BL_MIDDLE);
+
+  static const u32 medal[RANK_MAX] = { RGB(0xFFD700), RGB(0xD8D8E8), RGB(0xE0A060), RGB(0xBBBBBB), RGB(0xBBBBBB) };
+  char buf[48];
+  bool blink_on = fmodf(anim_time, BLINK_PERIOD) < 0.55f;
+  for (int i = 0; i < RANK_MAX; i++) {
+    float ry = 56 + i * 37;
+    bool hl = (ranking_highlight == i + 1);
+    dr_round_rect(48, ry - 16, 304, 32, 8, hl ? RGBA(0xFFD700, 48) : RGBA(0xFFFFFF, 22));
+    if (hl && blink_on) dr_rect_stroke(48, ry - 16, 304, 32, 2, RGB(0xFFEE55));
+    snprintf(buf, sizeof(buf), "%dい", i + 1);
+    dr_text(buf, 80, ry, 18, medal[i], AL_CENTER, BL_MIDDLE);
+    if (i < (int)save.rank_count) {
+      const RankEntry *e = &save.rank[i];
+      // スコアの横に、そのとき選んでいたキャラの顔
+      dr_save(); dr_translate(140, ry - 3); dr_scale(0.55f, 0.55f);
+      draw_face_icon(e->character);
+      dr_restore();
+      const char *nm = e->character == CHAR_GIRL ? "おんなのこ" : (e->character == CHAR_BOY ? "おとこのこ" : "");
+      dr_text(nm, 160, ry, 9, RGB(0xBBBBBB), AL_LEFT, BL_MIDDLE);
+      snprintf(buf, sizeof(buf), "%ld てん", (long)e->score);
+      dr_text(buf, 336, ry, 18, RGB(0xFFFFFF), AL_RIGHT, BL_MIDDLE);
+    } else {
+      dr_text("---", 240, ry, 14, RGB(0x777777), AL_CENTER, BL_MIDDLE);
+    }
+  }
+}
+
 static void draw_top(void) {
   switch (game_state) {
   case ST_TITLE:      draw_top_title(); break;
   case ST_PLAYING:    draw_world(); break;
   case ST_GAMEOVER:   draw_top_gameover(); break;
   case ST_COLLECTION: draw_top_collection(); break;
+  case ST_RANKING:    draw_top_ranking(); break;
   }
 }
 
@@ -976,13 +1128,19 @@ static const Rect BTN_SOUND     = { 232, 4, 84, 24 };
 static const Rect BTN_GIRL      = { 20, 58, 135, 38 };
 static const Rect BTN_BOY       = { 165, 58, 135, 38 };
 static const Rect BTN_START     = { 25, 106, 270, 46 };
-static const Rect BTN_COLL      = { 25, 160, 270, 40 };
+static const Rect BTN_COLL      = { 25, 160, 130, 40 };
+static const Rect BTN_RANK      = { 165, 160, 130, 40 };
+static const Rect ROW_CHAR      = { 20, 58, 280, 38 };   // キャラ選択ボタンの段（すき間を含む）
+static const Rect ROW_MENU      = { 25, 160, 270, 40 };  // ずかん・ハイスコアボタンの段（すき間を含む）
 // プレイ中
 static const Rect BTN_LEFT      = { 8, 116, 148, 116 };
 static const Rect BTN_RIGHT     = { 164, 116, 148, 116 };
 // ゲームオーバー
-static const Rect BTN_RETRY     = { 25, 70, 270, 48 };
-static const Rect BTN_GO_COLL   = { 25, 130, 270, 44 };
+static const Rect BTN_RETRY     = { 25, 66, 270, 48 };
+static const Rect BTN_GO_COLL   = { 25, 124, 130, 42 };
+static const Rect BTN_GO_RANK   = { 165, 124, 130, 42 };
+// ハイスコア
+static const Rect BTN_RANK_BACK = { 25, 150, 270, 44 };
 // ずかん
 static const Rect BTN_TAB_HAT   = { 8, 36, 148, 32 };
 static const Rect BTN_TAB_HELD  = { 164, 36, 148, 32 };
@@ -1013,7 +1171,8 @@ static void draw_bottom_title(void) {
   Rect s = g ? BTN_GIRL : BTN_BOY;
   dr_rect_stroke(s.x, s.y, s.w, s.h, 2.5f, RGB(0xFFFFFF));
   draw_button(BTN_START, RGB(0xFF5500), "スタート (A)", RGB(0xFFFFFF), 18);
-  draw_button(BTN_COLL, RGB(0x225588), "ずかんをみる (X)", RGB(0x88CCFF), 15);
+  draw_button(BTN_COLL, RGB(0x225588), "ずかん (X)", RGB(0x88CCFF), 14);
+  draw_button(BTN_RANK, RGB(0x775511), "ハイスコア (Y)", RGB(0xFFE08A), 14);
   dr_text("←→: キャラせんたく   SELECT: おと   START: おわる", 160, 220, 9, RGB(0x888888), AL_CENTER, BL_MIDDLE);
   draw_sound_button();
 }
@@ -1051,10 +1210,24 @@ static void draw_bottom_playing(void) {
 static void draw_bottom_gameover(void) {
   char buf[64];
   snprintf(buf, sizeof(buf), "スコア: %d てん", score);
-  dr_text(buf, 160, 40, 18, RGB(0xFFD700), AL_CENTER, BL_MIDDLE);
+  // スコアの横に、選んだキャラの顔
+  float tw = dr_text_width(buf, 18);
+  dr_text(buf, 160 + 14, 42, 18, RGB(0xFFD700), AL_CENTER, BL_MIDDLE);
+  dr_save(); dr_translate(160 + 14 - tw / 2 - 18, 40); dr_scale(0.55f, 0.55f);
+  draw_face_icon(character_type);
+  dr_restore();
   draw_button(BTN_RETRY, RGB(0xFF5500), "もういちどあそぶ (A)", RGB(0xFFFFFF), 16);
-  draw_button(BTN_GO_COLL, RGB(0x225588), "ずかんをみる (X)", RGB(0x88CCFF), 15);
+  draw_button(BTN_GO_COLL, RGB(0x225588), "ずかん (X)", RGB(0x88CCFF), 14);
+  draw_button(BTN_GO_RANK, RGB(0x775511), "ハイスコア (Y)", RGB(0xFFE08A), 14);
   draw_sound_button();
+}
+
+static void draw_bottom_ranking(void) {
+  dr_text("ハイスコア", 8, 16, 13, RGB(0xFFFFFF), AL_LEFT, BL_MIDDLE);
+  draw_sound_button();
+  dr_text("たかいスコアを 5つまで きろくするよ", 160, 70, 11, RGB(0xDDDDDD), AL_CENTER, BL_MIDDLE);
+  dr_text("スコアのよこのかおは、あそんだキャラだよ", 160, 92, 11, RGB(0xDDDDDD), AL_CENTER, BL_MIDDLE);
+  draw_button(BTN_RANK_BACK, RGB(0x445566), "もどる (B)", RGB(0xFFFFFF), 16);
 }
 
 static void draw_bottom_collection(void) {
@@ -1091,6 +1264,7 @@ static void draw_bottom(void) {
   case ST_PLAYING:    draw_bottom_playing(); break;
   case ST_GAMEOVER:   draw_bottom_gameover(); break;
   case ST_COLLECTION: draw_bottom_collection(); break;
+  case ST_RANKING:    draw_bottom_ranking(); break;
   }
 }
 
@@ -1098,6 +1272,13 @@ static void draw_bottom(void) {
 //  入力処理
 // ================================================================
 static void open_collection(void) { coll_page = 0; confirm_reset = false; game_state = ST_COLLECTION; }
+
+static void open_ranking(void) {
+  ranking_from = game_state;
+  ranking_highlight = (game_state == ST_GAMEOVER) ? last_rank : 0;
+  game_state = ST_RANKING;
+}
+static void close_ranking(void) { game_state = ranking_from; }
 
 static void collection_page_move(int d) {
   int np = coll_page + d;
@@ -1122,12 +1303,20 @@ static void handle_tap(float mx, float my) {
     if (in_rect(mx, my, BTN_GIRL)) { character_type = CHAR_GIRL; return; }
     if (in_rect(mx, my, BTN_BOY))  { character_type = CHAR_BOY; return; }
     if (in_rect(mx, my, BTN_COLL)) { open_collection(); return; }
+    if (in_rect(mx, my, BTN_RANK)) { open_ranking(); return; }
+    // ボタンが並ぶ段のすき間を押したときは、押しまちがいとして何もしない
+    if (in_rect(mx, my, ROW_CHAR) || in_rect(mx, my, ROW_MENU)) return;
     try_start(); // Web版と同じく、それ以外の場所でもスタート
     return;
   }
   if (game_state == ST_GAMEOVER) {
     if (in_rect(mx, my, BTN_RETRY))   { try_start(); return; }
     if (in_rect(mx, my, BTN_GO_COLL)) { open_collection(); return; }
+    if (in_rect(mx, my, BTN_GO_RANK)) { open_ranking(); return; }
+    return;
+  }
+  if (game_state == ST_RANKING) {
+    if (in_rect(mx, my, BTN_RANK_BACK)) close_ranking();
     return;
   }
   if (game_state == ST_COLLECTION) {
@@ -1155,10 +1344,15 @@ static bool handle_keys(u32 kDown) {
     if (kDown & KEY_RIGHT) character_type = CHAR_BOY;
     if (kDown & KEY_A) try_start();
     else if (kDown & KEY_X) open_collection();
+    else if (kDown & KEY_Y) open_ranking();
     break;
   case ST_GAMEOVER:
     if (kDown & (KEY_A | KEY_START)) try_start();
     else if (kDown & KEY_X) open_collection();
+    else if (kDown & KEY_Y) open_ranking();
+    break;
+  case ST_RANKING:
+    if (kDown & (KEY_B | KEY_Y)) close_ranking();
     break;
   case ST_COLLECTION:
     if (kDown & KEY_B) { game_state = ST_TITLE; break; }
@@ -1187,6 +1381,7 @@ int main(void) {
   save_load();
   select_lucky();
   rng_state = (u32)osGetTime() | 1u;
+  init_decos();
   player.x = CANVAS_W / 2; player.y = GROUND_Y;
   player.hat_base = player.held_base = -1;
   player.blink_visible = true; player.leg_swing_dir = 1;
@@ -1201,6 +1396,7 @@ int main(void) {
     float dt = (now - last) / 1000.0f;
     last = now;
     if (dt > 0.05f) dt = 0.05f;
+    anim_time = fmodf(anim_time + dt, ANIM_PERIOD);
 
     audio_update();
 

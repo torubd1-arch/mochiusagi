@@ -15,6 +15,9 @@
 // ---------------------------------------------------------------
 enum { CAT_BROWN, CAT_PURPLE, CAT_DUMBBELL, CAT_HAT, CAT_HELD };
 
+// キャラクター（セーブデータのベスト5にも保存するので値を変えないこと）
+enum { CHAR_GIRL = 0, CHAR_BOY = 1 };
+
 #define NUM_COLORS 5
 #define NUM_BASES  18
 #define NUM_IDS    90   // 18ベース × 5色

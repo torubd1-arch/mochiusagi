@@ -2,3 +2,7 @@ build/
 *.3dsx
 *.smdh
 *.elf
+tests/test_save
+tests/tmp/
+tools/preview/preview
+tools/preview/out/
