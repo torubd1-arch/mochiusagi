@@ -1,0 +1,2 @@
+# シェルスクリプトは WSL / Linux の bash で動かすため、Windows でも常に LF でチェックアウトする
+*.sh text eol=lf
