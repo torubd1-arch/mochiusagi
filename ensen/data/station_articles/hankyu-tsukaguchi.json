@@ -1,0 +1,48 @@
+{
+  "id": "hankyu-tsukaguchi",
+  "status": "review",
+  "updated": "2026-12-02",
+  "station": "station:hankyu-tsukaguchi",
+  "catchcopy": "寺内町が、荒木村重の出城になった",
+  "body": [
+    {
+      "h": "塚口御坊と寺内町",
+      "p": "塚口駅の近くの{{spot:tsukaguchi-gobo}}は、応永16年（1409）に建立されたとされる浄土真宗の寺院で、尼崎地方の一向一揆の中心となった御坊です。まわりには寺内町が形成され、周囲に土塁と濠がめぐっていました。",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchi-gobo"
+        },
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    },
+    {
+      "h": "荒木村重の出城",
+      "p": "塚口は伊丹から神崎へ向かう伊丹街道（有馬道）の重要な通過地でした。天正6年（1578）、{{warlord:araki-murashige}}は「伊丹より尼ヶ崎までの道筋」にあたる塚口を出城とし、寺内町に前線基地を築きました（{{castle:tsukaguchi}}）。",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    },
+    {
+      "h": "織田軍の進駐",
+      "p": "同年12月11日の荒木攻めでは、信長の軍勢の一部が塚口郷に進駐し、伊丹城の出城をU字形に囲む戦法をとったことで知られます。",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    },
+    {
+      "h": "細川氏の内紛と富松城",
+      "p": "駅の西には{{castle:tomatsu}}跡があります。長享2年（1488）の史料に名がみえる城館で、永正4年（1507）から始まった細川氏の分裂抗争では、尼崎城・伊丹城・越水城の中間にある要地として戦乱の主要な舞台となりました。西側の土塁の一部が今も残ります。",
+      "sources": [
+        {
+          "source": "amagasaki-tomatsu"
+        }
+      ]
+    }
+  ]
+}

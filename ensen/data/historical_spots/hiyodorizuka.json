@@ -1,0 +1,34 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "hiyodorizuka",
+  "name": "鵯塚砦跡",
+  "kana": "ひよどりづかとりであと",
+  "kind": "城跡",
+  "address": "兵庫県伊丹市伊丹7丁目付近（有岡小学校の南）",
+  "lat": 34.774071,
+  "lng": 135.421066,
+  "visitable": false,
+  "background": [
+    {
+      "p": "有岡城の南の守りとして築かれた「鵯塚砦」は、古墳を利用した砦だった。有岡城の総構えは南北1.7km、東西0.8kmに及び、鵯塚砦はその南端にあたる。",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        },
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "itami-oshiro"
+    },
+    {
+      "source": "wp-itami-jo"
+    }
+  ],
+  "notes": "位置は Wikipedia「伊丹城」の「伊丹7丁目（有岡小学校南側）」による。座標は伊丹7丁目の代表点。現在見られるものは未確認のため訪問対象にしていない。"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "frois-arioka-1577",
+  "year": 1577,
+  "date_text": "天正5年（1577）",
+  "title": "ルイス・フロイスが有岡城を見る",
+  "description": "イエズス会の宣教師ルイス・フロイスが改修後の{{castle:arioka}}を見学し、「甚だ壮大にして見事なる城」と書き残した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:arioka",
+    "station:hankyu-itami"
+  ],
+  "sources": [
+    {
+      "source": "itami-oshiro"
+    }
+  ]
+}

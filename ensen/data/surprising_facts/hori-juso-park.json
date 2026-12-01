@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "hori-juso-park",
+  "title": "十三公園のあたりに、戦国の城があったとされる",
+  "body": "大阪市淀川区役所によると、細川一族が{{castle:hori}}を「今の十三公園付近」に築いたとの記録があります。遺構や石碑はなく、正確な位置は分かっていません。",
+  "refs": [
+    "castle:hori",
+    "station:hankyu-juso"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "yodogawa-enkaku"
+    },
+    {
+      "source": "wp-hori-jo"
+    }
+  ]
+}

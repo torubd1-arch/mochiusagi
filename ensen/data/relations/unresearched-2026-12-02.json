@@ -1,0 +1,151 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "unresearched-2026-12-02",
+  "edges": [
+    {
+      "from": "station:hankyu-osaka-umeda",
+      "to": "spot:taiyuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-juso",
+      "to": "castle:hori",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-hotarugaike",
+      "to": "spot:asada-jinya",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-tsukaguchi",
+      "to": "castle:tsukaguchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-tsukaguchi",
+      "to": "spot:tsukaguchi-gobo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-tsukaguchi",
+      "to": "castle:tomatsu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-shin-itami",
+      "to": "spot:hiyodorizuka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-itami",
+      "to": "spot:inano-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-itami",
+      "to": "spot:bokusenji-itami",
+      "type": "nearby"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "castle:tsukaguchi",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ],
+      "note": "荒木村重が出城とし、のち織田軍の一部が塚口郷に進駐"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "castle:tsukaguchi",
+      "type": "built",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ],
+      "note": "天正6年（1578）、寺内町に前線基地を築いた"
+    },
+    {
+      "from": "spot:tsukaguchi-gobo",
+      "to": "castle:tsukaguchi",
+      "type": "located_at",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ],
+      "note": "塚口御坊の寺内町が出城になった"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "spot:inano-jinja",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        },
+        {
+          "source": "wp-inano-jinja"
+        }
+      ],
+      "note": "有岡城北端の岸の砦"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "spot:bokusenji-itami",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        },
+        {
+          "source": "wp-bokusenji"
+        }
+      ],
+      "note": "西の上臈塚砦の跡地",
+      "certainty": "tradition"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "spot:hiyodorizuka",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        }
+      ],
+      "note": "南の鵯塚砦"
+    },
+    {
+      "from": "warlord:aoki-kazushige",
+      "to": "spot:asada-jinya",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wp-asada-han"
+        },
+        {
+          "source": "toyonaka-asada"
+        }
+      ],
+      "note": "元和元年（1615）ごろ、麻田に陣屋を構えた"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "spot:bokusenji-itami",
+      "type": "grave",
+      "sources": [
+        {
+          "source": "wp-bokusenji"
+        }
+      ],
+      "note": "墓と伝えられる九層の石塔がある",
+      "certainty": "tradition"
+    }
+  ]
+}

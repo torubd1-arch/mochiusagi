@@ -1,0 +1,41 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "tomatsu",
+  "name": "富松城",
+  "kana": "とまつじょう",
+  "address": "兵庫県尼崎市富松町2丁目13（文化財説明板）",
+  "lat": 34.757328,
+  "lng": 135.39949,
+  "castle_type": "館",
+  "role": [
+    {
+      "p": "戦国時代の城館跡で、長享2年（1488）の史料に名がみえる。尼崎城・伊丹城・越水城（西宮市）のほぼ中間にあり、永正4年（1507）から始まった管領細川氏の分裂抗争が尼崎地域に及ぶと、その戦乱の主要な舞台の一つとなった。",
+      "sources": [
+        {
+          "source": "amagasaki-tomatsu"
+        }
+      ]
+    },
+    {
+      "p": "発掘調査から、土塁と二重の堀を備えた東西150m以上、南北200m以上の城館だったと推定されている。",
+      "sources": [
+        {
+          "source": "amagasaki-tomatsu"
+        }
+      ]
+    }
+  ],
+  "current_state": "城の西側の土塁の一部（幅11m・高さ4m）が残る。",
+  "remains": "土塁",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "amagasaki-tomatsu"
+    },
+    {
+      "source": "apedia-tomatsu"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（文化財説明板の所在地）による。"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "bokusenji-1579",
+  "year": 1579,
+  "date_text": "天正7年（1579）",
+  "title": "伊丹の墨染寺（前身の寺）が焼失したとされる",
+  "description": "有岡城の戦いで焼失し、のちに上臈塚砦の跡地で再興されたという。",
+  "certainty": "tradition",
+  "refs": [
+    "spot:bokusenji-itami",
+    "battle:arioka-castle"
+  ],
+  "sources": [
+    {
+      "source": "wp-bokusenji"
+    }
+  ]
+}

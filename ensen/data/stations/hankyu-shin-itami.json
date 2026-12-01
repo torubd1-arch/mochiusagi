@@ -1,7 +1,7 @@
 {
   "id": "hankyu-shin-itami",
-  "status": "unresearched",
-  "updated": "2026-12-01",
+  "status": "review",
+  "updated": "2026-12-02",
   "name": "新伊丹",
   "kana": "しんいたみ",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.772365,
   "lng": 135.41559,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "有岡城の南の守り、鵯塚砦があった町"
 }

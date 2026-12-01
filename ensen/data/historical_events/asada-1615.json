@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "asada-1615",
+  "year": 1615,
+  "date_text": "元和元年（1615）ごろ",
+  "title": "麻田藩の陣屋が築かれる",
+  "description": "青木氏の{{spot:asada-jinya|麻田藩陣屋}}が築かれたと考えられている。",
+  "certainty": "fact",
+  "refs": [
+    "spot:asada-jinya",
+    "warlord:aoki-kazushige"
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-asada"
+    }
+  ]
+}

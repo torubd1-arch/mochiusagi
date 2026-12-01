@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "tomatsu-1507",
+  "year": 1507,
+  "date_text": "永正4年（1507）〜",
+  "title": "細川氏の分裂抗争で富松城が戦場に",
+  "description": "管領細川氏の分裂抗争が尼崎地域に及び、{{castle:tomatsu}}が戦乱の主要な舞台の一つとなった。",
+  "certainty": "fact",
+  "refs": [
+    "castle:tomatsu"
+  ],
+  "sources": [
+    {
+      "source": "amagasaki-tomatsu"
+    }
+  ]
+}

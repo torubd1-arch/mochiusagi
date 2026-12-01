@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-02",
+  "id": "taiyuji-1615",
+  "year": 1615,
+  "date_text": "慶長20年（1615）5月",
+  "title": "太融寺が大坂城落城の兵火で全焼",
+  "description": "{{spot:taiyuji}}が大坂城落城のときの兵火で全焼した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:taiyuji",
+    "station:hankyu-osaka-umeda"
+  ],
+  "sources": [
+    {
+      "source": "taiyuji-official"
+    }
+  ]
+}

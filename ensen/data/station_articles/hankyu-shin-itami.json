@@ -1,0 +1,27 @@
+{
+  "id": "hankyu-shin-itami",
+  "status": "review",
+  "updated": "2026-12-02",
+  "station": "station:hankyu-shin-itami",
+  "catchcopy": "有岡城の南の守り、鵯塚砦があった町",
+  "body": [
+    {
+      "h": "有岡城の三つの砦",
+      "p": "荒木村重は有岡城の防御の要所として、北に「岸の砦」、西に「上臈塚砦」、南に「鵯塚砦」を築きました。上臈塚砦と鵯塚砦は、名前のとおり古墳を利用した砦でした。",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        }
+      ]
+    },
+    {
+      "h": "鵯塚砦",
+      "p": "{{spot:hiyodorizuka}}は総構えの南端にあたり、伊丹7丁目（有岡小学校の南側）付近とされます。新伊丹駅から北東へ500mほどの場所です。",
+      "sources": [
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    }
+  ]
+}
