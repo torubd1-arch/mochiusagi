@@ -1,0 +1,50 @@
+{
+  "id": "mihon-kassen",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本合戦",
+  "kana": "みほんかっせん",
+  "start": "1578年",
+  "end": "1579年",
+  "place": "見本城",
+  "sides": [
+    {
+      "name": "見本家",
+      "commanders": [
+        "warlord:mihon-taro"
+      ]
+    },
+    {
+      "name": "架空軍",
+      "commanders": [
+        "架空大将"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "テスト用の架空の合戦。",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "諸説ある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

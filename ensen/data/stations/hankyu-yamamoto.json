@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-yamamoto",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "山本",
+  "kana": "やまもと",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.815,
+  "lng": 135.39,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国"
+}

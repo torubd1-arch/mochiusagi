@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歴史スポット訪問記録｜ぶらり沿線戦国史</title>
+<meta name="description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:title" content="歴史スポット訪問記録｜ぶらり沿線戦国史">
+<meta property="og:description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#2b2622">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="" data-root="">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">戦</span><span class="logo-text">ぶらり沿線戦国史</span></a>
+    <form class="header-search" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="駅・武将・城・合戦" aria-label="サイト内検索">
+      <button type="submit" aria-label="検索">検索</button>
+    </form>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+  </div>
+  <nav class="site-nav" id="site-nav"><div class="wrap"><a href="lines.html">路線</a><a href="prefectures.html">都道府県</a><a href="map.html">勢力図・地図</a><a href="warlords.html">武将</a><a href="castles.html">城</a><a href="battles.html">合戦</a><a href="spots.html">史跡</a><a href="facts.html">意外な事実</a><a href="visits.html">訪問記録</a></div></nav>
+</header>
+<main class="wrap main">
+<nav class="crumbs" aria-label="パンくず"><a href="index.html">トップ</a> › <span>訪問記録</span></nav>
+<h1>歴史スポット訪問記録</h1>
+<p class="lead">訪ねた城跡・寺社・古戦場などを記録できます。記録はこの端末のブラウザの中（localStorage）だけに保存され、どこにも送信されません。</p>
+<div id="visit-summary" class="visit-summary"></div>
+<section class="block"><h2>路線別の達成率</h2><div id="visit-lines"></div></section>
+<section class="block"><h2>都道府県別の達成率</h2><div id="visit-prefs"></div></section>
+<section class="block"><h2>スポット一覧</h2>
+<div class="filter" role="group" aria-label="絞り込み"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="visited" aria-pressed="false">訪問済み</button><button type="button" data-filter="todo" aria-pressed="false">未訪問</button><button type="button" data-filter="fav" aria-pressed="false">行きたい</button></div>
+<ul id="visit-list" class="visit-list"></ul></section>
+<section class="block"><h2>バックアップ</h2>
+<p>ブラウザのデータを消したり、機種を変えたりすると記録が消えます。ファイルに書き出して保存しておけます。</p>
+<p><button type="button" id="export-btn" class="btn">記録を書き出す（JSON）</button>
+<label class="btn file-btn">記録を読み込む<input type="file" id="import-file" accept="application/json,.json"></label></p>
+<p id="io-msg" class="note" aria-live="polite"></p></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-title">ぶらり沿線戦国史</p>
+    <p>いつもの駅に、知らなかった戦国時代がある。</p>
+    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。誤りに気づいたらお知らせください。</p>
+    <p><a href="about.html">このサイトについて・編集方針</a>　<a href="search.html">検索</a></p>
+  </div>
+</footer>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/visits.js"></script>
+</body>
+</html>

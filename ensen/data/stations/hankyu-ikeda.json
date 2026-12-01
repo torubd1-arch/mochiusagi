@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-ikeda",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "池田",
+  "kana": "いけだ",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "池田市",
+  "lat": 34.8218,
+  "lng": 135.4262,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国",
+  "featured": true
+}

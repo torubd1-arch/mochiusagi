@@ -1,0 +1,14 @@
+{
+  "id": "mihon-ke",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本家",
+  "kana": "みほんけ",
+  "color": "#9b2226",
+  "description": "テスト用の架空の勢力",
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

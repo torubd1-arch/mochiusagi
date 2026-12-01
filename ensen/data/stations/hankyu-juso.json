@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-juso",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "十三",
+  "kana": "じゅうそう",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.7205,
+  "lng": 135.483,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-kawanishi-noseguchi",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "川西能勢口",
+  "kana": "かわにしのせぐち",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.827,
+  "lng": 135.4165,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国"
+}

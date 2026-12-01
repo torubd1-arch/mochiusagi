@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戦国時代の勢力図｜ぶらり沿線戦国史</title>
+<meta name="description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:title" content="戦国時代の勢力図｜ぶらり沿線戦国史">
+<meta property="og:description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#2b2622">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="map-page" data-root="">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">戦</span><span class="logo-text">ぶらり沿線戦国史</span></a>
+    <form class="header-search" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="駅・武将・城・合戦" aria-label="サイト内検索">
+      <button type="submit" aria-label="検索">検索</button>
+    </form>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+  </div>
+  <nav class="site-nav" id="site-nav"><div class="wrap"><a href="lines.html">路線</a><a href="prefectures.html">都道府県</a><a href="map.html">勢力図・地図</a><a href="warlords.html">武将</a><a href="castles.html">城</a><a href="battles.html">合戦</a><a href="spots.html">史跡</a><a href="facts.html">意外な事実</a><a href="visits.html">訪問記録</a></div></nav>
+</header>
+<main class="wrap main">
+<nav class="crumbs" aria-label="パンくず"><a href="index.html">トップ</a> › <span>勢力図</span></nav>
+<h1>戦国時代の勢力図</h1>
+<p class="lead">現代の地図に、駅・城・史跡と、年代ごとの勢力を重ねて表示します。境界は出典のある範囲だけを描き、推定は点線、不明な所は塗りません。</p>
+<div class="year-switch" role="group" aria-label="年代"><button type="button" data-year="1467" aria-pressed="true">1467年</button><button type="button" data-year="1500" aria-pressed="false">1500年</button><button type="button" data-year="1550" aria-pressed="false">1550年</button><button type="button" data-year="1560" aria-pressed="false">1560年</button><button type="button" data-year="1570" aria-pressed="false">1570年</button><button type="button" data-year="1580" aria-pressed="false">1580年</button><button type="button" data-year="1590" aria-pressed="false">1590年</button><button type="button" data-year="1600" aria-pressed="false">1600年</button><button type="button" data-year="1615" aria-pressed="false">1615年</button></div>
+<div class="map-layers" role="group" aria-label="表示">
+  <label><input type="checkbox" data-layer="station" checked> 駅</label>
+  <label><input type="checkbox" data-layer="castle" checked> 城</label>
+  <label><input type="checkbox" data-layer="spot" checked> 史跡</label>
+  <label><input type="checkbox" data-layer="territory" checked> 勢力範囲</label>
+  <label><input type="checkbox" data-layer="visited"> 訪問済みだけ</label>
+</div>
+<div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div>
+<p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
+<div id="year-info" class="year-info" aria-live="polite"></div>
+<section class="block"><h2>表示のきまり</h2><ul class="legend-rules">
+<li><span class="sw solid"></span>出典のある勢力範囲</li><li><span class="sw dashed"></span>推定の範囲（点線・うすい色）</li><li><span class="sw hatched"></span>勢力が争っていた範囲</li>
+<li>城の色：その年の城主の勢力（調査済みのものだけ）。灰色は不明</li>
+<li>市町村の境界を戦国時代の境界としては使いません</li></ul></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-title">ぶらり沿線戦国史</p>
+    <p>いつもの駅に、知らなかった戦国時代がある。</p>
+    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。誤りに気づいたらお知らせください。</p>
+    <p><a href="about.html">このサイトについて・編集方針</a>　<a href="search.html">検索</a></p>
+  </div>
+</footer>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/leaflet-loader.js"></script>
+<script src="assets/js/map.js"></script>
+</body>
+</html>

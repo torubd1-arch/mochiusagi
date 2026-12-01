@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-sone",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "曽根",
+  "kana": "そね",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "豊中市",
+  "lat": 34.7698,
+  "lng": 135.4665,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国"
+}

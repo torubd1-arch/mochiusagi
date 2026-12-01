@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-mefu-jinja",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "売布神社",
+  "kana": "めふじんじゃ",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.8075,
+  "lng": 135.364,
+  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
+  "old_province": "摂津国"
+}

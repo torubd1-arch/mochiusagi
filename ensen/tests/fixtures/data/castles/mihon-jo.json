@@ -1,0 +1,45 @@
+{
+  "id": "mihon-jo",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本城",
+  "kana": "みほんじょう",
+  "address": "兵庫県見本市城山",
+  "lat": 34.812,
+  "lng": 135.382,
+  "castle_type": "山城",
+  "built": "1500年ごろ",
+  "abandoned": "1580年",
+  "lords": [
+    {
+      "warlord": "warlord:mihon-taro",
+      "faction": "faction:mihon-ke",
+      "from": 1555,
+      "to": 1580,
+      "period": "1555〜1580年",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "見本線沿いを見下ろす架空の山城。",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "current_state": "公園",
+  "remains": "土塁",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

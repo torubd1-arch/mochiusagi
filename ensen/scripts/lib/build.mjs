@@ -1,0 +1,132 @@
+// サイト全体を作る。data/ を読み、出力フォルダにページと JSON を書き出す。
+import fs from "node:fs";
+import path from "node:path";
+import { loadData, refOf } from "./data.mjs";
+import { validate } from "./validate.mjs";
+import { buildModel } from "./model.mjs";
+import { pathOf } from "./html.mjs";
+import * as P from "./pages.mjs";
+
+export function normalize(s) {
+  return String(s ?? "")
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+    .replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1")
+    .replace(/\{\{[a-z_]+:[a-z0-9-]+\}\}/g, "")
+    .replace(/[\s　・、。「」（）()]/g, "");
+}
+
+function plain(paras) {
+  return (paras || []).map((p) => (p.h || "") + (p.p || "")).join(" ").replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1").replace(/\{\{[^}]*\}\}/g, "");
+}
+
+function searchIndex(model) {
+  const items = [];
+  const add = (t, rec, extra = {}) => {
+    const ref = extra.ref || refOf(rec);
+    items.push({ t, n: extra.n || rec.name || rec.title, u: extra.u || pathOf(ref), s: extra.s || "", k: normalize([rec.name, rec.kana, rec.title, ...(rec.aliases || []), ...(extra.k || [])].join(" ")), b: normalize(extra.b || "").slice(0, 4000) });
+  };
+  for (const s of model.list("stations")) {
+    const lines = s.lines.map((l) => model.get(l)).filter(Boolean);
+    const a = model.articleOf("station:" + s.id);
+    add("station", s, { n: s.name + "駅", s: lines.map((l) => l.company + " " + l.name).join("・") + "／" + s.prefecture + s.municipality,
+      k: [s.municipality, s.prefecture, s.old_province, s.old_district, ...lines.map((l) => l.name + l.company)], b: a ? plain(a.body) + (a.catchcopy || "") : s.catchcopy || "" });
+  }
+  for (const l of model.list("railway_lines")) add("line", l, { n: l.company + " " + l.name, k: [l.company], s: l.stations.length + "駅" });
+  for (const w of model.list("warlords")) add("warlord", w, { s: [w.born, w.died].filter(Boolean).join("〜"), b: plain(w.career) + plain(w.personality) + plain(w.achievements) + (w.birthplace || "") });
+  for (const c of model.list("castles")) add("castle", c, { s: c.castle_type + "・" + c.address, k: [c.address], b: plain(c.role) + (c.current_state || "") + (c.remains || "") });
+  for (const b of model.list("battles")) add("battle", b, { s: b.start + "・" + b.place, k: [b.place], b: plain(b.background) + plain(b.course) + plain(b.result) + plain(b.aftermath) });
+  for (const s of model.list("historical_spots")) add("spot", s, { s: s.kind + "・" + s.address, k: [s.address, s.kind], b: plain(s.background) + (s.visible_now || "") });
+  for (const f of model.list("surprising_facts")) add("fact", f, { n: f.title, b: f.body });
+  for (const p of model.db.meta.prefectures || []) {
+    if (model.list("stations").some((s) => s.prefecture === p.name)) items.push({ t: "pref", n: p.name, u: `pref/${p.id}.html`, s: (p.old_provinces || []).join("・"), k: normalize(p.name + (p.old_provinces || []).join("")), b: "" });
+  }
+  return items;
+}
+
+function mapData(model) {
+  const lineOf = (s) => s.lines;
+  return {
+    years: model.db.meta.map_years || [1467, 1500, 1550, 1560, 1570, 1580, 1590, 1600, 1615],
+    stations: model.list("stations").map((s) => ({ id: s.id, name: s.name, lat: s.lat, lng: s.lng, url: pathOf("station:" + s.id), lines: lineOf(s), done: model.stationResearched("station:" + s.id) })),
+    castles: model.list("castles").map((c) => ({ id: c.id, name: c.name, lat: c.lat, lng: c.lng, url: pathOf("castle:" + c.id), type: c.castle_type,
+      holders: (c.lords || []).filter((l) => l.faction && Number.isInteger(l.from)).map((l) => ({ faction: l.faction.replace(/^faction:/, ""), from: l.from, to: l.to ?? l.from, name: l.name || (model.get(l.warlord || "")?.name) || "" })) })),
+    spots: model.list("historical_spots").map((s) => ({ id: s.id, name: s.name, lat: s.lat, lng: s.lng, url: pathOf("spot:" + s.id), kind: s.kind })),
+    factions: model.list("factions").map((f) => ({ id: f.id, name: f.name, color: f.color, description: f.description || "" })),
+    territories: model.list("territories").map((t) => ({ id: t.id, faction: t.faction.replace(/^faction:/, ""), year: t.year, certainty: t.certainty, label: t.label || "", geometry: t.geometry,
+      sources: model.collectSources(t).map((s) => s.title) })),
+  };
+}
+
+function visitTargets(model) {
+  const prefs = (model.db.meta.prefectures || []).map((p) => p.name);
+  const out = [];
+  const lineOfPlace = (ref) => {
+    const set = new Set();
+    for (const x of model.stationsDirect(ref)) for (const l of model.get(x.other).lines) set.add(l);
+    return [...set];
+  };
+  for (const c of model.list("castles")) out.push({ id: "castle:" + c.id, name: c.name, kind: "城", url: pathOf("castle:" + c.id), lat: c.lat, lng: c.lng, lines: lineOfPlace("castle:" + c.id), pref: prefs.find((p) => c.address.startsWith(p)) || "" });
+  for (const s of model.list("historical_spots")) {
+    if (s.visitable === false) continue;
+    out.push({ id: "spot:" + s.id, name: s.name, kind: s.kind, url: pathOf("spot:" + s.id), lat: s.lat, lng: s.lng, lines: lineOfPlace("spot:" + s.id), pref: prefs.find((p) => s.address.startsWith(p)) || "" });
+  }
+  return { targets: out, lines: model.list("railway_lines").map((l) => ({ id: "line:" + l.id, name: l.company + " " + l.name })) };
+}
+
+function copyDir(src, dst) {
+  fs.mkdirSync(dst, { recursive: true });
+  for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, e.name), d = path.join(dst, e.name);
+    if (e.isDirectory()) copyDir(s, d); else fs.copyFileSync(s, d);
+  }
+}
+
+// root: プロジェクトのフォルダ。dataDir/outDir を変えるとテスト用データで作れる。
+export function buildSite({ root, dataDir, outDir, preview = false, quiet = false, allowErrors = false }) {
+  const db = loadData(dataDir);
+  const { errors, warnings } = validate(db);
+  if (errors.length && !allowErrors) {
+    const e = new Error(`データにエラーが ${errors.length} 件あります。npm run validate で確認してください。\n` + errors.slice(0, 20).join("\n"));
+    e.errors = errors;
+    throw e;
+  }
+  const model = buildModel(db, { preview });
+  const pages = [
+    P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), ...P.pagesLine(model),
+    ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
+    P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
+    P.pageMap(model), P.pageVisits(model), P.pageSearch(model), P.pageAbout(model), P.page404(model),
+  ];
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.mkdirSync(outDir, { recursive: true });
+  for (const p of pages) {
+    const file = path.join(outDir, p.path);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, p.html);
+  }
+  copyDir(path.join(root, "assets"), path.join(outDir, "assets"));
+  const json = (name, obj) => {
+    const f = path.join(outDir, "data", name);
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, JSON.stringify(obj));
+  };
+  json("search-index.json", searchIndex(model));
+  json("map.json", mapData(model));
+  json("visit-targets.json", visitTargets(model));
+  json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: f.body.replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1").replace(/\{\{[^}]*\}\}/g, ""), url: `facts.html#fact-${f.id}` })));
+
+  // サイトマップ（公開版だけ）
+  const site = db.meta.site || {};
+  if (!preview && site.base_url) {
+    const urls = pages.filter((p) => p.path !== "404.html").map((p) => `<url><loc>${site.base_url}${p.path.replace(/index\.html$/, "")}</loc></url>`);
+    fs.writeFileSync(path.join(outDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
+  }
+  fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+  if (!quiet) {
+    console.log(`${preview ? "プレビュー" : "公開用"}サイトを作りました: ${path.relative(root, outDir) || outDir}（${pages.length}ページ）`);
+    if (warnings.length) console.log(`注意 ${warnings.length} 件（npm run validate で確認）`);
+  }
+  return { pages, model, warnings, errors };
+}

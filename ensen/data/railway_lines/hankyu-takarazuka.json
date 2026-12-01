@@ -1,0 +1,35 @@
+{
+  "id": "hankyu-takarazuka",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "宝塚線",
+  "company": "阪急電鉄",
+  "company_id": "hankyu",
+  "color": "#7a1f2b",
+  "prefectures": [
+    "大阪府",
+    "兵庫県"
+  ],
+  "stations": [
+    "station:hankyu-osaka-umeda",
+    "station:hankyu-nakatsu",
+    "station:hankyu-juso",
+    "station:hankyu-mikuni",
+    "station:hankyu-shonai",
+    "station:hankyu-hattori-tenjin",
+    "station:hankyu-sone",
+    "station:hankyu-okamachi",
+    "station:hankyu-toyonaka",
+    "station:hankyu-hotarugaike",
+    "station:hankyu-ishibashi-handaimae",
+    "station:hankyu-ikeda",
+    "station:hankyu-kawanishi-noseguchi",
+    "station:hankyu-hibarigaoka-hanayashiki",
+    "station:hankyu-yamamoto",
+    "station:hankyu-nakayama-kannon",
+    "station:hankyu-mefu-jinja",
+    "station:hankyu-kiyoshikojin",
+    "station:hankyu-takarazuka"
+  ],
+  "data_source": "阪急電鉄 宝塚本線の駅順（大阪梅田→宝塚）。箕面線・能勢電鉄などの支線・乗り入れは今後追加"
+}
