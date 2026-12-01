@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "ikeda-ichiba-1546",
+  "year": 1546,
+  "date_text": "天文15年（1546）",
+  "title": "池田の市庭が放火される",
+  "description": "細川晴元が池田信正を攻め、「市庭を放火する也」と『細川両家記』にある。",
+  "certainty": "fact",
+  "refs": [
+    "castle:ikeda",
+    "station:hankyu-ikeda"
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    }
+  ]
+}

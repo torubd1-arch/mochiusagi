@@ -1,0 +1,52 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "goshoji-kohama",
+  "name": "毫摂寺（小浜御坊）",
+  "kana": "ごうしょうじ",
+  "kind": "寺院",
+  "address": "兵庫県宝塚市小浜5丁目5-12",
+  "lat": 34.806999,
+  "lng": 135.364151,
+  "background": [
+    {
+      "p": "小浜地域は明応年間（15世紀末）に、浄土真宗の寺院である毫摂寺を中心に寺内町として発展した。毫摂寺は「小浜御坊」とも呼ばれ、布教を目的とした防御的性格の強い寺で、近畿一円の他の真宗寺院と同様の性格を持つと考えられている。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.2, p.10"
+        }
+      ]
+    },
+    {
+      "p": "宝塚市に伝わる民話「毫摂寺の亀姫」では、豊臣秀次が住職の次女・亀姫を側室に迎えたが、秀次が謀反の疑いで処刑されると亀姫も処刑され、毫摂寺も秀吉に焼かれたと語られる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.11（民話「毫摂寺の亀姫」）"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代には大阪・京都・有馬・西宮を結ぶ交通の要衝として宿場町に発展した。慶長11年（1606）の片桐且元の触書から、小浜が京伏見街道の主要な駅所・馬継ぎ所だったことがわかる。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.10, p.14"
+        }
+      ]
+    }
+  ],
+  "visible_now": "寺内町の面影を残す町並み、小浜宿資料館",
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.10"
+    },
+    {
+      "source": "wp-goshoji-takarazuka"
+    }
+  ],
+  "notes": "所在地は Wikipedia、座標は国土地理院の住所検索による。"
+}

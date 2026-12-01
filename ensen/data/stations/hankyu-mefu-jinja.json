@@ -1,6 +1,6 @@
 {
   "id": "hankyu-mefu-jinja",
-  "status": "unresearched",
+  "status": "review",
   "updated": "2026-12-01",
   "name": "売布神社",
   "kana": "めふじんじゃ",
@@ -9,8 +9,9 @@
   ],
   "prefecture": "兵庫県",
   "municipality": "宝塚市",
-  "lat": 34.8075,
-  "lng": 135.364,
-  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
-  "old_province": "摂津国"
+  "lat": 34.816314,
+  "lng": 135.36185,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "戦国の世に生まれた「守りの寺町」小浜への入口"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-inano",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "稲野",
+  "kana": "いなの",
+  "lines": [
+    "line:hankyu-itami"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "伊丹市",
+  "lat": 34.765065,
+  "lng": 135.41564,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

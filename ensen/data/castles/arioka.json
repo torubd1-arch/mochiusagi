@@ -1,0 +1,78 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "arioka",
+  "name": "有岡城",
+  "kana": "ありおかじょう",
+  "aliases": [
+    "伊丹城"
+  ],
+  "address": "兵庫県伊丹市伊丹1丁目・宮ノ前3丁目ほか",
+  "lat": 34.780411,
+  "lng": 135.419434,
+  "castle_type": "平城",
+  "built": "南北朝時代（伊丹氏による）",
+  "builder": "伊丹氏",
+  "abandoned": "天正11年（1583）とされる",
+  "lords": [
+    {
+      "name": "伊丹氏",
+      "period": "南北朝時代〜天正2年（1574）",
+      "sources": [
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:araki-murashige",
+      "faction": "faction:araki",
+      "from": 1574,
+      "to": 1579,
+      "period": "天正2年（1574）〜天正7年（1579）",
+      "sources": [
+        {
+          "source": "wp-itami-jo"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "荒木村重が天正2年（1574）に拠点を移し、伊丹城を大改修して有岡城と改称した。堀と土塁で町屋まで囲む総構えの城だった。",
+      "sources": [
+        {
+          "source": "wp-itami-jo"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、村重が織田信長に反旗を翻すと籠城の拠点となり、翌天正7年に落城した。",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        }
+      ]
+    }
+  ],
+  "current_state": "国史跡。JR伊丹駅の西側が本丸跡で、史跡公園になっている。",
+  "remains": "石垣・土塁・井戸跡・堀跡（本丸跡）",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "itami-kuni-shitei"
+    },
+    {
+      "source": "wp-itami-jo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（伊丹市伊丹2丁目）による代表点。国史跡指定：昭和54年12月28日、昭和63年5月19日追加指定（伊丹市）。"
+}

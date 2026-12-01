@@ -99,7 +99,7 @@ export function validate(db) {
   for (const [collection, schema] of Object.entries(SCHEMAS)) {
     for (const rec of db[collection].values()) {
       const where = rec.__file;
-      const base = rec.__file.split("/").pop().replace(/\.json$/, "");
+      const base = rec.__file.split(/[\\/]/).pop().replace(/\.json$/, ""); // Windows の区切り（\）にも対応
       if (!ID_RE.test(rec.id || "")) errors.push(`${where}: id は半角英小文字・数字・ハイフンにしてください`);
       if (rec.id !== base) errors.push(`${where}: id "${rec.id}" とファイル名 "${base}" が一致しません`);
       if (rec.sample === true) errors.push(`${where}: サンプルデータ（sample: true）は data/ に置けません。tests/fixtures を使ってください`);

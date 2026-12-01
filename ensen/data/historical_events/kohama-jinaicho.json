@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "kohama-jinaicho",
+  "year": 1492,
+  "date_text": "明応年間（15世紀末）",
+  "title": "小浜が毫摂寺の寺内町として発展",
+  "description": "{{spot:goshoji-kohama|毫摂寺}}を中心に寺内町として発展した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:goshoji-kohama"
+  ],
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.2"
+    }
+  ]
+}

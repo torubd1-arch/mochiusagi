@@ -1,0 +1,101 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "ikeda",
+  "name": "池田城",
+  "kana": "いけだじょう",
+  "address": "大阪府池田市城山町（池田城跡公園）",
+  "lat": 34.827042,
+  "lng": 135.429504,
+  "castle_type": "平山城",
+  "built": "建武3年（1336）には存在が記録に見える",
+  "builder": "池田氏",
+  "abandoned": "諸説あり（天正2年〈1574〉荒木村重による／天正8年〈1580〉信長の命による）",
+  "lords": [
+    {
+      "name": "池田氏",
+      "faction": "faction:ikeda",
+      "from": 1336,
+      "to": 1568,
+      "period": "南北朝時代〜戦国時代",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:ikeda-katsumasa",
+      "period": "永禄11年（1568）織田信長に降参",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    },
+    {
+      "name": "織田軍（陣所）",
+      "faction": "faction:oda",
+      "from": 1578,
+      "to": 1579,
+      "period": "天正6〜7年（有岡城攻めの陣）",
+      "sources": [
+        {
+          "source": "wp-ikeda-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "室町期に池田を中心に勢力を張った国人・池田氏の城。『新修池田市史』によれば、建武3年（1336）に初めて同時代の記録に名が現れる。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    },
+    {
+      "p": "城の西の平地には「市庭（いちば）」があったとみられ、天文15年（1546）の細川晴元による攻撃と、永禄11年（1568）の織田信長の攻撃で、市庭や外構えが放火された。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "廃城の時期には説が分かれる。池田市の市史編纂だよりは『新修池田市史』の記述として天正2年（1574）の荒木村重による廃城を挙げ、Wikipedia は有岡城落城の翌年の天正8年（1580）に信長の命で廃城になったとする。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        },
+        {
+          "source": "wp-ikeda-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "池田城跡公園として整備されている。",
+  "remains": "発掘調査にもとづいて復元された遺構",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    },
+    {
+      "source": "wp-ikeda-jo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（池田市城山町3-46）による。"
+}

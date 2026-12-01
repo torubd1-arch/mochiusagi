@@ -1,6 +1,6 @@
 {
   "id": "hankyu-hibarigaoka-hanayashiki",
-  "status": "unresearched",
+  "status": "review",
   "updated": "2026-12-01",
   "name": "雲雀丘花屋敷",
   "kana": "ひばりがおかはなやしき",
@@ -9,8 +9,9 @@
   ],
   "prefecture": "兵庫県",
   "municipality": "宝塚市",
-  "lat": 34.8225,
-  "lng": 135.4048,
-  "coord_source": "概略値（地図をもとにした目安。国土数値情報の鉄道データで更新予定）",
-  "old_province": "摂津国"
+  "lat": 34.82728,
+  "lng": 135.402833,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "源氏ゆかりの山寺にも、天正の兵火が及んだ"
 }

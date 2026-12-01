@@ -1,0 +1,17 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "oda",
+  "name": "織田氏（織田信長）",
+  "kana": "おだし",
+  "color": "#1f4e8c",
+  "description": "天正6年（1578）の荒木村重の謀反に対し、摂津に軍勢を送った織田信長の勢力。",
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    },
+    {
+      "source": "wp-ikeda-jo"
+    }
+  ]
+}

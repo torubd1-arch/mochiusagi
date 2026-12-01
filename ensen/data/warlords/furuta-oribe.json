@@ -1,0 +1,28 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "furuta-oribe",
+  "name": "古田織部",
+  "kana": "ふるたおりべ",
+  "aliases": [
+    "古田重然"
+  ],
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "天正6年（1578）、織田信長の配下として、中川清秀とともに原田城に在番した。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ]
+}

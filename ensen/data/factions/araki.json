@@ -1,0 +1,21 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "araki",
+  "name": "荒木氏（荒木村重）",
+  "kana": "あらきし",
+  "color": "#8a3b12",
+  "leaders": [
+    "warlord:araki-murashige"
+  ],
+  "description": "池田氏の家臣から台頭し、天正2年（1574）に伊丹城（有岡城）へ拠点を移した荒木村重の勢力。",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    },
+    {
+      "source": "wp-itami-jo"
+    }
+  ]
+}

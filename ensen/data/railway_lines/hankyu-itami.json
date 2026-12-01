@@ -1,0 +1,19 @@
+{
+  "id": "hankyu-itami",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "伊丹線",
+  "company": "阪急電鉄",
+  "company_id": "hankyu",
+  "color": "#7a1f2b",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:hankyu-tsukaguchi",
+    "station:hankyu-inano",
+    "station:hankyu-shin-itami",
+    "station:hankyu-itami"
+  ],
+  "data_source": "阪急電鉄 伊丹線の駅順（塚口→伊丹）。有岡城の関連駅として追加"
+}

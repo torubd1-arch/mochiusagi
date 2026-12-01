@@ -1,0 +1,42 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "harada-jinja",
+  "name": "原田神社",
+  "kana": "はらだじんじゃ",
+  "kind": "神社",
+  "address": "大阪府豊中市中桜塚1丁目2-18",
+  "lat": 34.779503,
+  "lng": 135.46579,
+  "background": [
+    {
+      "p": "天正6年（1578）、荒木村重の謀反を織田信長が平定した際の兵火により、社殿や宝物類を焼失した。",
+      "sources": [
+        {
+          "source": "harada-jinja-official"
+        },
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    },
+    {
+      "p": "現在の本殿は慶安5年（1652）に再建されたもので、全国的にも類例の少ない五間社流造の形式をもち、国の重要文化財に指定されている。",
+      "sources": [
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（慶安5年再建・国重要文化財）",
+  "sources": [
+    {
+      "source": "toyonaka-harada-honden"
+    },
+    {
+      "source": "harada-jinja-official"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索による。"
+}

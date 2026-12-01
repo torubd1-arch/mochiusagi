@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "ikeda-1568",
+  "year": 1568,
+  "date_text": "永禄11年（1568）",
+  "title": "織田信長が池田を攻め、池田勝正が降参",
+  "description": "大軍で外構えを放火され、池田勝正が降参した（『永禄記』）。",
+  "certainty": "fact",
+  "refs": [
+    "castle:ikeda",
+    "warlord:ikeda-katsumasa"
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "arioka-castle",
+  "name": "有岡城の戦い",
+  "kana": "ありおかじょうのたたかい",
+  "aliases": [
+    "荒木村重の乱",
+    "伊丹城の戦い"
+  ],
+  "start": "天正6年（1578）",
+  "end": "天正7年（1579）",
+  "place": "摂津国 有岡城（伊丹城）とその周辺",
+  "sides": [
+    {
+      "name": "荒木村重",
+      "commanders": [
+        "warlord:araki-murashige"
+      ]
+    },
+    {
+      "name": "織田信長",
+      "commanders": [
+        "織田信長",
+        "warlord:furuta-oribe",
+        "warlord:nakagawa-kiyohide"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "織田信長に属していた荒木村重が、天正6年（1578）に突然謀反を起こしたことに始まる。謀反の理由には諸説がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "村重は有岡城に籠城した。織田方は周囲に兵を配置し、豊中の原田城には古田織部・中川清秀が在番した。",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        },
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    },
+    {
+      "p": "天正7年（1579）9月、村重は有岡城を出て尼崎城へ移った。有岡城はその後開城・落城した。落城の月日は資料によって記述が異なる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        },
+        {
+          "source": "wp-araki-murashige"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "天正6年の兵乱では、伊居太神社をはじめ、中山寺・清澄寺・満願寺・多田院・久安寺・勝尾寺など摂津国一円の有力な寺社が焼き払われた。池田市の市史編纂委員会は、池田市地域の中世的権威はこのとき一斉に崩壊させられたと評している。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "豊中の原田神社も天正6年の兵火で社殿を焼失し、本殿の再建は慶安5年（1652）になった。中山寺の再建は慶長8年（1603）、豊臣秀頼の発願によるものだった。",
+      "sources": [
+        {
+          "source": "toyonaka-harada-honden"
+        },
+        {
+          "source": "nakayamadera-hondo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-arioka-battle"
+    },
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "hankyu-takarazuka-nearby",
+  "edges": [
+    {
+      "from": "station:hankyu-nakayama-kannon",
+      "to": "spot:nakayama-dera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kiyoshikojin",
+      "to": "spot:kiyoshikojin-seichoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kiyoshikojin",
+      "to": "spot:goshoji-kohama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-mefu-jinja",
+      "to": "spot:goshoji-kohama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-hibarigaoka-hanayashiki",
+      "to": "spot:manganji-kawanishi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kawanishi-noseguchi",
+      "to": "spot:sakane-ji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-ikeda",
+      "to": "castle:ikeda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-ikeda",
+      "to": "spot:ikeda-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-ikeda",
+      "to": "spot:daikoji-ikeda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-ikeda",
+      "to": "spot:kureha-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-okamachi",
+      "to": "spot:harada-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-sone",
+      "to": "castle:harada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-itami",
+      "to": "castle:arioka",
+      "type": "nearby"
+    }
+  ]
+}

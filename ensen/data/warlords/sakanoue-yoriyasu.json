@@ -1,0 +1,56 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "sakanoue-yoriyasu",
+  "name": "坂上頼泰",
+  "kana": "さかのうえのよりやす",
+  "aliases": [
+    "木接太夫",
+    "山本膳太夫"
+  ],
+  "born": "永正12年（1515）",
+  "died": "慶長2年（1597）",
+  "career": [
+    {
+      "p": "豊臣秀吉の家来で、山本荘司と呼ばれた武士。老後は争いごとから離れ、故郷の山本郷に隠居して山本膳太夫と名を改めた。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9（たからづかガイド「木接太夫」）"
+        }
+      ]
+    },
+    {
+      "p": "接ぎ木による植物の品種改良に成功し、その功績を秀吉がたたえて「木接太夫」の称号を与えた。称号を与えられたのは文禄2年（1593）とされる。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        },
+        {
+          "source": "wp-sakanoue-yoriyasu"
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "p": "阪急山本駅のすぐ西に、膳太夫をたたえる「木接太夫彰徳碑」が建てられている。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.9"
+    },
+    {
+      "source": "wp-sakanoue-yoriyasu"
+    }
+  ]
+}

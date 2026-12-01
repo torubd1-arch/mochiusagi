@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "arioka-1579",
+  "year": 1579,
+  "date_text": "天正7年（1579）",
+  "title": "有岡城が落城",
+  "description": "荒木村重が籠城した{{castle:arioka}}が落城した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:arioka",
+    "battle:arioka-castle",
+    "warlord:araki-murashige"
+  ],
+  "sources": [
+    {
+      "source": "wp-itami-jo"
+    },
+    {
+      "source": "wp-arioka-battle"
+    }
+  ]
+}

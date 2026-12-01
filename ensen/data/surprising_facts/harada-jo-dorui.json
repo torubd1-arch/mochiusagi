@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "harada-jo-dorui",
+  "title": "曽根の住宅地の中に、戦国の城の土塁が残っている",
+  "body": "曽根駅近くの{{castle:harada}}跡では、主郭の西側に土塁が残り、旧羽室家住宅（原田しろあと館）とあわせて見学できます。天正6年（1578）には、茶人としても知られる古田織部が織田方としてここに在番しました。",
+  "refs": [
+    "castle:harada",
+    "station:hankyu-sone",
+    "warlord:furuta-oribe"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "nakayama-dera",
+  "name": "中山寺",
+  "kana": "なかやまでら",
+  "kind": "寺院",
+  "address": "兵庫県宝塚市中山寺2丁目11-1",
+  "lat": 34.820217,
+  "lng": 135.368546,
+  "background": [
+    {
+      "p": "聖徳太子の創建と伝わる西国三十三所の第24番札所。幾度も兵火や天災に見舞われながら、豊臣家・徳川家などの寄進によって現在の伽藍が形づくられた。",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        }
+      ]
+    },
+    {
+      "p": "本堂はもともと、現在の奥之院が建つ場所にあったと考えられている。天正6年（1578）、荒木村重の乱により伽藍もろとも焼失した。",
+      "sources": [
+        {
+          "source": "nakayamadera-hondo"
+        }
+      ]
+    },
+    {
+      "p": "慶長8年（1603）、豊臣秀頼の発願により、片桐且元が戦火で荒廃した伽藍を再建した。このときの棟札が現存している。山門は正保3年（1646）に徳川家光が再建した。",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        },
+        {
+          "source": "nakayamadera-hondo"
+        },
+        {
+          "source": "nakayamadera-sanmon"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（慶長8年再建・兵庫県指定文化財）、山門（正保3年再建・兵庫県指定文化財）",
+  "sources": [
+    {
+      "source": "nakayamadera-history"
+    },
+    {
+      "source": "nakayamadera-hondo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索による。"
+}

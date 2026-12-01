@@ -1,0 +1,52 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "kiyoshikojin-seichoji",
+  "name": "清荒神清澄寺",
+  "kana": "きよしこうじんせいちょうじ",
+  "kind": "寺院",
+  "address": "兵庫県宝塚市米谷字清シ1",
+  "lat": 34.822525,
+  "lng": 135.352921,
+  "background": [
+    {
+      "p": "宇多天皇から「日本第一清荒神」の称号を与えられたと伝わる寺。「かまどの神様」として信仰を集めている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、荒木村重は摂津国一円の有力な寺社を焼き払い、そのなかに清澄寺も含まれていた（伊居太神社の『穴織宮拾要記』による）。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "wp-kiyoshikojin"
+        }
+      ]
+    },
+    {
+      "p": "旧寺地とされる旧清（もときよし）遺跡は平安時代後期に建立され、戦乱等で火災にあい、江戸時代の初めに現在の場所に移ったとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.7（旧清遺跡）"
+        }
+      ]
+    }
+  ],
+  "visible_now": "境内・本堂",
+  "sources": [
+    {
+      "source": "kiyoshikojin-access"
+    }
+  ],
+  "notes": "所在地は寺の交通案内、座標は国土地理院の住所検索による。"
+}

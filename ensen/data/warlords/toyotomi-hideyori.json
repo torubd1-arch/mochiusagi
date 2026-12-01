@@ -1,0 +1,26 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "toyotomi-hideyori",
+  "name": "豊臣秀頼",
+  "kana": "とよとみひでより",
+  "aliases": [
+    "秀頼"
+  ],
+  "career": [
+    {
+      "p": "中山寺の寺伝では、秀吉が中山寺で祈願して授かった子とされる。慶長8年（1603）、片桐且元に命じて、戦火で荒廃していた中山寺の伽藍を再建した。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nakayamadera-history"
+    }
+  ]
+}

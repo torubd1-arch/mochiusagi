@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "daikoji-moved",
+  "title": "池田の大広寺は、荒木村重に伊丹へ引っ越しさせられた",
+  "body": "天正2年（1574）に{{warlord:araki-murashige}}が伊丹へ拠点を移したとき、池田の{{spot:daikoji-ikeda}}と本養寺を伊丹へ移転させました。池田に残された小さな寺では、檀家の有力者が亡くなると伊丹から和尚を呼んだといいます。",
+  "refs": [
+    "spot:daikoji-ikeda",
+    "warlord:araki-murashige",
+    "station:hankyu-ikeda"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ]
+}

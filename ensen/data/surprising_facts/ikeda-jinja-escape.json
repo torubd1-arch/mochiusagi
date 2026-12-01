@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "ikeda-jinja-escape",
+  "title": "伊居太神社の神主は、御神体を松の根に隠して能勢まで逃げた",
+  "body": "天正6年（1578）の兵乱のとき、{{spot:ikeda-jinja}}の神主は御神体を守り出して松の木の根に隠し、家来と妻子36人で神社の記録を背負って能勢の大里へ山越えで逃げました。三日後に戻ると、御神体は無事でしたが社殿も森も焼けていたと伝わります。",
+  "refs": [
+    "spot:ikeda-jinja",
+    "station:hankyu-ikeda"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ]
+}

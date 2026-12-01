@@ -1,0 +1,30 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "ikeda-katsumasa",
+  "name": "池田勝正",
+  "kana": "いけだかつまさ",
+  "factions": [
+    "faction:ikeda"
+  ],
+  "residences": [
+    "castle:ikeda"
+  ],
+  "career": [
+    {
+      "p": "永禄11年（1568）、織田信長が池田を攻めたとき、外構えを放火されて降参した（『永禄記』）。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    }
+  ]
+}

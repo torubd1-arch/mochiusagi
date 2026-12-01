@@ -1,0 +1,21 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "harada-jo-1578",
+  "year": 1578,
+  "date_text": "天正6年（1578）",
+  "title": "原田城に織田方が在番",
+  "description": "織田信長の配下の古田織部・中川清秀が{{castle:harada}}に在番した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:harada",
+    "battle:arioka-castle",
+    "warlord:furuta-oribe",
+    "warlord:nakagawa-kiyohide"
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ]
+}

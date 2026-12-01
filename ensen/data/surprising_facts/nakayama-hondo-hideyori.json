@@ -1,0 +1,21 @@
+{
+  "status": "review",
+  "updated": "2026-12-01",
+  "id": "nakayama-hondo-hideyori",
+  "title": "中山寺の本堂は、戦国の焼失から25年後に豊臣秀頼が建てたもの",
+  "body": "{{spot:nakayama-dera}}は天正6年（1578）の荒木村重の乱で伽藍もろとも焼失しました。いま参拝する本堂は、慶長8年（1603）に豊臣秀頼の発願で再建されたもので、当時の棟札も残っています。",
+  "refs": [
+    "spot:nakayama-dera",
+    "station:hankyu-nakayama-kannon",
+    "battle:arioka-castle"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "nakayamadera-hondo"
+    },
+    {
+      "source": "nakayamadera-history"
+    }
+  ]
+}
