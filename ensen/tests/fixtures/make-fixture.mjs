@@ -17,6 +17,7 @@ fs.mkdirSync(path.join(out, "meta"), { recursive: true });
 fs.writeFileSync(path.join(out, "meta/prefectures.json"), JSON.stringify([{ id: "hyogo", name: "兵庫県", old_provinces: ["摂津国"] }, { id: "osaka", name: "大阪府" }]));
 fs.writeFileSync(path.join(out, "meta/site.json"), JSON.stringify({ base_url: "https://example.invalid/" }));
 fs.writeFileSync(path.join(out, "meta/map_years.json"), JSON.stringify([1560, 1580]));
+fs.writeFileSync(path.join(out, "meta/game_links.json"), JSON.stringify({ heading: "ゲームでの評価（テスト）", links: [{ title: "「{name}」を検索", url: "https://example.invalid/search?q={q}" }] }));
 
 const st = (id, name, lat, lng, pref, extra = {}) => put("stations", { id, status: "unresearched", updated: D, name, kana: name, lines: ["line:mihon"], prefecture: pref, municipality: "見本市", lat, lng, coord_source: "テスト用の架空の座標", old_province: "摂津国", ...extra });
 st("mihon-a", "見本東", 34.80, 135.40, "大阪府");
@@ -47,6 +48,7 @@ put("surprising_facts", { id: "mihon-fact", status: "published", updated: D, tit
 put("station_articles", { id: "mihon-b", status: "published", updated: D, station: "station:mihon-b", catchcopy: "山城と寺の町（架空）", reviewed_by: "テスト", reviewed_on: D,
   body: [{ h: "見本城の時代", p: "{{warlord:mihon-taro}}が{{castle:mihon-jo}}に入った（架空）。", sources: [{ source: "src-a", locator: "p.10" }] }, { p: "寺は焼けたと伝わる。", certainty: "tradition", sources: [{ source: "src-a" }] }] });
 put("territories", { id: "mihon-ke-1560", status: "published", updated: D, faction: "faction:mihon-ke", year: 1560, certainty: "estimated", label: "テスト用の推定範囲", geometry: { type: "Polygon", coordinates: [[[135.37, 34.80], [135.39, 34.80], [135.39, 34.82], [135.37, 34.82], [135.37, 34.80]]] }, sources: [{ source: "src-a" }] });
+put("game_parameters", { id: "mihon-taro-test2", status: "published", updated: D, warlord: "warlord:mihon-taro", game_title: "見本ゲーム2（架空）", version: "テスト版", values: { 統率: 60, 武勇: 75, 知略: 70, 政治: 85 }, source_title: "テスト", permission_confirmed: true, permission_note: "テスト用の架空データ" });
 put("game_parameters", { id: "mihon-taro-test", status: "published", updated: D, warlord: "warlord:mihon-taro", game_title: "見本ゲーム（架空）", version: "テスト版", values: { 統率: 70, 武勇: 65, 知略: 80, 政治: 75 }, source_title: "テスト", permission_confirmed: true, permission_note: "テスト用の架空データ" });
 put("relations", { id: "mihon", status: "published", updated: D, edges: [
   { from: "station:mihon-b", to: "castle:mihon-jo", type: "nearby" },

@@ -317,6 +317,49 @@ function paramBars(g, compact = false) {
   return `<div class="params${compact ? " compact" : ""}">${rows}<p class="note">${esc(g.game_title)}（${esc(g.version)}）の設定値。ゲーム内の値で、史実上の評価ではありません。</p></div>`;
 }
 
+// レーダーチャート（SVG）。複数作品の値を重ねて比べられる。項目が3つ未満なら作らない。
+const RADAR_COLORS = ["#9b2226", "#1f4e8c", "#2d6a4f", "#a8842f", "#6b3fa0"];
+export function radarSvg(sets) {
+  const keys = [];
+  for (const g of sets) for (const k of Object.keys(g.values)) if (!keys.includes(k)) keys.push(k);
+  if (keys.length < 3) return "";
+  const W = 300, cx = 150, cy = 140, R = 100;
+  const pt = (i, r) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / keys.length;
+    return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+  };
+  const fmt = (p) => p.map((n) => n.toFixed(1)).join(",");
+  const grid = [0.25, 0.5, 0.75, 1].map((f) => `<polygon points="${keys.map((_, i) => fmt(pt(i, R * f))).join(" ")}" class="rg"/>`).join("");
+  const axes = keys.map((k, i) => {
+    const [x, y] = pt(i, R);
+    const [lx, ly] = pt(i, R + 16);
+    const anchor = Math.abs(lx - cx) < 4 ? "middle" : lx < cx ? "end" : "start";
+    return `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" class="ra"/><text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anchor}" class="rl">${esc(k)}</text>`;
+  }).join("");
+  const polys = sets.map((g, si) => {
+    const max = g.max || 100;
+    const c = RADAR_COLORS[si % RADAR_COLORS.length];
+    const pts = keys.map((k, i) => fmt(pt(i, R * Math.max(0, Math.min(1, (g.values[k] ?? 0) / max))))).join(" ");
+    return `<polygon points="${pts}" fill="${c}" fill-opacity="0.22" stroke="${c}" stroke-width="2"/>`;
+  }).join("");
+  const label = sets.map((g) => `${g.game_title}（${g.version}）：` + keys.map((k) => `${k}${g.values[k] ?? "なし"}`).join("、")).join("／");
+  const legend = sets.length > 1 ? `<ul class="radar-legend">${sets.map((g, si) => `<li><span style="background:${RADAR_COLORS[si % RADAR_COLORS.length]}"></span>${esc(g.game_title)}（${esc(g.version)}）</li>`).join("")}</ul>` : "";
+  return `<figure class="radar"><svg viewBox="0 0 ${W} 290" role="img" aria-label="${esc("能力値のレーダーチャート。" + label)}">${grid}${axes}${polys}</svg>${legend}</figure>`;
+}
+
+// 武将ページの「ゲームでの評価」欄：許諾確認済みの能力値（レーダー＋横棒）と外部リンク
+function gameSection(ctx, model, w, params) {
+  const cfg = model.db.meta.game_links || {};
+  const fill = (s) => String(s).replace(/\{name\}/g, w.name).replace(/\{q\}/g, encodeURIComponent(`${w.name} 信長の野望 能力値`));
+  const links = [...(w.external_links || []), ...(cfg.links || [])].map((l) =>
+    `<li><a href="${esc(fill(l.url))}" target="_blank" rel="noopener">${esc(fill(l.title))}</a>${l.note ? `<span class="why">（${esc(l.note)}）</span>` : ""}</li>`).join("");
+  const paramsHtml = params.length
+    ? `${radarSvg(params)}${params.map((g) => `<h3>${esc(g.game_title)}（${esc(g.version)}）</h3>${paramBars(g)}<p class="note">出典：${g.source_url ? `<a href="${esc(g.source_url)}" target="_blank" rel="noopener">${esc(g.source_title)}</a>` : esc(g.source_title)}</p>`).join("")}`
+    : "";
+  if (!paramsHtml && !links) return "";
+  return section("game", cfg.heading || "ゲームでの評価（外部サイト）", `${paramsHtml}${links ? `<ul class="list ext-links">${links}</ul>` : ""}<p class="note">${esc(cfg.note || "ゲーム内の能力値は作品ごとの設定値で、史実上の評価ではありません。リンク先は外部サイトです。")}</p>`);
+}
+
 // ===== 武将 =====
 export function pageWarlords(model) {
   const ctx = makeCtx(model, 0);
@@ -361,7 +404,7 @@ ${section("career", "経歴", ctx.paras(w.career))}
 ${section("person", "人物像", ctx.paras(w.personality))}
 ${section("achieve", "主な功績", ctx.paras(w.achievements))}
 ${section("footsteps", "武将の足跡", feetHtml)}
-${section("params", "ゲーム内の能力値（参考）", params.map((g) => `<h3>${esc(g.game_title)}（${esc(g.version)}）</h3>${paramBars(g)}<p class="note">出典：${g.source_url ? `<a href="${esc(g.source_url)}" target="_blank" rel="noopener">${esc(g.source_title)}</a>` : esc(g.source_title)}</p>`).join(""))}
+${gameSection(ctx, model, w, params)}
 ${section("stations", "ゆかりの駅", stations.length ? `<ul class="list">${stations.map((x) => `<li>${ctx.link("station:" + x.station.id, x.station.name + "駅")}${reasons(x.reasons)}</li>`).join("")}</ul>` : "")}
 ${section("battles", "関わった合戦", battles.length ? `<ul class="list">${battles.map((x) => `<li>${ctx.link("battle:" + x.rec.id)}${x.edge.note ? `<span class="why">（${ctx.text(x.edge.note)}）</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
 ${section("spots", "ゆかりの史跡", spots.length ? `<ul class="list">${spots.map((x) => `<li>${ctx.link("spot:" + x.rec.id)}${x.edge.note ? `<span class="why">（${ctx.text(x.edge.note)}）</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}

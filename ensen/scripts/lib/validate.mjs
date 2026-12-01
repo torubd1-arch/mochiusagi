@@ -171,6 +171,14 @@ export function validate(db) {
     }
   }
 
+  // 外部リンク（攻略サイトなど。実在を確かめたページだけを登録する）
+  const checkLinks = (list, where) => (list || []).forEach((l, i) => {
+    if (!l || typeof l.title !== "string" || !l.title.trim()) errors.push(`${where}[${i}]: title が必要です`);
+    if (!l || typeof l.url !== "string" || !/^https:\/\//.test(l.url)) errors.push(`${where}[${i}]: url は https:// で始めてください`);
+  });
+  for (const w of db.warlords.values()) checkLinks(w.external_links, `${w.__file} external_links`);
+  if (db.meta.game_links) checkLinks(db.meta.game_links.links, "meta/game_links.json links");
+
   // 武将の足跡
   for (const w of db.warlords.values()) {
     (w.footsteps || []).forEach((f, i) => {

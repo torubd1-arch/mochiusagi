@@ -55,6 +55,7 @@ export const SCHEMAS = {
     personality: "array?",
     achievements: "array?",
     footsteps: "array?",
+    external_links: "array?",
     portrait: "ref?",
     sources: "array",
   },

@@ -69,10 +69,32 @@ test("武将ページ：足跡（経路は引かない）と能力値（ゲー�
   assert.ok(html.includes("移動経路は、史料で確認できないため表示していません"));
   assert.ok(html.includes("史実上の評価ではありません"));
   const d = path.join(tmpFixture(), "data");
-  edit(d, "game_parameters/mihon-taro-test.json", (o) => { o.permission_confirmed = false; o.status = "review"; });
+  for (const f of ["mihon-taro-test", "mihon-taro-test2"]) {
+    edit(d, `game_parameters/${f}.json`, (o) => { o.permission_confirmed = false; o.status = "review"; });
+  }
   const dir2 = out();
   buildSite({ root: ROOT, dataDir: d, outDir: dir2, preview: true, quiet: true });
   assert.ok(!read(dir2, "warlord/mihon-taro.html").includes("統率"));
+});
+
+test("能力値のレーダーチャート（複数作品を重ねる）と外部リンク", () => {
+  const dir = out();
+  buildSite({ root: ROOT, dataDir: FIXTURE, outDir: dir, quiet: true });
+  const html = read(dir, "warlord/mihon-taro.html");
+  assert.ok(html.includes('<figure class="radar">'));
+  assert.equal((html.match(/<polygon points="[^"]*" fill=/g) || []).length, 2); // 2作品
+  assert.ok(html.includes("radar-legend"));
+  assert.ok(html.includes("https://example.invalid/search?q=" + encodeURIComponent("見本太郎 信長の野望 能力値")));
+  assert.ok(html.includes("「見本太郎」を検索"));
+  // 能力値がない武将でも外部リンクは出る
+  const d = path.join(tmpFixture(), "data");
+  edit(d, "game_parameters/mihon-taro-test.json", (o) => { o.permission_confirmed = false; o.status = "review"; });
+  edit(d, "game_parameters/mihon-taro-test2.json", (o) => { o.permission_confirmed = false; o.status = "review"; });
+  const dir2 = out();
+  buildSite({ root: ROOT, dataDir: d, outDir: dir2, preview: true, quiet: true });
+  const h2 = read(dir2, "warlord/mihon-taro.html");
+  assert.ok(!h2.includes('<figure class="radar">'));
+  assert.ok(h2.includes('id="game"'));
 });
 
 test("検索・地図・訪問記録のデータ", () => {

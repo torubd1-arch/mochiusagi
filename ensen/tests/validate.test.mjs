@@ -75,6 +75,14 @@ test("利用許諾が確認できない能力値は公開できない", () => {
   assert.ok(has(run(d).errors, /利用許諾/));
 });
 
+test("外部リンクは https の URL とタイトルが必要", () => {
+  const d = path.join(tmpFixture(), "data");
+  edit(d, "warlords/mihon-taro.json", (o) => { o.external_links = [{ title: "攻略", url: "http://example.invalid/" }, { url: "https://example.invalid/" }]; });
+  const e = run(d).errors;
+  assert.ok(has(e, /https:\/\/ で始めて/));
+  assert.ok(has(e, /title が必要/));
+});
+
 test("AI 画像は説明に明記が必要", () => {
   const d = path.join(tmpFixture(), "data");
   write(d, "images/fukugen.json", { id: "fukugen", status: "draft", file: "x.png", caption: "城の様子", rights_holder: "自作", license: "CC0", ai_generated: true });
