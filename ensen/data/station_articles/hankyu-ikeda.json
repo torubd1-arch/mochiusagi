@@ -1,6 +1,6 @@
 {
   "id": "hankyu-ikeda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-ikeda",
   "catchcopy": "国人・池田氏の城下は、荒木村重の一挙で中世を終えた",
@@ -80,5 +80,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

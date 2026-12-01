@@ -1,6 +1,6 @@
 {
   "id": "hankyu-itami",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-itami",
   "catchcopy": "荒木村重が籠城した有岡城の町",
@@ -43,5 +43,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

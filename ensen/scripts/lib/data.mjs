@@ -24,6 +24,7 @@ export const REF_TYPES = {
   game: "game_parameters",
   source: "sources",
   image: "images",
+  relation: "relations", // 承認（approve relation:<id>）に使う
 };
 export const COLLECTION_TO_TYPE = Object.fromEntries(Object.entries(REF_TYPES).map(([k, v]) => [v, k]));
 

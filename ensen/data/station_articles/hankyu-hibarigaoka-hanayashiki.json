@@ -1,6 +1,6 @@
 {
   "id": "hankyu-hibarigaoka-hanayashiki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-hibarigaoka-hanayashiki",
   "catchcopy": "源氏ゆかりの山寺にも、天正の兵火が及んだ",
@@ -25,5 +25,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

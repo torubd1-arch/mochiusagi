@@ -1,6 +1,6 @@
 {
   "id": "hankyu-kiyoshikojin",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-kiyoshikojin",
   "catchcopy": "「荒神さん」も、天正の兵火を逃れられなかった",
@@ -49,5 +49,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

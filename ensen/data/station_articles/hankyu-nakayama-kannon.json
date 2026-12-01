@@ -1,6 +1,6 @@
 {
   "id": "hankyu-nakayama-kannon",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-nakayama-kannon",
   "catchcopy": "観音さまの寺は、戦国の兵火から秀頼の手で立ち直った",
@@ -54,5 +54,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

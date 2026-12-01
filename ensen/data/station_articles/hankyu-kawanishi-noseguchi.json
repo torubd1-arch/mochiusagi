@@ -1,6 +1,6 @@
 {
   "id": "hankyu-kawanishi-noseguchi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-kawanishi-noseguchi",
   "catchcopy": "天正6年10月28日、日暮れの栄根寺に火が放たれた",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

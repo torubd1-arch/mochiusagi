@@ -1,6 +1,6 @@
 {
   "id": "hankyu-mefu-jinja",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-mefu-jinja",
   "catchcopy": "戦国の世に生まれた「守りの寺町」小浜への入口",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

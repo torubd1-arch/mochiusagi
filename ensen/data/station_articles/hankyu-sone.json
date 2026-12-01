@@ -1,6 +1,6 @@
 {
   "id": "hankyu-sone",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-sone",
   "catchcopy": "住宅地に土塁が残る城に、古田織部がいた",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }

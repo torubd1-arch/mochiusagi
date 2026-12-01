@@ -1,6 +1,6 @@
 {
   "id": "hankyu-okamachi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-01",
   "station": "station:hankyu-okamachi",
   "catchcopy": "駅前の古社は、荒木の乱で焼け、74年後に建て直された",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
 }
