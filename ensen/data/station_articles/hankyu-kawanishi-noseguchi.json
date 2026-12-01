@@ -1,0 +1,41 @@
+{
+  "id": "hankyu-kawanishi-noseguchi",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-kawanishi-noseguchi",
+  "catchcopy": "天正6年10月28日、日暮れの栄根寺に火が放たれた",
+  "body": [
+    {
+      "h": "記録に残る一日",
+      "p": "池田の伊居太神社に伝わる『穴織宮拾要記』は、天正6年（1578）10月28日の「空曇りたる日暮れ方」、荒木方の軍勢が「伊丹より賀茂栄根村栄根寺へ火を掛け」たと記しています。栄根は川西能勢口駅の南西にあたる地域です。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "この記録はさらに、同じ軍勢が池田の{{spot:ikeda-jinja}}を焼いたことを、神主の体験として生々しく伝えています（{{station:hankyu-ikeda|池田駅}}の項を参照）。栄根寺の焼き討ちは、猪名川を挟んだ両岸の寺社が{{battle:arioka-castle|荒木村重の乱}}に巻き込まれていく始まりでした。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "h": "まだ分からないこと",
+      "p": "栄根寺の当時の正確な位置や、現在見られる遺構については、まだ資料を確認できていません。地図の位置は栄根地区の目安です。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mihon-jiro",
+  "status": "review",
+  "updated": "2026-12-01",
+  "name": "見本次郎",
+  "kana": "みほんじろう",
+  "career": [
+    {
+      "p": "レビュー待ちの架空の武将。",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

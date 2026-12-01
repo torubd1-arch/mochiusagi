@@ -1,0 +1,17 @@
+{
+  "id": "mihon-taro-test2",
+  "status": "published",
+  "updated": "2026-12-01",
+  "warlord": "warlord:mihon-taro",
+  "game_title": "見本ゲーム2（架空）",
+  "version": "テスト版",
+  "values": {
+    "統率": 60,
+    "武勇": 75,
+    "知略": 70,
+    "政治": 85
+  },
+  "source_title": "テスト",
+  "permission_confirmed": true,
+  "permission_note": "テスト用の架空データ"
+}

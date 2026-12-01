@@ -1,0 +1,122 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "araki-murashige",
+  "name": "荒木村重",
+  "kana": "あらきむらしげ",
+  "born": "天文4年（1535）",
+  "died": "天正14年（1586）",
+  "factions": [
+    "faction:araki"
+  ],
+  "residences": [
+    "castle:arioka"
+  ],
+  "career": [
+    {
+      "p": "池田氏の家臣であったが、三好長慶の台頭など政局が動くなかで頭角を現した。池田市の市史編纂委員会は、織田信長の勢力が増大する中で池田氏の没落は避けられなかったと述べている。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-134",
+          "locator": "PDF p.4"
+        }
+      ]
+    },
+    {
+      "p": "天正2年（1574）、拠点を伊丹に移した。このとき池田の大広寺・本養寺の二か寺を伊丹へ移転させたと、伊居太神社に伝わる『穴織宮拾要記』にある。伊丹城は大改修され、有岡城と改称された。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）に織田信長に反旗を翻し、有岡城に籠城した。翌天正7年に有岡城は落城した。その後は毛利氏のもとへ逃れ、のちに堺で茶人「道薫」として過ごしたとされる。",
+      "sources": [
+        {
+          "source": "wp-araki-murashige"
+        },
+        {
+          "source": "wp-arioka-battle"
+        }
+      ]
+    }
+  ],
+  "personality": [
+    {
+      "p": "茶道に秀でた人物として知られ、謀反の前から堺の茶人たちとたびたび茶会を開いていた。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-134",
+          "locator": "PDF p.4"
+        },
+        {
+          "source": "wp-araki-murashige"
+        }
+      ]
+    }
+  ],
+  "footsteps": [
+    {
+      "year": 1574,
+      "date_text": "天正2年（1574）",
+      "kind": "castle",
+      "place": "有岡城（伊丹城）",
+      "ref": "castle:arioka",
+      "lat": 34.780411,
+      "lng": 135.419434,
+      "stations": [
+        "station:hankyu-itami"
+      ],
+      "note": "伊丹に拠点を移し、伊丹城を改修して有岡城とした。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    },
+    {
+      "year": 1578,
+      "date_text": "天正6年（1578）",
+      "kind": "battle",
+      "place": "有岡城",
+      "ref": "battle:arioka-castle",
+      "lat": 34.780411,
+      "lng": 135.419434,
+      "stations": [
+        "station:hankyu-itami"
+      ],
+      "note": "織田信長に反旗を翻して籠城した。",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        }
+      ]
+    },
+    {
+      "year": 1586,
+      "date_text": "天正14年（1586）",
+      "kind": "death",
+      "place": "堺",
+      "note": "堺で死去したとされる（位置は表示しない）。",
+      "sources": [
+        {
+          "source": "wp-araki-murashige"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-araki-murashige"
+    }
+  ]
+}

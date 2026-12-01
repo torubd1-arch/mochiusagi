@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-kawanishi-noseguchi",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "川西能勢口",
+  "kana": "かわにしのせぐち",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.827427,
+  "lng": 135.413295,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "天正6年10月28日、日暮れの栄根寺に火が放たれた"
+}

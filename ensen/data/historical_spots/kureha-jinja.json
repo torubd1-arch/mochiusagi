@@ -1,0 +1,32 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "kureha-jinja",
+  "name": "呉服神社",
+  "kana": "くれはじんじゃ",
+  "kind": "神社",
+  "address": "大阪府池田市室町7-4",
+  "lat": 34.822914,
+  "lng": 135.422821,
+  "background": [
+    {
+      "p": "有岡城の戦いの戦火に巻き込まれて社殿が焼失し、慶長9年（1604）に豊臣秀頼によって本殿が再建されたとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kureha-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "社殿・境内",
+  "sources": [
+    {
+      "source": "ikeda-shitei-bunkazai"
+    },
+    {
+      "source": "wp-kureha-jinja"
+    }
+  ],
+  "notes": "焼失・再建は Wikipedia のみで未裏付け（要確認）。所在地は池田市の指定文化財一覧、座標は国土地理院の住所検索による。"
+}

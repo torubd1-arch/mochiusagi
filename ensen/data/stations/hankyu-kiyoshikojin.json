@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-kiyoshikojin",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "清荒神",
+  "kana": "きよしこうじん",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.811195,
+  "lng": 135.353445,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "「荒神さん」も、天正の兵火を逃れられなかった"
+}

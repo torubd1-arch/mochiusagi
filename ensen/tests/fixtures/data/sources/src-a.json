@@ -1,0 +1,11 @@
+{
+  "id": "src-a",
+  "status": "published",
+  "title": "見本市史（テスト用）",
+  "publisher": "見本市",
+  "url": "https://example.invalid/shishi",
+  "kind": "自治体史",
+  "priority": "A",
+  "accessed": "2026-12-01",
+  "checked": true
+}

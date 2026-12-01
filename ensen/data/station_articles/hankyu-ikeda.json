@@ -1,0 +1,86 @@
+{
+  "id": "hankyu-ikeda",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-ikeda",
+  "catchcopy": "国人・池田氏の城下は、荒木村重の一挙で中世を終えた",
+  "body": [
+    {
+      "h": "池田氏と池田城",
+      "p": "{{castle:ikeda}}は、室町期に池田を中心に勢力を張った国人・池田氏の城です。『新修池田市史』によれば、建武3年（1336）に初めて同時代の記録に名が現れます。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    },
+    {
+      "h": "焼かれた「市庭」",
+      "p": "城の西の平地には「市庭（いちば）」があったとみられます。天文15年（1546）に細川晴元が池田を攻めた際には「市庭を放火する也」と記され、永禄11年（1568）には織田信長の大軍に外構えを放火されて池田勝正が降参しました。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ]
+    },
+    {
+      "h": "家臣・荒木村重の台頭",
+      "p": "池田氏の家臣だった{{warlord:araki-murashige}}は、織田信長の勢力が増すなかで台頭しました。天正2年（1574）に伊丹へ拠点を移した際には、池田の{{spot:daikoji-ikeda}}・本養寺を伊丹へ移転させています。池田城の廃城については、この天正2年とする説と、天正8年（1580）とする説があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-134",
+          "locator": "PDF p.4"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        },
+        {
+          "source": "wp-ikeda-jo"
+        }
+      ]
+    },
+    {
+      "h": "伊居太神社の焼き討ち",
+      "p": "天正6年（1578）、村重の信長への反逆にともない、{{spot:ikeda-jinja}}が焼き討ちされました。神主は御神体を松の木の根に隠し、家来と妻子36人で記録を背負って能勢の大里へ逃れました。三日後に戻ると、御神体は無事でしたが社殿も森も焼けていたといいます。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "h": "中世の終わり",
+      "p": "かつて神社の祭礼には池田・伊丹の両城から神人42人が出ましたが、この兵乱で御旅所は焼かれ、神領も取り上げられました。池田市の市史編纂委員会は、池田市地域の中世的権威は荒木村重の一挙によって一斉に崩壊させられたと述べています。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "h": "今に残るもの",
+      "p": "池田城跡は池田城跡公園として整備され、大広寺には池田城主池田氏の墓（市史跡）があります。駅の西の{{spot:kureha-jinja}}も、有岡城の戦いで焼け、慶長9年（1604）に豊臣秀頼が再建したと伝わりますが、この点はまだ十分に裏付けられていません。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ikeda-shitei-bunkazai"
+        },
+        {
+          "source": "wp-kureha-jinja"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "manganji-kawanishi",
+  "name": "満願寺",
+  "kana": "まんがんじ",
+  "kind": "寺院",
+  "address": "兵庫県川西市満願寺町（周囲を宝塚市に囲まれた飛地）",
+  "lat": 34.837292,
+  "lng": 135.393326,
+  "background": [
+    {
+      "p": "多田に本拠をおいた源満仲が帰依して繁栄した関係などから、寺地は川西市の飛地になっている。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.8"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、荒木村重は摂津国一円の有力な寺社を焼き払い、そのなかに満願寺も含まれていた（伊居太神社の『穴織宮拾要記』による）。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "visible_now": "境内・九重石塔など",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    },
+    {
+      "source": "wp-manganji-kawanishi"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（川西市満願寺町）による町の代表点。"
+}

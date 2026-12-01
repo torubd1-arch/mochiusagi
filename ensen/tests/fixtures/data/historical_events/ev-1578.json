@@ -1,0 +1,19 @@
+{
+  "id": "ev-1578",
+  "status": "published",
+  "updated": "2026-12-01",
+  "year": 1578,
+  "date_text": "1578年",
+  "title": "見本合戦がはじまる",
+  "description": "{{castle:mihon-jo}}で戦いがあった（架空）。",
+  "certainty": "fact",
+  "refs": [
+    "battle:mihon-kassen",
+    "castle:mihon-jo"
+  ],
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

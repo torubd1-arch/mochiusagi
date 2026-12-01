@@ -1,0 +1,24 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "araki-itami-1574",
+  "year": 1574,
+  "date_text": "天正2年（1574）",
+  "title": "荒木村重が伊丹に拠点を移す",
+  "description": "{{warlord:araki-murashige}}が伊丹に拠点を移し、池田の大広寺・本養寺を伊丹へ移転させた。伊丹城は改修されて有岡城となった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:araki-murashige",
+    "castle:arioka",
+    "spot:daikoji-ikeda"
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    },
+    {
+      "source": "wp-itami-jo"
+    }
+  ]
+}

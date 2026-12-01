@@ -1,0 +1,44 @@
+{
+  "id": "hankyu-yamamoto",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-yamamoto",
+  "catchcopy": "秀吉に仕えた「木接太夫」のふるさと",
+  "body": [
+    {
+      "h": "山本荘司・坂上頼泰",
+      "p": "宝塚市教育委員会によると、豊臣秀吉の家来に山本荘司・{{warlord:sakanoue-yoriyasu}}という武士がいました。老後は争いごとから離れて故郷の山本郷に隠居し、名を山本膳太夫と改めました。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        }
+      ]
+    },
+    {
+      "h": "接ぎ木と「木接太夫」",
+      "p": "膳太夫は花草を好み、接ぎ木による品種改良に成功しました。この功績を秀吉がたたえ、「木接太夫」の称号を与えたといいます。称号を与えられたのは文禄2年（1593）とされます。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        },
+        {
+          "source": "wp-sakanoue-yoriyasu"
+        }
+      ]
+    },
+    {
+      "h": "駅のすぐ西の彰徳碑",
+      "p": "阪急山本駅のすぐ西には、膳太夫をたたえる「木接太夫彰徳碑」が建てられています。戦国の武士が植木の町の始まりにかかわった跡を、駅前で見ることができます。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

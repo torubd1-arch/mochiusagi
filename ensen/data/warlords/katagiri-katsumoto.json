@@ -1,0 +1,35 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "katagiri-katsumoto",
+  "name": "片桐且元",
+  "kana": "かたぎりかつもと",
+  "career": [
+    {
+      "p": "慶長8年（1603）、豊臣秀頼の命を受けて中山寺の伽藍の再建にあたった。",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        }
+      ]
+    },
+    {
+      "p": "慶長11年（1606）に出した触書から、小浜が京伏見街道の主要な駅所・馬継ぎ所であったことがわかる。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.14（京伏見街道）"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nakayamadera-history"
+    },
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.14"
+    }
+  ]
+}

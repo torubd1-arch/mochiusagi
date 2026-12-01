@@ -1,0 +1,55 @@
+{
+  "id": "hankyu-kiyoshikojin",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-kiyoshikojin",
+  "catchcopy": "「荒神さん」も、天正の兵火を逃れられなかった",
+  "body": [
+    {
+      "h": "清荒神清澄寺",
+      "p": "駅の北の山すそにある{{spot:kiyoshikojin-seichoji}}は、宇多天皇から「日本第一清荒神」の称号を与えられたと伝わり、「かまどの神様」として信仰を集めています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "h": "天正6年の焼き払い",
+      "p": "池田の伊居太神社に伝わる『穴織宮拾要記』によると、天正6年（1578）に荒木村重は摂津国一円の有力な寺社を焼き払い、そのなかに清澄寺も含まれていました。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    },
+    {
+      "p": "宝塚市教育委員会は、清荒神の旧寺地と考えられる旧清（もときよし）遺跡について、戦乱等で火災にあい、江戸時代の初めに現在の場所に移ったとしています。寺の移転の時期については資料によって記述が異なり、確かめる余地があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.7（旧清遺跡）"
+        },
+        {
+          "source": "wp-kiyoshikojin"
+        }
+      ]
+    },
+    {
+      "h": "南の寺内町・小浜",
+      "p": "駅の南東には、15世紀末に{{spot:goshoji-kohama}}を中心とする寺内町として発展した小浜があります（{{station:hankyu-mefu-jinja|売布神社駅}}の項も参照）。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.2"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hankyu-ikeda",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "池田",
+  "kana": "いけだ",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "池田市",
+  "lat": 34.8216,
+  "lng": 135.42563,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "featured": true,
+  "catchcopy": "国人・池田氏の城下は、荒木村重の一挙で中世を終えた",
+  "old_district": "豊島郡"
+}

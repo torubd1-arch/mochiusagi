@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "ikeda",
+  "name": "池田氏",
+  "kana": "いけだし",
+  "color": "#2d6a4f",
+  "description": "室町期に池田を中心に勢力を張った摂津の国人。池田城を居城とした。",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    }
+  ]
+}

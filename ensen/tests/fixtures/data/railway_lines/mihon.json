@@ -1,0 +1,19 @@
+{
+  "id": "mihon",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本線",
+  "company": "見本電鉄",
+  "company_id": "mihon",
+  "color": "#335577",
+  "prefectures": [
+    "大阪府",
+    "兵庫県"
+  ],
+  "stations": [
+    "station:mihon-a",
+    "station:mihon-b",
+    "station:mihon-c"
+  ],
+  "data_source": "テスト用"
+}

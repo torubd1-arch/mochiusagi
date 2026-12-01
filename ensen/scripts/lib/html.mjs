@@ -1,0 +1,193 @@
+// HTML の部品。すべての文字列は esc() を通してから出す。
+import { parseRef } from "./data.mjs";
+
+export const SITE_NAME = "ぶらり沿線戦国史";
+export const CATCHCOPY = "いつもの駅に、知らなかった戦国時代がある。";
+
+export function esc(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+const DIRS = { station: "station", line: "line", warlord: "warlord", castle: "castle", battle: "battle", spot: "spot", pref: "pref" };
+
+// ページの場所（サイトのルートからの相対パス）
+export function pathOf(ref) {
+  if (ref.startsWith("pref:")) return `pref/${ref.slice(5)}.html`;
+  const r = parseRef(ref);
+  if (!r) return null;
+  if (DIRS[r.type]) return `${DIRS[r.type]}/${r.id}.html`;
+  if (r.type === "fact") return `facts.html#fact-${r.id}`;
+  return null;
+}
+
+export const TYPE_LABEL = {
+  station: "駅", line: "路線", warlord: "武将", castle: "城", battle: "合戦", spot: "史跡", event: "出来事",
+  fact: "意外な事実", faction: "勢力", pref: "都道府県",
+};
+
+export const CERTAINTY_LABEL = { tradition: "伝承", theory: "諸説あり", inference: "推測" };
+export const STATUS_LABEL = { unresearched: "未調査", draft: "下書き", review: "レビュー待ち", published: "公開" };
+
+export function certaintyBadge(c) {
+  if (!c || c === "fact") return "";
+  return `<span class="badge badge-${esc(c)}" title="史料で確定した事実ではありません">${esc(CERTAINTY_LABEL[c] || c)}</span>`;
+}
+
+export function statusBadge(rec, ctx) {
+  if (!ctx.preview || !rec || !rec.status || rec.status === "published") return "";
+  return `<span class="badge badge-status">${esc(STATUS_LABEL[rec.status] || rec.status)}</span>`;
+}
+
+// ページごとの文脈：ルートへの相対パス、表示できる項目の判定、出典番号
+export function makeCtx(model, depth) {
+  const ctx = {
+    model,
+    preview: model.preview,
+    root: depth ? "../".repeat(depth) : "",
+    citeOrder: [],
+  };
+  ctx.href = (ref) => {
+    const p = pathOf(ref);
+    return p ? ctx.root + p : null;
+  };
+  ctx.link = (ref, label) => {
+    const rec = ref.startsWith("pref:") ? true : model.get(ref);
+    const text = label ?? (rec && rec.name) ?? ref;
+    const h = ctx.href(ref);
+    if (!rec || !h) return esc(text);
+    return `<a href="${esc(h)}">${esc(text)}</a>`;
+  };
+  // 本文：{{type:id|表示名}} をリンクにする（表示できない項目は名前だけ）
+  ctx.text = (s) => {
+    const parts = String(s ?? "").split(/(\{\{[a-z_]+:[a-z0-9-]+(?:\|[^}]*)?\}\})/g);
+    return parts.map((part) => {
+      const m = /^\{\{([a-z_]+:[a-z0-9-]+)(?:\|([^}]*))?\}\}$/.exec(part);
+      if (!m) return esc(part).replace(/\n/g, "<br>");
+      const rec = model.db && model.get(m[1]);
+      const label = m[2] || (rec && rec.name) || (model.db && (model.db[parseRef(m[1])?.collection]?.get(parseRef(m[1])?.id)?.name)) || "";
+      return rec ? ctx.link(m[1], label) : esc(label);
+    }).join("");
+  };
+  // 出典番号
+  ctx.cite = (list) => {
+    if (!list || !list.length) return "";
+    const marks = list.map((c) => {
+      const id = typeof c === "string" ? c : c.source;
+      let n = ctx.citeOrder.findIndex((x) => x.id === id);
+      if (n < 0) { ctx.citeOrder.push({ id, locators: new Set() }); n = ctx.citeOrder.length - 1; }
+      if (c.locator) ctx.citeOrder[n].locators.add(c.locator);
+      return `<a class="cite" href="#src-${n + 1}" aria-label="出典${n + 1}">[${n + 1}]</a>`;
+    });
+    return `<sup class="cites">${marks.join("")}</sup>`;
+  };
+  ctx.paras = (list) => (list || []).map((para) =>
+    `${para.h ? `<h3>${esc(para.h)}</h3>` : ""}<p>${certaintyBadge(para.certainty)}${ctx.text(para.p)}${ctx.cite(para.sources)}</p>`).join("\n");
+  // 出典一覧（ページの最後）
+  ctx.sourcesSection = (extraIds = []) => {
+    for (const id of extraIds) if (!ctx.citeOrder.find((x) => x.id === id)) ctx.citeOrder.push({ id, locators: new Set() });
+    if (!ctx.citeOrder.length) return "";
+    const items = ctx.citeOrder.map((c, i) => {
+      const s = model.db.sources.get(c.id);
+      if (!s) return `<li id="src-${i + 1}">（出典 ${esc(c.id)} が見つかりません）</li>`;
+      const title = s.url ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>` : esc(s.title);
+      const meta = [s.author, s.publisher].filter(Boolean).map(esc).join("・");
+      const loc = [...c.locators].map(esc).join("、");
+      const acc = s.accessed ? `（確認日 ${esc(s.accessed)}）` : "";
+      const unchecked = s.checked ? "" : `<span class="badge badge-status">未確認</span>`;
+      return `<li id="src-${i + 1}">${title}${meta ? `　${meta}` : ""}${loc ? `　${loc}` : ""}${acc}${unchecked}</li>`;
+    }).join("");
+    return `<section class="sources" id="sources"><h2>出典</h2><ol>${items}</ol>
+<p class="note">本文の［番号］は上の出典に対応します。諸説ある内容・伝承・推測は本文中にその旨を表示しています。</p></section>`;
+  };
+  return ctx;
+}
+
+export function nav(ctx) {
+  const r = ctx.root;
+  const items = [
+    ["lines.html", "路線"], ["prefectures.html", "都道府県"], ["map.html", "勢力図・地図"],
+    ["warlords.html", "武将"], ["castles.html", "城"], ["battles.html", "合戦"], ["spots.html", "史跡"],
+    ["facts.html", "意外な事実"], ["visits.html", "訪問記録"],
+  ];
+  return items.map(([h, t]) => `<a href="${r}${h}">${esc(t)}</a>`).join("");
+}
+
+export function layout(ctx, { title, description, body, breadcrumbs = [], scripts = [], styles = [], bodyClass = "", canonical }) {
+  const r = ctx.root;
+  const fullTitle = title ? `${title}｜${SITE_NAME}` : `${SITE_NAME}｜${CATCHCOPY}`;
+  const crumbs = breadcrumbs.length
+    ? `<nav class="crumbs" aria-label="パンくず"><a href="${r}index.html">トップ</a>${breadcrumbs.map(([h, t]) => h ? ` › <a href="${esc(h)}">${esc(t)}</a>` : ` › <span>${esc(t)}</span>`).join("")}</nav>`
+    : "";
+  const previewBar = ctx.preview
+    ? `<div class="preview-bar">プレビュー表示：レビュー待ち・下書きの内容も表示しています。公開サイトには出ません。</div>` : "";
+  return `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(fullTitle)}</title>
+<meta name="description" content="${esc(description || CATCHCOPY)}">
+<meta property="og:title" content="${esc(fullTitle)}">
+<meta property="og:description" content="${esc(description || CATCHCOPY)}">
+<meta property="og:type" content="website">
+${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ""}
+<meta name="theme-color" content="#2b2622">
+<link rel="icon" href="${r}assets/img/icon.svg" type="image/svg+xml">
+${styles.map((s) => `<link rel="stylesheet" href="${esc(s)}">`).join("\n")}
+<link rel="stylesheet" href="${r}assets/css/site.css">
+${ctx.preview ? `<meta name="robots" content="noindex">` : ""}
+</head>
+<body class="${esc(bodyClass)}" data-root="${esc(r)}">
+${previewBar}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="${r}index.html"><span class="logo-mark" aria-hidden="true">戦</span><span class="logo-text">${esc(SITE_NAME)}</span></a>
+    <form class="header-search" action="${r}search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="駅・武将・城・合戦" aria-label="サイト内検索">
+      <button type="submit" aria-label="検索">検索</button>
+    </form>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+  </div>
+  <nav class="site-nav" id="site-nav"><div class="wrap">${nav(ctx)}</div></nav>
+</header>
+<main class="wrap main">
+${crumbs}
+${body}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-title">${esc(SITE_NAME)}</p>
+    <p>${esc(CATCHCOPY)}</p>
+    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。誤りに気づいたらお知らせください。</p>
+    <p><a href="${r}about.html">このサイトについて・編集方針</a>　<a href="${r}search.html">検索</a></p>
+  </div>
+</footer>
+<script src="${r}assets/js/common.js"></script>
+${scripts.map((s) => `<script src="${esc(s)}"></script>`).join("\n")}
+</body>
+</html>
+`;
+}
+
+// 小さな部品
+export function emptyNote(text) {
+  return `<p class="empty">${esc(text)}</p>`;
+}
+
+export function section(id, title, inner, { lead } = {}) {
+  if (!inner) return "";
+  return `<section class="block" id="${esc(id)}"><h2>${esc(title)}</h2>${lead ? `<p class="lead">${esc(lead)}</p>` : ""}${inner}</section>`;
+}
+
+export function dl(rows) {
+  const r = rows.filter(([, v]) => v !== undefined && v !== null && v !== "");
+  if (!r.length) return "";
+  return `<dl class="info">${r.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
+}
+
+export function fmtKm(km) {
+  if (km == null) return "";
+  return km < 1 ? `約${Math.round(km * 1000 / 10) * 10}m` : `約${km.toFixed(1)}km`;
+}

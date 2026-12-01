@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "nakayama-1646",
+  "year": 1646,
+  "date_text": "正保3年（1646）",
+  "title": "中山寺の山門を徳川家光が再建",
+  "description": "{{spot:nakayama-dera}}の山門（兵庫県指定文化財）が再建された。",
+  "certainty": "fact",
+  "refs": [
+    "spot:nakayama-dera"
+  ],
+  "sources": [
+    {
+      "source": "nakayamadera-sanmon"
+    }
+  ]
+}

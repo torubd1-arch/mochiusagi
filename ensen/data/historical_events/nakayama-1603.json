@@ -1,0 +1,23 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "nakayama-1603",
+  "year": 1603,
+  "date_text": "慶長8年（1603）",
+  "title": "中山寺の伽藍が再建される",
+  "description": "豊臣秀頼の発願により、片桐且元が{{spot:nakayama-dera}}の伽藍を再建した。現在の本堂。",
+  "certainty": "fact",
+  "refs": [
+    "spot:nakayama-dera",
+    "warlord:toyotomi-hideyori",
+    "warlord:katagiri-katsumoto"
+  ],
+  "sources": [
+    {
+      "source": "nakayamadera-history"
+    },
+    {
+      "source": "nakayamadera-hondo"
+    }
+  ]
+}

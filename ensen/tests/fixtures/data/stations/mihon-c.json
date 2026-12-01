@@ -1,0 +1,16 @@
+{
+  "id": "mihon-c",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "見本西",
+  "kana": "見本西",
+  "lines": [
+    "line:mihon"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "見本市",
+  "lat": 34.815,
+  "lng": 135.36,
+  "coord_source": "テスト用の架空の座標",
+  "old_province": "摂津国"
+}

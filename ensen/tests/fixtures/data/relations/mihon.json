@@ -1,0 +1,75 @@
+{
+  "id": "mihon",
+  "status": "published",
+  "updated": "2026-12-01",
+  "edges": [
+    {
+      "from": "station:mihon-b",
+      "to": "castle:mihon-jo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:mihon-b",
+      "to": "spot:mihon-ji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:mihon-a",
+      "to": "spot:mihon-hi",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:mihon-taro",
+      "to": "castle:mihon-jo",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    },
+    {
+      "from": "warlord:mihon-taro",
+      "to": "battle:mihon-kassen",
+      "type": "fought",
+      "note": "見本家の大将",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    },
+    {
+      "from": "spot:mihon-ji",
+      "to": "battle:mihon-kassen",
+      "type": "burned",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    },
+    {
+      "from": "battle:mihon-kassen",
+      "to": "castle:mihon-jo",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    },
+    {
+      "from": "station:mihon-b",
+      "to": "station:mihon-c",
+      "type": "historical_link",
+      "note": "同じ見本家の領地（架空）",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ]
+}

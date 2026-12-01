@@ -1,0 +1,18 @@
+{
+  "id": "hankyu-nakayama-kannon",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "中山観音",
+  "kana": "なかやまかんのん",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.81954,
+  "lng": 135.36929,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "featured": true,
+  "catchcopy": "観音さまの寺は、戦国の兵火から秀頼の手で立ち直った"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mihon-fact",
+  "status": "published",
+  "updated": "2026-12-01",
+  "title": "見本寺は戦国時代に一度焼けていた（架空）",
+  "body": "{{spot:mihon-ji}}は{{battle:mihon-kassen}}で焼けたと伝わる。<script>alert(1)</script>",
+  "refs": [
+    "spot:mihon-ji",
+    "station:mihon-b"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "src-a",
+      "locator": "p.5"
+    }
+  ]
+}

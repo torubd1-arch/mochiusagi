@@ -1,0 +1,41 @@
+{
+  "id": "mihon-ke-1560",
+  "status": "published",
+  "updated": "2026-12-01",
+  "faction": "faction:mihon-ke",
+  "year": 1560,
+  "certainty": "estimated",
+  "label": "テスト用の推定範囲",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          135.37,
+          34.8
+        ],
+        [
+          135.39,
+          34.8
+        ],
+        [
+          135.39,
+          34.82
+        ],
+        [
+          135.37,
+          34.82
+        ],
+        [
+          135.37,
+          34.8
+        ]
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

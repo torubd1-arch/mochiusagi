@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-hotarugaike",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "蛍池",
+  "kana": "ほたるがいけ",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "豊中市",
+  "lat": 34.794645,
+  "lng": 135.44923,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

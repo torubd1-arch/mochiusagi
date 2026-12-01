@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "sakane-1578",
+  "title": "川西能勢口のすぐ近くで、天正6年10月28日に寺が焼かれた",
+  "body": "伊居太神社に伝わる記録によると、天正6年（1578）10月28日の「空曇りたる日暮れ方」、荒木方の軍勢が伊丹から来て賀茂栄根村の{{spot:sakane-ji|栄根寺}}に火を掛けました。",
+  "refs": [
+    "spot:sakane-ji",
+    "station:hankyu-kawanishi-noseguchi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ]
+}

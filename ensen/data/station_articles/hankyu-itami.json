@@ -1,0 +1,49 @@
+{
+  "id": "hankyu-itami",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-itami",
+  "catchcopy": "荒木村重が籠城した有岡城の町",
+  "body": [
+    {
+      "h": "有岡城",
+      "p": "{{castle:arioka}}跡は国の史跡で、昭和54年（1979）に指定され、昭和63年（1988）に追加指定されました。",
+      "sources": [
+        {
+          "source": "itami-kuni-shitei"
+        }
+      ]
+    },
+    {
+      "h": "伊丹城から有岡城へ",
+      "p": "もとは伊丹氏の伊丹城でしたが、天正2年（1574）に{{warlord:araki-murashige}}が拠点を伊丹に移し、城を改修して有岡城と改めました。堀と土塁で町屋まで囲む総構えの城だったとされます。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "wp-itami-jo"
+        }
+      ]
+    },
+    {
+      "h": "籠城と落城",
+      "p": "天正6年（1578）、村重は織田信長に反旗を翻して有岡城に籠城し、翌天正7年（1579）に城は落ちました。この戦いでは、沿線の中山寺・清澄寺・満願寺・伊居太神社・原田神社などの寺社も焼かれています。",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        },
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

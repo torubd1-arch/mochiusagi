@@ -1,0 +1,10 @@
+{
+  "id": "src-c",
+  "status": "published",
+  "title": "見本ブログ（テスト用）",
+  "kind": "ブログ",
+  "priority": "C",
+  "url": "https://example.invalid/blog",
+  "accessed": "2026-12-01",
+  "checked": false
+}

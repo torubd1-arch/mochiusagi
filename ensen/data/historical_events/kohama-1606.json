@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "kohama-1606",
+  "year": 1606,
+  "date_text": "慶長11年（1606）",
+  "title": "片桐且元の触書に小浜の駅所",
+  "description": "片桐且元の触書から、小浜が京伏見街道の主要な駅所・馬継ぎ所だったことがわかる。",
+  "certainty": "fact",
+  "refs": [
+    "spot:goshoji-kohama",
+    "warlord:katagiri-katsumoto"
+  ],
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.14"
+    }
+  ]
+}

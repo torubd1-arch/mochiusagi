@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-okamachi",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "岡町",
+  "kana": "おかまち",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "豊中市",
+  "lat": 34.77892,
+  "lng": 135.46507,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "駅前の古社は、荒木の乱で焼け、74年後に建て直された"
+}

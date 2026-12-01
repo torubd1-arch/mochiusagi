@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "harada-jinja-1652",
+  "year": 1652,
+  "date_text": "慶安5年（1652）",
+  "title": "原田神社の本殿が再建される",
+  "description": "焼失から74年後に再建された本殿は、現在国の重要文化財。",
+  "certainty": "fact",
+  "refs": [
+    "spot:harada-jinja"
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-harada-honden"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "burari-ensen-sengokushi",
+  "private": true,
+  "description": "ぶらり沿線戦国史：駅から地域の戦国史をたどる静的サイト",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs --preview",
+    "serve": "node scripts/serve.mjs",
+    "status": "node scripts/status.mjs",
+    "new": "node scripts/new.mjs",
+    "approve": "node scripts/approve.mjs",
+    "import-stations": "node scripts/import-stations.mjs",
+    "check-links": "node scripts/check-links.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

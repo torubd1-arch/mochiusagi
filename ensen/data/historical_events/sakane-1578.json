@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "sakane-1578",
+  "year": 1578,
+  "date_text": "天正6年（1578）10月28日",
+  "title": "荒木方の軍勢が栄根寺に火を掛ける",
+  "description": "伊丹から出た荒木方の軍勢が{{spot:sakane-ji|栄根寺}}に火を掛け、続いて{{spot:ikeda-jinja}}も焼かれた（『穴織宮拾要記』）。",
+  "certainty": "fact",
+  "refs": [
+    "spot:sakane-ji",
+    "spot:ikeda-jinja",
+    "battle:arioka-castle"
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ]
+}
