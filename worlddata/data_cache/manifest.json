@@ -1,0 +1,550 @@
+{
+ "cldr/codeMappings.json": {
+  "fetched": "2026-12-02",
+  "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-core/supplemental/codeMappings.json"
+ },
+ "cldr/en_territories.json": {
+  "fetched": "2026-12-02",
+  "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/en/territories.json"
+ },
+ "cldr/ja_territories.json": {
+  "fetched": "2026-12-02",
+  "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/ja/territories.json"
+ },
+ "cldr/territoryContainment.json": {
+  "fetched": "2026-12-02",
+  "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-core/supplemental/territoryContainment.json"
+ },
+ "unesco/whc001.json": {
+  "fetched": "2026-12-02",
+  "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=id_no,name_en,category,iso_codes,states_names,date_inscribed,date_end"
+ },
+ "unesco/whc001_meta.json": {
+  "fetched": "2026-12-02",
+  "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001"
+ },
+ "usgs/MCS2026_Commodities_Data.csv": {
+  "fetched": "2026-12-02",
+  "url": "https://www.sciencebase.gov/catalog/file/get/69837e43b66b01367d7ec7c7?f=__disk__d3%2Fac%2F84%2Fd3ac8466552946c5e8caa2c2c6338d9e1aff655d"
+ },
+ "wikidata/capitals_ja.json": {
+  "fetched": "2026-12-02",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fiso+%3FcapLabel+WHERE+%7B+%3Fc+wdt%3AP298+%3Fiso%3B+wdt%3AP36+%3Fcap+.+%3Fcap+rdfs%3Alabel+%3FcapLabel+FILTER%28lang%28%3FcapLabel%29%3D%22ja%22%29+%7D&format=json"
+ },
+ "worldbank/AG.LND.AGRI.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.LND.ARBL.HA.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.HA?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.LND.FRST.K2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.K2?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.LND.FRST.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.LND.PRCP.MM.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.PRCP.MM?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.PRD.CREL.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.PRD.CREL.MT?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.SRF.TOTL.K2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.SRF.TOTL.K2?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/AG.YLD.CREL.KG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/BX.KLT.DINV.CD.WD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.CD.WD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/BX.TRF.PWKR.CD.DT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/EG.ELC.ACCS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/EG.FEC.RNEW.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/EN.GHG.CO2.MT.CE.AR5.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/EN.POP.DNST.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ER.FSH.AQUA.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.AQUA.MT?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ER.FSH.CAPT.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.CAPT.MT?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ER.H2O.INTR.K3.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.K3?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ER.LND.PTLD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/FI.RES.TOTL.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/FI.RES.TOTL.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/FP.CPI.TOTL.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/GB.XPD.RSDV.GD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IP.JRN.ARTC.SC.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IP.JRN.ARTC.SC?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IP.PAT.RESD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IP.PAT.RESD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IP.TMK.TOTL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IP.TMK.TOTL?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IS.AIR.PSGR.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IT.CEL.SETS.P2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IT.CEL.SETS.P2?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IT.NET.BBND.P2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/IT.NET.USER.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NE.EXP.GNFS.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NE.IMP.GNFS.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NE.TRD.GNFS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NV.AGR.TOTL.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NV.IND.MANF.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NV.SRV.TOTL.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.MINR.RT.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MINR.RT.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.MKTP.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.MKTP.KD.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.PCAP.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.PCAP.KD.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD.ZG?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/NY.GDP.TOTL.RT.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.TOTL.RT.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SE.TER.ENRR.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SE.TER.ENRR?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SH.MED.PHYS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SH.MED.PHYS.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SH.XPD.CHEX.GD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SL.TLF.CACT.FE.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SL.UEM.TOTL.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SM.POP.TOTL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.DYN.CBRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.DYN.CDRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.DYN.IMRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.DYN.LE00.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.DYN.TFRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.0014.TO.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.65UP.TO.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.GROW.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.SCIE.RD.P6.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.TOTL.FE.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL.FE.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.POP.TOTL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/SP.URB.TOTL.IN.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ST.INT.ARVL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.ARVL?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ST.INT.DPRT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.DPRT?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ST.INT.RCPT.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.RCPT.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/ST.INT.XPND.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.XPND.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/TX.VAL.FUEL.ZS.UN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.FUEL.ZS.UN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/TX.VAL.MMTL.ZS.UN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MMTL.ZS.UN?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank/TX.VAL.TECH.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TECH.CD?format=json&per_page=20000&date=2005:2026"
+ },
+ "worldbank_meta/AG.LND.AGRI.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json"
+ },
+ "worldbank_meta/AG.LND.ARBL.HA.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.LND.ARBL.HA?format=json"
+ },
+ "worldbank_meta/AG.LND.FRST.K2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.LND.FRST.K2?format=json"
+ },
+ "worldbank_meta/AG.LND.FRST.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json"
+ },
+ "worldbank_meta/AG.LND.PRCP.MM.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.LND.PRCP.MM?format=json"
+ },
+ "worldbank_meta/AG.PRD.CREL.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.PRD.CREL.MT?format=json"
+ },
+ "worldbank_meta/AG.SRF.TOTL.K2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.SRF.TOTL.K2?format=json"
+ },
+ "worldbank_meta/AG.YLD.CREL.KG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json"
+ },
+ "worldbank_meta/BX.KLT.DINV.CD.WD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/BX.KLT.DINV.CD.WD?format=json"
+ },
+ "worldbank_meta/BX.TRF.PWKR.CD.DT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.CD.DT?format=json"
+ },
+ "worldbank_meta/EG.ELC.ACCS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json"
+ },
+ "worldbank_meta/EG.FEC.RNEW.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json"
+ },
+ "worldbank_meta/EN.GHG.CO2.MT.CE.AR5.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/EN.GHG.CO2.MT.CE.AR5?format=json"
+ },
+ "worldbank_meta/EN.POP.DNST.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json"
+ },
+ "worldbank_meta/ER.FSH.AQUA.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ER.FSH.AQUA.MT?format=json"
+ },
+ "worldbank_meta/ER.FSH.CAPT.MT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ER.FSH.CAPT.MT?format=json"
+ },
+ "worldbank_meta/ER.H2O.INTR.K3.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ER.H2O.INTR.K3?format=json"
+ },
+ "worldbank_meta/ER.LND.PTLD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ER.LND.PTLD.ZS?format=json"
+ },
+ "worldbank_meta/FI.RES.TOTL.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/FI.RES.TOTL.CD?format=json"
+ },
+ "worldbank_meta/FP.CPI.TOTL.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/FP.CPI.TOTL.ZG?format=json"
+ },
+ "worldbank_meta/GB.XPD.RSDV.GD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json"
+ },
+ "worldbank_meta/IP.JRN.ARTC.SC.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IP.JRN.ARTC.SC?format=json"
+ },
+ "worldbank_meta/IP.PAT.RESD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json"
+ },
+ "worldbank_meta/IS.AIR.PSGR.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IS.AIR.PSGR?format=json"
+ },
+ "worldbank_meta/IT.CEL.SETS.P2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IT.CEL.SETS.P2?format=json"
+ },
+ "worldbank_meta/IT.NET.BBND.P2.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IT.NET.BBND.P2?format=json"
+ },
+ "worldbank_meta/IT.NET.USER.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json"
+ },
+ "worldbank_meta/NE.EXP.GNFS.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.CD?format=json"
+ },
+ "worldbank_meta/NE.IMP.GNFS.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.CD?format=json"
+ },
+ "worldbank_meta/NE.TRD.GNFS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json"
+ },
+ "worldbank_meta/NV.AGR.TOTL.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.CD?format=json"
+ },
+ "worldbank_meta/NV.IND.MANF.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.CD?format=json"
+ },
+ "worldbank_meta/NV.SRV.TOTL.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json"
+ },
+ "worldbank_meta/NY.GDP.MINR.RT.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json"
+ },
+ "worldbank_meta/NY.GDP.MKTP.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD?format=json"
+ },
+ "worldbank_meta/NY.GDP.MKTP.KD.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json"
+ },
+ "worldbank_meta/NY.GDP.PCAP.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.CD?format=json"
+ },
+ "worldbank_meta/NY.GDP.PCAP.KD.ZG.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD.ZG?format=json"
+ },
+ "worldbank_meta/NY.GDP.TOTL.RT.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/NY.GDP.TOTL.RT.ZS?format=json"
+ },
+ "worldbank_meta/SE.TER.ENRR.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SE.TER.ENRR?format=json"
+ },
+ "worldbank_meta/SH.MED.PHYS.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SH.MED.PHYS.ZS?format=json"
+ },
+ "worldbank_meta/SH.XPD.CHEX.GD.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SH.XPD.CHEX.GD.ZS?format=json"
+ },
+ "worldbank_meta/SL.TLF.CACT.FE.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SL.TLF.CACT.FE.ZS?format=json"
+ },
+ "worldbank_meta/SL.UEM.TOTL.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.ZS?format=json"
+ },
+ "worldbank_meta/SM.POP.TOTL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SM.POP.TOTL?format=json"
+ },
+ "worldbank_meta/SP.DYN.CBRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.DYN.CBRT.IN?format=json"
+ },
+ "worldbank_meta/SP.DYN.CDRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.DYN.CDRT.IN?format=json"
+ },
+ "worldbank_meta/SP.DYN.IMRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.DYN.IMRT.IN?format=json"
+ },
+ "worldbank_meta/SP.DYN.LE00.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json"
+ },
+ "worldbank_meta/SP.DYN.TFRT.IN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.DYN.TFRT.IN?format=json"
+ },
+ "worldbank_meta/SP.POP.0014.TO.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json"
+ },
+ "worldbank_meta/SP.POP.65UP.TO.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json"
+ },
+ "worldbank_meta/SP.POP.GROW.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json"
+ },
+ "worldbank_meta/SP.POP.SCIE.RD.P6.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json"
+ },
+ "worldbank_meta/SP.POP.TOTL.FE.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL.FE.ZS?format=json"
+ },
+ "worldbank_meta/SP.POP.TOTL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json"
+ },
+ "worldbank_meta/SP.URB.TOTL.IN.ZS.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json"
+ },
+ "worldbank_meta/ST.INT.ARVL.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ST.INT.ARVL?format=json"
+ },
+ "worldbank_meta/ST.INT.DPRT.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ST.INT.DPRT?format=json"
+ },
+ "worldbank_meta/ST.INT.RCPT.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ST.INT.RCPT.CD?format=json"
+ },
+ "worldbank_meta/ST.INT.XPND.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/ST.INT.XPND.CD?format=json"
+ },
+ "worldbank_meta/TX.VAL.FUEL.ZS.UN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/TX.VAL.FUEL.ZS.UN?format=json"
+ },
+ "worldbank_meta/TX.VAL.MMTL.ZS.UN.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/TX.VAL.MMTL.ZS.UN?format=json"
+ },
+ "worldbank_meta/TX.VAL.TECH.CD.json": {
+  "fetched": "2026-12-02",
+  "url": "https://api.worldbank.org/v2/indicator/TX.VAL.TECH.CD?format=json"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "_説明": "レーダーチャート（ゲーム用の合成指標）の算出設定。各統計を世界順位の百分位スコア（首位100・最下位0・同値は平均順位）に変換し、重み付き平均する。欠損はゼロ扱いせず、その統計を除いて平均する。利用できた重みの合計が min_weight_ratio 未満なら『評価不能』とする。",
+  "min_weight_ratio": 0.5,
+  "axes": [
+    {"id": "scale", "ja": "規模", "stats": [{"id": "population", "w": 1}, {"id": "area", "w": 1}]},
+    {"id": "economy", "ja": "経済", "stats": [{"id": "gdp", "w": 2}, {"id": "exports", "w": 1}, {"id": "manufacturing", "w": 1}]},
+    {"id": "agri", "ja": "農業", "stats": [{"id": "agri_value", "w": 2}, {"id": "cereal_prod", "w": 1}, {"id": "cattle", "w": 1}, {"id": "chickens", "w": 1}, {"id": "arable_land", "w": 1}]},
+    {"id": "resource", "ja": "資源", "stats": [{"id": "oil_prod", "w": 1}, {"id": "gas_prod", "w": 1}, {"id": "coal_prod", "w": 1}, {"id": "resource_rents", "w": 1}]},
+    {"id": "tech", "ja": "技術", "stats": [{"id": "articles", "w": 1}, {"id": "patents", "w": 1}, {"id": "internet", "w": 1}, {"id": "rd_pct", "w": 1}, {"id": "hightech_exports", "w": 1}]},
+    {"id": "tourism", "ja": "観光", "stats": [{"id": "tourist_arrivals", "w": 2}, {"id": "tourism_receipts", "w": 1}, {"id": "whc_total", "w": 1}]}
+  ],
+  "category_axis": {
+    "_説明": "CPU(NORMAL)がお題とカードの相性を推定するときに使う、統計分類とレーダー軸の対応",
+    "basic": "scale", "economy": "economy", "growth": null,
+    "grain": "agri", "vegetable": "agri", "fruit": "agri", "crop": "agri", "luxury": "agri", "livestock": "agri", "fishery": "agri",
+    "mineral": "resource", "energy": "resource",
+    "society": null, "tech": "tech", "tourism": "tourism", "nature": "scale"
+  }
+}

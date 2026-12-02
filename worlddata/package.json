@@ -1,0 +1,34 @@
+{
+  "name": "world-data-battle",
+  "private": true,
+  "version": "1.0.0",
+  "description": "地球データバトル：世界各国の実際の統計データで遊ぶカードバトル＆クイズ",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "flags": "node scripts/copy-flags.mjs",
+    "data": "python scripts/update_data.py",
+    "data:refresh": "python scripts/update_data.py --refresh",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/render-icons.mjs",
+    "test:all": "vitest run && playwright test"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "flag-icons": "^7.6.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
+  }
+}
