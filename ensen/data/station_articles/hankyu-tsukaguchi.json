@@ -1,6 +1,6 @@
 {
   "id": "hankyu-tsukaguchi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-02",
   "station": "station:hankyu-tsukaguchi",
   "catchcopy": "寺内町が、荒木村重の出城になった",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
 }

@@ -1,6 +1,6 @@
 {
   "id": "hankyu-juso",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-02",
   "station": "station:hankyu-juso",
   "catchcopy": "十三公園のあたりに、細川一族の城があったとされる",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
 }

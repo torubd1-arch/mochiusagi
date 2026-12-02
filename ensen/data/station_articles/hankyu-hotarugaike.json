@@ -1,6 +1,6 @@
 {
   "id": "hankyu-hotarugaike",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-02",
   "station": "station:hankyu-hotarugaike",
   "catchcopy": "駅前に、豊臣家の重臣が開いた藩の陣屋があった",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
 }

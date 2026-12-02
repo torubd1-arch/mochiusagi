@@ -1,6 +1,6 @@
 {
   "id": "hankyu-shin-itami",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-02",
   "station": "station:hankyu-shin-itami",
   "catchcopy": "有岡城の南の守り、鵯塚砦があった町",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
 }

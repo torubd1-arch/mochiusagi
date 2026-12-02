@@ -1,6 +1,6 @@
 {
   "id": "hankyu-osaka-umeda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-02",
   "station": "station:hankyu-osaka-umeda",
   "catchcopy": "ビル街の町名に、大坂の陣で焼けた寺の名残がある",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
 }
