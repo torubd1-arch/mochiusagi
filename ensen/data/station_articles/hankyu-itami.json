@@ -1,7 +1,7 @@
 {
   "id": "hankyu-itami",
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "station": "station:hankyu-itami",
   "catchcopy": "荒木村重が籠城した有岡城の町",
   "body": [
@@ -42,8 +42,32 @@
           "source": "toyonaka-harada-honden"
         }
       ]
+    },
+    {
+      "h": "宣教師が見た城",
+      "p": "天正5年（1577）、ポルトガル人宣教師ルイス・フロイスは改修後の有岡城を見学し、「甚だ壮大にして見事なる城」と書き残しました。総構えは南北1.7km、東西0.8kmに及び、主郭部は今のJR伊丹駅のあたりにありました。",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        }
+      ]
+    },
+    {
+      "h": "三つの砦",
+      "p": "防御の要所として、北に「岸の砦」（いまの{{spot:inano-jinja|猪名野神社}}）、西に「上臈塚砦」、南に「鵯塚砦」が築かれました。猪名野神社の境内には岸の砦の土塁が残り、国の史跡になっています。上臈塚砦の跡には{{spot:bokusenji-itami|墨染寺}}が再興されたと伝わり、落城後に処刑された女性たちの供養塔とされる「女郎塚」があります。",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        },
+        {
+          "source": "wp-inano-jinja"
+        },
+        {
+          "source": "wp-bokusenji"
+        }
+      ]
     }
   ],
   "reviewed_by": "サイト管理者",
-  "reviewed_on": "2026-12-01"
+  "reviewed_on": "2026-12-02"
 }

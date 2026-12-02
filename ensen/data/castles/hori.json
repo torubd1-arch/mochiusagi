@@ -1,0 +1,53 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hori",
+  "name": "堀城",
+  "kana": "ほりじょう",
+  "aliases": [
+    "中嶋城"
+  ],
+  "address": "大阪府大阪市淀川区（十三公園付近とされる）",
+  "lat": 34.71729,
+  "lng": 135.478121,
+  "castle_type": "不明",
+  "builder": "細川氏の一族とされる",
+  "role": [
+    {
+      "p": "大阪市淀川区役所の区の沿革は、細川一族が堀城（今の十三公園付近）を築いたとの記録があると紹介している。",
+      "sources": [
+        {
+          "source": "yodogawa-enkaku"
+        }
+      ]
+    },
+    {
+      "p": "史料には「堀城」「中嶋城」の名で多く現れる。天文5年（1536）には本願寺の一揆衆の一部が中嶋城に籠もって細川方と戦い、元亀元年（1570）には将軍足利義昭が中嶋城に着陣したとの記載がある。天正元年（1573）に織田軍に敗れて開城し、このころ廃城になったと考えられている。",
+      "sources": [
+        {
+          "source": "wp-hori-jo"
+        }
+      ]
+    },
+    {
+      "p": "城の位置は、中津川の廃川や淀川の改修で地形が変わったため明確でなく、堀城と中嶋城が同じ城かどうかもはっきりしていない。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-hori-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構・石碑はない。",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "yodogawa-enkaku"
+    },
+    {
+      "source": "wp-hori-jo"
+    }
+  ],
+  "notes": "位置は区役所の「十三公園付近」による推定地。座標は OpenStreetMap（© OpenStreetMap contributors）の十三公園の位置。"
+}

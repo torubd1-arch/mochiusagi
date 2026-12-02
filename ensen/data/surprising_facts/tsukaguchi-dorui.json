@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tsukaguchi-dorui",
+  "title": "塚口駅のそばに、戦国の寺内町の土塁が残っている",
+  "body": "{{spot:tsukaguchi-gobo}}のまわりには寺内町が形成され、周囲の土塁と周濠の一部が今も残ります。天正6年（1578）には荒木村重がここを出城にしました。",
+  "refs": [
+    "spot:tsukaguchi-gobo",
+    "castle:tsukaguchi",
+    "station:hankyu-tsukaguchi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "apedia-tsukaguchi-gobo"
+    },
+    {
+      "source": "apedia-tsukaguchijo"
+    }
+  ]
+}

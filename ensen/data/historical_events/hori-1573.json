@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hori-1573",
+  "year": 1573,
+  "date_text": "天正元年（1573）",
+  "title": "堀城が開城",
+  "description": "足利義昭方についた{{castle:hori}}が織田軍に敗れて開城し、このころ廃城になったとされる。",
+  "certainty": "fact",
+  "refs": [
+    "castle:hori"
+  ],
+  "sources": [
+    {
+      "source": "wp-hori-jo"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tomatsu-1488",
+  "year": 1488,
+  "date_text": "長享2年（1488）",
+  "title": "富松城が史料に現れる",
+  "description": "{{castle:tomatsu}}の名が史料にみえる。",
+  "certainty": "fact",
+  "refs": [
+    "castle:tomatsu"
+  ],
+  "sources": [
+    {
+      "source": "amagasaki-tomatsu"
+    }
+  ]
+}

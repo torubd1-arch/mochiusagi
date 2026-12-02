@@ -1,0 +1,17 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "taiyuji-machi",
+  "title": "梅田の「太融寺町」「堂山町」は、大坂の陣で焼けた寺の境内の名残",
+  "body": "{{spot:taiyuji}}は慶長20年（1615）の大坂城落城のときの兵火で全焼しました。その後、寺地は削られましたが、かつての境内地の名称が太融寺町・堂山町・神山町などの町名に残っています。",
+  "refs": [
+    "spot:taiyuji",
+    "station:hankyu-osaka-umeda"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "taiyuji-official"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hori-1536",
+  "year": 1536,
+  "date_text": "天文5年（1536）",
+  "title": "中嶋城に一揆衆が籠もる",
+  "description": "本願寺の一揆衆の一部が{{castle:hori|中嶋城}}に籠もり、細川方と戦ったとされる。",
+  "certainty": "fact",
+  "refs": [
+    "castle:hori"
+  ],
+  "sources": [
+    {
+      "source": "wp-hori-jo"
+    }
+  ]
+}

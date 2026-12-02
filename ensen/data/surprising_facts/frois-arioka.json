@@ -1,0 +1,17 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "frois-arioka",
+  "title": "有岡城は、来日した宣教師が「甚だ壮大」とほめた城だった",
+  "body": "天正5年（1577）、ポルトガル人宣教師ルイス・フロイスは京から豊後へ向かう途中、荒木村重が改修した{{castle:arioka}}を見学し、イエズス会への報告に「甚だ壮大にして見事なる城」と書き残しました。",
+  "refs": [
+    "castle:arioka",
+    "station:hankyu-itami"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "itami-oshiro"
+    }
+  ]
+}

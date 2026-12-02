@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tsukaguchi-1578-12",
+  "year": 1578,
+  "date_text": "天正6年（1578）12月11日",
+  "title": "信長軍の一部が塚口郷に進駐",
+  "description": "荒木攻めで織田軍の一部が塚口郷に進駐し、伊丹城の出城をU字形に囲んだ。",
+  "certainty": "fact",
+  "refs": [
+    "castle:tsukaguchi",
+    "battle:arioka-castle"
+  ],
+  "sources": [
+    {
+      "source": "apedia-tsukaguchijo"
+    }
+  ]
+}

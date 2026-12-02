@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "id": "arioka",
   "name": "有岡城",
   "kana": "ありおかじょう",
@@ -51,6 +51,9 @@
         {
           "source": "ikeda-wagamachi-136",
           "locator": "PDF p.6"
+        },
+        {
+          "source": "itami-oshiro"
         }
       ]
     },
@@ -72,6 +75,9 @@
     },
     {
       "source": "wp-itami-jo"
+    },
+    {
+      "source": "itami-oshiro"
     }
   ],
   "notes": "座標は国土地理院の住所検索（伊丹市伊丹2丁目）による代表点。国史跡指定：昭和54年12月28日、昭和63年5月19日追加指定（伊丹市）。"

@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tsukaguchi",
+  "name": "塚口城",
+  "kana": "つかぐちじょう",
+  "address": "兵庫県尼崎市塚口本町（塚口御坊の寺内町）",
+  "lat": 34.753975,
+  "lng": 135.418594,
+  "castle_type": "城郭寺院",
+  "lords": [
+    {
+      "warlord": "warlord:araki-murashige",
+      "faction": "faction:araki",
+      "from": 1578,
+      "to": 1578,
+      "period": "天正6年（1578）出城",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "塚口は伊丹から神崎に至る伊丹街道（有馬道）の重要な通過地で、浄土真宗興正寺の別院（塚口御坊）の寺内町として栄えた。寺内町の周囲には土塁と濠がめぐっていた。",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）の荒木村重と織田信長の戦いで、村重は「伊丹より尼ヶ崎までの道筋」にあたる塚口を出城とし、寺内町に前線基地を築いた（『興正寺塚口別院由緒』）。同年12月11日の荒木攻めでは、信長の軍勢の一部が塚口郷に進駐し、伊丹城の出城をU字形に囲む戦法をとった。",
+      "sources": [
+        {
+          "source": "apedia-tsukaguchijo"
+        }
+      ]
+    }
+  ],
+  "current_state": "寺内町の土塁と周濠の一部が残る。",
+  "remains": "土塁・周濠の一部",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "apedia-tsukaguchijo"
+    },
+    {
+      "source": "apedia-tsukaguchi-gobo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（尼崎市塚口本町1丁目）による町の代表点。"
+}

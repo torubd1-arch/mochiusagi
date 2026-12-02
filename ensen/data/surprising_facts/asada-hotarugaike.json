@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "asada-hotarugaike",
+  "title": "蛍池には、豊臣家の重臣が開いた藩の陣屋があった",
+  "body": "蛍池駅前の{{spot:asada-jinya}}は、豊臣秀頼のもとで七手組の頭を務めた{{warlord:aoki-kazushige}}が、大坂の陣の後に構えたものです。今は面影がまったく残っていません。",
+  "refs": [
+    "spot:asada-jinya",
+    "warlord:aoki-kazushige",
+    "station:hankyu-hotarugaike"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "toyonaka-asada"
+    },
+    {
+      "source": "wp-asada-han"
+    }
+  ]
+}
