@@ -1,0 +1,62 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "ashiyagawara",
+  "name": "芦屋河原の戦い",
+  "kana": "あしやがわらのたたかい",
+  "start": "永正8年（1511）（Wikipedia）",
+  "place": "摂津国 芦屋（鷹尾城とその周辺）",
+  "sides": [
+    {
+      "name": "細川高国方",
+      "commanders": [
+        "warlord:kawarabayashi-masayori"
+      ]
+    },
+    {
+      "name": "細川澄元方（三好勢など）",
+      "commanders": [
+        "細川澄元"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "細川政元の死後、養子の澄元と高国が後継を争った（永正の錯乱・両細川の乱）。高国方に京を追われた澄元方は、阿波で体制を立て直し、堺と兵庫の二方面から反撃に出た。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "淡路・播磨の勢力を味方につけて西国街道を東へ進む澄元方に対し、高国方の瓦林正頼が鷹尾城を築いて迎え撃った。瓦林勢は一度は澄元方を撃退した。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "最終的に鷹尾城は落城し、澄元方が勝った。堺から上陸した軍勢も京へ入り、高国方を追い出した。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    },
+    {
+      "source": "wp-takao-jo"
+    }
+  ],
+  "notes": "戦いの年（1511）は Wikipedia による。芦屋市立美術博物館の資料には年の記載がない。"
+}

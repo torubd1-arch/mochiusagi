@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-mukonoso",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "武庫之荘",
+  "kana": "むこのそう",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "尼崎市",
+  "lat": 34.751655,
+  "lng": 135.39386,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

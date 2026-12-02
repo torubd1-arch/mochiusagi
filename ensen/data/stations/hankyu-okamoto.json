@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-okamoto",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "岡本",
+  "kana": "おかもと",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市東灘区",
+  "lat": 34.729175,
+  "lng": 135.27594,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

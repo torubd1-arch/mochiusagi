@@ -1,0 +1,86 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hanakuma-castle",
+  "name": "花隈城の戦い",
+  "kana": "はなくまじょうのたたかい",
+  "start": "天正8年（1580）",
+  "end": "天正8年（1580）",
+  "place": "摂津国 花隈城（神戸市中央区）",
+  "sides": [
+    {
+      "name": "荒木村重方",
+      "commanders": [
+        "warlord:araki-murashige"
+      ]
+    },
+    {
+      "name": "織田信長方",
+      "commanders": [
+        "warlord:ikeda-tsuneoki",
+        "warlord:ikeda-terumasa"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "天正6年（1578）に荒木村重が織田信長にそむいた有岡城の戦いで、有岡城・尼崎城を失った村重方は、花隈城を最後の拠点とした。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "池田恒興が子の元助・輝政らとともに城を攻めた。輝政は生田の森に陣を置いた。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        },
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ]
+    },
+    {
+      "p": "戦いは天正8年（1580）閏3月から7月まで続き、最後は別動隊が搦手から攻め入って開城させたとされる。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "花隈城は落城し、織田方が勝った。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "恒興が兵庫城を築いたため花隈城は廃城となり、部材は兵庫城に使われたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-hanakuma-jo"
+    },
+    {
+      "source": "smtrc-kobe-ikuta"
+    }
+  ],
+  "notes": "経過の月日は Wikipedia（優先度C）による。"
+}

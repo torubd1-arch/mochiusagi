@@ -1,0 +1,78 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "takao",
+  "name": "鷹尾城",
+  "kana": "たかおじょう",
+  "aliases": [
+    "城山"
+  ],
+  "address": "兵庫県芦屋市（鷹尾山、通称「城山」の山頂一帯）",
+  "lat": 34.743969,
+  "lng": 135.293833,
+  "castle_type": "山城",
+  "builder": "瓦林正頼（政頼）",
+  "built": "16世紀前半（Wikipedia は永正8年〈1511〉とする）",
+  "lords": [
+    {
+      "warlord": "warlord:kawarabayashi-masayori",
+      "period": "築城〜芦屋河原の戦い",
+      "sources": [
+        {
+          "source": "ashiya-hiyoshi-sekishi"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "芦屋川の上流、六甲山の前山の中でひときわ目立つ鷹尾山（標高261.2m）の山頂一帯にあった中世の山城。この城跡があることから、山は「城山」と呼ばれて親しまれている。",
+      "sources": [
+        {
+          "source": "ashiya-kouhou-2006-12"
+        }
+      ]
+    },
+    {
+      "p": "細川高国と細川澄元が争った時代に、高国方の瓦林正頼（政頼）が築いた。西国街道を東へ進む澄元方の上洛を食い止めるための城だった。",
+      "sources": [
+        {
+          "source": "ashiya-hiyoshi-sekishi"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "p": "芦屋市史は、鷹尾山を高国と澄元などの間で攻防戦がくり返された古城址として紹介している。",
+      "sources": [
+        {
+          "source": "ashiya-shishi-honpen",
+          "locator": "PDF p.30（観光資源）"
+        }
+      ]
+    }
+  ],
+  "current_state": "山頂一帯が城跡。山の北側の尾根には弥生時代の城山遺跡も広がる。",
+  "remains": "Wikipedia は削平地・土塁・堀切・竪堀をあげる",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "ashiya-kouhou-2006-12"
+    },
+    {
+      "source": "ashiya-hiyoshi-sekishi"
+    },
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    },
+    {
+      "source": "wp-takao-jo"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。（城山の山頂）"
+}

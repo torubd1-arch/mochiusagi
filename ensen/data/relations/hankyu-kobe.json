@@ -1,0 +1,209 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hankyu-kobe",
+  "edges": [
+    {
+      "from": "station:hankyu-shukugawa",
+      "to": "castle:koshimizu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-ashiyagawa",
+      "to": "castle:takao",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-nishinomiya-kitaguchi",
+      "to": "castle:kawarabayashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kobe-sannomiya",
+      "to": "spot:ikuta-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kobe-sannomiya",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-kobe-sannomiya",
+      "to": "castle:takiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:kawarabayashi-masayori",
+      "to": "castle:takao",
+      "type": "built",
+      "sources": [
+        {
+          "source": "ashiya-hiyoshi-sekishi"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ],
+      "note": "鷹尾山（城山）に山城を築いた"
+    },
+    {
+      "from": "warlord:kawarabayashi-masayori",
+      "to": "castle:koshimizu",
+      "type": "built",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        }
+      ],
+      "note": "越水城を築いた（1519年／1516年の諸説）"
+    },
+    {
+      "from": "warlord:kawarabayashi-masayori",
+      "to": "battle:ashiyagawara",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ],
+      "note": "高国方として鷹尾城で澄元方を迎え撃った"
+    },
+    {
+      "from": "battle:ashiyagawara",
+      "to": "castle:takao",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ],
+      "note": "瓦林正頼が鷹尾城で澄元方を迎え撃ち、最後は落城"
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "castle:koshimizu",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ],
+      "note": "天文8年（1539）〜天文21年（1552）"
+    },
+    {
+      "from": "warlord:matsunaga-hisahide",
+      "to": "castle:koshimizu",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022",
+          "locator": "注6"
+        }
+      ],
+      "note": "長慶が拠点を移した後に入城したとされる"
+    },
+    {
+      "from": "warlord:matsunaga-hisahide",
+      "to": "castle:takiyama",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ],
+      "note": "改修して西摂津支配の拠点とした"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "castle:takiyama",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ],
+      "note": "信長から与えられた。天正6年（1578）の謀反で廃城"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "battle:hanakuma-castle",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ],
+      "note": "有岡城・尼崎城を失った後、花隈城を最後の拠点とした"
+    },
+    {
+      "from": "battle:hanakuma-castle",
+      "to": "castle:hanakuma",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ],
+      "note": "荒木村重方が籠城し、天正8年（1580）に落城"
+    },
+    {
+      "from": "warlord:ikeda-tsuneoki",
+      "to": "castle:hanakuma",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ],
+      "note": "子の元助・輝政らと攻め、天正8年（1580）に落城させた"
+    },
+    {
+      "from": "warlord:ikeda-terumasa",
+      "to": "spot:ikuta-jinja",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ],
+      "note": "花隈城攻めの際、生田の森に布陣"
+    },
+    {
+      "from": "warlord:ikeda-terumasa",
+      "to": "battle:hanakuma-castle",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        },
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ],
+      "note": "父・恒興とともに花隈城を攻めた"
+    },
+    {
+      "from": "battle:hanakuma-castle",
+      "to": "battle:arioka-castle",
+      "type": "other",
+      "note": "有岡城の戦いで有岡城・尼崎城を失った荒木村重方の最後の拠点",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "from": "station:hankyu-shukugawa",
+      "to": "station:hankyu-ashiyagawa",
+      "type": "historical_link",
+      "note": "どちらも瓦林正頼が築いた城（越水城・鷹尾城）の最寄り駅",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ]
+}

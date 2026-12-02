@@ -1,0 +1,51 @@
+{
+  "id": "hankyu-kobe-sannomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:hankyu-kobe-sannomiya",
+  "catchcopy": "生田の森に、花隈城を攻める陣が置かれた",
+  "body": [
+    {
+      "h": "生田の森の陣",
+      "p": "神戸三宮駅のすぐ北西にある{{spot:ikuta-jinja}}の境内には、古来の景勝地「生田の森」の名残があります。天正8年（1580）、荒木村重方が最後の拠点とした{{castle:hanakuma}}を織田方が攻めたとき、池田恒興の次男・{{warlord:ikeda-terumasa}}がこの生田の森に陣を置きました。",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        },
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "h": "花隈城の戦い",
+      "p": "天正6年（1578）に織田信長にそむいた{{warlord:araki-murashige}}は、有岡城・尼崎城を失ったあと、駅の西1kmほどの花隈城を最後の拠点としました。{{warlord:ikeda-tsuneoki}}が子の元助・輝政らとともに攻め、城は天正8年に落城しました（{{battle:hanakuma-castle}}）。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "h": "花隈城のその後",
+      "p": "落城後、恒興が兵庫城を築いたため花隈城は廃城となり、部材は兵庫城に使われたと伝えられます。本丸跡はいま花隈公園になっていて、近くの福徳寺の門前に「花隈城天守閣跡」の碑があります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "h": "北の山にあった滝山城",
+      "p": "駅の北、新神戸駅の裏山（城山）には{{castle:takiyama}}がありました。三好長慶の重臣{{warlord:matsunaga-hisahide}}が与えられて改修し、西摂津を治める拠点とした城です。のちに信長が荒木村重に与えましたが、天正6年に村重が信長にそむくと、そのまま廃城になりました。今も30以上の曲輪や堀切・土塁が残ります。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

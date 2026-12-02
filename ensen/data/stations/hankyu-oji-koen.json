@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-oji-koen",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "王子公園",
+  "kana": "おうじこうえん",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市灘区",
+  "lat": 34.71034,
+  "lng": 135.21864,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

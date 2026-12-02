@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-shukugawa",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "夙川",
+  "kana": "しゅくがわ",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.742257,
+  "lng": 135.328073,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "三好長慶が「天下人」へ歩みだした城のふもと"
+}

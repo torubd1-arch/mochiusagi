@@ -1,0 +1,28 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "ikeda-terumasa",
+  "name": "池田輝政",
+  "kana": "いけだてるまさ",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "池田恒興の次男。荒木村重方が立てこもった花隈城を攻めたとき、生田の森（いまの生田神社の周辺）に陣を置いた。",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "smtrc-kobe-ikuta"
+    },
+    {
+      "source": "wp-hanakuma-jo"
+    }
+  ]
+}

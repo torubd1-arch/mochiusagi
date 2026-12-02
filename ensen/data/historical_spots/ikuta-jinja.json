@@ -1,0 +1,46 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "ikuta-jinja",
+  "name": "生田神社（生田の森）",
+  "kana": "いくたじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県神戸市中央区下山手通1丁目",
+  "lat": 34.69461,
+  "lng": 135.190617,
+  "background": [
+    {
+      "p": "神功皇后によって創建されたといわれる神社。周辺の村は生田神社の社領で「神戸（かんべ）」と呼ばれ、これがのちに「神戸（こうべ）」の地名になったとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ]
+    },
+    {
+      "p": "本殿の奥には、古来の景勝地「生田の森」の名残の森がある。",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ]
+    },
+    {
+      "p": "荒木村重方が立てこもった花隈城を織田方が攻めたとき、池田恒興の次男・池田輝政がこの生田の森に陣を置いた。",
+      "sources": [
+        {
+          "source": "smtrc-kobe-ikuta"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿奥の生田の森",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "smtrc-kobe-ikuta"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。 戦国期に社殿が被害を受けたかは、確認できた資料に記述がない。"
+}
