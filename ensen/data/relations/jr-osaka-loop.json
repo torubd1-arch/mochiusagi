@@ -1,0 +1,327 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "jr-osaka-loop",
+  "edges": [
+    {
+      "from": "station:jr-osakajokoen",
+      "to": "castle:osaka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-morinomiya",
+      "to": "spot:tamatsukuri-inari",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-morinomiya",
+      "to": "spot:ecchu-i",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tamatsukuri",
+      "to": "spot:sanko-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tamatsukuri",
+      "to": "spot:shinganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tamatsukuri",
+      "to": "castle:sanadamaru",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tennoji",
+      "to": "spot:chausuyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tennoji",
+      "to": "spot:isshinji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tennoji",
+      "to": "spot:yasui-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tennoji",
+      "to": "spot:shitennoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sakuranomiya",
+      "to": "spot:tenma-honganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-noda",
+      "to": "castle:noda",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:osaka",
+      "type": "built",
+      "note": "天正11年（1583）、大坂本願寺の跡地で築城を開始",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "castle:osaka",
+      "type": "resided",
+      "note": "大坂の陣で敗れて豊臣氏は滅び、城は落城",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "from": "battle:ishiyama-kassen",
+      "to": "castle:osaka",
+      "type": "other",
+      "note": "本願寺の跡地に大坂城が築かれた",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kennyo",
+      "to": "battle:ishiyama-kassen",
+      "type": "fought",
+      "note": "信長打倒の兵を挙げた",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "from": "battle:osaka-natsu",
+      "to": "castle:osaka",
+      "type": "defended",
+      "note": "豊臣氏が敗れ、大坂城は落城",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "castle:sanadamaru",
+      "type": "built",
+      "note": "慶長19年（1614）、大坂冬の陣で築いた出城",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "battle:osaka-fuyu",
+      "type": "fought",
+      "note": "真田丸で徳川方を退けたとされる",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "spot:chausuyama",
+      "type": "garrisoned",
+      "note": "大坂夏の陣で陣を置いた",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "spot:yasui-jinja",
+      "type": "died",
+      "note": "最期を遂げた地と伝えられる（伝承）",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "wp-yasui-jinja"
+        }
+      ]
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "battle:osaka-natsu",
+      "type": "fought",
+      "note": "茶臼山に陣を置いた",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:chausuyama",
+      "type": "garrisoned",
+      "note": "大坂冬の陣（1614）の本陣",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        }
+      ]
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "battle:osaka-fuyu",
+      "type": "fought",
+      "note": "茶臼山に本陣を置いた",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        }
+      ]
+    },
+    {
+      "from": "warlord:honda-tadatomo",
+      "to": "spot:isshinji",
+      "type": "grave",
+      "note": "大坂夏の陣で討ち死に",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "from": "warlord:honda-tadatomo",
+      "to": "battle:osaka-natsu",
+      "type": "fought",
+      "note": "この戦いで討ち死にした",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "from": "spot:shitennoji",
+      "to": "battle:osaka-natsu",
+      "type": "burned",
+      "note": "大坂の陣で再び焼失し、元和元年（1615）に再建",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:shitennoji",
+      "type": "rebuilt",
+      "note": "造営目録を出し、文禄3年（1594）から本格的に再建",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:shitennoji",
+      "type": "rebuilt",
+      "note": "元和元年（1615）、天海らに再建の法度を命じた",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:tenma-honganji",
+      "type": "founded",
+      "note": "天正13年（1585）、寺地を寄進して顕如を呼び戻した",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kennyo",
+      "to": "spot:tenma-honganji",
+      "type": "resided",
+      "note": "天正13年（1585）〜天正19年（1591）",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "from": "battle:noda-fukushima",
+      "to": "castle:noda",
+      "type": "defended",
+      "note": "三好三人衆が立てこもった",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "from": "battle:noda-fukushima",
+      "to": "battle:ishiyama-kassen",
+      "type": "other",
+      "note": "これに呼応して本願寺が挙兵した",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "from": "station:jr-noda",
+      "to": "station:jr-osakajokoen",
+      "type": "historical_link",
+      "note": "野田・福島の戦いをきっかけに、大坂本願寺と信長の石山合戦が始まった",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "from": "station:jr-tamatsukuri",
+      "to": "station:jr-tennoji",
+      "type": "historical_link",
+      "note": "どちらも大坂の陣の真田信繁ゆかりの地（真田丸・茶臼山・安居神社）",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ]
+}

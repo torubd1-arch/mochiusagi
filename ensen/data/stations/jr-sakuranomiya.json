@@ -1,0 +1,17 @@
+{
+  "id": "jr-sakuranomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "桜ノ宮",
+  "kana": "さくらのみや",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市都島区",
+  "lat": 34.70505,
+  "lng": 135.521026,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "大川の対岸に、秀吉が本願寺を呼び戻した"
+}

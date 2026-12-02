@@ -1,0 +1,30 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "ecchu-i",
+  "name": "越中井",
+  "kana": "えっちゅうい",
+  "kind": "その他",
+  "address": "大阪府大阪市中央区法円坂1丁目付近",
+  "lat": 34.679781,
+  "lng": 135.526746,
+  "background": [
+    {
+      "p": "細川ガラシャ夫人が石田三成の人質になることを拒み、この地で亡くなったといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "井戸の跡",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

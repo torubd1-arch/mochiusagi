@@ -1,0 +1,40 @@
+{
+  "id": "jr-morinomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-morinomiya",
+  "catchcopy": "大坂城の鎮守と、細川ガラシャ最期の地",
+  "body": [
+    {
+      "h": "大坂城の南東の入口",
+      "p": "森ノ宮駅は大阪城公園の南東にあたります。徳川時代の大坂城の二の丸には大手口・玉造口・京橋口・青屋口の4つの出入口があり、駅に近い南東側が玉造口です。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch4",
+          "locator": "第4章"
+        }
+      ]
+    },
+    {
+      "h": "玉造稲荷神社",
+      "p": "駅の南西の{{spot:tamatsukuri-inari}}は、大坂城の鎮守として信仰された古社です。{{warlord:toyotomi-hideyori}}が寄進した石の鳥居が残っています。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "h": "越中井",
+      "p": "駅の西の{{spot:ecchu-i}}は、細川ガラシャ夫人が石田三成の人質になることを拒み、この地で亡くなったと伝えられる場所です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

@@ -1,0 +1,102 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "osaka",
+  "name": "大坂城",
+  "kana": "おおさかじょう",
+  "aliases": [
+    "大阪城"
+  ],
+  "address": "大阪府大阪市中央区大阪城（大阪城公園）",
+  "lat": 34.687373,
+  "lng": 135.525856,
+  "castle_type": "不明",
+  "builder": "豊臣秀吉",
+  "built": "天正11年（1583）築城開始",
+  "abandoned": "慶長20年（1615）落城（のち徳川幕府が再建）",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:toyotomi",
+      "from": 1583,
+      "period": "天正11年（1583）築城開始",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hideyori",
+      "faction": "faction:toyotomi",
+      "to": 1615,
+      "period": "大坂の陣まで",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "前身は大坂本願寺（石山本願寺）。明応5年（1496）に蓮如が上町台地の北端に建てた坊舎が、天文元年（1532）に山科本願寺が焼けて証如が本山を移したことで本願寺となった。周囲には寺内町が形成され、さまざまな特権を与えられて人々が集まり、栄えた。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.17-18"
+        },
+        {
+          "source": "osakacastle-official"
+        }
+      ]
+    },
+    {
+      "p": "本願寺は天下統一をめざす織田信長と足かけ11年にわたって争った（石山合戦）。天正8年（1580）に和睦したが、教如が本願寺を退去する際に焼失した。本願寺と寺内町の正確な位置には諸説があり、主流の説では今の大阪城の範囲とほぼ重なるとされる。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "p": "信長の死後、豊臣秀吉が天正11年（1583）に本願寺の跡地で築城を始め、城下町も整えた。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        },
+        {
+          "source": "pref-toyotomi"
+        }
+      ]
+    },
+    {
+      "p": "関ケ原の戦いの後、豊臣氏は政治の実権を徳川氏に奪われ、慶長19・20年（1614・1615）の大坂冬の陣・夏の陣で敗れて滅び、大坂城は落城した。その後、徳川幕府が城を再建し、西国支配の拠点とした。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "current_state": "いま見られる石垣・堀・櫓などは徳川時代以後のもの。現在の天守閣は昭和6年（1931）に市民の寄付で復興した3代目。",
+  "remains": "豊臣期の城の遺構は地下に埋まる（現在見える石垣は徳川期）",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2"
+    },
+    {
+      "source": "osakacastle-official"
+    },
+    {
+      "source": "pref-toyotomi"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。（大阪城天守閣）。城の種別は資料で確認できなかったため「不明」とした。"
+}

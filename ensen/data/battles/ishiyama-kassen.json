@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "ishiyama-kassen",
+  "name": "石山合戦",
+  "kana": "いしやまかっせん",
+  "start": "元亀元年（1570）",
+  "end": "天正8年（1580）",
+  "place": "摂津国 大坂本願寺（石山本願寺）とその周辺",
+  "sides": [
+    {
+      "name": "本願寺",
+      "commanders": [
+        "warlord:kennyo"
+      ]
+    },
+    {
+      "name": "織田信長",
+      "commanders": [
+        "織田信長"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "大坂本願寺のまわりには寺内町が栄えていた。元亀元年（1570）、三好三人衆が野田城・福島城に立てこもったのに呼応し、顕如が信長打倒の兵を挙げた。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.17"
+        },
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "本願寺は天下統一をめざす織田信長と足かけ11年にわたって争った。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "天正8年（1580）に和睦したが、教如が本願寺を退去する際に本願寺は焼失した。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "跡地には天正11年（1583）から豊臣秀吉が大坂城を築いた。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2"
+    },
+    {
+      "source": "wp-noda-jo"
+    }
+  ],
+  "notes": "始まりの年（1570）は Wikipedia（野田城）による。大阪市の資料は「足かけ11年」とする。"
+}

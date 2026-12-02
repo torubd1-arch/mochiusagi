@@ -1,0 +1,17 @@
+{
+  "id": "jr-tennoji",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "天王寺",
+  "kana": "てんのうじ",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市天王寺区",
+  "lat": 34.64675,
+  "lng": 135.51562,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "家康と幸村が陣を置いた茶臼山"
+}

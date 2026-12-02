@@ -1,0 +1,33 @@
+{
+  "id": "jr-sakuranomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-sakuranomiya",
+  "catchcopy": "大川の対岸に、秀吉が本願寺を呼び戻した",
+  "body": [
+    {
+      "h": "天満本願寺",
+      "p": "桜ノ宮駅から大川を渡った南、いまの造幣局のあたりには、{{spot:tenma-honganji}}がありました。天正13年（1585）、{{warlord:toyotomi-hideyoshi}}が天満に寺地を寄進して{{warlord:kennyo}}を呼び戻し、本願寺を造営したものです。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "h": "京都へ",
+      "p": "本願寺は天正19年（1591）、秀吉から京都の堀川六条に寺地を与えられて移りました。いまの西本願寺です。秀吉はまた、城の北方の天満に寺院を集めた寺町を設けました。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        },
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

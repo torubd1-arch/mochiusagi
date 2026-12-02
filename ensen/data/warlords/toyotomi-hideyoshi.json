@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "toyotomi-hideyoshi",
+  "name": "豊臣秀吉",
+  "kana": "とよとみひでよし",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "織田信長の死後、その後継者として名乗りをあげ、摂津を所領とした。天正11年（1583）、大坂本願寺の跡地に大坂城を築き始め、同時に城下町を開発した。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        },
+        {
+          "source": "pref-toyotomi"
+        }
+      ]
+    },
+    {
+      "p": "城の南方と北方の天満に寺院を集めた寺町を設けた。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）、天満に寺地を寄進して本願寺を呼び戻した（天満本願寺）。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "p": "四天王寺の再建のための造営目録を出しており、本格的な再建は文禄3年（1594）から始まった。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    }
+  ],
+  "residences": [
+    "castle:osaka"
+  ],
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2"
+    },
+    {
+      "source": "pref-toyotomi"
+    }
+  ]
+}

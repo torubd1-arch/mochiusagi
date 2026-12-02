@@ -1,0 +1,34 @@
+{
+  "id": "jr-osaka-loop",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "大阪環状線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#f0862b",
+  "prefectures": [
+    "大阪府"
+  ],
+  "stations": [
+    "station:jr-osaka",
+    "station:jr-temma",
+    "station:jr-sakuranomiya",
+    "station:jr-kyobashi",
+    "station:jr-osakajokoen",
+    "station:jr-morinomiya",
+    "station:jr-tamatsukuri",
+    "station:jr-tsuruhashi",
+    "station:jr-momodani",
+    "station:jr-teradacho",
+    "station:jr-tennoji",
+    "station:jr-shin-imamiya",
+    "station:jr-imamiya",
+    "station:jr-ashiharabashi",
+    "station:jr-taisho",
+    "station:jr-bentencho",
+    "station:jr-nishikujo",
+    "station:jr-noda",
+    "station:jr-fukushima"
+  ],
+  "data_source": "JR西日本 大阪環状線の駅順（大阪から外回り：天満→…→福島）"
+}

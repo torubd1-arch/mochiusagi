@@ -1,0 +1,45 @@
+{
+  "id": "jr-noda",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-noda",
+  "catchcopy": "石山合戦のはじまりの城があった",
+  "body": [
+    {
+      "h": "野田城",
+      "p": "野田駅の東、福島区玉川のあたりには{{castle:noda}}がありました。享禄4年（1531）に浦上村宗が野田と福島に陣取ったときの砦が原形と考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "h": "野田・福島の戦い",
+      "p": "元亀元年（1570）7月、三好三人衆が野田城・福島城を補強して立てこもりました（{{battle:noda-fukushima}}）。これに呼応して石山本願寺の顕如が織田信長打倒の兵を挙げ、本願寺と信長の長い戦い（{{battle:ishiyama-kassen}}）が始まりました。",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        },
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    },
+    {
+      "h": "その後",
+      "p": "天正4年（1576）、野田城は福島城とともに織田方の手に渡りました。慶長19年（1614）の大坂冬の陣でも、野田・福島で戦いがありました。いま城の遺構はなく、正確な場所も分かっていませんが、玉川4丁目の交差点付近と極楽寺付近に石碑があります。",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        },
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

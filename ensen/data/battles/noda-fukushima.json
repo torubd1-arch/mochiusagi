@@ -1,0 +1,51 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "noda-fukushima",
+  "name": "野田・福島の戦い",
+  "kana": "のだ・ふくしまのたたかい",
+  "start": "元亀元年（1570）7月",
+  "end": "元亀元年（1570）",
+  "place": "摂津国 野田城・福島城（大阪市福島区）",
+  "sides": [
+    {
+      "name": "三好三人衆",
+      "commanders": [
+        "三好三人衆"
+      ]
+    },
+    {
+      "name": "織田信長",
+      "commanders": [
+        "織田信長"
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "元亀元年（1570）7月、三好三人衆が野田・福島の砦を補強して立てこもった。『信長公記』によると軍勢は8,000人ほどだったという。",
+      "sources": [
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    },
+    {
+      "p": "同年9月、東へ約4kmの本願寺が織田軍への攻撃を始めた。朝倉・浅井勢が京都へ迫ったため、織田軍は野田・福島から退いた。",
+      "sources": [
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-fukushima-jo"
+    },
+    {
+      "source": "wp-noda-jo"
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tokugawa-ieyasu",
+  "name": "徳川家康",
+  "kana": "とくがわいえやす",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "career": [
+    {
+      "p": "慶長19年（1614）の大坂冬の陣で、茶臼山に本陣を置いた。昭和61年（1986）の発掘調査で、本陣跡の建物や堀割が確認されている。",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        }
+      ]
+    },
+    {
+      "p": "大坂の陣で焼失した四天王寺の再建にあたり、元和元年（1615）に天海らに命じて法度を定めた。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-chausuyama"
+    },
+    {
+      "source": "osaka-shitennoji-monjo"
+    }
+  ]
+}

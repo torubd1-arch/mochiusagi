@@ -1,0 +1,40 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "chausuyama",
+  "name": "茶臼山",
+  "kana": "ちゃうすやま",
+  "kind": "古戦場",
+  "address": "大阪府大阪市天王寺区茶臼山町1（天王寺公園）",
+  "lat": 34.652003,
+  "lng": 135.512017,
+  "background": [
+    {
+      "p": "もとは古墳とされ、大阪府の史跡。大坂冬の陣（1614）では徳川家康の本陣が置かれた。昭和61年（1986）の発掘調査で本陣跡の建物や堀割が確認されている。",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        }
+      ]
+    },
+    {
+      "p": "夏の陣では真田幸村（信繁）が本陣を置いた。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "天王寺公園内の小山と河底池",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "pref-chausuyama"
+    },
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}
