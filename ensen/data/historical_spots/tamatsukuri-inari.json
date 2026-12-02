@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tamatsukuri-inari",
+  "name": "玉造稲荷神社",
+  "kana": "たまつくりいなりじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市中央区玉造1丁目",
+  "lat": 34.677888,
+  "lng": 135.530114,
+  "background": [
+    {
+      "p": "大坂城の鎮守として信仰された古社で、豊臣秀頼が寄進した石の鳥居が残る。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "豊臣秀頼寄進の石の鳥居",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

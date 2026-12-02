@@ -1,0 +1,73 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "sanadamaru",
+  "name": "真田丸",
+  "kana": "さなだまる",
+  "address": "大阪府大阪市天王寺区（推定地は明星学園付近。三光神社・心眼寺の周辺）",
+  "lat": 34.672056,
+  "lng": 135.525667,
+  "castle_type": "砦",
+  "builder": "真田信繁",
+  "built": "慶長19年（1614）",
+  "abandoned": "大坂冬の陣の和議の後に破壊",
+  "lords": [
+    {
+      "warlord": "warlord:sanada-nobushige",
+      "faction": "faction:toyotomi",
+      "from": 1614,
+      "to": 1614,
+      "period": "大坂冬の陣",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長19年（1614）の大坂冬の陣で、豊臣方の真田信繁が大坂城の平野口の南に築いた出城。徳川方の前田利常・井伊直孝・松平忠直らの攻撃を退けたとされる。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "p": "冬の陣の後、和議の条件によって取り壊された。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "p": "正確な位置や形には諸説があり、明星学園付近と推定されている。三光神社は真田丸の跡地と伝えられ、心眼寺の地も真田丸の跡地として紹介されている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "osaka-info-shinganji"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構は残っていない。明星学園の外側に真田丸顕彰碑（2016年）、心眼寺に真田幸村出丸城跡碑がある。",
+  "remains": "石碑",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "wp-sanadamaru"
+    },
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は Wikipedia の推定地（明星学園）。"
+}

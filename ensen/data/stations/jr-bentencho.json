@@ -1,0 +1,16 @@
+{
+  "id": "jr-bentencho",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "弁天町",
+  "kana": "べんてんちょう",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市港区",
+  "lat": 34.67007,
+  "lng": 135.461953,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "yasui-jinja",
+  "name": "安居神社",
+  "kana": "やすいじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市天王寺区逢阪1-3-24",
+  "lat": 34.654486,
+  "lng": 135.510929,
+  "background": [
+    {
+      "p": "大坂夏の陣で真田幸村（信繁）が最期を遂げた地と伝えられ、真田幸村戦死跡之碑と銅像、2代目の「さなだ松」がある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "wp-yasui-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "真田幸村戦死跡之碑・真田信繁像・さなだ松",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    },
+    {
+      "source": "wp-yasui-jinja"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "osaka-fuyu",
+  "name": "大坂冬の陣",
+  "kana": "おおさかふゆのじん",
+  "start": "慶長19年（1614）",
+  "end": "慶長19年（1614）",
+  "place": "摂津国 大坂城とその周辺",
+  "sides": [
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "warlord:toyotomi-hideyori",
+        "warlord:sanada-nobushige"
+      ]
+    },
+    {
+      "name": "徳川方",
+      "commanders": [
+        "warlord:tokugawa-ieyasu"
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "徳川家康は茶臼山に本陣を置いた。",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        }
+      ]
+    },
+    {
+      "p": "豊臣方の真田信繁は大坂城の南に出城「真田丸」を築き、攻め寄せた徳川方を退けたとされる。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "和議が結ばれ、その条件によって真田丸は取り壊された。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2"
+    },
+    {
+      "source": "pref-chausuyama"
+    },
+    {
+      "source": "wp-sanadamaru"
+    }
+  ]
+}

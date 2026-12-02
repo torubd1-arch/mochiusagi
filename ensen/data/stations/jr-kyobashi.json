@@ -1,0 +1,16 @@
+{
+  "id": "jr-kyobashi",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "京橋",
+  "kana": "きょうばし",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市都島区",
+  "lat": 34.69657,
+  "lng": 135.53404,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

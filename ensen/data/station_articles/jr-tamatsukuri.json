@@ -1,0 +1,42 @@
+{
+  "id": "jr-tamatsukuri",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-tamatsukuri",
+  "catchcopy": "大坂冬の陣の激戦地「真田丸」のあたり",
+  "body": [
+    {
+      "h": "真田丸",
+      "p": "慶長19年（1614）の大坂冬の陣で、豊臣方の{{warlord:sanada-nobushige}}は大坂城の南に出城{{castle:sanadamaru}}を築き、攻め寄せた前田利常・井伊直孝・松平忠直らの軍勢を退けたとされます。冬の陣の後、和議の条件によって取り壊されました。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "h": "跡地はどこか",
+      "p": "真田丸の正確な位置や形には諸説があり、玉造駅の西にある明星学園のあたりと推定されています。駅の近くの{{spot:sanko-jinja}}は真田丸の跡地と伝えられ、「真田の抜け穴」もありますが、抜け穴は徳川方の坑道などの跡とみる説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "h": "心眼寺",
+      "p": "三光神社のすぐ西の{{spot:shinganji}}は、元和8年（1622）に真田幸村と大助親子の冥福を祈って建てられた寺です。江戸時代の大坂は幕府の直轄地で、徳川と戦った親子の墓は当時建てられず、400回忌を記念した墓碑があります。",
+      "sources": [
+        {
+          "source": "osaka-info-shinganji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

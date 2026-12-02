@@ -1,0 +1,60 @@
+{
+  "id": "jr-osakajokoen",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-osakajokoen",
+  "catchcopy": "本願寺の寺内町が、秀吉の大坂城になった",
+  "body": [
+    {
+      "h": "大坂本願寺と寺内町",
+      "p": "大阪城公園駅の西に広がる大阪城の地には、もともと大坂本願寺（石山本願寺）がありました。明応5年（1496）に蓮如が上町台地の北端に建てた坊舎が、天文元年（1532）に本願寺の本山となり、まわりには寺内町が形成されて多くの人が集まりました。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.17-18"
+        },
+        {
+          "source": "osakacastle-official"
+        }
+      ]
+    },
+    {
+      "h": "石山合戦",
+      "p": "本願寺は天下統一をめざす織田信長と、足かけ11年にわたって争いました（{{battle:ishiyama-kassen}}）。天正8年（1580）に和睦しましたが、教如が本願寺を去る際に焼失しました。本願寺と寺内町の正確な位置には諸説あり、主流の説では今の大阪城の範囲とほぼ重なるとされています。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の大坂城",
+      "p": "信長の死後、{{warlord:toyotomi-hideyoshi}}は天正11年（1583）に本願寺の跡地で{{castle:osaka}}の築城を始め、あわせて城下町を整えました。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        },
+        {
+          "source": "pref-toyotomi"
+        }
+      ]
+    },
+    {
+      "h": "大坂の陣と落城",
+      "p": "関ケ原の戦いの後、豊臣氏は政治の実権を徳川氏に奪われ、慶長19・20年（1614・1615）の{{battle:osaka-fuyu}}・{{battle:osaka-natsu}}で敗れて滅び、大坂城は落城しました。いま見られる石垣や堀・櫓は、その後に徳川幕府が再建した城のものです。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        },
+        {
+          "source": "osakacastle-official"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

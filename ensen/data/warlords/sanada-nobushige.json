@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "sanada-nobushige",
+  "name": "真田信繁",
+  "kana": "さなだのぶしげ",
+  "aliases": [
+    "真田幸村"
+  ],
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "慶長19年（1614）の大坂冬の陣で、豊臣方として大坂城の南に出城「真田丸」を築いた。攻め寄せた前田利常・井伊直孝・松平忠直らの軍勢を破ったとされる。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "翌年の大坂夏の陣では茶臼山に陣を置いた。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "夏の陣で最期を遂げた地は、安居神社と伝えられている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "wp-yasui-jinja"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    },
+    {
+      "source": "wp-sanadamaru"
+    }
+  ]
+}

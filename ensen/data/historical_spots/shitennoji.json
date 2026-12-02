@@ -1,0 +1,45 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "shitennoji",
+  "name": "四天王寺",
+  "kana": "してんのうじ",
+  "kind": "寺院",
+  "address": "大阪府大阪市天王寺区四天王寺1",
+  "lat": 34.654719,
+  "lng": 135.516798,
+  "background": [
+    {
+      "p": "寺には、三好義継や織田信長が境内に出した禁制、信長の撰銭令など戦国時代の文書が伝わる（大阪市指定文化財「四天王寺文書」）。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉は再建のための造営目録を出し、文禄3年（1594）から本格的な再建が始まった。慶長6年（1601）には片桐且元らが寺領の配分を定めた。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    },
+    {
+      "p": "大坂の陣で再び焼失し、元和元年（1615）、徳川家康が天海らに再建にあたっての法度を命じた。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    }
+  ],
+  "visible_now": "伽藍（現在の建物の多くは戦後の再建）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-shitennoji-monjo"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

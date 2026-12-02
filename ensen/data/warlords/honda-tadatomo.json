@@ -1,0 +1,26 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "honda-tadatomo",
+  "name": "本多忠朝",
+  "kana": "ほんだただとも",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "career": [
+    {
+      "p": "大坂夏の陣で討ち死にした。墓が一心寺（天王寺区）にある。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "大阪観光局のページでは「本田忠朝」と表記されている。"
+}

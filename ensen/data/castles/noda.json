@@ -1,0 +1,72 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "noda",
+  "name": "野田城",
+  "kana": "のだじょう",
+  "address": "大阪府大阪市福島区玉川付近（石碑は玉川4丁目）",
+  "lat": 34.688611,
+  "lng": 135.478453,
+  "castle_type": "平城",
+  "builder": "浦上村宗か（享禄4年〈1531〉に陣取ったときの砦が原形とみられる）",
+  "abandoned": "慶長20年（1615）以前か",
+  "lords": [
+    {
+      "name": "三好三人衆",
+      "faction": "faction:miyoshi",
+      "from": 1570,
+      "to": 1576,
+      "period": "元亀元年（1570）〜天正4年（1576）",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "享禄4年（1531）、細川高国と結んだ浦上村宗が野田と福島に陣取ったときに築かれた砦が原形と考えられている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "p": "元亀元年（1570）、三好三人衆が野田城・福島城を増築して立てこもり、これに呼応して石山本願寺の顕如が織田信長打倒の兵を挙げた（野田・福島の戦い）。",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        },
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正4年（1576）、信長の攻撃で福島城とともに織田方の手に渡った。慶長19年（1614）の大坂冬の陣でも、野田・福島で戦いがあった。",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        },
+        {
+          "source": "wp-fukushima-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構はなく、正確な場所も分かっていない。玉川4丁目の交差点付近と極楽寺付近に石碑がある。",
+  "remains": "石碑",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "wp-noda-jo"
+    },
+    {
+      "source": "wp-fukushima-jo"
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。座標は Wikipedia の記事による。大阪市の記事（いちょう並木 2014年5月号など）は閲覧できなかった。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jr-tennoji",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:jr-tennoji",
+  "catchcopy": "家康と幸村が陣を置いた茶臼山",
+  "body": [
+    {
+      "h": "茶臼山の本陣",
+      "p": "天王寺駅の北西、天王寺公園の{{spot:chausuyama}}は、大坂冬の陣（1614）で{{warlord:tokugawa-ieyasu}}が本陣を置いた場所です。昭和61年（1986）の発掘調査で、本陣跡の建物や堀割が確認されています。翌年の夏の陣では、真田幸村（信繁）がここに陣を置きました。",
+      "sources": [
+        {
+          "source": "pref-chausuyama"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "h": "夏の陣の跡",
+      "p": "茶臼山の北西隣の{{spot:isshinji}}には、夏の陣で討ち死にした徳川方の{{warlord:honda-tadatomo}}の墓があります。その北の{{spot:yasui-jinja}}は、{{warlord:sanada-nobushige}}が最期を遂げた地と伝えられ、戦死跡の碑が立っています。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "wp-yasui-jinja"
+        }
+      ]
+    },
+    {
+      "h": "四天王寺の焼失と再建",
+      "p": "{{spot:shitennoji}}には、三好義継や織田信長が境内に出した禁制など、戦国時代の文書が伝わっています。豊臣秀吉のもとで文禄3年（1594）から本格的な再建が進みましたが、大坂の陣で再び焼失し、元和元年（1615）に徳川家康の命で再建が進められました。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

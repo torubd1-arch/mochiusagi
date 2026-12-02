@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "toyotomi",
+  "name": "豊臣氏",
+  "kana": "とよとみし",
+  "color": "#c9a227",
+  "description": "豊臣秀吉が大坂本願寺の跡地に大坂城を築いて拠点とした勢力。慶長19・20年（1614・1615）の大坂の陣で敗れて滅んだ。",
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2",
+      "locator": "p.18"
+    }
+  ]
+}

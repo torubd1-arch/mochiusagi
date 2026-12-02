@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "kennyo",
+  "name": "顕如",
+  "kana": "けんにょ",
+  "factions": [
+    "faction:honganji"
+  ],
+  "career": [
+    {
+      "p": "石山本願寺の法主。元亀元年（1570）、三好三人衆が野田城・福島城に立てこもったのに呼応して、織田信長打倒の兵を挙げた。",
+      "sources": [
+        {
+          "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）、豊臣秀吉によって天満に呼び戻され、天満本願寺が造営された。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-noda-jo"
+    },
+    {
+      "source": "wp-tenma-honganji"
+    }
+  ]
+}

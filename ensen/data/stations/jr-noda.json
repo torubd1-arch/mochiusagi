@@ -1,0 +1,17 @@
+{
+  "id": "jr-noda",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "野田",
+  "kana": "のだ",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市福島区",
+  "lat": 34.688935,
+  "lng": 135.47493,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "石山合戦のはじまりの城があった"
+}

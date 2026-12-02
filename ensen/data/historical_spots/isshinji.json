@@ -1,0 +1,38 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "isshinji",
+  "name": "一心寺",
+  "kana": "いっしんじ",
+  "kind": "寺院",
+  "address": "大阪府大阪市天王寺区逢阪2丁目",
+  "lat": 34.652747,
+  "lng": 135.510909,
+  "background": [
+    {
+      "p": "法然が開いたとされる寺で、骨仏で知られる。大坂夏の陣で討ち死にした本多忠朝の墓がある。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "山門は「黒門」と呼ばれ、大坂城の玉造御門を移したものと伝えられたが、戦災で失われた。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本多忠朝の墓",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}
