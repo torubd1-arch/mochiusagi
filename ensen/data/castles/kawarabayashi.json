@@ -1,0 +1,51 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "kawarabayashi",
+  "name": "瓦林城",
+  "kana": "かわらばやしじょう",
+  "address": "兵庫県西宮市日野町（日野神社の境内に石碑）",
+  "lat": 34.748775,
+  "lng": 135.370401,
+  "castle_type": "不明",
+  "built": "建武3年（1336）ごろ（Wikipedia）",
+  "lords": [
+    {
+      "warlord": "warlord:kawarabayashi-masayori",
+      "period": "越水城を築くまでの居城",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "瓦林氏の城とされ、瓦林正頼が越水城を築いて居城を移した後は、越水城の支城になったとされる。",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    },
+    {
+      "p": "元亀元年（1570）、篠原長房の奇襲を受けて多くの城兵が討ち死にし、瓦林氏はこれを最後に滅んだとされる（越水城での戦いだったとする説もある）。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構は見つかっていない。日野神社の境内に石碑があり、ここが城跡の可能性が高いとされるが、別の場所とする説もある。",
+  "remains": "石碑",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "wp-kawarabayashi-jo"
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。西宮市の資料での裏付けが必要。座標は OpenStreetMap（Nominatim）の検索結果による。（日野神社）"
+}

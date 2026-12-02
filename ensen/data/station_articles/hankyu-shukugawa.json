@@ -1,0 +1,54 @@
+{
+  "id": "hankyu-shukugawa",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:hankyu-shukugawa",
+  "catchcopy": "三好長慶が「天下人」へ歩みだした城のふもと",
+  "body": [
+    {
+      "h": "駅の北東にあった越水城",
+      "p": "夙川駅から北東へ1kmほどの、廣田神社の南西の小高い丘に{{castle:koshimizu}}がありました。いまの西宮市立大社小学校のあたりで、学校の前に城跡の石碑が立っています。城は今の城山・桜谷町・満池谷町・清水町にまたがる大きな城だったとされ、「城山」という地名はその名残です。",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        }
+      ]
+    },
+    {
+      "h": "瓦林正頼が築いた城",
+      "p": "越水城を築いたのは、細川高国方の武将{{warlord:kawarabayashi-masayori}}です。西宮市の資料は1519年の築城とし、Wikipedia は永正13年（1516）としています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "wp-koshimizu-jo"
+        }
+      ]
+    },
+    {
+      "h": "三好長慶の居城",
+      "p": "天文8年（1539）から天文21年（1552）まで、細川晴元の家臣だった{{warlord:miyoshi-nagayoshi}}がこの城を治めました。西宮神社の門前町として栄えた西宮を含む阪神間を押さえたことが、長慶を「天下人」へ押し上げる大きな要因になったと、芦屋市立美術博物館の学芸員は解説しています。長慶が拠点を移した後は、重臣の{{warlord:matsunaga-hisahide}}が入ったとされます。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "h": "城のその後",
+      "p": "長慶の死後、三好家が衰えると、越水城も役目を終えました。Wikipedia によれば、その間にも城をめぐる争いは続き、永禄9年（1566）には三好家の重臣篠原長房が城を落として居城にしています。",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "wp-koshimizu-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

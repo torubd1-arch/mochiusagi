@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-nishinomiya-kitaguchi",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "西宮北口",
+  "kana": "にしのみやきたぐち",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.745947,
+  "lng": 135.3567,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "瓦林氏の城があったとされる町"
+}

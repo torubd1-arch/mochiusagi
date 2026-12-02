@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-kanzakigawa",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "神崎川",
+  "kana": "かんざきがわ",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.731975,
+  "lng": 135.473138,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

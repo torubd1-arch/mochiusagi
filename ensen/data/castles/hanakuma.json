@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "hanakuma",
+  "name": "花隈城",
+  "kana": "はなくまじょう",
+  "aliases": [
+    "花熊城"
+  ],
+  "address": "兵庫県神戸市中央区花隈町（花隈公園・福徳寺付近）",
+  "lat": 34.688043,
+  "lng": 135.182986,
+  "castle_type": "平山城",
+  "builder": "諸説あり（荒木村重・和田惟政など）",
+  "abandoned": "天正8年（1580）落城後",
+  "lords": [
+    {
+      "warlord": "warlord:araki-murashige",
+      "faction": "faction:araki",
+      "period": "有岡城の戦い〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "築城の時期と築いた人物には諸説あり、織田信長が荒木村重に命じたとする説などがある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）に村重が信長にそむくと、有岡城の支城として戦った。有岡城・尼崎城を失った村重方にとって、摂津で最後に残った城となった。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    },
+    {
+      "p": "城主は荒木元清とも大河原具雅ともいわれ、資料によって異なる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "本丸跡は花隈公園になり、模擬石垣などは公園の演出施設。福徳寺の門前に「花隈城天守閣跡」の碑がある。",
+  "remains": "石碑（遺構は残っていない）",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "wp-hanakuma-jo"
+    }
+  ],
+  "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できず、Wikipedia（優先度C）のみ。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園）"
+}

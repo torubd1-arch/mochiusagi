@@ -5,7 +5,8 @@
   "name": "大阪梅田",
   "kana": "おおさかうめだ",
   "lines": [
-    "line:hankyu-takarazuka"
+    "line:hankyu-takarazuka",
+    "line:hankyu-kobe"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市北区",

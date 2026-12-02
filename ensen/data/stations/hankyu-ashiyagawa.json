@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-ashiyagawa",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "芦屋川",
+  "kana": "あしやがわ",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "芦屋市",
+  "lat": 34.73639,
+  "lng": 135.30079,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "駅の北にそびえる「城山」は、戦国の山城だった"
+}

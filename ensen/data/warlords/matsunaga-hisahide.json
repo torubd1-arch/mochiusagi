@@ -1,0 +1,40 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "matsunaga-hisahide",
+  "name": "松永久秀",
+  "kana": "まつながひさひで",
+  "factions": [
+    "faction:miyoshi"
+  ],
+  "career": [
+    {
+      "p": "三好長慶の重臣。長慶が越水城から拠点を移した後、越水城に入ったとされる。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022",
+          "locator": "注6"
+        }
+      ]
+    },
+    {
+      "p": "長慶から滝山城（神戸市中央区）を与えられ、城を改修して西摂津を治める拠点とした。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    }
+  ],
+  "residences": [
+    "castle:takiyama"
+  ],
+  "sources": [
+    {
+      "source": "kobe-yamajiro"
+    },
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    }
+  ]
+}

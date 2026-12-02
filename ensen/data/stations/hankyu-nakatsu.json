@@ -5,7 +5,8 @@
   "name": "中津",
   "kana": "なかつ",
   "lines": [
-    "line:hankyu-takarazuka"
+    "line:hankyu-takarazuka",
+    "line:hankyu-kobe"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市北区",
