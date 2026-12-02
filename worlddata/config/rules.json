@@ -1,0 +1,19 @@
+{
+  "_説明": "データの年度選択・ゲーム利用可否の判定ルール",
+  "year_selection": {
+    "_説明": "直近 lookback_years 年のうち、データのある国数が最大値の coverage_ratio 以上となる最も新しい年度を採用する。統計ごとに1つの年度に統一し、他年度の値で穴埋めしない。",
+    "lookback_years": 6,
+    "coverage_ratio": 0.9
+  },
+  "usgs_year": 2024,
+  "quiz": {"min_countries": 8, "min_distinct": 5},
+  "battle": {
+    "_説明": "カードバトルのお題に使える条件。農産物・鉱物などデータのある国が少ない統計は採用しない。",
+    "min_countries": 150,
+    "max_zero_share": 0.35,
+    "max_tie_share": 0.2
+  },
+  "reverse": {"max_zero_share": 0.05},
+  "facts": {"max_rank": 10, "min_countries": 25, "per_country": 8},
+  "anomaly": {"robust_z": 6.0}
+}
