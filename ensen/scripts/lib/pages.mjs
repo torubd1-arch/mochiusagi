@@ -54,6 +54,19 @@ function stationStats(model, st) {
 }
 
 // ===== トップページ =====
+// サイト紹介文（トップページと「このサイトについて」で使う）
+const INTRO_PARAGRAPHS = [
+  "歴史の教科書に登場するのは、有名な武将や大きな合戦ばかりです。しかし、その陰には、語られることの少ない数多くの地域の歴史があります。",
+  "戦火に見舞われた寺社、今は住宅街となった城跡、歴史の表舞台にはほとんど登場しない武将たち。",
+  "全国の歴史から見れば小さな出来事でも、その土地にとっては大きな歴史だったはずです。",
+  "こうした歴史は、地域の図書館や郷土資料に数多く残されています。しかし、専門的な研究資料も多く、気軽に触れる機会は決して多くありません。",
+  "「沿線戦国史」は、そんな地域に埋もれた歴史を拾い上げ、戦国時代に焦点を絞って、分かりやすく紹介するサイトです。",
+  "歴史を探す入り口は、市区町村ではなく、鉄道の駅。",
+  "普段利用する駅、通勤途中に通り過ぎる駅、休日に訪れる駅。身近な場所を起点とすることで、遠い昔の歴史を、より実感を持って楽しめるのではないでしょうか。",
+  "歴史を知り、電車に乗り、実際にその地を訪ねる。",
+  "いつもの街の風景が、少し違って見えるかもしれません。",
+];
+
 export function pageIndex(model) {
   const ctx = makeCtx(model, 0);
   const stations = model.list("stations");
@@ -80,6 +93,12 @@ export function pageIndex(model) {
     <button type="submit">探す</button>
   </form>
   <ul class="stats">${counts.map(([k, v, h]) => `<li><a href="${h}"><span class="num">${v}</span><span class="lbl">${esc(k)}</span></a></li>`).join("")}</ul>
+</section>
+
+<section class="block intro-text">
+  <h2>このサイトについて</h2>
+  ${INTRO_PARAGRAPHS.slice(0, 2).map((p) => `<p>${esc(p)}</p>`).join("")}
+  <p class="more"><a href="about.html">続きを読む</a></p>
 </section>
 
 <section class="block">
@@ -600,7 +619,9 @@ export function pageSearch(model) {
 export function pageAbout(model) {
   const ctx = makeCtx(model, 0);
   const body = `<h1>このサイトについて</h1>
-<section class="block"><h2>ぶらり沿線戦国史とは</h2><p>現代の鉄道駅を入口に、その周りの地域が戦国時代にどんな歴史をたどったかを紹介するサイトです。有名武将の歴史を地域に当てはめるのではなく、地域の寺社・城・集落を主役にして戦国時代を描きます。</p></section>
+<section class="block intro-text"><h2>${esc(CATCHCOPY)}</h2>
+${INTRO_PARAGRAPHS.map((p) => `<p>${esc(p)}</p>`).join("")}
+</section>
 <section class="block"><h2>編集方針</h2><ul>
 <li>重要な事実には出典を付けます。出典の確認日も記録しています。</li>
 <li>伝承と史実を区別し、諸説ある場合は複数の説を紹介します。推測は推測と明記します。</li>
