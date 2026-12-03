@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "shoryuji",
+  "name": "勝龍寺城",
+  "kana": "しょうりゅうじじょう",
+  "aliases": [
+    "勝竜寺城"
+  ],
+  "address": "京都府長岡京市勝竜寺13-1（勝竜寺城公園）",
+  "lat": 34.918495,
+  "lng": 135.70108,
+  "castle_type": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:hosokawa-fujitaka",
+      "from": 1568,
+      "to": 1581,
+      "period": "永禄11年（1568）ごろ〜天正9年（1581）",
+      "sources": [
+        {
+          "source": "wp-shoryuji-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元亀2年（1571）、細川藤孝が織田信長の命を受け、京都防衛の要衝にある勝龍寺城を改修した。発掘調査で、安土城（天正4年・1576）より早く瓦や石垣が使われていたことが確認され、「天主」の存在も明らかになった。長岡京市は「近世城郭の原点」と紹介している。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、明智光秀の娘たま（のちの細川ガラシャ）が藤孝の嫡男・忠興に嫁ぎ、婚礼が勝龍寺城で挙げられた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）、本能寺の変の後に光秀がこの城を拠点として秀吉を迎え撃った。山崎の戦いに敗れた光秀は勝龍寺城に退却して最期の夜を過ごし、北門から坂本城を目指して脱出したと伝わる。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ],
+  "current_state": "勝竜寺城公園として整備されている。北門に当時の石垣や門の礎石が残る。",
+  "remains": "北門の石垣・門の礎石",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "wp-shoryuji-jo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（勝竜寺13番）による。"
+}

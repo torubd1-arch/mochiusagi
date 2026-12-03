@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-itami",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "伊丹",
+  "kana": "いたみ",
+  "lines": [
+    "line:hankyu-itami"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "伊丹市",
+  "lat": 34.779915,
+  "lng": 135.41373,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "荒木村重が籠城した有岡城の町"
+}

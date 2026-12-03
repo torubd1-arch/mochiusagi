@@ -1,0 +1,31 @@
+{
+  "id": "hankyu-nishinomiya-kitaguchi",
+  "status": "published",
+  "updated": "2026-12-02",
+  "station": "station:hankyu-nishinomiya-kitaguchi",
+  "catchcopy": "瓦林氏の城があったとされる町",
+  "body": [
+    {
+      "h": "瓦林城",
+      "p": "西宮北口駅の東、西宮市日野町の日野神社には{{castle:kawarabayashi}}の石碑があります。Wikipedia によると、ここは瓦林氏の城跡の可能性が高い場所とされますが、遺構は見つかっておらず、別の場所とする説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    },
+    {
+      "h": "瓦林氏の終わり",
+      "p": "{{warlord:kawarabayashi-masayori}}が越水城を築いて移った後、瓦林城は越水城の支城になったとされます。元亀元年（1570）には篠原長房の奇襲で多くの城兵が討ち死にし、瓦林氏はこれを最後に滅んだと伝えられます（越水城での戦いとする説もあります）。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-02"
+}

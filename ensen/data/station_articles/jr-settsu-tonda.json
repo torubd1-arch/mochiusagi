@@ -1,0 +1,42 @@
+{
+  "id": "jr-settsu-tonda",
+  "status": "published",
+  "updated": "2026-12-03",
+  "station": "station:jr-settsu-tonda",
+  "catchcopy": "寺内町として栄えた富田で、将軍が誕生した",
+  "body": [
+    {
+      "h": "寺内町・富田",
+      "p": "摂津富田駅の南に広がる富田は、かつて寺内町として発展した町で、多くの寺社と面格子や本瓦葺の町家の町並みが今も残ります。応永34年（1427）に本願寺7世存如が創建した{{spot:honshoji-tonda}}は、のちに「富田御坊」と呼ばれました。",
+      "sources": [
+        {
+          "source": "takatsuki-machiya-course"
+        },
+        {
+          "source": "takatsuki-honshoji"
+        }
+      ]
+    },
+    {
+      "h": "焼き払われた寺内町",
+      "p": "天文元年（1532）の一向宗弾圧で、富田の道場や寺内町の門徒の家々は残らず焼き払われたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kyogyoji-takatsuki"
+        }
+      ]
+    },
+    {
+      "h": "普門寺と将軍足利義栄",
+      "p": "{{spot:fumonji-tonda}}には永禄4年（1561）に細川晴元が滞在し、永禄11年（1568）には室町幕府14代将軍足利義栄がこの地で将軍に就任しました。境内には細川晴元の墓と伝えられる宝篋印塔があります。",
+      "sources": [
+        {
+          "source": "takatsuki-fumonji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
+}

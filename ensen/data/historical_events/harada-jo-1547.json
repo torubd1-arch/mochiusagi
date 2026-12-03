@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "harada-jo-1547",
+  "year": 1547,
+  "date_text": "天文16年（1547）2月",
+  "title": "原田城が細川晴元勢に攻略される",
+  "description": "{{castle:harada}}が細川晴元の軍勢に攻略された。",
+  "certainty": "fact",
+  "refs": [
+    "castle:harada"
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ]
+}

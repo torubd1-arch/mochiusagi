@@ -1,0 +1,18 @@
+{
+  "id": "hankyu-osaka-umeda",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "大阪梅田",
+  "kana": "おおさかうめだ",
+  "lines": [
+    "line:hankyu-takarazuka",
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市北区",
+  "lat": 34.705615,
+  "lng": 135.498585,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "ビル街の町名に、大坂の陣で焼けた寺の名残がある"
+}

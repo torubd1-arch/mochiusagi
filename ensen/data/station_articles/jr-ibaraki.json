@@ -1,0 +1,59 @@
+{
+  "id": "jr-ibaraki",
+  "status": "published",
+  "updated": "2026-12-03",
+  "station": "station:jr-ibaraki",
+  "catchcopy": "中川清秀と片桐且元が城主だった、茨木城の城下町",
+  "body": [
+    {
+      "h": "茨木城",
+      "p": "茨木駅の北東約1kmの茨木小学校のあたりに、{{castle:ibaraki}}の中心がありました。元亀2年（1571）の白井河原の合戦で茨木氏が滅んだのち、{{warlord:nakagawa-kiyohide}}が城主となり、城だけでなく城下町も整備しました。",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6・年表"
+        },
+        {
+          "source": "ibaraki-koho-2210"
+        }
+      ]
+    },
+    {
+      "h": "山崎の戦いで秀吉方に",
+      "p": "清秀は織田信長に仕えたのち、本能寺の変の後の山崎合戦で羽柴秀吉について明智光秀軍を破る戦功をあげました。翌年の賤ヶ岳合戦で討死しています。",
+      "sources": [
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "h": "片桐且元と一国一城令",
+      "p": "清秀の死後は{{warlord:katagiri-katsumoto}}らが城主となりました。江戸幕府の一国一城令で茨木城は取り壊されましたが、町は在郷町として続き、いまの茨木の町のルーツになっています。取り壊しの年は、元和3年（1617）とする資料と元和2年（1616）とする資料があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6"
+        },
+        {
+          "source": "ibaraki-koho-2210"
+        },
+        {
+          "source": "wp-ibaraki-jo"
+        }
+      ]
+    },
+    {
+      "h": "今に伝わる門",
+      "p": "茨木小学校の正門は復元された茨木城の櫓門で、茨木神社の東門は茨木城の搦手門を移したものと伝わります。",
+      "sources": [
+        {
+          "source": "ibaraki-koho-2210"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
+}

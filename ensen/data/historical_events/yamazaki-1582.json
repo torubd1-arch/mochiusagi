@@ -1,0 +1,26 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "yamazaki-1582",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月13日",
+  "title": "山崎の戦い",
+  "description": "羽柴秀吉が明智光秀を破った（{{battle:yamazaki}}）。光秀は{{castle:shoryuji}}に退却した。",
+  "certainty": "fact",
+  "refs": [
+    "battle:yamazaki",
+    "castle:shoryuji",
+    "spot:hoshakuji"
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "oyamazaki-kassen-course"
+    },
+    {
+      "source": "wp-yamazaki-battle"
+    }
+  ]
+}

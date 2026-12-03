@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "toji",
+  "name": "東寺（教王護国寺）",
+  "kana": "とうじ",
+  "kind": "寺院",
+  "address": "京都府京都市南区九条町1",
+  "lat": 34.982113,
+  "lng": 135.746933,
+  "background": [
+    {
+      "p": "東寺は応仁の乱の戦禍は免れたが、文明18年（1486）の文明の土一揆で金堂・講堂・南大門などを焼失し、東寺は「創建以来もっとも大きな痛手」を受けた。講堂は5年後に最優先で再建された。",
+      "sources": [
+        {
+          "source": "toji-history"
+        },
+        {
+          "source": "toji-kodo"
+        }
+      ]
+    },
+    {
+      "p": "金堂は約100年ぶりに再建され、いまの建物は関ヶ原の合戦後の慶長8年（1603）のもの。豊臣秀頼の寄進により、片桐且元を奉行として再建された。",
+      "sources": [
+        {
+          "source": "toji-kondo"
+        },
+        {
+          "source": "toji-history"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "金堂（国宝、慶長8年）、講堂",
+  "sources": [
+    {
+      "source": "toji-history"
+    },
+    {
+      "source": "toji-kondo"
+    },
+    {
+      "source": "toji-kodo"
+    },
+    {
+      "source": "wp-toji"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索による。"
+}

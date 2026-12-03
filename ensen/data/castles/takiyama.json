@@ -1,0 +1,64 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "takiyama",
+  "name": "滝山城",
+  "kana": "たきやまじょう",
+  "address": "兵庫県神戸市中央区葺合町（新神戸駅の北の城山）",
+  "lat": 34.707104,
+  "lng": 135.195872,
+  "castle_type": "山城",
+  "builder": "赤松円心（南北朝時代）",
+  "abandoned": "天正6年（1578）以降（神戸市）",
+  "lords": [
+    {
+      "warlord": "warlord:matsunaga-hisahide",
+      "faction": "faction:miyoshi",
+      "period": "三好長慶から与えられる",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:araki-murashige",
+      "period": "信長から与えられる〜天正6年（1578）",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "南北朝時代に赤松円心が城山の頂上付近に築いた城。戦国時代には三好長慶の重臣松永久秀に与えられ、久秀は城を改修して西摂津を治める拠点とした。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    },
+    {
+      "p": "その後、織田信長が家臣の荒木村重に与えた。天正6年（1578）に村重が信長にそむくと、そのまま廃城になったとされる。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    }
+  ],
+  "current_state": "30以上の曲輪と堀切・土塁などが残る。",
+  "remains": "曲輪・堀切・土塁",
+  "remains_exist": "あり",
+  "sources": [
+    {
+      "source": "kobe-yamajiro"
+    },
+    {
+      "source": "wp-takiyama-jo"
+    }
+  ],
+  "notes": "廃城の時期について、Wikipedia は花隈城の落城（1580）ごろとする推定もあげている。座標は OpenStreetMap（Nominatim）の検索結果による。（滝山城跡）"
+}

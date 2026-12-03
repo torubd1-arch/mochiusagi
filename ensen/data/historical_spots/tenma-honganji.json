@@ -1,0 +1,37 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tenma-honganji",
+  "name": "天満本願寺跡",
+  "kana": "てんまほんがんじあと",
+  "kind": "寺院",
+  "address": "大阪府大阪市北区天満1丁目（造幣局付近）",
+  "lat": 34.696108,
+  "lng": 135.520778,
+  "background": [
+    {
+      "p": "天正13年（1585）、豊臣秀吉が天満に寺地を寄進して顕如を呼び戻し、本願寺を造営した。大川に面し、いまの造幣局のあたりにあった。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "p": "天正19年（1591）、秀吉から京都の堀川六条に寺地を与えられて移った（いまの西本願寺）。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "地上に遺構はない（発掘調査で石垣などが見つかっている）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-tenma-honganji"
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。座標は Wikipedia の記事による。発掘調査報告書（大阪市文化財協会）は未読。"
+}

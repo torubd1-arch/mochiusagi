@@ -1,0 +1,23 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "kitsugi-1593",
+  "year": 1593,
+  "date_text": "文禄2年（1593）とされる",
+  "title": "坂上頼泰が「木接太夫」の称号を受ける",
+  "description": "接ぎ木の功績を豊臣秀吉がたたえ、{{warlord:sakanoue-yoriyasu}}に「木接太夫」の称号を与えた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:sakanoue-yoriyasu",
+    "station:hankyu-yamamoto"
+  ],
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.9"
+    },
+    {
+      "source": "wp-sakanoue-yoriyasu"
+    }
+  ]
+}

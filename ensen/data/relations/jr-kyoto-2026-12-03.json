@@ -1,0 +1,327 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "jr-kyoto-2026-12-03",
+  "edges": [
+    {
+      "from": "station:jr-takatsuki",
+      "to": "castle:takatsuki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ibaraki",
+      "to": "castle:ibaraki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sojiji",
+      "to": "spot:sojiji-ibaraki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-settsu-tonda",
+      "to": "spot:fumonji-tonda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-settsu-tonda",
+      "to": "spot:honshoji-tonda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamazaki",
+      "to": "spot:hoshakuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamazaki",
+      "to": "castle:yamazaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nagaokakyo",
+      "to": "castle:shoryuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyoto",
+      "to": "spot:toji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyoto",
+      "to": "spot:nishi-honganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyoto",
+      "to": "spot:higashi-honganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-suita",
+      "to": "warlord:wada-koremasa",
+      "type": "other",
+      "sources": [
+        {
+          "source": "suita-history"
+        }
+      ],
+      "note": "1571年、吹田城を本拠とした吹田氏を滅ぼした"
+    },
+    {
+      "from": "station:jr-suita",
+      "to": "warlord:araki-murashige",
+      "type": "other",
+      "sources": [
+        {
+          "source": "suita-history"
+        },
+        {
+          "source": "suita-museum-tayori93",
+          "locator": "p.2"
+        }
+      ],
+      "note": "一族が吹田氏の娘をめとり吹田を名乗った。村重の謀反で吹田氏は滅びた"
+    },
+    {
+      "from": "warlord:wada-koremasa",
+      "to": "castle:takatsuki",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ],
+      "note": "永禄12年（1569）に居城を移した"
+    },
+    {
+      "from": "warlord:takayama-ukon",
+      "to": "castle:takatsuki",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ],
+      "note": "天正元年（1573）ごろ〜天正13年（1585）"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "castle:takatsuki",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ],
+      "note": "天正6年（1578）、信長が高槻城を攻撃し、高山右近が降伏"
+    },
+    {
+      "from": "warlord:nakagawa-kiyohide",
+      "to": "castle:ibaraki",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6・p.12"
+        }
+      ],
+      "note": "天正5年（1577）ごろから城主。城下町も整備した"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "castle:ibaraki",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6"
+        }
+      ],
+      "note": "中川清秀の死後、片桐且元らが城主となった"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:sojiji-ibaraki",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ],
+      "note": "慶長8年（1603）"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:sojiji-ibaraki",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        }
+      ],
+      "note": "再建奉行"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:toji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "toji-kondo"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ],
+      "note": "慶長8年（1603）金堂を寄進"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:toji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-toji"
+        }
+      ],
+      "note": "金堂再建の奉行"
+    },
+    {
+      "from": "warlord:hosokawa-fujitaka",
+      "to": "castle:shoryuji",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
+        {
+          "source": "wp-shoryuji-jo"
+        }
+      ],
+      "note": "元亀2年（1571）に改修"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:shoryuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ],
+      "note": "本能寺の変後に拠点とし、山崎の戦いの後に最期の夜を過ごした"
+    },
+    {
+      "from": "battle:yamazaki",
+      "to": "castle:shoryuji",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ],
+      "note": "明智光秀の拠点。敗戦後に光秀が退却した"
+    },
+    {
+      "from": "battle:yamazaki",
+      "to": "spot:hoshakuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-yamazaki-battle"
+        }
+      ],
+      "note": "秀吉の本陣とされる（同時代史料にはないとの指摘あり）",
+      "certainty": "theory"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "battle:yamazaki",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "oyamazaki-history"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "battle:yamazaki",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "from": "warlord:nakagawa-kiyohide",
+      "to": "battle:yamazaki",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "from": "warlord:takayama-ukon",
+      "to": "battle:yamazaki",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wp-takayama-ukon"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:yamazaki",
+      "type": "built",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        }
+      ],
+      "note": "山崎合戦の直後に築城"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:nishi-honganji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        }
+      ],
+      "note": "天正19年（1591）に京都堀川七条の寺地を与えた"
+    },
+    {
+      "from": "warlord:kennyo",
+      "to": "spot:nishi-honganji",
+      "type": "founded",
+      "sources": [
+        {
+          "source": "hongwanji-kousha"
+        }
+      ],
+      "note": "天正19年（1591）、京都に寺基を定めた"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:higashi-honganji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        }
+      ],
+      "note": "慶長7年（1602）、教如に寺地を寄進"
+    }
+  ]
+}

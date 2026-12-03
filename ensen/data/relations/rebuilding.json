@@ -1,0 +1,68 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "rebuilding",
+  "edges": [
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:nakayama-dera",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        },
+        {
+          "source": "nakayamadera-hondo"
+        }
+      ],
+      "note": "慶長8年（1603）に伽藍を再建（発願）"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:nakayama-dera",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        }
+      ],
+      "note": "秀頼の命で再建にあたった"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:kureha-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-kureha-jinja"
+        }
+      ],
+      "note": "慶長9年（1604）に本殿を再建したとされる（要裏付け）",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:goshoji-kohama",
+      "type": "other",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.14"
+        }
+      ],
+      "note": "慶長11年（1606）の触書に小浜の駅所が見える"
+    },
+    {
+      "from": "warlord:sakanoue-yoriyasu",
+      "to": "station:hankyu-yamamoto",
+      "type": "other",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.9"
+        }
+      ],
+      "note": "故郷の山本郷に隠居。駅のすぐ西に木接太夫彰徳碑"
+    }
+  ]
+}

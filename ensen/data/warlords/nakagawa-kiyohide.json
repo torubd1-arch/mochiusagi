@@ -1,0 +1,25 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "nakagawa-kiyohide",
+  "name": "中川清秀",
+  "kana": "なかがわきよひで",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "天正6年（1578）、織田信長の配下として、古田織部とともに原田城に在番した。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ]
+}

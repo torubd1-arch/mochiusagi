@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "kohama-jinaicho",
+  "title": "小浜は、防御的な性格をもつ寺内町だった",
+  "body": "{{spot:goshoji-kohama}}を中心とする小浜は15世紀末に寺内町として発展しました。宝塚市教育委員会は、毫摂寺を「防御的性格の強い寺」と説明しています。",
+  "refs": [
+    "spot:goshoji-kohama",
+    "station:hankyu-mefu-jinja",
+    "station:hankyu-kiyoshikojin"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.10"
+    }
+  ]
+}

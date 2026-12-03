@@ -1,0 +1,16 @@
+{
+  "id": "jr-fukushima",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "福島",
+  "kana": "ふくしま",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市福島区",
+  "lat": 34.69718,
+  "lng": 135.48658,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

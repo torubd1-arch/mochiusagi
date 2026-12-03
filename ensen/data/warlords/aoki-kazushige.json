@@ -1,0 +1,37 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "aoki-kazushige",
+  "name": "青木一重",
+  "kana": "あおきかずしげ",
+  "born": "天文20年（1551）",
+  "career": [
+    {
+      "p": "今川氏・徳川家康・丹羽長秀に仕えたのち、天正13年（1585）に羽柴秀吉に仕え、摂津国豊島郡などに所領を得た。のちに豊臣秀頼のもとで七手組の頭の一人となった。",
+      "sources": [
+        {
+          "source": "wp-aoki-kazushige"
+        },
+        {
+          "source": "wp-asada-han"
+        }
+      ]
+    },
+    {
+      "p": "大坂冬の陣の和議の後、謝礼の使者として駿府に赴き、京都で留め置かれたため、大坂落城のときは京都にいた。元和元年（1615）、徳川家康から旧領をそのまま認められ、麻田に陣屋を構えた。これが麻田藩の始まりとされる。",
+      "sources": [
+        {
+          "source": "wp-asada-han"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-aoki-kazushige"
+    },
+    {
+      "source": "wp-asada-han"
+    }
+  ]
+}

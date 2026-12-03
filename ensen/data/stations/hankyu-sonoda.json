@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-sonoda",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "園田",
+  "kana": "そのだ",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "尼崎市",
+  "lat": 34.751845,
+  "lng": 135.44811,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "hankyu-okamachi",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-okamachi",
+  "catchcopy": "駅前の古社は、荒木の乱で焼け、74年後に建て直された",
+  "body": [
+    {
+      "h": "原田神社",
+      "p": "岡町駅のすぐ東にある{{spot:harada-jinja}}は、社伝では天武天皇のころの創建と伝えられる古い神社です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    },
+    {
+      "h": "天正6年の兵火",
+      "p": "天正6年（1578）、荒木村重の謀反を織田信長が平定した際の兵火により、社殿や宝物類が焼失しました。",
+      "sources": [
+        {
+          "source": "harada-jinja-official"
+        },
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    },
+    {
+      "h": "慶安5年の再建",
+      "p": "現在の本殿は慶安5年（1652）に再建されたものです。全国的にも類例の少ない五間社流造の形式で、国の重要文化財に指定されています。焼失から再建まで74年かかったことになります。",
+      "sources": [
+        {
+          "source": "toyonaka-harada-honden"
+        }
+      ]
+    },
+    {
+      "p": "南隣の{{station:hankyu-sone|曽根駅}}近くにある原田城には、同じ天正6年に織田方の古田織部・中川清秀が在番しました。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

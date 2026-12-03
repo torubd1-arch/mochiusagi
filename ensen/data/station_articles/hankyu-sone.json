@@ -1,0 +1,38 @@
+{
+  "id": "hankyu-sone",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-sone",
+  "catchcopy": "住宅地に土塁が残る城に、古田織部がいた",
+  "body": [
+    {
+      "h": "原田城跡",
+      "p": "曽根駅の近くにある{{castle:harada}}跡は豊中市の史跡です。原田城には南城と北城の二城があり、指定地は北城にあたります。発掘調査で、少なくとも13世紀末には築かれていたことがわかっています。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    },
+    {
+      "h": "攻められ、使われた城",
+      "p": "天文16年（1547）2月には細川晴元の軍勢に攻略されました。天正6年（1578）、{{battle:arioka-castle|荒木村重の謀反}}に際しては、織田信長の配下の{{warlord:furuta-oribe}}・{{warlord:nakagawa-kiyohide}}が在番しました。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    },
+    {
+      "h": "今に残る土塁",
+      "p": "現在は旧羽室家住宅（原田しろあと館）となった主郭の西側に土塁が残り、見学できます。当時の城域は東西約160m、南北約320mあったといわれます。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

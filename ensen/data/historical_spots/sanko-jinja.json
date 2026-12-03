@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "sanko-jinja",
+  "name": "三光神社",
+  "kana": "さんこうじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市天王寺区玉造本町",
+  "lat": 34.673055,
+  "lng": 135.529388,
+  "background": [
+    {
+      "p": "大坂冬の陣で真田幸村（信繁）が築いた出城「真田丸」の跡地と伝えられ、幸村が掘ったとされる「真田の抜け穴」がある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "Wikipedia は、抜け穴は信ぴょう性が薄く、徳川方の坑道か前田軍の塹壕の跡の可能性が高いとしている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    }
+  ],
+  "visible_now": "真田の抜け穴（伝承）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-sanada-course"
+    },
+    {
+      "source": "wp-sanadamaru"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "harada-jinja-1578",
+  "year": 1578,
+  "date_text": "天正6年（1578）",
+  "title": "原田神社が兵火で焼失",
+  "description": "{{spot:harada-jinja}}の社殿・宝物類が焼失した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:harada-jinja",
+    "battle:arioka-castle"
+  ],
+  "sources": [
+    {
+      "source": "toyonaka-harada-honden"
+    },
+    {
+      "source": "harada-jinja-official"
+    }
+  ]
+}

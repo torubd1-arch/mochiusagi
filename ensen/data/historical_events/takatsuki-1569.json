@@ -1,0 +1,22 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "takatsuki-1569",
+  "year": 1569,
+  "date_text": "永禄12年（1569）",
+  "title": "和田惟政が高槻城に移る",
+  "description": "{{warlord:wada-koremasa}}が芥川山城から{{castle:takatsuki}}に居城を移した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:takatsuki",
+    "warlord:wada-koremasa"
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    },
+    {
+      "source": "takatsuki-joseki"
+    }
+  ]
+}

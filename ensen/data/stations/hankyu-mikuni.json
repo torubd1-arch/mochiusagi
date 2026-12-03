@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-mikuni",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "三国",
+  "kana": "みくに",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.737477,
+  "lng": 135.48295,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

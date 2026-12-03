@@ -1,0 +1,17 @@
+{
+  "id": "mihon-b",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "見本中央",
+  "kana": "見本中央",
+  "lines": [
+    "line:mihon"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "見本市",
+  "lat": 34.81,
+  "lng": 135.38,
+  "coord_source": "テスト用の架空の座標",
+  "old_province": "摂津国",
+  "featured": true
+}

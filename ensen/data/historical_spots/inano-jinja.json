@@ -1,0 +1,39 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "inano-jinja",
+  "name": "猪名野神社（有岡城 岸の砦跡）",
+  "kana": "いなのじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県伊丹市宮ノ前3丁目6-1",
+  "lat": 34.784172,
+  "lng": 135.415298,
+  "background": [
+    {
+      "p": "荒木村重は有岡城の防御の要所として、北に「岸の砦」、西に「上臈塚砦」、南に「鵯塚砦」を築いた。",
+      "sources": [
+        {
+          "source": "itami-oshiro"
+        }
+      ]
+    },
+    {
+      "p": "猪名野神社の境内には有岡城最北端の「岸の砦」が築かれ、境内は有岡城跡の一部として国の史跡に指定されている。本殿の裏から境内西側にかけて土塁が残る。",
+      "sources": [
+        {
+          "source": "wp-inano-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "岸の砦の土塁（国史跡）",
+  "sources": [
+    {
+      "source": "itami-oshiro"
+    },
+    {
+      "source": "wp-inano-jinja"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索による。"
+}

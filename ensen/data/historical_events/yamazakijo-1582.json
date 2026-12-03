@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "yamazakijo-1582",
+  "year": 1582,
+  "date_text": "天正10年（1582）",
+  "title": "秀吉が天王山に山崎城を築く",
+  "description": "山崎合戦の直後、羽柴秀吉が天王山に{{castle:yamazaki}}を築いた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yamazaki",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "oyamazaki-yamazakijo"
+    }
+  ]
+}

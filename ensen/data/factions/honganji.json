@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "honganji",
+  "name": "本願寺（大坂本願寺）",
+  "kana": "ほんがんじ",
+  "color": "#7b5ea7",
+  "description": "上町台地の北端にあった浄土真宗の本山。寺内町を築き、織田信長と足かけ11年にわたって争った（石山合戦）。",
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2",
+      "locator": "p.17-18"
+    }
+  ]
+}

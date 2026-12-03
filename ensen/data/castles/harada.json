@@ -1,0 +1,76 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "harada",
+  "name": "原田城",
+  "kana": "はらだじょう",
+  "address": "大阪府豊中市曽根西町4丁目4-15（原田城跡・北城）",
+  "lat": 34.773315,
+  "lng": 135.46315,
+  "castle_type": "館",
+  "built": "13世紀末には築かれていた（発掘調査による）",
+  "builder": "原田氏とされる",
+  "abandoned": "慶長年間とされる",
+  "lords": [
+    {
+      "name": "原田氏",
+      "period": "14世紀〜",
+      "sources": [
+        {
+          "source": "wp-harada-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:furuta-oribe",
+      "faction": "faction:oda",
+      "from": 1578,
+      "to": 1578,
+      "period": "天正6年（1578）在番",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:nakagawa-kiyohide",
+      "faction": "faction:oda",
+      "from": 1578,
+      "to": 1578,
+      "period": "天正6年（1578）在番",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "原田城には南城と北城の二城があり、豊中市の史跡に指定されているのは北城の部分。発掘調査で、少なくとも13世紀末には築かれていたことが明らかになっている。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    },
+    {
+      "p": "天文16年（1547）2月に細川晴元の軍勢に攻略された。天正6年（1578）には、織田信長の配下の古田織部・中川清秀が在番した。",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ]
+    }
+  ],
+  "current_state": "主郭の西側に土塁が残り、旧羽室家住宅（原田しろあと館）とあわせて見学できる。",
+  "remains": "土塁",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "toyonaka-haradajo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（豊中市曽根西町4-4-15）による。豊中市指定史跡（昭和62年9月1日）。"
+}

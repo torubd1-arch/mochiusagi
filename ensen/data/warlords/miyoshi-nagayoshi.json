@@ -1,0 +1,48 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "miyoshi-nagayoshi",
+  "name": "三好長慶",
+  "kana": "みよしながよし",
+  "factions": [
+    "faction:miyoshi"
+  ],
+  "died": "永禄7年（1564）",
+  "career": [
+    {
+      "p": "細川晴元の重臣だったが、のちに晴元と対立して追放し、京での支配を固めた。近年は織田信長より前の「天下人」と呼ばれることが多い。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "p": "晴元の家臣だった天文8年（1539）から天文21年（1552）まで、西宮の越水城を治めた。西宮神社の門前町だった西宮を含む阪神間の支配が、長慶を天下人へ押し上げる大きな要因になったとされる。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "p": "越水城の後は飯盛城・芥川山城へ居城を移したが、阪神間には重臣を数多く置いた。永禄7年（1564）に亡くなった。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "residences": [
+    "castle:koshimizu"
+  ],
+  "sources": [
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    },
+    {
+      "source": "nishinomiya-tekuteku-koshimizu"
+    }
+  ]
+}

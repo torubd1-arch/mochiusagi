@@ -1,0 +1,47 @@
+{
+  "name": "world-data-battle",
+  "private": true,
+  "version": "1.0.0",
+  "description": "地球データバトル：世界各国の実際の統計データで遊ぶカードバトル＆クイズ",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "flags": "node scripts/copy-flags.mjs",
+    "data": "python scripts/update_data.py",
+    "data:refresh": "python scripts/update_data.py --refresh",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/render-icons.mjs",
+    "test:all": "vitest run && playwright test && npm run test:online",
+    "online:build": "node scripts/online/build.mjs",
+    "online:dev": "node scripts/online/build.mjs && node .online-dev/emulator.mjs",
+    "test:online": "node scripts/online/build.mjs && vite build --mode online-e2e --outDir dist-online && playwright test -c playwright.online.config.ts",
+    "online:smoke": "node scripts/online/build.mjs && node scripts/online/smoke.mjs",
+    "online:live-check": "node scripts/online/live-check.mjs",
+    "online:live-e2e": "playwright test -c playwright.live.config.ts",
+    "online:check": "cd supabase/functions/wdb-online && npx -y deno@2 check index.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite-socket": "^0.3.1",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "flag-icons": "^7.6.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4"
+  }
+}

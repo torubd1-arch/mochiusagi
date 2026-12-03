@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ぶらり沿線戦国史｜いつもの駅に、知らなかった戦国時代がある。</title>
+<meta name="description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:title" content="ぶらり沿線戦国史｜いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:description" content="いつもの駅に、知らなかった戦国時代がある。">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#2b2622">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="home" data-root="">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">戦</span><span class="logo-text">ぶらり沿線戦国史</span></a>
+    <form class="header-search" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="駅・武将・城・合戦" aria-label="サイト内検索">
+      <button type="submit" aria-label="検索">検索</button>
+    </form>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+  </div>
+  <nav class="site-nav" id="site-nav"><div class="wrap"><a href="lines.html">路線</a><a href="prefectures.html">都道府県</a><a href="map.html">勢力図・地図</a><a href="warlords.html">武将</a><a href="castles.html">城</a><a href="battles.html">合戦</a><a href="spots.html">史跡</a><a href="facts.html">意外な事実</a><a href="visits.html">訪問記録</a></div></nav>
+</header>
+<main class="wrap main">
+
+
+<section class="hero">
+  <p class="hero-kicker">駅からはじまる郷土の戦国史</p>
+  <h1>ぶらり沿線戦国史</h1>
+  <p class="hero-copy">いつもの駅に、知らなかった戦国時代がある。</p>
+  <form class="big-search" action="search.html" method="get" role="search">
+    <input type="search" name="q" placeholder="駅名・武将名・城名・合戦名で探す" aria-label="検索">
+    <button type="submit">探す</button>
+  </form>
+  <ul class="stats"><li><a href="lines.html"><span class="num">33</span><span class="lbl">収録済みの駅</span></a></li><li><a href="warlords.html"><span class="num">22</span><span class="lbl">武将</span></a></li><li><a href="castles.html"><span class="num">18</span><span class="lbl">城・城跡</span></a></li><li><a href="battles.html"><span class="num">8</span><span class="lbl">合戦</span></a></li></ul>
+</section>
+
+<section class="block intro-text">
+  <h2>このサイトについて</h2>
+  <p>歴史の教科書に登場するのは、有名な武将や大きな合戦ばかりです。しかし、その陰には、語られることの少ない数多くの地域の歴史があります。</p><p>戦火に見舞われた寺社、今は住宅街となった城跡、歴史の表舞台にはほとんど登場しない武将たち。</p>
+  <p class="more"><a href="about.html">続きを読む</a></p>
+</section>
+
+<section class="block">
+  <h2>路線から探す</h2>
+  <div class="line-cards"><a class="line-card" href="line/hankyu-itami.html" style="--lc:#7a1f2b"><span class="co">阪急電鉄</span><span class="nm">伊丹線</span><span class="ct">4駅</span></a><a class="line-card" href="line/hankyu-kobe.html" style="--lc:#6b1f3a"><span class="co">阪急電鉄</span><span class="nm">神戸線</span><span class="ct">16駅</span></a><a class="line-card" href="line/hankyu-takarazuka.html" style="--lc:#7a1f2b"><span class="co">阪急電鉄</span><span class="nm">宝塚線</span><span class="ct">19駅</span></a><a class="line-card" href="line/jr-kyoto.html" style="--lc:#0072bc"><span class="co">JR西日本</span><span class="nm">JR京都線</span><span class="ct">17駅</span></a><a class="line-card" href="line/jr-osaka-loop.html" style="--lc:#f0862b"><span class="co">JR西日本</span><span class="nm">大阪環状線</span><span class="ct">19駅</span></a></div>
+  <p class="more"><a href="lines.html">すべての路線</a></p>
+</section>
+
+<div class="grid-2">
+<section class="block">
+  <h2>都道府県から探す</h2>
+  <ul class="chips"><li><a href="pref/hyogo.html">兵庫県</a></li><li><a href="pref/osaka.html">大阪府</a></li><li><a href="pref/kyoto.html">京都府</a></li></ul>
+  <p class="more"><a href="prefectures.html">都道府県の一覧</a></p>
+</section>
+<section class="block">
+  <h2>地図から探す・勢力図</h2>
+  <p>現代の駅と城・史跡を地図で見ながら、年代ごとの勢力を切り替えられます。</p>
+  <p><a class="btn" href="map.html">戦国勢力図をひらく</a></p>
+</section>
+</div>
+
+<section class="block fact-random" id="random-fact">
+  <h2>歴史の意外な事実</h2>
+  <div class="fact-slot" data-src="data/facts.json"></div>
+  <p class="more"><a href="facts.html">意外な事実の一覧</a></p>
+</section>
+
+<section class="block" id="featured"><h2>おすすめの駅の戦国史</h2><div class="cards"><article class="card "><h3><a href="station/hankyu-ikeda.html">池田</a></h3><p class="catch">国人・池田氏の城下は、荒木村重の一挙で中世を終えた</p><p class="meta">宝塚線</p></article><article class="card "><h3><a href="station/hankyu-nakayama-kannon.html">中山観音</a></h3><p class="catch">観音さまの寺は、戦国の兵火から秀頼の手で立ち直った</p><p class="meta">宝塚線</p></article><article class="card "><h3><a href="station/hankyu-ashiyagawa.html">芦屋川</a></h3><p class="catch">駅の北にそびえる「城山」は、戦国の山城だった</p><p class="meta">神戸線</p></article><article class="card "><h3><a href="station/hankyu-hibarigaoka-hanayashiki.html">雲雀丘花屋敷</a></h3><p class="catch">源氏ゆかりの山寺にも、天正の兵火が及んだ</p><p class="meta">宝塚線</p></article><article class="card "><h3><a href="station/hankyu-hotarugaike.html">蛍池</a></h3><p class="catch">駅前に、豊臣家の重臣が開いた藩の陣屋があった</p><p class="meta">宝塚線</p></article><article class="card "><h3><a href="station/hankyu-itami.html">伊丹</a></h3><p class="catch">荒木村重が籠城した有岡城の町</p><p class="meta">伊丹線</p></article></div></section>
+
+<section class="block" id="recent"><h2>最近追加された歴史コンテンツ</h2><ul class="list"><li><span class="date">2026-12-03</span> <a href="station/jr-ibaraki.html">茨木の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-kyoto.html">京都の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-nagaokakyo.html">長岡京の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-settsu-tonda.html">摂津富田の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-sojiji.html">JR総持寺の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-suita.html">吹田の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-takatsuki.html">高槻の戦国史</a></li><li><span class="date">2026-12-03</span> <a href="station/jr-yamazaki.html">山崎の戦国史</a></li></ul></section>
+
+<section class="block visits-teaser">
+  <h2>歴史スポット訪問記録</h2>
+  <p>訪ねた城跡や寺社を記録して、路線ごとの達成率を集めましょう。記録はこの端末の中だけに保存されます。</p>
+  <p><a class="btn" href="visits.html">訪問記録をひらく</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-title">ぶらり沿線戦国史</p>
+    <p>いつもの駅に、知らなかった戦国時代がある。</p>
+    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。誤りに気づいたらお知らせください。</p>
+    <p><a href="about.html">このサイトについて・編集方針</a>　<a href="search.html">検索</a></p>
+  </div>
+</footer>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/facts.js"></script>
+</body>
+</html>

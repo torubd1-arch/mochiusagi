@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "tokugawa",
+  "name": "徳川氏（徳川家康）",
+  "kana": "とくがわし",
+  "color": "#3d5a80",
+  "description": "関ケ原の戦いの後に政治の実権を握り、大坂の陣で豊臣氏を滅ぼした勢力。",
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2",
+      "locator": "p.18"
+    }
+  ]
+}

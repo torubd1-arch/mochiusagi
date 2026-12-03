@@ -1,0 +1,32 @@
+{
+  "id": "hankyu-kobe",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "神戸線",
+  "company": "阪急電鉄",
+  "company_id": "hankyu",
+  "color": "#6b1f3a",
+  "prefectures": [
+    "大阪府",
+    "兵庫県"
+  ],
+  "stations": [
+    "station:hankyu-osaka-umeda",
+    "station:hankyu-nakatsu",
+    "station:hankyu-juso",
+    "station:hankyu-kanzakigawa",
+    "station:hankyu-sonoda",
+    "station:hankyu-tsukaguchi",
+    "station:hankyu-mukonoso",
+    "station:hankyu-nishinomiya-kitaguchi",
+    "station:hankyu-shukugawa",
+    "station:hankyu-ashiyagawa",
+    "station:hankyu-okamoto",
+    "station:hankyu-mikage",
+    "station:hankyu-rokko",
+    "station:hankyu-oji-koen",
+    "station:hankyu-kasuganomichi",
+    "station:hankyu-kobe-sannomiya"
+  ],
+  "data_source": "阪急電鉄 神戸本線の駅順（大阪梅田→神戸三宮）"
+}

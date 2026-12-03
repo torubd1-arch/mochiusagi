@@ -1,0 +1,40 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "daikoji-ikeda",
+  "name": "大広寺",
+  "kana": "たいこうじ",
+  "kind": "寺院",
+  "address": "大阪府池田市綾羽2丁目5-16",
+  "lat": 34.828671,
+  "lng": 135.428406,
+  "background": [
+    {
+      "p": "池田城主池田氏の墓（2基、江戸時代）があり、池田市の史跡に指定されている。",
+      "sources": [
+        {
+          "source": "ikeda-shitei-bunkazai"
+        }
+      ]
+    },
+    {
+      "p": "天正2年（1574）に荒木村重が伊丹に拠点を移したとき、池田の大広寺・本養寺の二か寺を伊丹に移転させた。跡には小さな寺を建て、「身元よろしき人」が亡くなると伊丹から和尚を呼んだという（『穴織宮拾要記』）。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "visible_now": "池田城主池田氏の墓（市史跡）",
+  "sources": [
+    {
+      "source": "ikeda-shitei-bunkazai"
+    },
+    {
+      "source": "wp-daikoji"
+    }
+  ],
+  "notes": "所在地は池田市の指定文化財一覧、座標は国土地理院の住所検索による。"
+}

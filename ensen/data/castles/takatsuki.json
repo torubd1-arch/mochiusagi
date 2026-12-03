@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "takatsuki",
+  "name": "高槻城",
+  "kana": "たかつきじょう",
+  "aliases": [
+    "入江城"
+  ],
+  "address": "大阪府高槻市城内町ほか（城跡公園・しろあと歴史館の周辺）",
+  "lat": 34.843066,
+  "lng": 135.622157,
+  "castle_type": "平城",
+  "built": "記録上の初見は大永7年（1527）の「高槻入江城」",
+  "abandoned": "明治7年（1874）に破却",
+  "lords": [
+    {
+      "warlord": "warlord:wada-koremasa",
+      "from": 1569,
+      "to": 1571,
+      "period": "永禄12年（1569）〜元亀2年（1571）",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        },
+        {
+          "source": "takatsuki-joseki"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:takayama-ukon",
+      "from": 1573,
+      "to": 1585,
+      "period": "天正元年（1573）ごろ〜天正13年（1585）",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "芥川の扇状地の突端にある平城。記録で確認できるのは大永7年（1527）の合戦に登場する「高槻入江城」が初めてで、もとは入江氏の城館だった。二の丸跡の発掘では入江氏の時代の堀が見つかっている。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "p": "永禄12年（1569）、和田惟政が芥川山城から居城を移した。京都と大坂の中間にあり、西国街道と淀川の水陸交通に睨みを利かせる場所だった。天正元年（1573）の争いの記録に登場する高槻城の「天主」は、記録上、旧二条城・坂本城に続く国内3番目に古いものとされる。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "p": "高山右近は町屋を城内に取り込んで堅固な城郭を築き、城下に教会を建てた。天正6年（1578）、荒木村重の謀反に際して信長は高槻城を攻撃し、宣教師は城を「水を満たした広大なる堀と周囲の城壁」と記した。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        },
+        {
+          "source": "takatsuki-joseki"
+        }
+      ]
+    },
+    {
+      "p": "豊臣時代の金箔瓦が出土している。大坂の陣では徳川方の拠点となり、元和3年（1617）からは江戸幕府による築城相当の大改修が行われた。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    }
+  ],
+  "current_state": "地上に堀や石垣は残らないが、地下に遺構が残る。城跡公園一帯に高山右近像や復元的な石垣がある。",
+  "remains": "発掘された石垣石の一部",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    },
+    {
+      "source": "takatsuki-joseki"
+    },
+    {
+      "source": "wp-takatsuki-jo"
+    }
+  ],
+  "notes": "大阪府指定史跡（昭和25年）。座標は OpenStreetMap（© OpenStreetMap contributors）の城跡公園の位置。"
+}

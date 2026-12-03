@@ -622,32 +622,72 @@ def title_art():
     # 雲
     for (x, y) in ((30, 16), (150, 10), (110, 26)):
         c.ell(x, y, 10, 4, W); c.ell(x + 7, y - 3, 7, 4, W); c.ell(x - 7, y + 1, 6, 3, W)
-    # 太陽
-    c.ell(178, 22, 10, 10, H("#ffe04a"))
-    for i in range(8):
-        a = i * math.pi / 4
-        c.line(178 + math.cos(a) * 12, 22 + math.sin(a) * 12, 178 + math.cos(a) * 15, 22 + math.sin(a) * 15, H("#ffc81a"))
-    c.px(175, 20, H("#3a2430")); c.px(181, 20, H("#3a2430"))
-    c.line(176, 25, 180, 25, H("#c2404e"))
+    # 太陽（にっこり笑顔）
+    sx, sy = 186, 20
+    for i in range(12):
+        a = i * math.pi / 6
+        c.line(sx + math.cos(a) * 13, sy + math.sin(a) * 13, sx + math.cos(a) * 17, sy + math.sin(a) * 17, H("#ffc81a"))
+    c.ell(sx, sy, 11, 11, H("#ffe04a"))
+    c.ell(sx - 2, sy - 3, 5, 4, H("#fff2a0"))
+    ink = H("#3a2430")
+    # 目：にっこり（へ の字）
+    for ex in (sx - 5, sx + 3):
+        c.px(ex - 1, sy - 1, ink); c.px(ex, sy - 2, ink); c.px(ex + 1, sy - 2, ink); c.px(ex + 2, sy - 1, ink)
+    # ほっぺ
+    c.rect(sx - 8, sy + 1, 3, 2, H("#ff9a8a")); c.rect(sx + 6, sy + 1, 3, 2, H("#ff9a8a"))
+    # 大きな口
+    c.poly([(sx - 5, sy + 2), (sx + 6, sy + 2), (sx + 4, sy + 6), (sx + 2, sy + 8), (sx - 1, sy + 8), (sx - 3, sy + 6)], H("#c2404e"))
+    c.rect(sx - 1, sy + 6, 3, 2, H("#ff7a8a"))
     # 丘
     c.ell(40, 100, 80, 30, H("#8ad86a"))
     c.ell(170, 104, 80, 30, H("#7ed05a"))
-    # 園舎
-    bx, by = 52, 44
-    c.rect(bx, by, 96, 46, H("#fff4e4"))
-    c.frame(bx - 1, by - 1, 98, 48, H("#b08a6a"))
-    c.poly([(bx - 8, by + 2), (bx + 48, by - 22), (bx + 104, by + 2)], H("#ff7a8a"))
-    c.poly([(bx - 8, by + 2), (bx + 48, by - 22), (bx + 104, by + 2), (bx + 104, by + 5), (bx + 48, by - 19), (bx - 8, by + 5)], H("#d84a6a"))
-    c.ell(bx + 48, by - 6, 7, 7, W)
-    c.ring(bx + 48, by - 6, 7, 7, H("#ffb03a"), 1.5)
-    c.line(bx + 48, by - 6, bx + 48, by - 10, H("#3a2430")); c.line(bx + 48, by - 6, bx + 51, by - 6, H("#3a2430"))
-    for wx in (bx + 8, bx + 70):
-        c.rect(wx, by + 10, 18, 14, H("#9ad8ff"))
-        c.frame(wx - 1, by + 9, 20, 16, W)
-        c.rect(wx + 9, by + 10, 1, 14, W)
-    c.rect(bx + 38, by + 20, 20, 26, H("#ffb84a"))
-    c.frame(bx + 37, by + 19, 22, 27, H("#a8683a"))
-    c.px(bx + 54, by + 33, H("#8a4a2a"))
+    # マンション（左おく）
+    mx, my, mw, mh = 2, 22, 30, 72
+    c.rect(mx, my, mw, mh, H("#e8e2f4"))
+    c.rect(mx + mw - 6, my, 6, mh, H("#d2c8e6"))
+    c.frame(mx - 1, my - 1, mw + 2, mh + 2, H("#8a7aa8"))
+    c.rect(mx - 1, my - 3, mw + 2, 3, H("#8a7aa8"))
+    for fy in range(my + 4, my + mh - 12, 10):
+        for wx in (mx + 3, mx + 12):
+            c.rect(wx, fy, 7, 5, H("#9ad8ff"))
+            c.rect(wx, fy, 7, 1, H("#d8f4ff"))
+        c.rect(mx + 1, fy + 6, mw - 8, 1, H("#b0a4cc"))  # ベランダ
+    c.rect(mx + 9, my + mh - 10, 8, 10, H("#a8683a"))
+    c.rect(mx + 10, my + mh - 9, 6, 9, H("#c8884a"))
+    # 家（右）
+    hx, hy, hw, hh = 166, 62, 30, 26
+    c.rect(hx, hy, hw, hh, H("#fff0c8"))
+    c.frame(hx - 1, hy - 1, hw + 2, hh + 2, H("#b08a6a"))
+    c.poly([(hx - 5, hy + 1), (hx + hw / 2, hy - 15), (hx + hw + 5, hy + 1)], H("#5aa0e0"))
+    c.poly([(hx - 5, hy + 1), (hx + hw / 2, hy - 15), (hx + hw + 5, hy + 1), (hx + hw + 5, hy + 3), (hx + hw / 2, hy - 13), (hx - 5, hy + 3)], H("#3a70b8"))
+    c.rect(hx + 22, hy - 12, 4, 8, H("#c26a4a"))  # えんとつ
+    c.rect(hx + 3, hy + 6, 9, 8, H("#9ad8ff")); c.frame(hx + 2, hy + 5, 11, 10, W); c.rect(hx + 7, hy + 6, 1, 8, W)
+    c.rect(hx + 17, hy + 10, 9, 16, H("#ff9a6a")); c.frame(hx + 16, hy + 9, 11, 17, H("#a8683a"))
+    c.px(hx + 24, hy + 18, H("#8a4a2a"))
+    # 園舎（大きく、2かい建て）
+    bx, by, bw, bh = 36, 46, 128, 46
+    c.rect(bx, by, bw, bh, H("#fff4e4"))
+    c.frame(bx - 1, by - 1, bw + 2, bh + 2, H("#b08a6a"))
+    c.rect(bx, by + 21, bw, 2, H("#ffd0d8"))  # 1かいと2かいの さかい
+    c.poly([(bx - 8, by + 2), (bx + 10, by - 12), (bx + bw - 10, by - 12), (bx + bw + 8, by + 2)], H("#ff7a8a"))
+    c.poly([(bx - 8, by + 2), (bx + 10, by - 12), (bx + bw - 10, by - 12), (bx + bw + 8, by + 2),
+            (bx + bw + 8, by + 5), (bx + bw - 10, by - 9), (bx + 10, by - 9), (bx - 8, by + 5)], H("#d84a6a"))
+    # 2かいの まど
+    for wx in range(bx + 6, bx + bw - 10, 20):
+        c.rect(wx, by + 5, 12, 11, H("#9ad8ff"))
+        c.frame(wx - 1, by + 4, 14, 13, W)
+        c.rect(wx + 6, by + 5, 1, 11, W)
+    # 1かいの まど
+    for wx in (bx + 6, bx + 28, bx + bw - 46, bx + bw - 24):
+        c.rect(wx, by + 27, 16, 12, H("#9ad8ff"))
+        c.frame(wx - 1, by + 26, 18, 14, W)
+        c.rect(wx + 8, by + 27, 1, 12, W)
+    # 入口
+    dx = bx + bw // 2 - 11
+    c.rect(dx, by + 24, 22, 22, H("#ffb84a"))
+    c.frame(dx - 1, by + 23, 24, 23, H("#a8683a"))
+    c.rect(dx + 11, by + 24, 1, 22, H("#a8683a"))
+    c.px(dx + 9, by + 35, H("#8a4a2a")); c.px(dx + 13, by + 35, H("#8a4a2a"))
     # 花
     r = rnd(77)
     for _ in range(40):
@@ -657,7 +697,7 @@ def title_art():
         c.px(x, y + 2, H("#3a9a3a"))
     # チューリップの列
     for x in range(6, 200, 14):
-        if 44 < x < 156:
+        if 28 < x < 172:
             continue
         col = r.choice([H("#ff5a5a"), H("#ffd23a"), H("#ff9ac4")])
         c.rect(x + 2, 86, 1, 8, H("#3a9a3a"))

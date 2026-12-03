@@ -1,0 +1,108 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "koshimizu",
+  "name": "越水城",
+  "kana": "こしみずじょう",
+  "address": "兵庫県西宮市（西宮市立大社小学校とその周辺）",
+  "lat": 34.74599,
+  "lng": 135.336347,
+  "castle_type": "平山城",
+  "builder": "瓦林正頼",
+  "built": "諸説あり（1519年〈西宮市〉／永正13年〈1516〉〈Wikipedia〉）",
+  "lords": [
+    {
+      "warlord": "warlord:kawarabayashi-masayori",
+      "period": "築城",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022",
+          "locator": "注5"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:miyoshi-nagayoshi",
+      "faction": "faction:miyoshi",
+      "from": 1539,
+      "to": 1552,
+      "period": "天文8年（1539）〜天文21年（1552）",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:matsunaga-hisahide",
+      "faction": "faction:miyoshi",
+      "period": "長慶が拠点を移した後",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022",
+          "locator": "注6"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "廣田神社の南西の小高い丘にあった城。細川高国方の重要な拠点とされ、天下人とも呼ばれる三好長慶が居城とした。",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022",
+          "locator": "注5"
+        }
+      ]
+    },
+    {
+      "p": "築城の年は、西宮市の資料では1519年に瓦林正頼が築いたとし、Wikipedia は永正13年（1516）とする（Wikipedia では1519年は澄元方に攻め落とされた年）。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "wp-koshimizu-jo"
+        }
+      ]
+    },
+    {
+      "p": "城域は今の城山・桜谷町・満池谷町・清水町にまたがっていたとされ、かなり大きな城だったと考えられている。長慶の死後、三好家が衰えると城は役目を終えた。",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        }
+      ]
+    },
+    {
+      "p": "長慶が去った後も争奪が続き、永禄9年（1566）には三好家の重臣篠原長房が城を落として居城とした。その後は信長の命で廃城になったとされる。",
+      "sources": [
+        {
+          "source": "wp-koshimizu-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "西宮市立大社小学校の前に越水城跡の石碑がある。「城山」の地名が城の名残とされる。",
+  "remains": "石碑・地名",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "nishinomiya-tekuteku-koshimizu"
+    },
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    },
+    {
+      "source": "wp-koshimizu-jo"
+    }
+  ],
+  "notes": "座標は大社小学校の位置（OpenStreetMap）。城の正確な範囲ではない。"
+}

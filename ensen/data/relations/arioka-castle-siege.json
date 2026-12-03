@@ -1,0 +1,223 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "arioka-castle-siege",
+  "edges": [
+    {
+      "from": "warlord:araki-murashige",
+      "to": "castle:arioka",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wp-itami-jo"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "天正2年（1574）に拠点を移し、改修して有岡城とした"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "battle:arioka-castle",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        }
+      ],
+      "note": "謀反を起こして籠城"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "castle:arioka",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-arioka-battle"
+        }
+      ],
+      "note": "荒木村重が籠城"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "castle:harada",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ],
+      "note": "織田方の古田織部・中川清秀が在番"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "castle:ikeda",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "wp-ikeda-jo"
+        }
+      ],
+      "note": "織田軍が陣を置いたとされる"
+    },
+    {
+      "from": "spot:nakayama-dera",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "nakayamadera-hondo"
+        },
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "伽藍もろとも焼失"
+    },
+    {
+      "from": "spot:kiyoshikojin-seichoji",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "荒木村重が焼き払った寺社の一つ"
+    },
+    {
+      "from": "spot:manganji-kawanishi",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "荒木村重が焼き払った寺社の一つ"
+    },
+    {
+      "from": "spot:sakane-ji",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "天正6年10月28日、荒木方が火を掛けた"
+    },
+    {
+      "from": "spot:ikeda-jinja",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "社殿・森が焼けた"
+    },
+    {
+      "from": "spot:harada-jinja",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "toyonaka-harada-honden"
+        },
+        {
+          "source": "harada-jinja-official"
+        }
+      ],
+      "note": "社殿や宝物類を焼失"
+    },
+    {
+      "from": "spot:kureha-jinja",
+      "to": "battle:arioka-castle",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wp-kureha-jinja"
+        }
+      ],
+      "note": "社殿が焼失したとされる（要裏付け）",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:furuta-oribe",
+      "to": "castle:harada",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ],
+      "note": "天正6年（1578）在番"
+    },
+    {
+      "from": "warlord:nakagawa-kiyohide",
+      "to": "castle:harada",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ],
+      "note": "天正6年（1578）在番"
+    },
+    {
+      "from": "warlord:furuta-oribe",
+      "to": "battle:arioka-castle",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ],
+      "note": "織田方として原田城に在番"
+    },
+    {
+      "from": "warlord:nakagawa-kiyohide",
+      "to": "battle:arioka-castle",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "toyonaka-haradajo"
+        }
+      ],
+      "note": "織田方として原田城に在番"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "spot:daikoji-ikeda",
+      "type": "other",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ],
+      "note": "天正2年（1574）、伊丹へ移転させた"
+    },
+    {
+      "from": "warlord:ikeda-katsumasa",
+      "to": "castle:ikeda",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-135",
+          "locator": "PDF p.5"
+        }
+      ],
+      "note": "永禄11年（1568）、信長の攻撃を受けて降参"
+    }
+  ]
+}

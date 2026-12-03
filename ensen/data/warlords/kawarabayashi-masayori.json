@@ -1,0 +1,63 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "kawarabayashi-masayori",
+  "name": "瓦林正頼",
+  "kana": "かわらばやしまさより",
+  "aliases": [
+    "瓦林政頼"
+  ],
+  "career": [
+    {
+      "p": "摂津豊島の土豪で、細川高国方の武将。細川高国と細川澄元が争った時代に、芦屋の鷹尾山（城山）に山城（鷹尾城）を築いた。資料によって「正頼」「政頼」と表記が分かれる。",
+      "sources": [
+        {
+          "source": "ashiya-hiyoshi-sekishi"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "p": "阿波から西国街道を東へ進む細川澄元・三好勢を食い止めるため、鷹尾城で迎え撃った（芦屋河原の戦い）。一度は澄元方を退けたが、最後は鷹尾城が落城した。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "p": "西宮の越水城を築いた人物でもある。築城の年は、西宮市の資料では1519年、Wikipedia では永正13年（1516）としている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "wp-koshimizu-jo"
+        }
+      ]
+    },
+    {
+      "p": "のちに権力の集中をはかった細川高国によって粛清された。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ],
+  "residences": [
+    "castle:takao",
+    "castle:koshimizu"
+  ],
+  "sources": [
+    {
+      "source": "ashiya-museum-sengoku-2022"
+    },
+    {
+      "source": "ashiya-hiyoshi-sekishi"
+    }
+  ]
+}

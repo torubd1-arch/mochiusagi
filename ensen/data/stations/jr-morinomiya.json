@@ -1,0 +1,17 @@
+{
+  "id": "jr-morinomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "森ノ宮",
+  "kana": "もりのみや",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市中央区",
+  "lat": 34.680455,
+  "lng": 135.534025,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "大坂城の鎮守と、細川ガラシャ最期の地"
+}

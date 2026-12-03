@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "ikeda-jo-1336",
+  "year": 1336,
+  "date_text": "建武3年（1336）",
+  "title": "池田城が記録に現れる",
+  "description": "『新修池田市史』によれば、池田城が初めて同時代の記録に名を現す。",
+  "certainty": "fact",
+  "refs": [
+    "castle:ikeda",
+    "station:hankyu-ikeda"
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-135",
+      "locator": "PDF p.5"
+    }
+  ]
+}

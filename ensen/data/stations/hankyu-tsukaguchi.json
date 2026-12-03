@@ -1,0 +1,18 @@
+{
+  "id": "hankyu-tsukaguchi",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "塚口",
+  "kana": "つかぐち",
+  "lines": [
+    "line:hankyu-itami",
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "尼崎市",
+  "lat": 34.75314,
+  "lng": 135.416242,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "寺内町が、荒木村重の出城になった"
+}

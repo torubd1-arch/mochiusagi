@@ -1,0 +1,17 @@
+{
+  "id": "jr-osakajokoen",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "大阪城公園",
+  "kana": "おおさかじょうこうえん",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市中央区",
+  "lat": 34.687912,
+  "lng": 135.534403,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "本願寺の寺内町が、秀吉の大坂城になった"
+}

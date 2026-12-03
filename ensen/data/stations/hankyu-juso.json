@@ -1,0 +1,18 @@
+{
+  "id": "hankyu-juso",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "十三",
+  "kana": "じゅうそう",
+  "lines": [
+    "line:hankyu-takarazuka",
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.720914,
+  "lng": 135.482409,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "十三公園のあたりに、細川一族の城があったとされる"
+}

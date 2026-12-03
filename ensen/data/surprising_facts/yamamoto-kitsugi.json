@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "yamamoto-kitsugi",
+  "title": "山本の植木の名人は、豊臣秀吉の家来だった",
+  "body": "山本駅のすぐ西に「木接太夫彰徳碑」があります。たたえられている{{warlord:sakanoue-yoriyasu}}（山本膳太夫）は秀吉の家来で、隠居後に接ぎ木の品種改良に成功し、秀吉から「木接太夫」の称号を受けました。",
+  "refs": [
+    "warlord:sakanoue-yoriyasu",
+    "station:hankyu-yamamoto"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "takarazuka-sanpo-map",
+      "locator": "PDF p.9"
+    }
+  ]
+}

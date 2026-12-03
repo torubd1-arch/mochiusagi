@@ -1,0 +1,80 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "osaka-natsu",
+  "name": "大坂夏の陣",
+  "kana": "おおさかなつのじん",
+  "start": "慶長20年（1615）",
+  "end": "慶長20年（1615）",
+  "place": "摂津国 大坂城とその南方（天王寺など）",
+  "sides": [
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "warlord:toyotomi-hideyori",
+        "warlord:sanada-nobushige"
+      ]
+    },
+    {
+      "name": "徳川方",
+      "commanders": [
+        "warlord:tokugawa-ieyasu",
+        "warlord:honda-tadatomo"
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "真田信繁は茶臼山に陣を置いた。徳川方の本多忠朝はこの戦いで討ち死にし、一心寺に墓がある。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "信繁が最期を遂げた地は安居神社と伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "wp-yasui-jinja"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "豊臣氏は敗れて滅び、大坂城は落城した。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "四天王寺もこの戦いで再び焼失し、元和元年（1615）に徳川家康の命で再建が進められた。",
+      "sources": [
+        {
+          "source": "osaka-shitennoji-monjo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-castle-plan-ch2"
+    },
+    {
+      "source": "osaka-info-sanada-course"
+    },
+    {
+      "source": "osaka-shitennoji-monjo"
+    }
+  ]
+}

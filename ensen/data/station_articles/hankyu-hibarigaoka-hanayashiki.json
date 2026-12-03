@@ -1,0 +1,31 @@
+{
+  "id": "hankyu-hibarigaoka-hanayashiki",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:hankyu-hibarigaoka-hanayashiki",
+  "catchcopy": "源氏ゆかりの山寺にも、天正の兵火が及んだ",
+  "body": [
+    {
+      "h": "満願寺",
+      "p": "駅の北の山あいにある{{spot:manganji-kawanishi}}は、多田に本拠をおいた源満仲が帰依して繁栄した関係などから、周りを宝塚市に囲まれた川西市の飛地になっています。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map",
+          "locator": "PDF p.8"
+        }
+      ]
+    },
+    {
+      "h": "天正6年の焼き払い",
+      "p": "伊居太神社に伝わる『穴織宮拾要記』によると、天正6年（1578）に荒木村重は摂津国一円の有力な寺社を焼き払い、そのなかに満願寺や多田院も含まれていました。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-01"
+}

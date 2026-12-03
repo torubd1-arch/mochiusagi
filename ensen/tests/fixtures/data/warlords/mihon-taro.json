@@ -1,0 +1,82 @@
+{
+  "id": "mihon-taro",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本太郎",
+  "kana": "みほんたろう",
+  "aliases": [
+    "見本の殿"
+  ],
+  "born": "1530年",
+  "died": "1590年",
+  "factions": [
+    "faction:mihon-ke"
+  ],
+  "lords": [
+    "見本大殿"
+  ],
+  "residences": [
+    "castle:mihon-jo"
+  ],
+  "career": [
+    {
+      "p": "{{castle:mihon-jo}}を拠点にした架空の武将（テスト用）。",
+      "sources": [
+        {
+          "source": "src-a",
+          "locator": "p.1"
+        }
+      ]
+    },
+    {
+      "p": "伝承では茶を好んだという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "src-a",
+          "locator": "p.2"
+        }
+      ]
+    }
+  ],
+  "footsteps": [
+    {
+      "year": 1530,
+      "date_text": "1530年",
+      "kind": "birth",
+      "place": "見本村",
+      "lat": 34.79,
+      "lng": 135.41,
+      "stations": [
+        "station:mihon-a"
+      ],
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    },
+    {
+      "year": 1560,
+      "date_text": "1560年",
+      "kind": "castle",
+      "place": "見本城",
+      "ref": "castle:mihon-jo",
+      "lat": 34.812,
+      "lng": 135.382,
+      "stations": [
+        "station:mihon-b"
+      ],
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}

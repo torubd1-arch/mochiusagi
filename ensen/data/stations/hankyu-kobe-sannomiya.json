@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-kobe-sannomiya",
+  "status": "published",
+  "updated": "2026-12-02",
+  "name": "神戸三宮",
+  "kana": "こうべさんのみや",
+  "lines": [
+    "line:hankyu-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市中央区",
+  "lat": 34.693145,
+  "lng": 135.192855,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "生田の森に、花隈城を攻める陣が置かれた"
+}

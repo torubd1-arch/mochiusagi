@@ -1,0 +1,41 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "wada-koremasa",
+  "name": "和田惟政",
+  "kana": "わだこれまさ",
+  "career": [
+    {
+      "p": "近江国甲賀郡の土豪で、足利義昭の家臣。永禄11年（1568）に義昭が上洛すると、その功績を評価されて摂津国の統括と芥川山城を任された。翌年、入江氏が没落すると平地の高槻城に居城を移した。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "p": "1571年、織田信長配下として吹田氏を滅ぼした。",
+      "sources": [
+        {
+          "source": "suita-history"
+        }
+      ]
+    },
+    {
+      "p": "元亀2年（1571）の郡山合戦（白井河原の合戦）で戦死した。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    },
+    {
+      "source": "suita-history"
+    }
+  ]
+}

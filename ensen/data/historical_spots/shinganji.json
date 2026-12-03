@@ -1,0 +1,52 @@
+{
+  "status": "published",
+  "updated": "2026-12-02",
+  "id": "shinganji",
+  "name": "心眼寺",
+  "kana": "しんがんじ",
+  "kind": "寺院",
+  "address": "大阪府大阪市天王寺区餌差町2-22",
+  "lat": 34.672922,
+  "lng": 135.527179,
+  "background": [
+    {
+      "p": "三光神社のすぐ西にある寺。真田幸村が築いた出城（真田丸）の跡地とされる。",
+      "sources": [
+        {
+          "source": "osaka-info-shinganji"
+        }
+      ]
+    },
+    {
+      "p": "元和8年（1622）、真田幸村と大助親子の冥福を祈るため、白牟和尚が建てた（再建した）とされる。依頼した真田家の祖先の名は、資料により海野氏・滋野氏と異なる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "osaka-info-shinganji"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代の大坂は幕府の直轄地だったため、徳川と戦った親子の墓は当時建てられず、400回忌を記念した墓碑がある。",
+      "sources": [
+        {
+          "source": "osaka-info-shinganji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "真田幸村出丸城跡碑、親子の墓碑",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "osaka-info-shinganji"
+    },
+    {
+      "source": "osaka-info-sanada-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の検索結果による。"
+}

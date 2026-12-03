@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "takatsuki-1527",
+  "year": 1527,
+  "date_text": "大永7年（1527）",
+  "title": "「高槻入江城」が記録に現れる",
+  "description": "合戦の記録に{{castle:takatsuki}}が「高槻入江城」として登場する（『細川両家記』）。",
+  "certainty": "fact",
+  "refs": [
+    "castle:takatsuki"
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    }
+  ]
+}

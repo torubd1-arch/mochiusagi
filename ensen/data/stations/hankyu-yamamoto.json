@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-yamamoto",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "山本",
+  "kana": "やまもと",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.82195,
+  "lng": 135.38849,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "秀吉に仕えた「木接太夫」のふるさと"
+}

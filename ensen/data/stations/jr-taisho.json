@@ -1,0 +1,16 @@
+{
+  "id": "jr-taisho",
+  "status": "unresearched",
+  "updated": "2026-12-02",
+  "name": "大正",
+  "kana": "たいしょう",
+  "lines": [
+    "line:jr-osaka-loop"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市大正区",
+  "lat": 34.665515,
+  "lng": 135.479995,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

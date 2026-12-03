@@ -1,0 +1,16 @@
+{
+  "id": "jr-senrioka",
+  "status": "unresearched",
+  "updated": "2026-12-03",
+  "name": "千里丘",
+  "kana": "せんりおか",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "摂津市",
+  "lat": 34.79144,
+  "lng": 135.55142,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mihon-b",
+  "status": "published",
+  "updated": "2026-12-01",
+  "station": "station:mihon-b",
+  "catchcopy": "山城と寺の町（架空）",
+  "reviewed_by": "テスト",
+  "reviewed_on": "2026-12-01",
+  "body": [
+    {
+      "h": "見本城の時代",
+      "p": "{{warlord:mihon-taro}}が{{castle:mihon-jo}}に入った（架空）。",
+      "sources": [
+        {
+          "source": "src-a",
+          "locator": "p.10"
+        }
+      ]
+    },
+    {
+      "p": "寺は焼けたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ]
+}

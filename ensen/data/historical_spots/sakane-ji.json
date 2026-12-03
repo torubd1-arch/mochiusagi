@@ -1,0 +1,30 @@
+{
+  "status": "published",
+  "updated": "2026-12-01",
+  "id": "sakane-ji",
+  "name": "栄根寺（川西市栄根）",
+  "kana": "えいこんじ",
+  "kind": "寺院",
+  "address": "兵庫県川西市栄根付近",
+  "lat": 34.823097,
+  "lng": 135.410858,
+  "visitable": false,
+  "background": [
+    {
+      "p": "天正6年（1578）10月28日の日暮れ方、荒木方の軍勢が「伊丹より賀茂栄根村栄根寺へ火を掛け」た、と伊居太神社の『穴織宮拾要記』に記されている。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136",
+          "locator": "PDF p.6"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ikeda-wagamachi-136",
+      "locator": "PDF p.6"
+    }
+  ],
+  "notes": "寺跡の正確な位置は未確認。座標は国土地理院の住所検索（川西市栄根2丁目）による町の代表点。現在見られるものは未調査のため訪問対象にしていない。"
+}

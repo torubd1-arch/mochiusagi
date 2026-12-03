@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-takarazuka",
+  "status": "unresearched",
+  "updated": "2026-12-01",
+  "name": "宝塚",
+  "kana": "たからづか",
+  "lines": [
+    "line:hankyu-takarazuka"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.810485,
+  "lng": 135.340895,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

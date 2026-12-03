@@ -1,0 +1,28 @@
+{
+  "id": "mihon-ji",
+  "status": "published",
+  "updated": "2026-12-01",
+  "name": "見本寺",
+  "kana": "みほんじ",
+  "kind": "寺院",
+  "address": "兵庫県見本市寺町",
+  "lat": 34.809,
+  "lng": 135.379,
+  "background": [
+    {
+      "p": "{{battle:mihon-kassen}}で焼けたとされる架空の寺。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "src-a"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂",
+  "sources": [
+    {
+      "source": "src-a"
+    }
+  ]
+}
