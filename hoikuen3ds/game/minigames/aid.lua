@@ -60,7 +60,7 @@ function M:onRelease()
       b.x, b.y = WX, WY
       b.stuck = true
       self:sound("tap")
-      self:succeed("いたいの とんでけ〜！")
+      self:succeed("いたいの とんでけー！")
     else
       self:say("きずの うえに はろう", UI.BLUE, 0.9)
     end

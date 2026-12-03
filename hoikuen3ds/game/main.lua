@@ -68,6 +68,13 @@ function love.draw(screen)
     g.pop()
     platform.drawOffsetX, platform.drawOffsetY = 0, 0
   end
+  if #G.errors > 0 and screen ~= "bottom" and screen ~= "right" then
+    -- 画像が読めなかったとき、何も映らないままにせず理由を出す
+    g.setColor(0.6, 0, 0, 0.85)
+    g.rectangle("fill", 0, 0, 400, 14 + #G.errors * 14)
+    g.setColor(1, 1, 1, 1)
+    for i, e in ipairs(G.errors) do pcall(g.print, "IMAGE ERROR " .. e, 4, 2 + (i - 1) * 14) end
+  end
   g.setColor(1, 1, 1, 1)
 end
 

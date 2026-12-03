@@ -23,9 +23,20 @@ print('タイトル:', title)
 assert title == 'わくわく！ほいくえん'
 z = zipfile.ZipFile(p)
 names = set(z.namelist())
-for need in ('main.lua', 'conf.lua', 'assets/img/atlas.png', 'assets/img/bg_s1.png', 'assets/bgm/stage.wav', 'stages/init.lua'):
+for need in ('main.lua', 'conf.lua', 'assets/img/atlas.t3x', 'assets/img/bg_s1.t3x', 'assets/img/title.t3x', 'assets/bgm/stage.wav', 'stages/init.lua'):
     assert need in names, need
-print('zip の中身:', len(names), 'ファイル')
+assert not any(n.endswith('.png') for n in names), '3DS では PNG は読めない'
+# t3x の頭：LÖVE Potion の T3XHandler が受け付ける形か（サブテクスチャ1つ・2D・RGBA8・大きさ）
+for n, (w, h) in {'assets/img/atlas.t3x': (512, 512), 'assets/img/bg_s1.t3x': (512, 256), 'assets/img/title.t3x': (256, 128)}.items():
+    d = z.read(n)
+    num, bits, fmt, mip, sw, sh = struct.unpack_from('<HBBBHH', d, 0)
+    wl, hl, typ = bits & 7, (bits >> 3) & 7, (bits >> 6) & 1
+    assert num == 1, (n, 'サブテクスチャの数', num)
+    assert typ == 0, (n, '2D ではない')
+    assert fmt == 0, (n, 'RGBA8 ではない', fmt)
+    assert (1 << (wl + 3), 1 << (hl + 3)) == (w, h), (n, 'テクスチャの大きさ', wl, hl)
+    assert (sw, sh) == (w, h), (n, '画像の大きさ', sw, sh)
+print('zip の中身:', len(names), 'ファイル（画像は t3x）')
 PY
 fi
 

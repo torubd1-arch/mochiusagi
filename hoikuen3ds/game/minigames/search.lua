@@ -41,7 +41,7 @@ function M.new(req, ctx)
       self.options[i] = { spr = d[1], badge = d[2], ok = d[3], scale = 2.4 }
     end
     self.cols = 4
-    self.speech = "トイレ どこ〜？"
+    self.speech = "トイレ どこー？"
   elseif v == "parent" then
     self.title = "おむかえ"
     self.icon = "ic_house"
@@ -53,7 +53,7 @@ function M.new(req, ctx)
     end
     self.cols = 4
     self.showMark = true
-    self.speech = "おむかえ まだかな〜"
+    self.speech = "おむかえ まだかなー"
   else
     local hat = v == "hat"
     self.title = hat and "ぼうし さがし" or "わすれもの チェック"
@@ -66,7 +66,7 @@ function M.new(req, ctx)
     end
     self.cols = 3
     self.showMark = true
-    self.speech = hat and "ぼうしが ない〜！" or "すいとう どこ〜？"
+    self.speech = hat and "ぼうしが ないー！" or "すいとう どこー？"
   end
   -- ならべる
   local n = #self.options

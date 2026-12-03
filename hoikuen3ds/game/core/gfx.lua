@@ -1,7 +1,13 @@
 -- 画像（アトラス・背景）の読み込みと描画。
 -- ドット絵がぼやけないよう、拡大は最近傍補間（nearest）にする。
--- 画像が読めなくてもゲームは止めない（その絵を描かないだけ）。
+-- 画像が読めなくてもゲームは止めない（その絵を描かないだけ。理由は G.errors に残して画面に出す）。
+--
+-- 3DS の LÖVE Potion 3.0.2 は PNG を読めず、t3x 形式だけを読める
+-- （3DS 版の画像読み込みは T3XHandler だけ）。そこで tools/build.sh が
+-- assets/img/*.png を tex3ds で *.t3x に変換して入れ、3DS では .t3x を読む。
+-- PC のプレビュー・テストでは .png を読む。
 local G = {}
+G.errors = {}
 G.atlas = nil
 G.quads = {}
 G.info = nil
@@ -10,13 +16,25 @@ G.bgId = nil
 G.faceQuads = {}
 G.loadCount = 0 -- テスト用：画像を読み込んだ回数
 
-local function newImage(path)
+-- 拡張子なしの名前から、その機種で読める画像ファイルを選ぶ
+function G.imagePaths(base)
+  base = base:gsub("%.png$", ""):gsub("%.t3x$", "")
+  if love._console then return { base .. ".t3x", base .. ".png" } end
+  return { base .. ".png" }
+end
+
+local function newImage(base)
   G.loadCount = G.loadCount + 1
-  local ok, img = pcall(love.graphics.newImage, path)
-  if ok and img then
-    pcall(function() img:setFilter("nearest", "nearest") end)
-    return img
+  local lastErr
+  for _, path in ipairs(G.imagePaths(base)) do
+    local ok, img = pcall(love.graphics.newImage, path)
+    if ok and img then
+      pcall(function() img:setFilter("nearest", "nearest") end)
+      return img
+    end
+    lastErr = tostring(img)
   end
+  if #G.errors < 4 then G.errors[#G.errors + 1] = base .. ": " .. tostring(lastErr) end
   return nil
 end
 
@@ -31,7 +49,7 @@ function G.init()
       G.quads[name] = love.graphics.newQuad(q[1], q[2], q[3], q[4], G.info.w, G.info.h)
     end
   end
-  G.title = newImage("assets/img/title.png")
+  G.title = newImage("assets/img/title")
 end
 
 function G.has(name) return G.info.q[name] ~= nil end
@@ -86,7 +104,7 @@ end
 function G.loadBg(id)
   if G.bgId == id and G.bg then return G.bg end
   G.releaseBg()
-  G.bg = newImage("assets/img/bg_" .. id .. ".png")
+  G.bg = newImage("assets/img/bg_" .. id)
   G.bgId = id
   G.bgQuads = {}
   return G.bg

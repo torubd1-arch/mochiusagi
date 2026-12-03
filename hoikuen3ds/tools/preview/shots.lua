@@ -102,4 +102,5 @@ return {
     each = function(app) local r = cur(app); if app.scenes.currentName == "result" and r.phase == "name" then r:register() end end,
     untilFn = function(app) return app.scenes.currentName == "result" and cur(app).phase == "menu" end, hold = 0.8 },
   { name = "ranking", setup = function(app) app.scenes:go("ranking", {}) end, hold = 0.5 },
+  { name = "ranking_clear", setup = function(app) app.scenes:go("ranking", {}); app.scenes:applyPending(); cur(app):openConfirm() end, hold = 0.3 },
 }

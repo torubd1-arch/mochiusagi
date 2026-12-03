@@ -87,7 +87,10 @@ function Input.axis()
     local ok1, ax = pcall(js.getGamepadAxis, js, "leftx")
     local ok2, ay = pcall(js.getGamepadAxis, js, "lefty")
     if ok1 and ok2 and type(ax) == "number" and type(ay) == "number" then
-      if math.abs(ax) > 1.5 or math.abs(ay) > 1.5 then ax, ay = ax / 156, ay / 156 end -- 生の値が来たときの保険
+      if math.abs(ax) > 1.5 or math.abs(ay) > 1.5 then ax, ay = ax / 150, ay / 150 end -- 生の値が来たときの保険
+      -- 3DS の LÖVE Potion 3.0.2 は、スライドパッドを上に倒すと lefty が「正」になる
+      -- （本体の hidCircleRead の値をそのまま返すため）。PC の LÖVE は上が「負」なので、3DS では反転する
+      if platform.isConsole() then ay = -ay end
       local m = math.sqrt(ax * ax + ay * ay)
       if m > Input.DEADZONE then x, y = ax, ay end
     end
