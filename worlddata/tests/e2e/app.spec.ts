@@ -154,8 +154,9 @@ test('CPU対戦（演出あり→スキップ）を最後まで行い、成績�
     await page.getByTestId('play-card').first().click();
     await page.getByTestId('confirm-play').click();
     await expect(page.getByTestId('reveal-screen')).toBeVisible({ timeout: 15000 });
-    // 演出のスキップ
-    await page.getByTestId('skip').click();
+    // 演出のスキップ（演出が時間経過で先に終わっていれば押さずに進む）
+    // スキップは演出中だけ存在するため、短い待ち時間で押せたら押す
+    await page.getByTestId('skip').click({ timeout: 1500 }).catch(() => {});
     await expect(page.getByTestId('round-verdict')).toBeVisible();
     await page.getByTestId('next-round').click();
   }
@@ -220,4 +221,75 @@ test('PWA：マニフェストとService Workerが有効', async ({ page }) => {
   await page.reload();
   await expect(page.locator('.logo-ja')).toBeVisible();
   await page.context().setOffline(false);
+});
+
+test('バトル演出：開始・編成完了・ラウンド開始・激突・最終勝利が表示され、タップで飛ばせる', async ({ page }, info) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  await fresh(page, '/#/battle/new?kind=cpu');
+  await page.getByTestId('start-battle').click();
+  // 対戦開始演出（タップでスキップ）
+  await expect(page.getByTestId('battle-opening')).toBeVisible();
+  await page.waitForTimeout(1300);
+  await page.screenshot({ path: `${SHOTS}/${info.project.name}-fx-opening.png` });
+  await page.getByTestId('battle-opening').click();
+  await expect(page.getByTestId('battle-opening')).toHaveCount(0);
+  await page.getByTestId('to-select').click();
+  // 配布と編成完了
+  const cards = page.getByTestId('hand-card');
+  await expect(cards).toHaveCount(10);
+  for (let i = 0; i < 7; i++) await cards.nth(i).click();
+  await expect(page.getByTestId('deck-complete')).toBeVisible();
+  await page.getByTestId('confirm-selection').click();
+  for (let round = 0; round < 7; round++) {
+    await expect(page.getByTestId('play-screen')).toBeVisible({ timeout: 15000 });
+    if (round === 0) {
+      // ラウンド開始のカットインは操作を妨げない
+      await expect(page.getByTestId('round-intro')).toBeVisible();
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-fx-round.png` });
+    }
+    await page.getByTestId('play-card').first().click();
+    await page.getByTestId('confirm-play').click();
+    await expect(page.getByTestId('reveal-screen')).toBeVisible({ timeout: 15000 });
+    if (round === 0) {
+      await page.waitForTimeout(1400);
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-fx-clash.png` });
+      await expect(page.getByTestId('verdict-cutin')).toBeVisible({ timeout: 5000 });
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-fx-verdict.png` });
+      await noHorizontalOverflow(page);
+    } else {
+      await page.getByTestId('skip').click({ timeout: 1500 }).catch(() => {});
+    }
+    await expect(page.getByTestId('round-verdict')).toBeVisible();
+    await page.getByTestId('next-round').click();
+  }
+  // 最終勝利の演出（タップでスキップすると通常の結果画面へ）
+  await expect(page.getByTestId('finale-cutin')).toBeVisible();
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: `${SHOTS}/${info.project.name}-fx-finale.png` });
+  await page.getByTestId('finale-cutin').click();
+  await expect(page.getByTestId('finale-cutin')).toHaveCount(0);
+  await expect(page.getByTestId('winner')).toBeVisible();
+  await noHorizontalOverflow(page);
+  expect(errors).toEqual([]);
+});
+
+test('演出レベル：標準を選ぶと保存され、なしでは演出が出ない', async ({ page }) => {
+  await fresh(page, '/#/settings');
+  await page.getByTestId('anim-standard').click();
+  await page.reload();
+  await expect(page.getByTestId('anim-standard')).toHaveAttribute('aria-checked', 'true');
+  await page.getByTestId('anim-off').click();
+  await page.goto('/#/battle/new?kind=cpu');
+  await page.getByTestId('start-battle').click();
+  await expect(page.getByTestId('to-select')).toBeVisible();
+  await expect(page.getByTestId('battle-opening')).toHaveCount(0);
+});
+
+test('演出プレビュー（開発用）は通常メニューに出ず、URLで開ける', async ({ page }) => {
+  await fresh(page);
+  await expect(page.locator('a[href="#/fx-preview"]')).toHaveCount(0);
+  await page.goto('/#/fx-preview');
+  await page.getByTestId('fx-world1').click();
+  await expect(page.getByTestId('fx-cutin')).toContainText('WORLD No.1');
 });

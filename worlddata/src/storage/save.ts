@@ -5,7 +5,7 @@ import type { QuizDifficulty, QuizState } from '../game/quiz/quiz';
 export const SAVE_VERSION = 1;
 const KEY = 'world-data-battle:save';
 
-export type AnimationSetting = 'full' | 'fast' | 'off';
+export type AnimationSetting = 'full' | 'standard' | 'fast' | 'off';
 
 export interface CollectionEntry {
   first: string;

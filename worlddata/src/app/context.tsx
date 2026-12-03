@@ -38,8 +38,18 @@ export function useApp(): AppCtx {
   return c;
 }
 
+/** 演出の強さ：scale は演出時間の倍率、mul はパーティクル数などの量の倍率 */
+export function useFxLevel(): { scale: number; mul: number } {
+  const { save } = useApp();
+  switch (save.settings.animation) {
+    case 'off': return { scale: 0, mul: 0 };
+    case 'fast': return { scale: 0.4, mul: 0.25 };
+    case 'standard': return { scale: 0.7, mul: 0.5 };
+    default: return { scale: 1, mul: 1 };
+  }
+}
+
 /** 演出の長さ（設定に応じて短縮・省略） */
 export function useAnimScale(): number {
-  const { save } = useApp();
-  return save.settings.animation === 'off' ? 0 : save.settings.animation === 'fast' ? 0.4 : 1;
+  return useFxLevel().scale;
 }

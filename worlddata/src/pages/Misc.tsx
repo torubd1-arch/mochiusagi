@@ -137,11 +137,11 @@ export function SettingsPage() {
       <section className="panel">
         <h2>バトル演出</h2>
         <div className="segmented" role="radiogroup">
-          {([['full', '通常'], ['fast', '高速'], ['off', 'スキップ']] as [AnimationSetting, string][]).map(([v, l]) => (
+          {([['full', '豪華'], ['standard', '標準'], ['fast', '高速'], ['off', 'なし']] as [AnimationSetting, string][]).map(([v, l]) => (
             <button type="button" key={v} role="radio" aria-checked={st.animation === v} className={st.animation === v ? 'on' : ''} onClick={() => set({ animation: v })} data-testid={`anim-${v}`}>{l}</button>
           ))}
         </div>
-        <p className="small">「スキップ」にすると、カードの公開演出を省略してすぐに結果を表示します。</p>
+        <p className="small">豪華：すべての演出とパーティクル。標準：パーティクルを減らし演出を短く。高速：対戦テンポを最優先。なし：演出を省略してすぐに結果を表示します。</p>
       </section>
       <section className="panel">
         <h2>プレイヤー名（初期値）</h2>

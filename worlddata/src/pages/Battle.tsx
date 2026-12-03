@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react';
 import { useAnimScale, useApp } from '../app/context';
 import { go, href } from '../app/router';
 import { sound } from '../audio/sound';
@@ -14,6 +14,12 @@ import { cpuPlayCard, cpuSelectCards } from '../game/cpu/cpu';
 import { Rng } from '../game/rng';
 import { recordBattle, type OnlineRecordOptions } from '../storage/save';
 import { LocalTransport, type BattleTransport } from '../transport/transport';
+import { BattleOpening } from '../fx/BattleFx';
+import { Burst, Confetti, CutIn, useDocFx, useFx } from '../fx/Fx';
+import {
+  currentStreak, finalKind, isMatchPoint, isOverturnAt, mainFx, overwhelmRatioText, roundTags, streakTier,
+  type Lookup, type MainFx, type RoundFacts,
+} from '../fx/verdict';
 
 export function BattlePage() {
   const { data, save, update } = useApp();
@@ -58,9 +64,16 @@ function useBattleState(t: LocalTransport): BattleState {
 function BattleRunner({ transport }: { transport: LocalTransport }) {
   const { data } = useApp();
   const anim = useAnimScale();
+  const fx = useFx();
+  useDocFx(fx.scale);
   const s = useBattleState(transport);
   // 端末受け渡しの確認済みキー（画面上の状態のみ。再読み込み・戻る操作では必ずリセットされる）
   const [gateKey, setGateKey] = useState<string | null>(null);
+  // 対戦開始演出を見終えたか／ラウンド開始のカットインを出したラウンド（画面上の状態のみ）
+  const [opened, setOpened] = useState(false);
+  const onOpened = useCallback(() => setOpened(true), []);
+  const [introRound, setIntroRound] = useState(-1);
+  const onIntroStart = useCallback(() => setIntroRound(s.round), [s.round]);
   const cpuRng = useRef(new Rng(s.seed ^ 0x5bd1e995));
 
   const isCpu = (p: PlayerIndex) => s.players[p].isCpu;
@@ -82,7 +95,14 @@ function BattleRunner({ transport }: { transport: LocalTransport }) {
 
   const title = `${modeDef(s.mode).ja}`;
 
-  if (s.phase === 'intro') return <IntroScreen s={s} onStart={() => { sound.play('confirm'); transport.dispatch({ type: 'start' }); }} title={title} />;
+  if (s.phase === 'intro') {
+    return (
+      <>
+        {!opened && <BattleOpening s={s} scale={fx.scale} onDone={onOpened} />}
+        <IntroScreen s={s} onStart={() => { sound.play('confirm'); transport.dispatch({ type: 'start' }); }} title={title} />
+      </>
+    );
+  }
 
   if (privatePhase) {
     const p = s.activePlayer;
@@ -93,7 +113,7 @@ function BattleRunner({ transport }: { transport: LocalTransport }) {
     if (s.phase === 'select') {
       return <SelectScreen s={s} player={p} transport={transport} />;
     }
-    return <PlayScreen s={s} player={p} transport={transport} />;
+    return <PlayScreen s={s} player={p} transport={transport} intro={introRound !== s.round} onIntroStart={onIntroStart} />;
   }
 
   if (s.phase === 'reveal') {
@@ -121,7 +141,8 @@ export function Scoreboard({ s }: { s: BattleState }) {
   return (
     <div className="scoreboard" data-testid="scoreboard">
       <span className="sb-name p0">{s.players[0].name}</span>
-      <span className="sb-score"><b>{wins[0]}</b> − <b>{wins[1]}</b>{draws > 0 && <small>（分{draws}）</small>}</span>
+      {/* 勝ち数が変わったときに key が変わり、加算の演出が再生される */}
+      <span key={`${wins[0]}-${wins[1]}-${draws}`} className={`sb-score ${s.results.length > 0 ? 'pop' : ''}`}><b>{wins[0]}</b> − <b>{wins[1]}</b>{draws > 0 && <small>（分{draws}）</small>}</span>
       <span className="sb-name p1">{s.players[1].name}</span>
     </div>
   );
@@ -204,9 +225,19 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
   const view = transport.view(player);
   const [picked, setPicked] = useState<string[]>([]);
   const [zoom, setZoom] = useState<Country | null>(null);
+  const fx = useFx();
+  // 配布の効果音（画面を開いた時に一度）
+  useEffect(() => {
+    if (fx.scale > 0) sound.play('deal');
+    // 画面を開いた時に一度だけ鳴らす
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const toggle = (iso: string) => {
-    setPicked((p) => (p.includes(iso) ? p.filter((x) => x !== iso) : p.length >= PICK_SIZE ? p : [...p, iso]));
-    sound.play('select');
+    const on = picked.includes(iso);
+    if (!on && picked.length >= PICK_SIZE) return;
+    if (!on && picked.length + 1 === PICK_SIZE) sound.play('confirm');
+    else sound.play(on ? 'deselect' : 'select');
+    setPicked((p) => (p.includes(iso) ? p.filter((x) => x !== iso) : [...p, iso]));
   };
   const confirm = () => {
     if (picked.length !== PICK_SIZE) return;
@@ -223,20 +254,22 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
         })}
       </div>
       <p className="small center">お題を見ながら、10枚から<b>7枚</b>を選んでください。🔍で拡大できます。</p>
+      {picked.length === PICK_SIZE && <p className="deck-complete" data-testid="deck-complete">編成完了</p>}
       <div className="card-grid">
-        {view.myHand.map((iso) => {
+        {view.myHand.map((iso, i) => {
           const idx = picked.indexOf(iso);
           return (
-            <CountryCard
-              key={iso}
-              country={data.country(iso)}
-              selected={idx >= 0}
-              selectedLabel={idx >= 0 ? `✓${idx + 1}` : undefined}
-              onClick={() => toggle(iso)}
-              onZoom={() => setZoom(data.country(iso))}
-              disabled={idx < 0 && picked.length >= PICK_SIZE}
-              testId="hand-card"
-            />
+            <div key={iso} className="deal-slot" style={{ '--i': i } as CSSProperties}>
+              <CountryCard
+                country={data.country(iso)}
+                selected={idx >= 0}
+                selectedLabel={idx >= 0 ? `✓${idx + 1}` : undefined}
+                onClick={() => toggle(iso)}
+                onZoom={() => setZoom(data.country(iso))}
+                disabled={idx < 0 && picked.length >= PICK_SIZE}
+                testId="hand-card"
+              />
+            </div>
           );
         })}
       </div>
@@ -251,15 +284,27 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
   );
 }
 
-export function PlayScreen({ s, player, transport, back = '/' }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string }) {
+export function PlayScreen({ s, player, transport, back = '/', intro = false, onIntroStart }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string; intro?: boolean; onIntroStart?: () => void }) {
   const { data } = useApp();
+  const fx = useFx();
   const view = transport.view(player);
   const [choice, setChoice] = useState<string | null>(null);
   const [zoom, setZoom] = useState<Country | null>(null);
   const [oppOpen, setOppOpen] = useState(false);
+  // ラウンド開始のカットイン（画面を開いた時に一度だけ。操作は妨げない）
+  const [introOn, setIntroOn] = useState(intro && fx.scale > 0);
+  useEffect(() => {
+    if (!intro) return;
+    onIntroStart?.();
+    if (fx.scale > 0) sound.play('roundIn');
+    // 同じラウンドでは一度だけ出す
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const topic = s.topics[s.round];
   const stat = data.stat(topic.statId);
   const opp = (1 - player) as PlayerIndex;
+  const isFinal = s.round === ROUNDS - 1;
+  const [wa, wb] = scores(s).wins;
   const confirm = () => {
     if (!choice) return;
     sound.play('confirm');
@@ -268,6 +313,16 @@ export function PlayScreen({ s, player, transport, back = '/' }: { s: BattleStat
   return (
     <div className="page play-screen" data-testid="play-screen">
       <TopBar title={`ラウンド ${s.round + 1} / ${ROUNDS}`} back={back} right={<TopicsButton s={s} />} />
+      {introOn && (
+        <CutIn
+          testId="round-intro"
+          title={isFinal ? 'FINAL ROUND' : `ROUND ${String(s.round + 1).padStart(2, '0')}`}
+          sub={`${stat.ja}｜${topic.reverse ? '少ない方が勝利！' : '多い方が勝利！'}${isMatchPoint([wa, wb]) ? '　MATCH POINT' : ''}`}
+          tone={isFinal ? 'gold' : topic.reverse ? 'red' : 'blue'}
+          ms={1500 * fx.scale}
+          onDone={() => setIntroOn(false)}
+        />
+      )}
       <Scoreboard s={s} />
       <div className={`topic-banner ${topic.reverse ? 'rev' : ''}`} data-testid="topic-banner">
         <div className="tb-round">ROUND {s.round + 1}</div>
@@ -315,40 +370,83 @@ export function PlayScreen({ s, player, transport, back = '/' }: { s: BattleStat
 /** me を渡すと（オンライン対戦）、自分の勝ち負けで効果音を変える */
 export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => void; me?: PlayerIndex }) {
   const { data } = useApp();
-  const anim = useAnimScale();
+  const fx = useFx();
   const r = s.results[s.round];
   const stat = data.stat(r.topic.statId);
-  const close = r.winner !== null && r.gap <= 8;
-  const rout = r.winner !== null && r.gap >= 60;
-  // 0:裏向き 1:表 2:数値 3:判定
-  const [stage, setStage] = useState(anim === 0 ? 3 : 0);
+  const facts: RoundFacts = { statId: r.topic.statId, reverse: r.topic.reverse, cards: r.cards, values: r.values, winner: r.winner };
+  const look: Lookup = { value: (sid, iso) => data.value(sid, iso), allIsos: data.countries.map((c) => c.iso3) };
+  const tags = roundTags(facts, look);
+  const overturn = isOverturnAt(s.results, s.round);
+  const main: MainFx = mainFx(tags, overturn);
+  const close = tags.includes('close');
+  const streak = currentStreak(s.results.slice(0, s.round + 1));
+  const streakCount = r.winner !== null && streak.player === r.winner ? streak.count : 0;
+  const tier = streakTier(streakCount);
+  const winnerName = r.winner === null ? '' : s.players[r.winner].name;
+  // 勝った側の演出を見せる視点（オンラインは自分、CPU は自分＝プレイヤー1、ローカルは両方）
+  const viewerWon = r.winner === null ? false : me !== undefined ? r.winner === me : s.kind === 'cpu' ? r.winner === 0 : true;
+
+  // 0:裏向き 1:表 2:数値（激突後） 3:判定
+  const [stage, setStage] = useState(fx.scale === 0 ? 3 : 0);
+  const [shaking, setShaking] = useState(false);
+  const [cutInOn, setCutInOn] = useState(false);
+  const timers = useRef<number[]>([]);
+  const clearTimers = () => { timers.current.forEach((t) => window.clearTimeout(t)); timers.current = []; };
+
+  // 演出の流れ（時間は演出レベルで伸び縮みする）
   useEffect(() => {
-    if (anim === 0) return;
-    const t = [
-      window.setTimeout(() => { setStage(1); sound.play('flip'); }, 450 * anim),
-      window.setTimeout(() => { setStage(2); if (close) sound.play('tension'); }, 1150 * anim),
-      window.setTimeout(() => setStage(3), (close ? 3000 : 2300) * anim),
-    ];
-    return () => t.forEach((x) => window.clearTimeout(x));
-  }, [anim, close]);
+    if (fx.scale === 0) return;
+    const at = (ms: number, f: () => void) => { timers.current.push(window.setTimeout(f, ms * fx.scale)); };
+    at(650, () => { setStage(1); sound.play('flip'); });
+    at(1250, () => {
+      setStage(2);
+      sound.play('clash');
+      if (fx.mul > 0) { setShaking(true); window.setTimeout(() => setShaking(false), 450 * fx.scale); }
+      if (close) sound.play('tension');
+    });
+    if (close) {
+      at(1950, () => sound.play('heart'));
+      at(2250, () => sound.play('heart'));
+      at(2550, () => sound.play('heart'));
+    } else {
+      at(1500, () => sound.play('count'));
+      at(1750, () => sound.play('count'));
+    }
+    at(close ? 3000 : 2500, () => setStage(3));
+    return clearTimers;
+    // 1回の公開につき一度だけ流す
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // 判定の瞬間：効果音とカットイン（最も重要な1つだけをメインに出す）
   useEffect(() => {
     if (stage !== 3) return;
-    if (r.winner === null) sound.play('draw');
-    else if (s.kind === 'cpu') sound.play(r.winner === 0 ? 'win' : 'lose');
-    else if (me !== undefined) sound.play(r.winner === me ? 'win' : 'lose');
+    if (r.winner === null) {
+      sound.play('draw');
+      return;
+    }
+    const special = main === 'worldNo1' || main === 'giant' || main === 'overwhelm' || main === 'comeback';
+    if (!viewerWon) sound.play('lose');
+    else if (special) sound.play(main);
     else sound.play('win');
-  }, [stage, r.winner, s.kind, me]);
+    setCutInOn(fx.scale > 0);
+    // 判定は1回だけ
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stage]);
+
+  const skip = () => { clearTimers(); setShaking(false); setStage(3); };
   const last = s.round === ROUNDS - 1;
   const showRank = s.dataVersion === data.meta.dataVersion;
+  const cutInSpec = cutInFor(main, r.winner, winnerName, facts, data.country(r.cards[r.winner ?? 0]).ja);
   return (
-    <div className={`page reveal-screen ${stage >= 3 ? 'done' : ''} ${close ? 'close-call' : ''} ${rout && stage >= 3 ? 'rout' : ''}`} data-testid="reveal-screen">
+    <div className={`page reveal-screen ${stage >= 3 ? 'done' : ''} ${close ? 'close-call' : ''} ${main === 'overwhelm' && stage >= 3 ? 'rout' : ''} ${shaking ? 'fx-shake' : ''}`} data-testid="reveal-screen">
       <TopBar title={`ラウンド ${s.round + 1} 結果`} back={null} right={<TopicsButton s={s} />} />
       <Scoreboard s={s} />
       <div className={`topic-banner ${r.topic.reverse ? 'rev' : ''}`}>
         <div className="tb-stat">{stat.ja}</div>
         <div className="tb-cond">{r.topic.reverse ? '▼' : '▲'} {conditionText(stat, r.topic.reverse)}</div>
       </div>
-      <div className="duel">
+      <div className={`duel ${stage >= 2 ? 'clash' : ''}`}>
         {[0, 1].map((p) => (
           <div key={p} className={`duel-side p${p} ${stage >= 3 && r.winner === p ? 'winner' : ''} ${stage >= 3 && r.winner !== null && r.winner !== p ? 'loser' : ''}`}>
             <div className="duel-name">{s.players[p].name}</div>
@@ -359,15 +457,20 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
               </div>
             </div>
             {stage >= 3 && r.winner === p && <div className="win-badge">WIN!</div>}
+            {stage >= 3 && r.winner === p && main === 'worldNo1' && <div className="crown" aria-hidden="true">👑</div>}
+            {stage >= 3 && r.winner === p && main === 'worldNo1' && fx.mul > 0 && <div className="fx-pillar" aria-hidden="true" />}
+            {stage >= 3 && r.winner === p && fx.mul > 0 && <Burst count={Math.round(60 * fx.mul)} colors={p === 0 ? ['#4cc3ff', '#d9f2ff', '#ffffff'] : ['#ff8a65', '#ffe0d2', '#ffffff']} spread={130} />}
           </div>
         ))}
+        {stage >= 2 && fx.mul > 0 && <Burst count={Math.round(70 * fx.mul)} spread={180} />}
+        <div className={`impact-ring ${stage >= 2 ? 'go' : ''}`} aria-hidden="true" />
         <div className={`vs-mark ${stage >= 1 ? 'show' : ''}`}>VS</div>
       </div>
       {stage >= 2 && (
         <CompareBars
           unit={stat.unit}
           reverse={r.topic.reverse}
-          animate={(close ? 1600 : 1000) * anim}
+          animate={(close ? 1600 : 1000) * fx.scale}
           winner={stage >= 3 ? r.winner : undefined}
           items={[0, 1].map((p) => ({
             iso: r.cards[p],
@@ -380,23 +483,43 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
         <div className="verdict-line" data-testid="round-verdict" aria-live="polite">
           {r.winner === null ? '引き分け！（同じ値）' : (
             <>
-              {rout && <span className="tag rout-tag">圧勝！</span>}
-              {close && <span className="tag close-tag">僅差！</span>}
-              <b className={`p${r.winner}`}>{s.players[r.winner].name}</b> の勝ち
+              {main === 'overwhelm' && <span className="tag rout-tag">圧勝！</span>}
+              {main === 'close' && <span className="tag close-tag">僅差！</span>}
+              {main === 'worldNo1' && <span className="tag world1-tag">収録国中1位</span>}
+              {main === 'giant' && <span className="tag giant-tag">大金星</span>}
+              {overturn && <span className="tag comeback-tag">逆転</span>}
+              <b className={`p${r.winner}`}>{winnerName}</b> の勝ち
+              {tier > 0 && <div className="streak-line" data-testid="streak">🔥 {streakCount} WIN STREAK</div>}
             </>
           )}
           <div className="src-line">{data.yearLabel(stat)}・出典：{data.sourceLabel(stat)}</div>
         </div>
       )}
+      {cutInOn && cutInSpec && (
+        <CutIn testId="verdict-cutin" title={cutInSpec.title} sub={cutInSpec.sub} tone={cutInSpec.tone} ms={1600 * fx.scale} onDone={() => setCutInOn(false)} />
+      )}
       <div className="sticky-bar">
         {stage < 3 ? (
-          <button type="button" className="btn big" onClick={() => setStage(3)} data-testid="skip">スキップ ››</button>
+          <button type="button" className="btn big" onClick={skip} data-testid="skip">スキップ ››</button>
         ) : (
           <button type="button" className="btn primary big" onClick={onNext} data-testid="next-round">{last ? '最終結果へ' : '次のラウンドへ'}</button>
         )}
       </div>
     </div>
   );
+}
+
+/** 判定時に大きく見せる文言（メインの演出の種類ごと） */
+function cutInFor(main: MainFx, winner: PlayerIndex | null, winnerName: string, f: RoundFacts, winnerCountry: string): { title: string; sub: string; tone: 'gold' | 'blue' | 'red' | 'rainbow' | 'plain' | 'draw' } | null {
+  if (winner === null) return { title: 'DRAW', sub: '両者の値が同じ！', tone: 'draw' };
+  switch (main) {
+    case 'giant': return { title: 'GIANT KILLING', sub: `${winnerCountry} の大金星！`, tone: 'rainbow' };
+    case 'worldNo1': return { title: 'WORLD No.1', sub: `${winnerCountry}：収録国中1位`, tone: 'gold' };
+    case 'comeback': return { title: 'COMEBACK', sub: `${winnerName} の逆転！`, tone: 'blue' };
+    case 'overwhelm': return { title: 'OVERWHELMING WIN', sub: `圧勝！ ${overwhelmRatioText(f) ?? ''}の差`, tone: 'red' };
+    case 'close': return { title: 'CLOSE BATTLE', sub: '僅差の勝負！', tone: 'blue' };
+    default: return { title: 'WIN', sub: `${winnerName} の勝ち`, tone: 'plain' };
+  }
 }
 
 export interface OnlineResultOptions extends OnlineRecordOptions {
@@ -411,10 +534,20 @@ export interface OnlineResultOptions extends OnlineRecordOptions {
   back: string;
 }
 
+/** 最終勝利の効果音（種類ごと） */
+function finaleSound(kind: ReturnType<typeof finalKind>): 'perfect' | 'comeback' | 'victory' | 'draw' {
+  return kind === 'perfect' ? 'perfect' : kind === 'comeback' ? 'comeback' : kind === 'draw' ? 'draw' : 'victory';
+}
+
 export function ResultScreen({ s, transport, online }: { s: BattleState; transport: BattleTransport; online?: OnlineResultOptions }) {
   const { data, update } = useApp();
+  const fx = useFx();
   const base = useMemo(() => summarize(data, s), [data, s]);
   const sum = online?.forcedWinner !== undefined ? { ...base, winner: online.forcedWinner } : base;
+  const fk = sum.winner === null ? 'draw' : finalKind(s.results, sum.winner, scores(s).wins, ROUNDS);
+  // 見ている人から見た勝ち（オンラインは自分、CPU は自分＝プレイヤー1、ローカルは両方とも勝者として祝う）
+  const viewerWon = sum.winner !== null && (online ? sum.winner === online.me : s.kind === 'cpu' ? sum.winner === 0 : true);
+  const [finaleOn, setFinaleOn] = useState(fx.scale > 0);
   const recordedRef = useRef(false);
   const onlineKey = online?.key;
   useEffect(() => {
@@ -423,22 +556,39 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
     const { wins } = scores(s);
     if (online) {
       update((d) => recordBattle(d, s, wins, sum.winner, { me: online.me, key: online.key, end: online.end }));
-      sound.play(sum.winner === null ? 'draw' : sum.winner === online.me ? 'fanfare' : 'lose');
+      sound.play(sum.winner === null ? 'draw' : viewerWon ? finaleSound(fk) : 'lose');
       return;
     }
     update((d) => recordBattle(d, s, wins, battleWinner(s)));
     transport.dispatch({ type: 'markRecorded' });
-    sound.play(sum.winner === null ? 'draw' : s.kind === 'cpu' && sum.winner === 1 ? 'lose' : 'fanfare');
+    sound.play(sum.winner === null ? 'draw' : viewerWon ? finaleSound(fk) : 'lose');
     // オンライン対戦は対戦ごと（onlineKey）に1回だけ記録する
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [s.recorded, onlineKey, transport, update, sum.winner]);
   const showRank = s.dataVersion === data.meta.dataVersion;
   const again = () => go(`/battle/new?kind=${s.kind}`);
   const headline = sum.winner === null ? '引き分け！' : `${s.players[sum.winner].name} の勝利！`;
+  const winnerName = sum.winner === null ? '' : s.players[sum.winner].name;
+  const finale = sum.winner === null
+    ? { title: 'DRAW', sub: '引き分け！', tone: 'draw' as const, ms: 1600 }
+    : !viewerWon
+      ? { title: 'GAME SET', sub: `${winnerName} の勝利。次こそリベンジ！`, tone: 'plain' as const, ms: 2200 }
+      : fk === 'perfect'
+        ? { title: 'PERFECT WIN', sub: `${winnerName} の7戦全勝！`, tone: 'rainbow' as const, ms: 3600 }
+        : fk === 'comeback'
+          ? { title: 'COMEBACK VICTORY', sub: `${winnerName} の逆転勝利！`, tone: 'gold' as const, ms: 3200 }
+          : { title: 'VICTORY', sub: `${winnerName} の勝利！`, tone: 'gold' as const, ms: 3000 };
   return (
     <div className="page result-screen" data-testid="result-screen">
+      {finaleOn && (
+        <>
+          {viewerWon && fx.mul > 0 && <div className="fx-rays" aria-hidden="true" />}
+          {viewerWon && fx.mul > 0 && <Confetti count={Math.round((fk === 'perfect' ? 140 : 90) * fx.mul)} ms={finale.ms * fx.scale} />}
+          <CutIn testId="finale-cutin" title={finale.title} sub={finale.sub} tone={finale.tone} ms={finale.ms * fx.scale} blocking onDone={() => setFinaleOn(false)} />
+        </>
+      )}
       <TopBar title="対戦結果" back={online ? online.back : '/'} />
-      <div className={`result-hero ${sum.winner === null ? 'draw' : `w${sum.winner}`}`}>
+      <div className={`result-hero ${sum.winner === null ? 'draw' : `w${sum.winner}`} ${fk === 'perfect' ? 'perfect' : fk === 'comeback' ? 'comeback' : ''}`}>
         <div className="trophy">{sum.winner === null ? '🤝' : '🏆'}</div>
         <h2 data-testid="winner">{headline}</h2>
         {online?.note && <p className="result-note" data-testid="end-note">{online.note}</p>}
