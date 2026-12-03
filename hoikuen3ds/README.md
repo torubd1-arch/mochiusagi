@@ -155,7 +155,7 @@ wsl -d Ubuntu -u root -- bash /mnt/c/mycode/mochiusagi/hoikuen3ds/tools/check_al
 
 偽物の `love`（画面・音なし）でゲームを動かし、自動プレイヤーが実際の入力（スライドパッド相当の移動・A/B/START・タッチ）で遊びます。
 
-**結果（2026-12-01）：26 PASS / 0 FAIL、文字検査 OK（450 個の文字列がすべて JIS X 0208 内・漢字は小2まで）、ビルド結果検査 OK**
+**結果（2026-12-03）：26 PASS / 0 FAIL、文字検査 OK（458 個の文字列がすべて JIS X 0208 内・漢字は小2まで）、ビルド結果検査 OK**
 
 | 確認項目 | テスト |
 |---|---|
