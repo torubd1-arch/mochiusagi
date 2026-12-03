@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "takatsuki-1573",
+  "year": 1573,
+  "date_text": "天正元年（1573）",
+  "title": "高山右近が高槻城主になる",
+  "description": "和田惟長が高山飛騨守・右近父子と争って高槻城を追われ、まもなく{{warlord:takayama-ukon}}が城主となった。",
+  "certainty": "fact",
+  "refs": [
+    "castle:takatsuki",
+    "warlord:takayama-ukon"
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    }
+  ]
+}

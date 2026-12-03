@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "suita-kinzei",
+  "title": "吹田の旧家に、秀吉・家康・秀頼の「禁制」が残っていた",
+  "body": "吹田村の橋本家には、羽柴秀吉（1582）、徳川家康（1600）、豊臣秀頼（1614）などが出した禁制が伝わっています。吹田市立博物館は、京・西国・大坂を結ぶ吹田の住民が、戦のたびに安全の保証を求めたものと考えています。",
+  "refs": [
+    "warlord:toyotomi-hideyoshi",
+    "warlord:tokugawa-ieyasu",
+    "warlord:toyotomi-hideyori",
+    "station:jr-suita"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "suita-museum-tayori93",
+      "locator": "p.2-4"
+    }
+  ]
+}

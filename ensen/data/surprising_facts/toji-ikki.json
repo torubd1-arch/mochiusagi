@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "toji-ikki",
+  "title": "東寺の金堂を焼いたのは、戦国武将ではなく土一揆だった",
+  "body": "応仁の乱の戦禍を免れた{{spot:toji}}でしたが、文明18年（1486）の土一揆で金堂・講堂などを焼失しました。東寺は「創建以来もっとも大きな痛手」と記しています。いまの金堂は、約100年後の慶長8年（1603）の再建です。",
+  "refs": [
+    "spot:toji",
+    "station:jr-kyoto"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "toji-history"
+    },
+    {
+      "source": "toji-kondo"
+    }
+  ]
+}

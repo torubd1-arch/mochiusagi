@@ -1,0 +1,48 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "sojiji-ibaraki",
+  "name": "総持寺（茨木）",
+  "kana": "そうじじ",
+  "kind": "寺院",
+  "address": "大阪府茨木市総持寺1丁目6-1",
+  "lat": 34.828777,
+  "lng": 135.581207,
+  "background": [
+    {
+      "p": "藤原山蔭が開いたとされる寺で、天皇の勅願寺として栄えた。戦国時代に境内が織田信長の砦となり、茨木合戦の兵火で伽藍が焼けたとされる。文化庁の日本遺産ポータルは「織田信長の焼き討ちに遭い」と記す。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    },
+    {
+      "p": "慶長8年（1603）、豊臣秀頼の命により片桐且元が再建奉行となって伽藍が再建された。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（慶長8年の再建、市指定文化財）",
+  "sources": [
+    {
+      "source": "saikoku-sojiji"
+    },
+    {
+      "source": "japanheritage-sojiji"
+    },
+    {
+      "source": "wp-sojiji-ibaraki"
+    }
+  ],
+  "notes": "西国三十三所第22番札所。座標は国土地理院の住所検索による。"
+}

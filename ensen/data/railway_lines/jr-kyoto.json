@@ -1,0 +1,33 @@
+{
+  "id": "jr-kyoto",
+  "status": "published",
+  "updated": "2026-12-03",
+  "name": "JR京都線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#0072bc",
+  "prefectures": [
+    "大阪府",
+    "京都府"
+  ],
+  "stations": [
+    "station:jr-osaka",
+    "station:jr-shin-osaka",
+    "station:jr-higashiyodogawa",
+    "station:jr-suita",
+    "station:jr-kishibe",
+    "station:jr-senrioka",
+    "station:jr-ibaraki",
+    "station:jr-sojiji",
+    "station:jr-settsu-tonda",
+    "station:jr-takatsuki",
+    "station:jr-shimamoto",
+    "station:jr-yamazaki",
+    "station:jr-nagaokakyo",
+    "station:jr-mukomachi",
+    "station:jr-katsuragawa",
+    "station:jr-nishioji",
+    "station:jr-kyoto"
+  ],
+  "data_source": "JR西日本 JR京都線（東海道本線）の大阪〜京都間の駅順"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-suita",
+  "status": "published",
+  "updated": "2026-12-03",
+  "name": "吹田",
+  "kana": "すいた",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "吹田市",
+  "lat": 34.76322,
+  "lng": 135.523765,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "戦国の吹田は、京と西国を結ぶ要衝だった"
+}

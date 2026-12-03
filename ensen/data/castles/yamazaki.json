@@ -1,0 +1,69 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "yamazaki",
+  "name": "山崎城",
+  "kana": "やまざきじょう",
+  "aliases": [
+    "宝寺城",
+    "天王山城"
+  ],
+  "address": "京都府乙訓郡大山崎町（天王山山頂）",
+  "lat": 34.901872,
+  "lng": 135.676316,
+  "castle_type": "山城",
+  "built": "天正10年（1582）",
+  "builder": "羽柴秀吉",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "from": 1582,
+      "to": 1583,
+      "period": "天正10年（1582）〜",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        },
+        {
+          "source": "wp-tennozan"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天王山（標高270.4m）は大阪平野から京都盆地に入る関門をなす山で、山上には度々城が築かれた。今日残る城跡は、羽柴秀吉が山崎合戦の直後に築いたもので、大山崎町は「天下統一の出発点になった城」と紹介している。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        }
+      ]
+    },
+    {
+      "p": "秀吉は翌年に大坂城に移るまで、この城を本拠とした。山麓の宝積寺も含めて城郭として利用したと考えられている。",
+      "sources": [
+        {
+          "source": "wp-tennozan"
+        },
+        {
+          "source": "wp-yamazaki-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "山頂付近に天守台跡、門跡、井戸跡、土塁跡、礎石などが残る。山崎駅から天王山ハイキングコースで片道約1時間。",
+  "remains": "天守台跡・門跡・井戸跡・土塁跡・礎石",
+  "remains_exist": "一部あり",
+  "sources": [
+    {
+      "source": "oyamazaki-yamazakijo"
+    },
+    {
+      "source": "wp-yamazaki-jo"
+    },
+    {
+      "source": "wp-tennozan"
+    }
+  ],
+  "notes": "座標は Wikipedia「山崎城 (山城国)」の記事の座標。"
+}

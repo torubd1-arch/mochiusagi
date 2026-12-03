@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "suita-1582",
+  "year": 1582,
+  "date_text": "天正10年（1582）10月",
+  "title": "羽柴秀吉が吹田津に禁制を出す",
+  "description": "神崎川の水運の要衝・吹田津あてに羽柴秀吉の禁制が出された（橋本家文書）。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:toyotomi-hideyoshi",
+    "station:jr-suita"
+  ],
+  "sources": [
+    {
+      "source": "suita-museum-tayori93",
+      "locator": "p.2-3"
+    }
+  ]
+}

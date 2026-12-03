@@ -5,7 +5,8 @@
   "name": "大阪",
   "kana": "おおさか",
   "lines": [
-    "line:jr-osaka-loop"
+    "line:jr-osaka-loop",
+    "line:jr-kyoto"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市北区",

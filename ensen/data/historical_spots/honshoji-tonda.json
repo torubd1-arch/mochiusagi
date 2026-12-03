@@ -1,0 +1,46 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "honshoji-tonda",
+  "name": "本照寺（富田御坊）",
+  "kana": "ほんしょうじ",
+  "kind": "寺院",
+  "address": "大阪府高槻市富田町4丁目4-27",
+  "lat": 34.830315,
+  "lng": 135.594299,
+  "background": [
+    {
+      "p": "応永34年（1427）に本願寺7世存如が創建し、もとは光照寺と称した。富田はかつて寺内町として発展した町で、多くの寺社や町家の町並みが今も残る。",
+      "sources": [
+        {
+          "source": "takatsuki-honshoji"
+        },
+        {
+          "source": "takatsuki-machiya-course"
+        }
+      ]
+    },
+    {
+      "p": "富田では天文元年（1532）の一向宗弾圧で、道場や寺内町の門徒の家々が焼き払われたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kyogyoji-takatsuki"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（寛政10年・1798）、山門、東門、鐘楼（いずれも市指定文化財）",
+  "sources": [
+    {
+      "source": "takatsuki-honshoji"
+    },
+    {
+      "source": "takatsuki-machiya-course"
+    },
+    {
+      "source": "wp-kyogyoji-takatsuki"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索による。"
+}

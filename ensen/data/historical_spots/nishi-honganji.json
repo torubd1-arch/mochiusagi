@@ -1,0 +1,38 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "nishi-honganji",
+  "name": "西本願寺（本願寺）",
+  "kana": "にしほんがんじ",
+  "kind": "寺院",
+  "address": "京都府京都市下京区堀川通花屋町下る",
+  "lat": 34.991833,
+  "lng": 135.751046,
+  "background": [
+    {
+      "p": "織田信長との石山合戦の後、本願寺は天正13年（1585）に豊臣秀吉から大坂天満に寺地を与えられ、さらに天正19年（1591）に京都堀川七条に寺地を与えられて移転した。",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        }
+      ]
+    },
+    {
+      "p": "本願寺派の資料は、顕如が紀州鷺森・和泉貝塚・大坂天満を経て、天正19年（1591）に京都の現在地に寺基を定めたと記す。",
+      "sources": [
+        {
+          "source": "hongwanji-kousha"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "higashihonganji-history"
+    },
+    {
+      "source": "hongwanji-kousha"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（© OpenStreetMap contributors）による。"
+}

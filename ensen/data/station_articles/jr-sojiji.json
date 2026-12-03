@@ -1,0 +1,50 @@
+{
+  "id": "jr-sojiji",
+  "status": "published",
+  "updated": "2026-12-03",
+  "station": "station:jr-sojiji",
+  "catchcopy": "信長の兵火で焼け、秀頼が再建した観音霊場",
+  "body": [
+    {
+      "h": "総持寺",
+      "p": "JR総持寺駅の東約300mに、西国三十三所第22番札所の{{spot:sojiji-ibaraki}}があります。藤原山蔭が開いたとされ、天皇の勅願寺として栄えた寺です。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    },
+    {
+      "h": "茨木合戦の兵火",
+      "p": "戦国時代、境内は織田信長の砦となり、茨木合戦の兵火で伽藍が焼けたとされます。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    },
+    {
+      "h": "秀頼と且元の再建",
+      "p": "慶長8年（1603）、豊臣秀頼の命で{{warlord:katagiri-katsumoto}}が再建奉行となり、伽藍が再建されました。この年は、京都の東寺の金堂も同じく秀頼の寄進・且元の奉行で再建されています。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "toji-kondo"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
+}

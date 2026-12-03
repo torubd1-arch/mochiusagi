@@ -1,0 +1,16 @@
+{
+  "id": "jr-shin-osaka",
+  "status": "unresearched",
+  "updated": "2026-12-03",
+  "name": "新大阪",
+  "kana": "しんおおさか",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.733966,
+  "lng": 135.501816,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "toji-1486",
+  "year": 1486,
+  "date_text": "文明18年（1486）",
+  "title": "文明の土一揆で東寺の金堂・講堂が焼失",
+  "description": "{{spot:toji}}の金堂・講堂・南大門などが土一揆で焼けた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:toji",
+    "station:jr-kyoto"
+  ],
+  "sources": [
+    {
+      "source": "toji-history"
+    }
+  ]
+}

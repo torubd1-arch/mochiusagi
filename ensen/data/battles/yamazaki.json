@@ -1,0 +1,116 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "yamazaki",
+  "name": "山崎の戦い",
+  "kana": "やまざきのたたかい",
+  "aliases": [
+    "山崎合戦",
+    "天正山崎合戦"
+  ],
+  "start": "天正10年（1582）6月13日",
+  "place": "山城国・摂津国の境の山崎（京都府大山崎町・大阪府島本町）から勝龍寺城（長岡京市）一帯",
+  "sides": [
+    {
+      "name": "羽柴秀吉",
+      "commanders": [
+        "warlord:toyotomi-hideyoshi",
+        "warlord:nakagawa-kiyohide",
+        "warlord:takayama-ukon"
+      ]
+    },
+    {
+      "name": "明智光秀",
+      "commanders": [
+        "warlord:akechi-mitsuhide"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "天正10年（1582）6月2日の本能寺の変で織田信長を討った明智光秀は、勝龍寺城を拠点として羽柴秀吉を迎え撃った。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
+        {
+          "source": "wp-yamazaki-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "戦いの舞台は、天王山のふもとを流れていた円明寺川（いまの小泉川）を挟んだ一帯とされる。光秀が本陣を置いたとされる「御坊塚」は、境野古墳群の境野1号墳と推定されている。",
+      "sources": [
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "p": "茨木城主の中川清秀は秀吉方について、明智軍を破る戦功をあげた。",
+      "sources": [
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "p": "秀吉の本陣は天王山のふもとの宝積寺に置かれたと一般に言われるが、同時代の史料にはその記述がないとの指摘もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-yamazaki-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "秀吉軍が勝ち、光秀は勝龍寺城に退却して最期の夜を過ごした。夜のうちに城を出て坂本城へ向かう途中、落ち武者狩りに討たれた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "勝った秀吉は天王山に山崎城を築いた。大山崎町はこれを「天下統一の出発点になった城」と紹介している。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        },
+        {
+          "source": "oyamazaki-history"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）10月、秀吉は神崎川の水運の要衝・吹田津に禁制を出している。吹田市立博物館は、山崎城の建設を急いでいた時期で、淀川・神崎川の水路が物資の輸送路として重要だったためと考えている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "suita-museum-tayori93",
+          "locator": "p.2-3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "oyamazaki-kassen-course"
+    },
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "oyamazaki-history"
+    },
+    {
+      "source": "wp-yamazaki-battle"
+    }
+  ]
+}

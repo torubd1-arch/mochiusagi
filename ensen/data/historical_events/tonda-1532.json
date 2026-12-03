@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-03",
+  "id": "tonda-1532",
+  "year": 1532,
+  "date_text": "天文元年（1532）",
+  "title": "富田の寺内町が焼き払われたと伝わる",
+  "description": "一向宗弾圧で、富田の道場と寺内町の門徒の家々が焼き払われたと伝えられる。",
+  "certainty": "tradition",
+  "refs": [
+    "spot:honshoji-tonda"
+  ],
+  "sources": [
+    {
+      "source": "wp-kyogyoji-takatsuki"
+    }
+  ]
+}

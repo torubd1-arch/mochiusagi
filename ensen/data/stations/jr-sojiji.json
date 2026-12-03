@@ -1,0 +1,17 @@
+{
+  "id": "jr-sojiji",
+  "status": "published",
+  "updated": "2026-12-03",
+  "name": "JR総持寺",
+  "kana": "じぇいあーるそうじじ",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "茨木市",
+  "lat": 34.82852,
+  "lng": 135.577675,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "信長の兵火で焼け、秀頼が再建した観音霊場"
+}
