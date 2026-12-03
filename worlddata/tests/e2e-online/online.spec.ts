@@ -283,9 +283,11 @@ test('降参と、双方の同意による再戦（同じモード・モード�
 test('対戦相手の参加待ち・メニュー表示・既存メニューも残っている', async ({ browser, baseURL }) => {
   const p = await newPlayer(browser, 'phone', baseURL as string);
   await p.page.goto('/');
-  for (let i = 1; i <= 9; i++) await expect(p.page.getByTestId(`menu-${i}`)).toBeVisible();
-  await expect(p.page.getByTestId('menu-4')).toContainText('オンライン対戦');
-  await p.page.getByTestId('menu-4').click();
+  for (const id of ['mode-online', 'mode-local', 'mode-cpu', 'mini-quiz', 'zukan', 'ranking', 'collection', 'records', 'settings']) {
+    await expect(p.page.getByTestId(id)).toBeVisible();
+  }
+  await expect(p.page.getByTestId('mode-online')).toContainText('オンライン対戦');
+  await p.page.getByTestId('mode-online').click();
   for (const id of ['create', 'join', 'resume', 'help', 'back']) await expect(p.page.getByTestId(`online-${id}`)).toBeVisible();
   await p.page.screenshot({ path: `${SHOTS}/online-menu-phone.png` });
   await p.page.getByTestId('online-help').click();

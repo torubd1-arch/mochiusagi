@@ -34,7 +34,10 @@ test('トップ画面とメニュー', async ({ page }, info) => {
   page.on('pageerror', (e) => errors.push(String(e)));
   await fresh(page);
   await expect(page.locator('.logo-ja')).toHaveText('地球データバトル');
-  for (let i = 1; i <= 8; i++) await expect(page.getByTestId(`menu-${i}`)).toBeVisible();
+  for (const id of ['mode-online', 'mode-local', 'mode-cpu', 'mini-quiz', 'zukan', 'ranking', 'collection', 'records', 'settings']) {
+    await expect(page.getByTestId(id)).toBeVisible();
+  }
+  await expect(page.getByTestId('mode-online')).toContainText('オンライン対戦');
   await noHorizontalOverflow(page);
   await page.screenshot({ path: `${SHOTS}/${info.project.name}-home.png` });
   expect(errors).toEqual([]);
