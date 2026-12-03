@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "takatsuki-1581",
+  "year": 1581,
+  "date_text": "天正9年（1581）",
+  "title": "高槻城下で盛大な復活祭",
+  "description": "イエズス会の巡察師ヴァリニャーノを迎え、{{castle:takatsuki}}の城下で復活祭が催された。",
+  "certainty": "fact",
+  "refs": [
+    "castle:takatsuki",
+    "warlord:takayama-ukon"
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "hosokawa-fujitaka",
+  "name": "細川藤孝",
+  "kana": "ほそかわふじたか",
+  "aliases": [
+    "細川幽斎"
+  ],
+  "career": [
+    {
+      "p": "元亀2年（1571）、織田信長の命を受け、京都防衛の要衝にある勝龍寺城を当時最先端の城郭に改修した。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）、信長から桂川西岸一帯を一元的に支配する「一職」を与えられた。礼に参上しなかった物集女城（向日市）の物集女宗入は、藤孝の重臣らによって勝龍寺城下で誘殺されたと伝えられる。",
+      "sources": [
+        {
+          "source": "muko-mozume"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、嫡男の忠興と明智光秀の娘たま（のちの細川ガラシャ）の婚礼が勝龍寺城で挙げられた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正9年（1581）に丹後へ移り、勝龍寺城を離れた。",
+      "sources": [
+        {
+          "source": "wp-shoryuji-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "muko-mozume"
+    },
+    {
+      "source": "wp-shoryuji-jo"
+    }
+  ]
+}

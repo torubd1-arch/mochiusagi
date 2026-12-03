@@ -1,0 +1,51 @@
+{
+  "id": "jr-kyoto",
+  "status": "review",
+  "updated": "2026-12-03",
+  "station": "station:jr-kyoto",
+  "catchcopy": "土一揆で焼けた東寺と、秀吉・家康がかかわった東西の本願寺",
+  "body": [
+    {
+      "h": "東寺と文明の土一揆",
+      "p": "京都駅の南西約1kmの{{spot:toji}}は、応仁の乱の戦禍は免れましたが、文明18年（1486）の土一揆で金堂・講堂などを焼失しました。東寺は「創建以来もっとも大きな痛手」と記しています。",
+      "sources": [
+        {
+          "source": "toji-history"
+        }
+      ]
+    },
+    {
+      "h": "秀頼の金堂",
+      "p": "いまの金堂（国宝）は、約100年後の慶長8年（1603）に再建されたものです。豊臣秀頼の寄進により、片桐且元が奉行を務めました。",
+      "sources": [
+        {
+          "source": "toji-kondo"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    },
+    {
+      "h": "西本願寺",
+      "p": "織田信長との石山合戦の後、本願寺は豊臣秀吉から寺地を与えられ、天正19年（1591）に京都堀川七条に移りました。いまの{{spot:nishi-honganji}}です（京都駅の北西約1km）。",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        },
+        {
+          "source": "hongwanji-kousha"
+        }
+      ]
+    },
+    {
+      "h": "東本願寺",
+      "p": "顕如の長男・教如は、関ヶ原の戦いを経た慶長7年（1602）に徳川家康から烏丸六条・七条間の地を寄進され、新たな本願寺を創立しました。京都駅から北へ約600mの{{spot:higashi-honganji}}です。",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        }
+      ]
+    }
+  ]
+}

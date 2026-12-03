@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "shoryuji-1578",
+  "year": 1578,
+  "date_text": "天正6年（1578）",
+  "title": "細川忠興とたま（細川ガラシャ）が勝龍寺城で婚礼",
+  "description": "明智光秀の娘たまが細川忠興に嫁ぎ、{{castle:shoryuji}}で婚礼が挙げられた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:shoryuji",
+    "warlord:hosokawa-fujitaka",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    }
+  ]
+}

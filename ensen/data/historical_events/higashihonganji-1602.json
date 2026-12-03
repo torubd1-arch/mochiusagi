@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "higashihonganji-1602",
+  "year": 1602,
+  "date_text": "慶長7年（1602）",
+  "title": "徳川家康が教如に寺地を寄進",
+  "description": "教如が徳川家康から京都烏丸六条・七条間の地を寄進され、のちに{{spot:higashi-honganji}}を創立した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:higashi-honganji",
+    "warlord:tokugawa-ieyasu"
+  ],
+  "sources": [
+    {
+      "source": "higashihonganji-history"
+    }
+  ]
+}

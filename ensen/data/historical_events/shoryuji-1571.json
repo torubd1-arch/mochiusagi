@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "shoryuji-1571",
+  "year": 1571,
+  "date_text": "元亀2年（1571）",
+  "title": "細川藤孝が勝龍寺城を改修",
+  "description": "{{warlord:hosokawa-fujitaka}}が信長の命で{{castle:shoryuji}}を改修した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:shoryuji",
+    "warlord:hosokawa-fujitaka"
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    }
+  ]
+}

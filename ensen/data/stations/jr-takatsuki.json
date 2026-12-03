@@ -1,0 +1,17 @@
+{
+  "id": "jr-takatsuki",
+  "status": "review",
+  "updated": "2026-12-03",
+  "name": "高槻",
+  "kana": "たかつき",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "高槻市",
+  "lat": 34.851245,
+  "lng": 135.61711,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "和田惟政と高山右近の城、石垣は鉄道に生まれ変わった"
+}

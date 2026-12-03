@@ -1,0 +1,49 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "hoshakuji",
+  "name": "宝積寺（宝寺）",
+  "kana": "ほうしゃくじ",
+  "kind": "寺院",
+  "address": "京都府乙訓郡大山崎町銭原1",
+  "lat": 34.895287,
+  "lng": 135.678317,
+  "background": [
+    {
+      "p": "天王山麓にある真言宗の古刹。羽柴秀吉が山崎合戦に勝って山崎城を築いた後に建立したとされる三重塔（重要文化財）がある。秀吉が腰かけたであろうという「出世石」も残る。",
+      "sources": [
+        {
+          "source": "oyamazaki-bunkazai"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "p": "山崎の戦いで秀吉の本陣が置かれたと一般に言われるが、同時代の史料にはその記述がないとの指摘もある。秀吉は山崎城在城中、宝積寺も含めて城郭として利用したと考えられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-yamazaki-battle"
+        },
+        {
+          "source": "wp-yamazaki-jo"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三重塔（桃山時代・重要文化財）、出世石",
+  "sources": [
+    {
+      "source": "oyamazaki-hoshakuji"
+    },
+    {
+      "source": "oyamazaki-bunkazai"
+    },
+    {
+      "source": "oyamazaki-kassen-course"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（© OpenStreetMap contributors）による。"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "ibaraki-1617",
+  "year": 1617,
+  "date_text": "元和3年（1617）",
+  "title": "茨木城が取り壊される",
+  "description": "一国一城令によって{{castle:ibaraki}}が取り壊された（元和2年・1616とする資料もある）。",
+  "certainty": "theory",
+  "refs": [
+    "castle:ibaraki"
+  ],
+  "sources": [
+    {
+      "source": "ibaraki-rekishi-chusei",
+      "locator": "p.6"
+    },
+    {
+      "source": "wp-ibaraki-jo"
+    }
+  ]
+}

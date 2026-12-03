@@ -1,0 +1,45 @@
+{
+  "id": "jr-nagaokakyo",
+  "status": "review",
+  "updated": "2026-12-03",
+  "station": "station:jr-nagaokakyo",
+  "catchcopy": "明智光秀が最期の夜を過ごし、ガラシャが嫁いだ城",
+  "body": [
+    {
+      "h": "勝龍寺城",
+      "p": "長岡京駅の南東約600mに{{castle:shoryuji}}跡（勝竜寺城公園）があります。元亀2年（1571）、{{warlord:hosokawa-fujitaka}}が織田信長の命で、京都防衛の要衝にあったこの城を改修しました。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "h": "安土城より早い瓦と石垣",
+      "p": "発掘調査で、安土城の築城（1576）より早く瓦や石垣が使われていたことが確認され、「天主」があったことも分かりました。長岡京市は「近世城郭の原点」と紹介しています。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "h": "ガラシャの輿入れ",
+      "p": "天正6年（1578）、{{warlord:akechi-mitsuhide}}の娘たま（のちの細川ガラシャ）が藤孝の嫡男・忠興に嫁ぎ、婚礼はこの城で挙げられました。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "h": "光秀の最期の城",
+      "p": "天正10年（1582）、本能寺の変の後、光秀はこの城を拠点に秀吉を迎え撃ちました。山崎の戦いに敗れて退却し、最期の夜を過ごしたのち、北門から坂本城を目指して脱出したと伝わります。北門には当時の石垣や門の礎石が残っています。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ]
+}

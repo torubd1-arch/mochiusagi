@@ -1,0 +1,17 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "takatsuki-tenshu",
+  "title": "高槻城の「天主」は、記録上で国内3番目に古い",
+  "body": "天正元年（1573）の争いの記録（『兼見卿記』）に登場する{{castle:takatsuki}}の「天主」は、足利義昭の旧二条城、明智光秀の坂本城に続き、記録上3番目に古いものとされます。",
+  "refs": [
+    "castle:takatsuki",
+    "warlord:wada-koremasa"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    }
+  ]
+}

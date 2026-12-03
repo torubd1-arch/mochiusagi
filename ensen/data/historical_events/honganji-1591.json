@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "honganji-1591",
+  "year": 1591,
+  "date_text": "天正19年（1591）",
+  "title": "本願寺が京都堀川七条に移る",
+  "description": "豊臣秀吉から寺地を与えられ、本願寺が京都に移った（{{spot:nishi-honganji}}）。",
+  "certainty": "fact",
+  "refs": [
+    "spot:nishi-honganji",
+    "warlord:kennyo",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "higashihonganji-history"
+    },
+    {
+      "source": "hongwanji-kousha"
+    }
+  ]
+}

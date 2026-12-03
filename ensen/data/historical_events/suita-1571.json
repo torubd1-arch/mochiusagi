@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "suita-1571",
+  "year": 1571,
+  "date_text": "1571年",
+  "title": "和田惟政が吹田氏を滅ぼす",
+  "description": "吹田城を本拠とした国人吹田氏が、織田信長配下の{{warlord:wada-koremasa}}に滅ぼされた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:wada-koremasa",
+    "station:jr-suita"
+  ],
+  "sources": [
+    {
+      "source": "suita-history"
+    }
+  ]
+}

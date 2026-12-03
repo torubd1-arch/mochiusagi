@@ -1,0 +1,17 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "shoryuji-genten",
+  "title": "勝龍寺城は、安土城より早く瓦と石垣を使っていた",
+  "body": "{{castle:shoryuji}}の発掘調査で、天正4年（1576）の安土城築城より前に、すでに瓦や石垣が使われていたことが確認されました。「天主」もあったことが分かり、長岡京市は「近世城郭の原点」と紹介しています。",
+  "refs": [
+    "castle:shoryuji",
+    "station:jr-nagaokakyo"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "sojiji-1603",
+  "year": 1603,
+  "date_text": "慶長8年（1603）",
+  "title": "総持寺の伽藍が再建される",
+  "description": "豊臣秀頼の命により片桐且元が再建奉行となり、{{spot:sojiji-ibaraki}}の伽藍が再建された。",
+  "certainty": "fact",
+  "refs": [
+    "spot:sojiji-ibaraki",
+    "warlord:toyotomi-hideyori",
+    "warlord:katagiri-katsumoto"
+  ],
+  "sources": [
+    {
+      "source": "saikoku-sojiji"
+    },
+    {
+      "source": "japanheritage-sojiji"
+    }
+  ]
+}

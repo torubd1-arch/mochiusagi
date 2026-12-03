@@ -1,0 +1,48 @@
+{
+  "id": "jr-yamazaki",
+  "status": "review",
+  "updated": "2026-12-03",
+  "station": "station:jr-yamazaki",
+  "catchcopy": "「天下分け目の天王山」のふもとの駅",
+  "body": [
+    {
+      "h": "山崎の戦い",
+      "p": "天正10年（1582）、本能寺の変で信長を討った明智光秀と、引き返してきた羽柴秀吉がこの一帯で戦いました（{{battle:yamazaki}}）。舞台は天王山のふもとを流れていた円明寺川（いまの小泉川）を挟んだ一帯とされます。",
+      "sources": [
+        {
+          "source": "oyamazaki-kassen-course"
+        },
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "h": "宝積寺",
+      "p": "駅から天王山へ登る途中に{{spot:hoshakuji}}があります。秀吉が山崎合戦に勝って山崎城を築いた後に建立したとされる三重塔（重要文化財）や、秀吉が腰かけたであろうという「出世石」があります。秀吉の本陣が置かれたとも言われますが、同時代の史料には記述がないとの指摘もあります。",
+      "sources": [
+        {
+          "source": "oyamazaki-bunkazai"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        },
+        {
+          "source": "wp-yamazaki-battle"
+        }
+      ]
+    },
+    {
+      "h": "天王山の山崎城",
+      "p": "天王山の山頂には、秀吉が山崎合戦の直後に築いた{{castle:yamazaki}}の跡があり、天守台跡・井戸跡・土塁跡・礎石などが残ります。大山崎町は「天下統一の出発点になった城」と紹介しています。ハイキングコースで片道約1時間です。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        },
+        {
+          "source": "oyamazaki-history"
+        }
+      ]
+    }
+  ]
+}

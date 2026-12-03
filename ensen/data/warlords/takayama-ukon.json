@@ -1,0 +1,55 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "takayama-ukon",
+  "name": "高山右近",
+  "kana": "たかやまうこん",
+  "career": [
+    {
+      "p": "天正元年（1573）、父の高山飛騨守とともに和田惟長と争い、まもなく高槻城主となった。キリシタン大名として城下に教会を建て、高槻城を水堀と城壁で囲まれた堅固な城にした。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        },
+        {
+          "source": "takatsuki-joseki"
+        }
+      ]
+    },
+    {
+      "p": "荒木村重に従っていたが、村重が信長から離反した天正6年（1578）に信長の攻撃を受けて降伏し、許されて引き続き高槻城を任された。天正9年（1581）には城下で巡察師ヴァリニャーノを迎えた復活祭が催された。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の山崎の戦いでは、中川清秀とともに羽柴秀吉方の先鋒を務めたとされる。",
+      "sources": [
+        {
+          "source": "wp-takayama-ukon"
+        },
+        {
+          "source": "wp-yamazaki-battle"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）、播磨国明石へ移された。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    },
+    {
+      "source": "wp-takayama-ukon"
+    }
+  ]
+}

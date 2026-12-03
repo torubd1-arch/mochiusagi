@@ -1,0 +1,44 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "akechi-mitsuhide",
+  "name": "明智光秀",
+  "kana": "あけちみつひで",
+  "career": [
+    {
+      "p": "天正6年（1578）、信長のすすめで娘のたま（のちの細川ガラシャ）が細川忠興に嫁いだ。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）、本能寺の変で主君の織田信長を討ったのち、勝龍寺城を拠点として羽柴秀吉を迎え撃った。山崎の戦いでは御坊塚（境野1号墳と推定）に本陣を置いたとされる。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "p": "山崎の戦いに敗れて勝龍寺城に退却し、最期の夜を過ごした。夜のうちに城を脱出し、坂本城へ向かう途中で落ち武者狩りに討たれた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "oyamazaki-kassen-course"
+    }
+  ]
+}

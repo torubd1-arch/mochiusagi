@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "toji-1603",
+  "year": 1603,
+  "date_text": "慶長8年（1603）",
+  "title": "東寺の金堂が再建される",
+  "description": "{{spot:toji}}の金堂が約100年ぶりに再建された。豊臣秀頼の寄進により片桐且元が奉行を務めた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:toji",
+    "warlord:toyotomi-hideyori",
+    "warlord:katagiri-katsumoto"
+  ],
+  "sources": [
+    {
+      "source": "toji-kondo"
+    },
+    {
+      "source": "wp-toji"
+    }
+  ]
+}

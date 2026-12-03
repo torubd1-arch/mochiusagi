@@ -1,0 +1,21 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "suita-1614",
+  "year": 1614,
+  "date_text": "慶長19年（1614）",
+  "title": "大坂冬の陣で吹田の住民が禁制を求める",
+  "description": "豊臣秀頼の禁制が吹田津に出された。神崎川をはさんで、豊臣方に味方する中島の一揆と吹田側の徳川方が鉄砲を撃ち合ったと伝わる。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:toyotomi-hideyori",
+    "battle:osaka-fuyu",
+    "station:jr-suita"
+  ],
+  "sources": [
+    {
+      "source": "suita-museum-tayori93",
+      "locator": "p.2・p.4"
+    }
+  ]
+}

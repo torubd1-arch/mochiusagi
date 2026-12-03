@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "fumonji-1568",
+  "year": 1568,
+  "date_text": "永禄11年（1568）",
+  "title": "足利義栄が富田の普門寺で将軍に就任",
+  "description": "室町幕府14代将軍足利義栄が{{spot:fumonji-tonda}}の地で将軍に就任した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:fumonji-tonda",
+    "station:jr-settsu-tonda"
+  ],
+  "sources": [
+    {
+      "source": "takatsuki-fumonji"
+    }
+  ]
+}

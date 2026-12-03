@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "ibaraki-1577",
+  "year": 1577,
+  "date_text": "天正5年（1577）ごろ",
+  "title": "中川清秀が茨木城主になる",
+  "description": "{{warlord:nakagawa-kiyohide}}が{{castle:ibaraki}}の城主となった。",
+  "certainty": "fact",
+  "refs": [
+    "castle:ibaraki",
+    "warlord:nakagawa-kiyohide"
+  ],
+  "sources": [
+    {
+      "source": "ibaraki-rekishi-chusei",
+      "locator": "p.12"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-settsu-tonda",
+  "status": "review",
+  "updated": "2026-12-03",
+  "name": "摂津富田",
+  "kana": "せっつとんだ",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "高槻市",
+  "lat": 34.83768,
+  "lng": 135.59333,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "寺内町として栄えた富田で、将軍が誕生した"
+}

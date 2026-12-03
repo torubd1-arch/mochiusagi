@@ -1,0 +1,94 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "ibaraki",
+  "name": "茨木城",
+  "kana": "いばらきじょう",
+  "address": "大阪府茨木市片桐町（茨木小学校付近）",
+  "lat": 34.820183,
+  "lng": 135.570999,
+  "castle_type": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:nakagawa-kiyohide",
+      "from": 1577,
+      "to": 1583,
+      "period": "天正5年（1577）ごろ〜天正11年（1583）",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.12"
+        },
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:katagiri-katsumoto",
+      "from": 1601,
+      "to": 1615,
+      "period": "慶長6年（1601）〜（弟の貞隆とともに）",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6"
+        },
+        {
+          "source": "wp-ibaraki-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元亀2年（1571）の白井河原の合戦で茨木氏が滅び、のちに中川清秀が茨木城に入った。清秀は城だけでなく城下町の整備も行った。",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "年表・p.6"
+        },
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "p": "清秀が亡くなったあとは片桐且元らが城主となった。",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "p": "江戸幕府の「一国一城令」によって取り壊された。茨木市の冊子は元和3年（1617）、Wikipedia は元和2年（1616）とする。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei",
+          "locator": "p.6"
+        },
+        {
+          "source": "wp-ibaraki-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "城郭の中心は茨木小学校の場所にあったとされ、正門は復元された櫓門。茨木神社の東門は搦手門を移したものと伝わる。廃城後も町は在郷町として続いた。",
+  "remains": "移築と伝わる門（茨木神社東門・妙徳寺の門）",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "ibaraki-rekishi-chusei"
+    },
+    {
+      "source": "ibaraki-koho-2210"
+    },
+    {
+      "source": "wp-ibaraki-jo"
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（茨木市片桐町）による町の代表点。"
+}

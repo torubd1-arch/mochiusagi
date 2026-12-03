@@ -1,0 +1,24 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "suita-1579",
+  "year": 1579,
+  "date_text": "1579年",
+  "title": "吹田氏が滅びる",
+  "description": "荒木村重の子（博物館の資料では弟）が吹田氏の娘をめとって吹田を名乗っていたが、村重の謀反で夫妻も処刑された。",
+  "certainty": "theory",
+  "refs": [
+    "warlord:araki-murashige",
+    "battle:arioka-castle",
+    "station:jr-suita"
+  ],
+  "sources": [
+    {
+      "source": "suita-history"
+    },
+    {
+      "source": "suita-museum-tayori93",
+      "locator": "p.2"
+    }
+  ]
+}

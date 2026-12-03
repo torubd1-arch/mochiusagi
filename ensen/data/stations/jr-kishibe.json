@@ -1,0 +1,16 @@
+{
+  "id": "jr-kishibe",
+  "status": "unresearched",
+  "updated": "2026-12-03",
+  "name": "岸辺",
+  "kana": "きしべ",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "吹田市",
+  "lat": 34.776935,
+  "lng": 135.541325,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

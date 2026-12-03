@@ -1,0 +1,17 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "fumonji-shogun",
+  "title": "富田の寺で、室町幕府の将軍が誕生した",
+  "body": "永禄11年（1568）、室町幕府14代将軍の足利義栄は、摂津富田の{{spot:fumonji-tonda}}の地で将軍に就任しました。京都ではなく摂津の寺で将軍になったのです。",
+  "refs": [
+    "spot:fumonji-tonda",
+    "station:jr-settsu-tonda"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "takatsuki-fumonji"
+    }
+  ]
+}

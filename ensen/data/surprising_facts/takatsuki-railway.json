@@ -1,0 +1,20 @@
+{
+  "status": "review",
+  "updated": "2026-12-03",
+  "id": "takatsuki-railway",
+  "title": "高槻城の石垣は、いまのJR京都線を造る資材になった",
+  "body": "明治7年（1874）、京阪間の鉄道（いまのJR京都線）を建設するため、{{castle:takatsuki}}の石垣が破却され、資材に使われました。高槻市は「役目を終えた高槻城は、鉄道という明治の産業革命を支えることとなりました」と紹介しています。",
+  "refs": [
+    "castle:takatsuki",
+    "station:jr-takatsuki"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "takatsuki-castle-history"
+    },
+    {
+      "source": "takatsuki-joseki"
+    }
+  ]
+}

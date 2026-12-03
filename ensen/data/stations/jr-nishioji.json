@@ -1,0 +1,16 @@
+{
+  "id": "jr-nishioji",
+  "status": "unresearched",
+  "updated": "2026-12-03",
+  "name": "西大路",
+  "kana": "にしおおじ",
+  "lines": [
+    "line:jr-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市南区",
+  "lat": 34.98099,
+  "lng": 135.731493,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}
