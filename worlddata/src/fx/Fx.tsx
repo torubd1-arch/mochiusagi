@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { useFxLevel } from '../app/context';
 
-export type CutInTone = 'gold' | 'blue' | 'red' | 'rainbow' | 'plain' | 'draw';
+export type CutInTone = 'gold' | 'blue' | 'red' | 'rainbow' | 'plain' | 'draw' | 'lose';
 
 /** 演出レベルに加えて、OSの「視差効果を減らす」設定を尊重する */
 export function useFx(): { scale: number; mul: number; reduced: boolean } {

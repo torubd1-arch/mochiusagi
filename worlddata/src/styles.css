@@ -624,3 +624,5 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
 }
 /* 長い英字のカットイン（OVERWHELMING WIN など）は小さめにし、単語の区切りで折り返す */
 .fx-cutin-title.long { font-size: clamp(1.8rem, 9vw, 4rem); overflow-wrap: anywhere; }
+/* 負けた側の判定カットイン：金色ではなく落ち着いた青灰色 */
+.fx-cutin.tone-lose .fx-cutin-title { color: #a9bddb; text-shadow: 0 0 14px rgba(120, 150, 200, 0.5), 0 4px 0 #1d2f63; }
