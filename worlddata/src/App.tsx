@@ -11,6 +11,7 @@ import { OnlinePage } from './pages/Online';
 import { QuizPage } from './pages/Quiz';
 import { ComparePage, RankingDetail, RankingList } from './pages/Ranking';
 import { CountryDetail, ZukanList } from './pages/Zukan';
+import { FxPreview } from './pages/FxPreview';
 
 export function App() {
   const [data, setData] = useState<DataSet | null>(null);
@@ -42,6 +43,7 @@ function Routes() {
     case 'records': return <RecordsPage />;
     case 'settings': return <SettingsPage />;
     case 'sources': return <SourcesPage />;
+    case 'fx-preview': return <FxPreview />;
     default: return <Home />;
   }
 }
