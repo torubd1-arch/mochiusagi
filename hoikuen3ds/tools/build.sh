@@ -32,9 +32,18 @@ fi
 echo "$LP_3DSX_SHA256  $VENDOR/lovepotion.3dsx" | sha256sum -c -
 
 # 2. ゲームの zip（.love）
+#   3DS の LÖVE Potion 3.0.2 は PNG を読めないので、画像は tex3ds で t3x に変換して入れる
+#   （本家の nogame 画像と同じ -f rgba8888 -z auto）。3DS 用には PNG は入れない。
+TEX3DS="${DEVKITPRO:-/opt/devkitpro}/tools/bin/tex3ds"
 rm -rf "$DIST"
-mkdir -p "$DIST/sd/3ds/hoikuen"
-(cd "$ROOT/game" && zip -q -9 -r -X "$DIST/hoikuen.love" . -x "*.DS_Store")
+mkdir -p "$DIST/sd/3ds/hoikuen" "$DIST/stage"
+cp -r "$ROOT/game/." "$DIST/stage/"
+for png in "$DIST"/stage/assets/img/*.png; do
+  "$TEX3DS" -f rgba8888 -z auto -o "${png%.png}.t3x" "$png"
+  rm -f "$png"
+done
+(cd "$DIST/stage" && zip -q -9 -r -X "$DIST/hoikuen.love" . -x "*.DS_Store")
+rm -rf "$DIST/stage"
 
 # 3. タイトルとアイコン（SMDH）を差し替えた LÖVE Potion
 "$SMDHTOOL" --create "わくわく！ほいくえん" "ドタバタせんせいの1にち" "hoikuen3ds" "$ROOT/icon.png" "$DIST/hoikuen.smdh"
@@ -49,7 +58,10 @@ rm -f "$DIST/potion_patched.3dsx"
 LIST="$( (unzip -l "$DIST/sd/3ds/hoikuen/hoikuen.3dsx" 2>/dev/null || true) )"
 echo "$LIST" | grep -q " main.lua$" || { echo "main.lua が見つかりません"; exit 1; }
 echo "$LIST" | grep -q " conf.lua$" || { echo "conf.lua が見つかりません"; exit 1; }
-echo "$LIST" | grep -q " assets/img/atlas.png$" || { echo "atlas.png が見つかりません"; exit 1; }
+for img in atlas title bg_s1 bg_s2 bg_s3 bg_s4 bg_s5 bg_s6; do
+  echo "$LIST" | grep -q " assets/img/$img.t3x$" || { echo "$img.t3x が見つかりません"; exit 1; }
+done
+if echo "$LIST" | grep -q "\.png$"; then echo "PNG が残っています（3DS では読めない）"; exit 1; fi
 (unzip -tq "$DIST/sd/3ds/hoikuen/hoikuen.3dsx" 2>/dev/null || true) | tail -1
 ls -l "$DIST/sd/3ds/hoikuen/hoikuen.3dsx" "$DIST/hoikuen.love"
 echo "ビルド完了: dist/sd/3ds/hoikuen/hoikuen.3dsx"

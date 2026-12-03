@@ -508,8 +508,92 @@ test("長時間の繰り返しプレイ：5回続けても異常終了せず、�
   eq(env.log.newFontCount, 0, "3DS でフォントを新しく作った")
 end)
 
+test("画像：3DS では t3x を読み、PC では png を読む", function()
+  local env = boot()
+  local G = require("core.gfx")
+  check(G.atlas ~= nil and G.title ~= nil, "3DS で画像が読めていない")
+  eq(#G.errors, 0, "読み込みエラー")
+  local seen = {}
+  for _, p in ipairs(env.log.imagePaths) do seen[p] = true; check(p:match("%.t3x$"), "3DS で t3x 以外を読もうとした: " .. p) end
+  check(seen["assets/img/atlas.t3x"] and seen["assets/img/title.t3x"], "アトラス・タイトル絵")
+  startStage(env, 1, nil, 1)
+  check(G.bg ~= nil and seen ~= nil)
+  check(env.log.imagePaths[#env.log.imagePaths] == "assets/img/bg_s1.t3x", "背景を t3x で読んでいない")
+  local pc = boot(nil, { console = false })
+  for _, p in ipairs(pc.log.imagePaths) do check(p:match("%.png$"), "PC で png 以外を読んだ: " .. p) end
+end)
+
+test("スライドパッド：3DS では上に倒す（lefty が正）と上へ動く", function()
+  local stick = { x = 0, y = 0, held = {} }
+  local js = {
+    getGamepadAxis = function(self, a) if a == "leftx" then return stick.x end return stick.y end,
+    isGamepadDown = function(self, b) return stick.held[b] == true end,
+  }
+  local env = boot(nil, { joysticks = { js } })
+  local I = env.Input
+  -- 3DS の LÖVE Potion：上に倒すと lefty = +1
+  stick.x, stick.y = 0, 1
+  local x, y = I.axis()
+  check(y < -0.9 and math.abs(x) < 0.01, "上に倒したのに上へ動かない y=" .. y)
+  stick.x, stick.y = 0, -1
+  x, y = I.axis()
+  check(y > 0.9, "下に倒したのに下へ動かない")
+  stick.x, stick.y = 1, 0
+  x, y = I.axis()
+  check(x > 0.9 and math.abs(y) < 0.01, "右")
+  stick.x, stick.y = 0.1, -0.1
+  x, y = I.axis()
+  check(x == 0 and y == 0, "遊び（デッドゾーン）")
+  stick.x, stick.y = 0, 0
+  stick.held.dpup = true
+  x, y = I.axis()
+  eq(y, -1, "十字キー上")
+  -- ステージで実際に上へ歩く
+  local sc = startStage(env, 2, nil, 1)
+  stick.held.dpup = nil
+  stick.y = 1
+  local y0 = sc.player.y
+  for _ = 1, 20 do frame(env) end
+  check(sc.player.y < y0, "先生が上へ歩かない")
+end)
+
+test("ハイスコア：きろくを けすボタン（確認つき）で消え、再起動後も消えている", function()
+  local env = boot()
+  local Save = require("core.save")
+  Save.addRecord(env.app.save, { score = 5000, name = "てすと", rank = "B" })
+  env.app.save.plays = 3
+  Save.write(env.app.save)
+  env.app.scenes:go("ranking", {})
+  frame(env, true)
+  local sc = env.app.scenes.current
+  -- 「けす」ボタン → 確認が出る。「やめる」なら消えない
+  env.Input.pressRaw(230, 210, true); env.Input.releaseRaw(230, 210, true)
+  check(sc.confirm, "確認が出ない")
+  frame(env, true)
+  env.Input.padButton("a") -- 最初は「やめる」がえらばれている
+  check(not sc.confirm)
+  eq(#env.app.save.ranking, 1, "やめたのに消えた")
+  -- もう一度、こんどは「けす」
+  env.Input.pressRaw(230, 210, true); env.Input.releaseRaw(230, 210, true)
+  env.Input.pressRaw(100, 168, true); env.Input.releaseRaw(100, 168, true)
+  eq(#env.app.save.ranking, 0, "消えていない")
+  frame(env, true)
+  local env2 = boot(env.files)
+  eq(#env2.app.save.ranking, 0, "再起動したら戻った")
+  eq(env2.app.save.plays, 3, "あそんだ回数は残す")
+  -- 十字キーと A でも消せる・記録がないときは確認を出さない
+  env2.app.scenes:go("ranking", {})
+  frame(env2, true)
+  local sc2 = env2.app.scenes.current
+  env2.Input.padButton("dpright"); env2.Input.padButton("a")
+  check(not sc2.confirm and sc2.msg, "記録がないのに確認が出た")
+  frame(env2, true)
+end)
+
 test("画像が読めない環境でも止まらない", function()
   local env = boot(nil, { missingImages = true })
+  local G = require("core.gfx")
+  check(#G.errors > 0, "読めなかった理由が残っていない")
   for _ = 1, 30 do frame(env, true) end
   local sc = startStage(env, 1, nil, 1)
   for _ = 1, 600 do frame(env, true) end

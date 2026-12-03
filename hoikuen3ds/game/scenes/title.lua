@@ -79,7 +79,7 @@ function T:drawTop()
   local wob = math.sin(self.t * 2) * 2
   UI.panel(52, 14 + wob, 296, 72, { 1, 1, 1, 0.88 }, UI.PINK, 18)
   UI.center("わくわく！ほいくえん", 200, 22 + wob, 30, UI.RED, UI.WHITE)
-  UI.center("〜ドタバタせんせいの 1にち〜", 200, 60 + wob, 13, UI.ORANGE, UI.WHITE)
+  UI.center("ドタバタせんせいの 1にち", 200, 60 + wob, 13, UI.ORANGE, UI.WHITE)
   local best = self.app.save.ranking[1]
   if best then
     UI.text("ハイスコア " .. best.score .. "てん", 0, 96, 12, UI.INK, "center", 400, UI.WHITE)

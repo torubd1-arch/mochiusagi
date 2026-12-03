@@ -96,7 +96,7 @@ VARIANTS.toy = function(self)
     kidDraw = { x = 236, y = 222, scale = 4 },
     speech = { text = (TOY_NAMES[want] or "") .. "が いい！", icon = want },
     targets = { kidTarget(self, 172, 60, 140, 165) },
-    items = items, need = 1, wrongMsg = "それじゃ ないよ〜",
+    items = items, need = 1, wrongMsg = "それじゃ ないよー",
   }
 end
 
@@ -149,9 +149,9 @@ VARIANTS.drink = function(self)
     title = "のみものを あげよう", icon = "ic_cup", hint = "コップを わたしてあげよう",
     floor = outdoor and { 0.55, 0.82, 0.4 } or { 0.97, 0.85, 0.63 },
     kidDraw = { x = 236, y = 222, scale = 4 },
-    speech = { text = "のどが かわいた〜", icon = "o_cup" },
+    speech = { text = "のどが かわいたー", icon = "o_cup" },
     targets = { kidTarget(self, 172, 60, 140, 165) },
-    items = items, need = 1, wrongMsg = "それは のめないよ〜",
+    items = items, need = 1, wrongMsg = "それは のめないよー",
   }
 end
 

@@ -4,7 +4,7 @@ local F = {}
 
 function F.install(opts)
   opts = opts or {}
-  local log = { calls = 0, draws = 0, images = 0, quads = 0, newFontCount = 0, released = 0 }
+  local log = { calls = 0, draws = 0, images = 0, quads = 0, newFontCount = 0, released = 0, imagePaths = {} }
   local font = {}
   function font:getHeight() return 16 end
   function font:getWidth(s) return #tostring(s) * 6 end
@@ -37,7 +37,10 @@ function F.install(opts)
     getHeight = function() return 240 end,
     newImage = function(path)
       assert(type(path) == "string", "newImage にパス以外")
+      log.imagePaths[#log.imagePaths + 1] = path
       if opts.missingImages then error("no image") end
+      -- 本物の 3DS 版（LÖVE Potion 3.0.2）は t3x しか読めない
+      if opts.console ~= false and not path:match("%.t3x$") then error("Could not decode image: " .. path) end
       log.images = log.images + 1
       local img = { path = path }
       function img:setFilter() end
@@ -91,12 +94,12 @@ function F.install(opts)
   end
 
   _G.love = {
-    _console = opts.console == false and nil or "3DS",
+    _console = (opts.console ~= false) and "3DS" or nil,
     graphics = graphics,
     filesystem = filesystem,
     audio = { newSource = function(path) return source(path) end },
     timer = { getTime = function() return 0 end },
-    joystick = { getJoysticks = function() return {} end },
+    joystick = { getJoysticks = function() return opts.joysticks or {} end },
   }
   return { log = log, files = files, played = played }
 end
