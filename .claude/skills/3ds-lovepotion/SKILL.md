@@ -53,7 +53,7 @@ python tools/preview/render.py <出力先> C:/Windows/Fonts/BIZ-UDGothicB.ttc
 
 ## 実機で分かった落とし穴（必ず守る）
 
-1. **3DS 版は PNG を読めない**。画像読み込みは T3XHandler だけ → `build.sh` で `tex3ds -f rgba8888 -z auto -o x.t3x x.png` に変換して zip に入れ、`love._console` のときは `.t3x` を読む（PC では `.png`）。2026-12-01、hoikuen3ds で「足跡の影しか見えない」の原因。
+1. **3DS 版は PNG を読めない**。画像読み込みは T3XHandler だけ → `build.sh` で `tex3ds -f rgba8888 -z auto -o x.t3x x.png` に変換して zip に入れ、`love._console` のときは `.t3x` を読む（PC では `.png`）。2026-12-01、hoikuen3ds で「足跡の影しか見えない」の原因。t3x にして実機で表示されることを 2026-12-03 に確認済み。
 2. **フォントは1つだけ**作り、拡大率で大きさを変える。大きさごとに `love.graphics.newFont` を呼ぶと1つ約3MB の linear メモリを使い、data abort（An exception occurred）になる（ryouri3ds の実機クラッシュ）。
 3. **使えない文字**：JIS X 0208 外（`①②` など）、波ダッシュ「〜」(U+301C) は実機で化けた →「ー」を使う。絵文字も不可。
 4. **スティックの上下**：3DS 版 LÖVE Potion は lefty が上で正（PC と逆）→ 入力処理で 3DS のときだけ反転。
