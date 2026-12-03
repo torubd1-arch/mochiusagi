@@ -1,6 +1,6 @@
 {
   "id": "jr-settsu-tonda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-settsu-tonda",
   "catchcopy": "寺内町として栄えた富田で、将軍が誕生した",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }

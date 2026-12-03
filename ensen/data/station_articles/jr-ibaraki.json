@@ -1,6 +1,6 @@
 {
   "id": "jr-ibaraki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-ibaraki",
   "catchcopy": "中川清秀と片桐且元が城主だった、茨木城の城下町",
@@ -53,5 +53,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }

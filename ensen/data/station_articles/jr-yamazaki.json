@@ -1,6 +1,6 @@
 {
   "id": "jr-yamazaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-yamazaki",
   "catchcopy": "「天下分け目の天王山」のふもとの駅",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }

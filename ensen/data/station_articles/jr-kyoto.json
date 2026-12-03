@@ -1,6 +1,6 @@
 {
   "id": "jr-kyoto",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-kyoto",
   "catchcopy": "土一揆で焼けた東寺と、秀吉・家康がかかわった東西の本願寺",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }

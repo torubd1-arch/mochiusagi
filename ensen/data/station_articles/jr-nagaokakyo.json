@@ -1,6 +1,6 @@
 {
   "id": "jr-nagaokakyo",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-nagaokakyo",
   "catchcopy": "明智光秀が最期の夜を過ごし、ガラシャが嫁いだ城",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }

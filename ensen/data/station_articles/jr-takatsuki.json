@@ -1,6 +1,6 @@
 {
   "id": "jr-takatsuki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-03",
   "station": "station:jr-takatsuki",
   "catchcopy": "和田惟政と高山右近の城、石垣は鉄道に生まれ変わった",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-03"
 }
