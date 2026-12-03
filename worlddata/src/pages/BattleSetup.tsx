@@ -46,7 +46,7 @@ export function BattleSetup({ route }: { route: Route }) {
 
   return (
     <div className="page setup">
-      <TopBar title={kind === 'cpu' ? 'CPUバトル' : '国カードバトル'} />
+      <TopBar title={kind === 'cpu' ? 'CPU対戦' : 'ローカル対戦'} />
       <div className="segmented" role="tablist">
         <button type="button" role="tab" aria-selected={kind === 'pvp'} className={kind === 'pvp' ? 'on' : ''} onClick={() => setKind('pvp')}>👥 2人対戦</button>
         <button type="button" role="tab" aria-selected={kind === 'cpu'} className={kind === 'cpu' ? 'on' : ''} onClick={() => setKind('cpu')}>🤖 CPU対戦</button>

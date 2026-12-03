@@ -27,7 +27,7 @@ export function BattlePage() {
   if (!transport || !initial) {
     return (
       <div className="page">
-        <TopBar title="国カードバトル" />
+        <TopBar title="対戦" />
         <div className="empty">
           <p>進行中の対戦はありません。</p>
           <a className="btn primary" href={href('/battle/new?kind=pvp')}>2人対戦を始める</a>
@@ -40,7 +40,7 @@ export function BattlePage() {
   if (missing.length) {
     return (
       <div className="page">
-        <TopBar title="国カードバトル" />
+        <TopBar title="対戦" />
         <div className="empty">
           <p>統計データが更新され、この対戦のお題の一部が見つかりません。新しい対戦を始めてください。</p>
           <button type="button" className="btn primary" onClick={() => { update((d) => ({ ...d, inProgress: { ...d.inProgress, battle: null } })); go('/'); }}>対戦を終了する</button>
