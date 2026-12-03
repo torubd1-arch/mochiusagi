@@ -6,13 +6,13 @@ import { judge, strengthMatrix } from './scoring';
 import { generateTopics } from './topics';
 import {
   HAND_SIZE, PICK_SIZE, ROUNDS,
-  type BattleAction, type BattleState, type CpuLevel, type ModeId, type PlayerIndex, type PlayerInfo, type RoundResult,
+  type BattleAction, type BattleKind, type BattleState, type CpuLevel, type ModeId, type PlayerIndex, type PlayerInfo, type RoundResult,
 } from './types';
 
 export interface CreateOptions {
   seed: number;
   mode: ModeId;
-  kind: 'pvp' | 'cpu';
+  kind: BattleKind;
   cpuLevel?: CpuLevel;
   players: [PlayerInfo, PlayerInfo];
   now?: string;
@@ -98,26 +98,33 @@ export function applyAction(s: BattleState, a: BattleAction): BattleState {
 
     case 'confirmSelection': {
       assert(s.phase === 'select', '選抜フェーズではありません');
-      assert(a.player === s.activePlayer, '手番ではありません');
+      assert(a.player === 0 || a.player === 1, 'プレイヤーが不正です');
+      if (s.kind !== 'online') assert(a.player === s.activePlayer, '手番ではありません');
       assert(s.selected[a.player] === null, 'すでに選抜済みです');
       const uniq = new Set(a.cards);
       assert(a.cards.length === PICK_SIZE && uniq.size === PICK_SIZE, `${PICK_SIZE}枚ちょうど選んでください`);
       assert(a.cards.every((c) => s.hands[a.player].includes(c)), '配られていないカードは選べません');
       const selected = s.selected.slice() as BattleState['selected'];
       selected[a.player] = a.cards.slice();
+      if (s.kind === 'online') {
+        // オンライン対戦は両者が同時に選抜する。そろったらバトル開始
+        if (!selected[0] || !selected[1]) return { ...s, selected };
+        return { ...s, selected, phase: 'play', round: 0, activePlayer: firstPlayer(0) };
+      }
       if (a.player === 0) return { ...s, selected, activePlayer: 1 };
       return { ...s, selected, phase: 'play', round: 0, activePlayer: firstPlayer(0) };
     }
 
     case 'playCard': {
       assert(s.phase === 'play', 'カードを出すフェーズではありません');
-      assert(a.player === s.activePlayer, '手番ではありません');
+      assert(a.player === 0 || a.player === 1, 'プレイヤーが不正です');
+      if (s.kind !== 'online') assert(a.player === s.activePlayer, '手番ではありません');
       assert(s.pending[a.player] === null, 'このラウンドはすでに確定済みです');
       assert(remainingCards(s, a.player).includes(a.card), '使用済み、または選抜していないカードです');
       const pending = s.pending.slice() as BattleState['pending'];
       pending[a.player] = a.card;
       const other = (1 - a.player) as PlayerIndex;
-      if (pending[other] === null) return { ...s, pending, activePlayer: other };
+      if (pending[other] === null) return s.kind === 'online' ? { ...s, pending } : { ...s, pending, activePlayer: other };
       // 両者確定 → 同時公開して判定
       const topic = s.topics[s.round];
       const cards: [string, string] = [pending[0] as string, pending[1] as string];
@@ -125,11 +132,23 @@ export function applyAction(s: BattleState, a: BattleAction): BattleState {
       const winner = judge(values[0], values[1], topic.reverse);
       const gap = Math.abs(s.strength[cards[0]][s.round] - s.strength[cards[1]][s.round]);
       const result: RoundResult = { round: s.round, topic, cards, values, winner, gap };
-      return { ...s, pending: [null, null], results: [...s.results, result], phase: 'reveal' };
+      const next: BattleState = { ...s, pending: [null, null], results: [...s.results, result], phase: 'reveal' };
+      if (s.kind === 'online') next.acks = [false, false];
+      return next;
     }
 
     case 'nextRound': {
       assert(s.phase === 'reveal', '公開フェーズではありません');
+      if (s.kind === 'online') {
+        // 両者が結果を確認してから次へ進む
+        assert(a.player === 0 || a.player === 1, 'プレイヤーが不正です');
+        const acks = (s.acks ?? [false, false]).slice() as [boolean, boolean];
+        acks[a.player] = true;
+        if (!acks[0] || !acks[1]) return { ...s, acks };
+        const r = s.round + 1;
+        if (r >= ROUNDS) return { ...s, acks: [false, false], phase: 'finished' };
+        return { ...s, acks: [false, false], round: r, phase: 'play', activePlayer: firstPlayer(r) };
+      }
       const round = s.round + 1;
       // 途中で勝敗が決まっても最後の7ラウンドまで行う
       if (round >= ROUNDS) return { ...s, phase: 'finished' };

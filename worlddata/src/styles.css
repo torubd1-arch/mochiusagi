@@ -423,3 +423,24 @@ button.country-card:hover:not(:disabled) { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* ---------- オンライン対戦 */
+.m-online { border-color: var(--win); background: linear-gradient(160deg, #1f4d4a 0%, #1d2f63 100%); }
+.menu-item.disabled { opacity: 0.5; cursor: default; }
+.room-code { font-size: clamp(2.4rem, 13vw, 3.6rem); font-weight: 900; letter-spacing: 0.18em; color: var(--gold); margin: 4px 0 10px; font-variant-numeric: tabular-nums; user-select: all; }
+.room-code.small-code { font-size: 2rem; }
+.code-input { font-size: 1.8rem !important; letter-spacing: 0.3em; text-align: center; font-variant-numeric: tabular-nums; }
+.invite-url { width: 100%; margin: 10px 0 4px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--muted); font-size: 0.8rem; }
+.lobby-players { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; }
+.lobby-players li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 12px; border-radius: 12px; background: var(--bg2); border: 1px solid var(--line); }
+.lobby-players li.waiting-row { color: var(--muted); justify-content: center; border-style: dashed; }
+.lobby-players .muted { color: var(--muted); }
+.ready-pill { margin-left: auto; font-size: 0.8rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.ready-pill.on { border-color: var(--win); color: var(--win); }
+.conn-banner { position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 8px 12px; background: #5a3a12; color: #ffe4b0; font-size: 0.9rem; font-weight: 700; text-align: center; border-bottom: 1px solid var(--gold2); }
+.conn-banner.warn { background: #5a1f2b; color: #ffd6dc; border-color: var(--lose); }
+.online-notice { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 60; max-width: min(92vw, 520px); padding: 10px 14px; border-radius: 12px; background: #3b1620; border: 1px solid var(--lose); color: #ffd6dc; font-weight: 700; box-shadow: var(--shadow); }
+.busy-overlay { position: fixed; inset: 0; z-index: 70; display: grid; place-content: center; justify-items: center; gap: 10px; background: rgba(5, 12, 26, 0.45); color: var(--text); font-weight: 700; }
+.online-wait .resign-btn { margin-top: 6px; }
+.result-note { margin: 4px 0 0; color: var(--muted); font-weight: 700; }
+.rematch-offer { padding: 10px; border-radius: 12px; border: 1px solid var(--gold); background: rgba(255, 207, 74, 0.08); margin: 8px 0; }

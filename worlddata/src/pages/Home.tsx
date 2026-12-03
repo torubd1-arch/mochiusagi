@@ -6,6 +6,7 @@ const MENU = [
   { to: '/quiz', icon: '⚖️', title: 'どっちが上？', sub: '二択クイズ・連続正解に挑戦', cls: 'm-quiz' },
   { to: '/battle/new?kind=pvp', icon: '🃏', title: '国カードバトル', sub: '2人対戦（1台で交互に）', cls: 'm-battle' },
   { to: '/battle/new?kind=cpu', icon: '🤖', title: 'CPUバトル', sub: '1人でCPUと対戦', cls: 'm-cpu' },
+  { to: '/online', icon: '🌐', title: 'オンライン対戦', sub: '別々の端末で2人対戦', cls: 'm-online' },
   { to: '/zukan', icon: '📖', title: '世界データ図鑑', sub: '195か国のプロフィール', cls: 'm-zukan' },
   { to: '/ranking', icon: '🏆', title: '世界ランキング', sub: '統計ごとの順位と比較', cls: 'm-rank' },
   { to: '/collection', icon: '🗂️', title: 'コレクション', sub: '出会った国カード', cls: 'm-col' },

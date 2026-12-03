@@ -7,3 +7,9 @@ playwright-report/
 tests/e2e/screenshots/
 *.part
 __pycache__/
+.online-dev/
+dist-online/
+supabase/.temp/
+supabase/functions/.env
+.env.local
+.env.*.local

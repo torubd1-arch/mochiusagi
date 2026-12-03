@@ -15,5 +15,6 @@
     "types": ["vite/client", "node"],
     "noEmit": true
   },
-  "include": ["src", "tests/unit", "vite.config.ts", "playwright.config.ts", "tests/e2e"]
+  "exclude": ["online-dev/*.deno.ts"],
+  "include": ["src", "online-dev", "tests/unit", "vite.config.ts", "playwright.config.ts", "tests/e2e", "tests/e2e-online", "playwright.online.config.ts", "tests/e2e-live", "playwright.live.config.ts"]
 }

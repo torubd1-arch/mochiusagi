@@ -1,12 +1,12 @@
 // プレイヤー視点の情報。相手の手札・選抜・公開前の確定カードは含めない。
 // CPU と画面はこのビューだけを使う（将来のネット対戦ではサーバーがこれだけを送る）。
 import { remainingCards, scores } from './engine';
-import type { BattleState, ModeId, Phase, PlayerIndex, RoundResult, Topic } from './types';
+import type { BattleKind, BattleState, ModeId, Phase, PlayerIndex, RoundResult, Topic } from './types';
 
 export interface PlayerView {
   me: PlayerIndex;
   mode: ModeId;
-  kind: 'pvp' | 'cpu';
+  kind: BattleKind;
   playerNames: [string, string];
   topics: Topic[];
   poolSize: number;
@@ -19,6 +19,11 @@ export interface PlayerView {
   myPending: string | null;
   /** 相手がこのラウンドのカードを確定済みか（どのカードかは含まない） */
   opponentReady: boolean;
+  /** 相手が7枚の選抜を終えたか（どのカードかは含まない） */
+  opponentSelected: boolean;
+  /** オンライン対戦：公開フェーズで自分／相手が「次へ」を押したか */
+  myAck: boolean;
+  opponentAck: boolean;
   /** 公開済みラウンドの結果（両者のカードと実際の数値） */
   results: RoundResult[];
   opponentUsed: string[];
@@ -44,6 +49,9 @@ export function getPlayerView(s: BattleState, me: PlayerIndex): PlayerView {
     myRemaining: remainingCards(s, me),
     myPending: s.pending[me],
     opponentReady: s.pending[opp] !== null,
+    opponentSelected: s.selected[opp] !== null,
+    myAck: s.acks?.[me] ?? false,
+    opponentAck: s.acks?.[opp] ?? false,
     results: s.results.map((r) => ({ ...r, cards: [...r.cards] as [string, string], values: [...r.values] as [number, number] })),
     opponentUsed: s.results.map((r) => r.cards[opp]),
     wins: sc.wins,

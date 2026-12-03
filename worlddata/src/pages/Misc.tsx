@@ -70,6 +70,7 @@ export function RecordsPage() {
       <section className="panel">
         <h2>カードバトル</h2>
         <p>対戦回数 <b data-testid="battle-played">{b.played}</b> 回（2人対戦 {b.pvp} 回）</p>
+        <p className="small" data-testid="online-record">オンライン対戦：{b.online.w}勝 {b.online.l}敗 {b.online.d}分</p>
         <table className="wld">
           <thead><tr><th>CPU</th><th>勝ち</th><th>負け</th><th>引分</th></tr></thead>
           <tbody>
@@ -85,7 +86,7 @@ export function RecordsPage() {
               <li key={i}>
                 <span className="h-date">{h.at.slice(0, 10)}</span>
                 <span>{h.players[0]} <b>{h.wins[0]}−{h.wins[1]}</b> {h.players[1]}</span>
-                <span className="h-mode">{modeDef(h.mode).ja}</span>
+                <span className="h-mode">{h.kind === 'online' ? '🌐 ' : ''}{modeDef(h.mode).ja}{h.end === 'resign' ? '（降参）' : h.end === 'disconnect' ? '（通信切断で終了）' : ''}</span>
                 <span className="h-res">{h.winner === null ? '引き分け' : `${h.players[h.winner]} 勝利`}</span>
               </li>
             ))}
