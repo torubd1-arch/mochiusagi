@@ -15,7 +15,7 @@ import { Rng } from '../game/rng';
 import { recordBattle, type OnlineRecordOptions } from '../storage/save';
 import { LocalTransport, type BattleTransport } from '../transport/transport';
 import { BattleOpening } from '../fx/BattleFx';
-import { Burst, Confetti, CutIn, useDocFx, useFx } from '../fx/Fx';
+import { Burst, Confetti, CutIn, useDocFx, useFx, type CutInTone } from '../fx/Fx';
 import {
   currentStreak, finalKind, isMatchPoint, isOverturnAt, mainFx, overwhelmRatioText, roundTags, streakTier,
   type Lookup, type MainFx, type RoundFacts,
@@ -437,7 +437,8 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
   const skip = () => { clearTimers(); setShaking(false); setStage(3); };
   const last = s.round === ROUNDS - 1;
   const showRank = s.dataVersion === data.meta.dataVersion;
-  const cutInSpec = cutInFor(main, r.winner, winnerName, facts, data.country(r.cards[r.winner ?? 0]).ja);
+  const viewerLost = r.winner !== null && !viewerWon;
+  const cutInSpec = cutInFor(main, r.winner, winnerName, facts, data.country(r.cards[r.winner ?? 0]).ja, viewerLost);
   return (
     <div className={`page reveal-screen ${stage >= 3 ? 'done' : ''} ${close ? 'close-call' : ''} ${main === 'overwhelm' && stage >= 3 ? 'rout' : ''} ${shaking ? 'fx-shake' : ''}`} data-testid="reveal-screen">
       <TopBar title={`ラウンド ${s.round + 1} 結果`} back={null} right={<TopicsButton s={s} />} />
@@ -483,13 +484,14 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
         <div className="verdict-line" data-testid="round-verdict" aria-live="polite">
           {r.winner === null ? '引き分け！（同じ値）' : (
             <>
-              {main === 'overwhelm' && <span className="tag rout-tag">圧勝！</span>}
-              {main === 'close' && <span className="tag close-tag">僅差！</span>}
-              {main === 'worldNo1' && <span className="tag world1-tag">収録国中1位</span>}
-              {main === 'giant' && <span className="tag giant-tag">大金星</span>}
-              {overturn && <span className="tag comeback-tag">逆転</span>}
+              {/* 負けた側の画面では、負けた側から見た言葉にする */}
+              {main === 'overwhelm' && <span className="tag rout-tag">{viewerLost ? '完敗…' : '圧勝！'}</span>}
+              {main === 'close' && <span className="tag close-tag">{viewerLost ? '惜敗…' : '僅差！'}</span>}
+              {main === 'worldNo1' && <span className="tag world1-tag">{viewerLost ? '相手が収録国中1位' : '収録国中1位'}</span>}
+              {main === 'giant' && <span className="tag giant-tag">{viewerLost ? '大金星を許す' : '大金星'}</span>}
+              {overturn && <span className="tag comeback-tag">{viewerLost ? '逆転負け' : '逆転'}</span>}
               <b className={`p${r.winner}`}>{winnerName}</b> の勝ち
-              {tier > 0 && <div className="streak-line" data-testid="streak">🔥 {streakCount} WIN STREAK</div>}
+              {tier > 0 && <div className="streak-line" data-testid="streak">{viewerLost ? `🔥 相手 ${streakCount}連勝中` : `🔥 ${streakCount} WIN STREAK`}</div>}
             </>
           )}
           <div className="src-line">{data.yearLabel(stat)}・出典：{data.sourceLabel(stat)}</div>
@@ -509,9 +511,23 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
   );
 }
 
-/** 判定時に大きく見せる文言（メインの演出の種類ごと） */
-function cutInFor(main: MainFx, winner: PlayerIndex | null, winnerName: string, f: RoundFacts, winnerCountry: string): { title: string; sub: string; tone: 'gold' | 'blue' | 'red' | 'rainbow' | 'plain' | 'draw' } | null {
+/**
+ * 判定時に大きく見せる文言（メインの演出の種類ごと）。
+ * viewerLost が true（オンライン・CPU対戦で見ている人が負けた）なら、負けた側から見た言葉にする。
+ * 1台で2人対戦するときは両者が同じ画面を見るので、勝者の名前を添えた勝者側の言葉のまま。
+ */
+function cutInFor(main: MainFx, winner: PlayerIndex | null, winnerName: string, f: RoundFacts, winnerCountry: string, viewerLost: boolean): { title: string; sub: string; tone: CutInTone } | null {
   if (winner === null) return { title: 'DRAW', sub: '両者の値が同じ！', tone: 'draw' };
+  if (viewerLost) {
+    switch (main) {
+      case 'giant': return { title: 'UPSET', sub: `${winnerCountry} に大金星を許した…`, tone: 'lose' };
+      case 'worldNo1': return { title: 'BEATEN BY No.1', sub: `相手の${winnerCountry}は収録国中1位…`, tone: 'lose' };
+      case 'comeback': return { title: 'REVERSED', sub: `${winnerName} に逆転された…`, tone: 'lose' };
+      case 'overwhelm': return { title: 'CRUSHING DEFEAT', sub: `完敗… ${overwhelmRatioText(f) ?? ''}の差`, tone: 'lose' };
+      case 'close': return { title: 'NARROW DEFEAT', sub: '惜敗… わずかな差', tone: 'lose' };
+      default: return { title: 'LOSE', sub: `${winnerName} の勝ち`, tone: 'lose' };
+    }
+  }
   switch (main) {
     case 'giant': return { title: 'GIANT KILLING', sub: `${winnerCountry} の大金星！`, tone: 'rainbow' };
     case 'worldNo1': return { title: 'WORLD No.1', sub: `${winnerCountry}：収録国中1位`, tone: 'gold' };

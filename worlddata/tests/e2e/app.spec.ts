@@ -261,6 +261,13 @@ test('バトル演出：開始・編成完了・ラウンド開始・激突・�
       await page.getByTestId('skip').click({ timeout: 1500 }).catch(() => {});
     }
     await expect(page.getByTestId('round-verdict')).toBeVisible();
+    // 負けた側（CPUの勝ち）には勝者向けの言葉を出さず、勝った側には負け側の言葉を出さない
+    const verdict = (await page.getByTestId('round-verdict').textContent()) ?? '';
+    if (/CPU.*の勝ち/.test(verdict)) {
+      for (const w of ['圧勝！', '僅差！', 'WIN STREAK']) expect(verdict).not.toContain(w);
+    } else if (verdict.includes('の勝ち')) {
+      for (const w of ['完敗', '惜敗', '逆転負け', '大金星を許す', '連勝中']) expect(verdict).not.toContain(w);
+    }
     await page.getByTestId('next-round').click();
   }
   // 最終勝利の演出（タップでスキップすると通常の結果画面へ）

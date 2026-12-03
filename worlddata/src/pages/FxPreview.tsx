@@ -17,6 +17,13 @@ const SAMPLES: { id: string; title: string; sub: string; tone: CutInTone }[] = [
   { id: 'comeback', title: 'COMEBACK', sub: 'あおい の逆転！', tone: 'blue' },
   { id: 'win', title: 'WIN', sub: 'あおい の勝ち', tone: 'plain' },
   { id: 'draw', title: 'DRAW', sub: '両者の値が同じ！', tone: 'draw' },
+  // 負けた側（オンライン・CPU対戦で自分が負けたとき）
+  { id: 'lose', title: 'LOSE', sub: 'はると の勝ち', tone: 'lose' },
+  { id: 'crushing', title: 'CRUSHING DEFEAT', sub: '完敗… 約12倍の差', tone: 'lose' },
+  { id: 'narrow', title: 'NARROW DEFEAT', sub: '惜敗… わずかな差', tone: 'lose' },
+  { id: 'beatenNo1', title: 'BEATEN BY No.1', sub: '相手のJPNは収録国中1位…', tone: 'lose' },
+  { id: 'upset', title: 'UPSET', sub: 'NZL に大金星を許した…', tone: 'lose' },
+  { id: 'reversed', title: 'REVERSED', sub: 'はると に逆転された…', tone: 'lose' },
   { id: 'perfect', title: 'PERFECT WIN', sub: 'あおい の7戦全勝！', tone: 'rainbow' },
   { id: 'victory', title: 'VICTORY', sub: 'あおい の勝利！', tone: 'gold' },
 ];
