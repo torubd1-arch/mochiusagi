@@ -1,5 +1,5 @@
 // 端末内へのプレイデータ保存（LocalStorage）。バージョン番号付きで、エクスポート・インポートに対応。
-import type { BattleState, CpuLevel, ModeId, PlayerIndex } from '../game/battle/types';
+import type { BattleKind, BattleState, CpuLevel, ModeId, PlayerIndex } from '../game/battle/types';
 import type { QuizDifficulty, QuizState } from '../game/quiz/quiz';
 
 export const SAVE_VERSION = 1;
@@ -16,12 +16,16 @@ export interface CollectionEntry {
 
 export interface BattleRecord {
   at: string;
-  kind: 'pvp' | 'cpu';
+  kind: BattleKind;
   cpuLevel?: CpuLevel;
   mode: ModeId;
   players: [string, string];
   wins: [number, number];
   winner: PlayerIndex | null;
+  /** オンライン対戦での自分の席 */
+  me?: PlayerIndex;
+  /** オンライン対戦の終わり方（complete: 7ラウンド完了／resign: 降参／disconnect: 通信切断による中断） */
+  end?: 'complete' | 'resign' | 'disconnect';
 }
 
 export interface WLD { w: number; l: number; d: number }
@@ -39,8 +43,12 @@ export interface SaveData {
     played: number;
     pvp: number;
     cpu: Record<CpuLevel, WLD>;
+    /** オンライン対戦の自分の成績 */
+    online: WLD;
     history: BattleRecord[];
   };
+  /** 記録済みのオンライン対戦（ルームID:対戦番号）。同じ対戦を二重に記録しないため */
+  onlineRecorded: string[];
   collection: Record<string, CollectionEntry>;
   inProgress: { battle: BattleState | null; quiz: QuizState | null };
 }
@@ -50,7 +58,8 @@ export function defaultSave(): SaveData {
     version: SAVE_VERSION,
     settings: { sound: true, volume: 0.6, animation: 'full', playerNames: ['プレイヤー1', 'プレイヤー2'] },
     quiz: { best: { intro: 0, standard: 0, master: 0 }, plays: 0, correct: 0 },
-    battle: { played: 0, pvp: 0, cpu: { easy: { w: 0, l: 0, d: 0 }, normal: { w: 0, l: 0, d: 0 }, hard: { w: 0, l: 0, d: 0 } }, history: [] },
+    battle: { played: 0, pvp: 0, cpu: { easy: { w: 0, l: 0, d: 0 }, normal: { w: 0, l: 0, d: 0 }, hard: { w: 0, l: 0, d: 0 } }, online: { w: 0, l: 0, d: 0 }, history: [] },
+    onlineRecorded: [],
     collection: {},
     inProgress: { battle: null, quiz: null },
   };
@@ -80,6 +89,7 @@ export function migrate(raw: unknown): SaveData {
   const m = merge(base, raw);
   m.version = SAVE_VERSION;
   if (!Array.isArray(m.battle.history)) m.battle.history = [];
+  if (!Array.isArray(m.onlineRecorded)) m.onlineRecorded = [];
   return m;
 }
 
@@ -130,11 +140,24 @@ export function recordQuiz(d: SaveData, difficulty: QuizDifficulty, streak: numb
   return { ...d, quiz: { best, plays: d.quiz.plays + 1, correct: d.quiz.correct + answered } };
 }
 
-export function recordBattle(d: SaveData, s: BattleState, wins: [number, number], winner: PlayerIndex | null): SaveData {
+export interface OnlineRecordOptions {
+  /** 自分の席 */
+  me: PlayerIndex;
+  /** 二重記録防止のキー（ルームID:対戦番号） */
+  key: string;
+  end: 'complete' | 'resign' | 'disconnect';
+}
+
+export function recordBattle(d: SaveData, s: BattleState, wins: [number, number], winner: PlayerIndex | null, online?: OnlineRecordOptions): SaveData {
+  if (online && d.onlineRecorded.includes(online.key)) return d;
   const rec: BattleRecord = {
     at: new Date().toISOString(), kind: s.kind, cpuLevel: s.cpuLevel, mode: s.mode,
     players: [s.players[0].name, s.players[1].name], wins, winner,
   };
+  if (online) {
+    rec.me = online.me;
+    rec.end = online.end;
+  }
   const cpu = { ...d.battle.cpu };
   if (s.kind === 'cpu' && s.cpuLevel) {
     const c = { ...cpu[s.cpuLevel] };
@@ -147,6 +170,7 @@ export function recordBattle(d: SaveData, s: BattleState, wins: [number, number]
   for (const r of s.results) {
     r.cards.forEach((iso, p) => {
       if (s.players[p].isCpu) return; // コレクションは人間のプレイヤーが使ったカードで集計
+      if (online && p !== online.me) return; // オンライン対戦は自分のカードだけ
       const e = collection[iso] ?? { first: today(), seen: 0, used: 0, wins: 0 };
       collection[iso] = { ...e, used: e.used + 1, wins: e.wins + (r.winner === p ? 1 : 0) };
     });
@@ -155,13 +179,21 @@ export function recordBattle(d: SaveData, s: BattleState, wins: [number, number]
       if (!collection[iso]) collection[iso] = { first: today(), seen: 1, used: 0, wins: 0 };
     });
   }
+  const onlineWld = { ...d.battle.online };
+  if (online) {
+    if (winner === null) onlineWld.d++;
+    else if (winner === online.me) onlineWld.w++;
+    else onlineWld.l++;
+  }
   return {
     ...d,
     collection,
+    onlineRecorded: online ? [online.key, ...d.onlineRecorded].slice(0, 100) : d.onlineRecorded,
     battle: {
       played: d.battle.played + 1,
       pvp: d.battle.pvp + (s.kind === 'pvp' ? 1 : 0),
       cpu,
+      online: onlineWld,
       history: [rec, ...d.battle.history].slice(0, 50),
     },
   };

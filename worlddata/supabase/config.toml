@@ -1,0 +1,6 @@
+# Supabase CLI の設定（supabase link 後の functions deploy で使う）
+# 詳しい手順は docs/online-setup.md を参照。
+
+[functions.wdb-online]
+# ログイン中ユーザー（匿名認証）のトークンを Supabase 側でも検証する
+verify_jwt = true

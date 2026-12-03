@@ -26,12 +26,15 @@ export interface RoundResult {
 
 export type Phase = 'intro' | 'select' | 'play' | 'reveal' | 'finished';
 
+/** pvp: 1台で交互／cpu: CPU対戦／online: 2台でのオンライン対戦（選抜・カード選択を同時に行う） */
+export type BattleKind = 'pvp' | 'cpu' | 'online';
+
 export interface BattleState {
   version: 1;
   dataVersion: string;
   seed: number;
   mode: ModeId;
-  kind: 'pvp' | 'cpu';
+  kind: BattleKind;
   cpuLevel?: CpuLevel;
   players: [PlayerInfo, PlayerInfo];
   topics: Topic[];
@@ -51,13 +54,15 @@ export interface BattleState {
   strength: Record<string, number[]>;
   startedAt: string;
   recorded?: boolean;
+  /** オンライン対戦：公開フェーズで「次へ」を押したか（両者そろうと次のラウンドへ） */
+  acks?: [boolean, boolean];
 }
 
 export type BattleAction =
   | { type: 'start' }
   | { type: 'confirmSelection'; player: PlayerIndex; cards: string[] }
   | { type: 'playCard'; player: PlayerIndex; card: string }
-  | { type: 'nextRound' }
+  | { type: 'nextRound'; player?: PlayerIndex }
   | { type: 'markRecorded' };
 
 export const ROUNDS = 7;

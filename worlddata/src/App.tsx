@@ -7,6 +7,7 @@ import { BattlePage } from './pages/Battle';
 import { BattleSetup } from './pages/BattleSetup';
 import { Home } from './pages/Home';
 import { CollectionPage, RecordsPage, SettingsPage, SourcesPage } from './pages/Misc';
+import { OnlinePage } from './pages/Online';
 import { QuizPage } from './pages/Quiz';
 import { ComparePage, RankingDetail, RankingList } from './pages/Ranking';
 import { CountryDetail, ZukanList } from './pages/Zukan';
@@ -33,6 +34,7 @@ function Routes() {
     case undefined: return <Home />;
     case 'quiz': return <QuizPage />;
     case 'battle': return b === 'new' ? <BattleSetup key={r.query.toString()} route={r} /> : <BattlePage />;
+    case 'online': return <OnlinePage route={r} />;
     case 'zukan': return b ? <CountryDetail key={b} iso={b} /> : <ZukanList />;
     case 'ranking': return b ? <RankingDetail key={b} statId={b} /> : <RankingList />;
     case 'compare': return <ComparePage />;

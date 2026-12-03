@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { useAnimScale, useApp } from '../app/context';
 import { go, href } from '../app/router';
 import { sound } from '../audio/sound';
@@ -12,8 +12,8 @@ import { modeDef } from '../game/battle/topics';
 import { PICK_SIZE, ROUNDS, type BattleState, type PlayerIndex } from '../game/battle/types';
 import { cpuPlayCard, cpuSelectCards } from '../game/cpu/cpu';
 import { Rng } from '../game/rng';
-import { recordBattle } from '../storage/save';
-import { LocalTransport } from '../transport/transport';
+import { recordBattle, type OnlineRecordOptions } from '../storage/save';
+import { LocalTransport, type BattleTransport } from '../transport/transport';
 
 export function BattlePage() {
   const { data, save, update } = useApp();
@@ -116,7 +116,7 @@ function BattleRunner({ transport }: { transport: LocalTransport }) {
 
 // ---------------------------------------------------------------- 各画面
 
-function Scoreboard({ s }: { s: BattleState }) {
+export function Scoreboard({ s }: { s: BattleState }) {
   const { wins, draws } = scores(s);
   return (
     <div className="scoreboard" data-testid="scoreboard">
@@ -127,10 +127,10 @@ function Scoreboard({ s }: { s: BattleState }) {
   );
 }
 
-function IntroScreen({ s, onStart, title }: { s: BattleState; onStart: () => void; title: string }) {
+export function IntroScreen({ s, onStart, title, back = '/' }: { s: BattleState; onStart: () => void; title: string; back?: string }) {
   return (
     <div className="page battle-intro">
-      <TopBar title={title} back="/" />
+      <TopBar title={title} back={back} />
       <div className="vs-title">
         <span className="p0">{s.players[0].name}</span><span className="vs">VS</span><span className="p1">{s.players[1].name}</span>
       </div>
@@ -173,7 +173,7 @@ function CpuThinking({ s }: { s: BattleState }) {
   );
 }
 
-function TopicsButton({ s }: { s: BattleState }) {
+export function TopicsButton({ s }: { s: BattleState }) {
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -199,7 +199,7 @@ function ZoomModal({ country, onClose }: { country: Country | null; onClose: () 
   );
 }
 
-function SelectScreen({ s, player, transport }: { s: BattleState; player: PlayerIndex; transport: LocalTransport }) {
+export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string }) {
   const { data } = useApp();
   const view = transport.view(player);
   const [picked, setPicked] = useState<string[]>([]);
@@ -215,7 +215,7 @@ function SelectScreen({ s, player, transport }: { s: BattleState; player: Player
   };
   return (
     <div className="page select-screen" data-testid="select-screen">
-      <TopBar title={`${s.players[player].name} のカード選抜`} back="/" right={<TopicsButton s={s} />} />
+      <TopBar title={`${s.players[player].name} のカード選抜`} back={back} right={<TopicsButton s={s} />} />
       <div className="topic-chips" aria-label="全7ラウンドのお題">
         {s.topics.map((t, i) => {
           const st = data.stat(t.statId);
@@ -251,7 +251,7 @@ function SelectScreen({ s, player, transport }: { s: BattleState; player: Player
   );
 }
 
-function PlayScreen({ s, player, transport }: { s: BattleState; player: PlayerIndex; transport: LocalTransport }) {
+export function PlayScreen({ s, player, transport, back = '/' }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string }) {
   const { data } = useApp();
   const view = transport.view(player);
   const [choice, setChoice] = useState<string | null>(null);
@@ -267,7 +267,7 @@ function PlayScreen({ s, player, transport }: { s: BattleState; player: PlayerIn
   };
   return (
     <div className="page play-screen" data-testid="play-screen">
-      <TopBar title={`ラウンド ${s.round + 1} / ${ROUNDS}`} back="/" right={<TopicsButton s={s} />} />
+      <TopBar title={`ラウンド ${s.round + 1} / ${ROUNDS}`} back={back} right={<TopicsButton s={s} />} />
       <Scoreboard s={s} />
       <div className={`topic-banner ${topic.reverse ? 'rev' : ''}`} data-testid="topic-banner">
         <div className="tb-round">ROUND {s.round + 1}</div>
@@ -312,7 +312,8 @@ function PlayScreen({ s, player, transport }: { s: BattleState; player: PlayerIn
   );
 }
 
-function RevealScreen({ s, onNext }: { s: BattleState; onNext: () => void }) {
+/** me を渡すと（オンライン対戦）、自分の勝ち負けで効果音を変える */
+export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => void; me?: PlayerIndex }) {
   const { data } = useApp();
   const anim = useAnimScale();
   const r = s.results[s.round];
@@ -334,8 +335,9 @@ function RevealScreen({ s, onNext }: { s: BattleState; onNext: () => void }) {
     if (stage !== 3) return;
     if (r.winner === null) sound.play('draw');
     else if (s.kind === 'cpu') sound.play(r.winner === 0 ? 'win' : 'lose');
+    else if (me !== undefined) sound.play(r.winner === me ? 'win' : 'lose');
     else sound.play('win');
-  }, [stage, r.winner, s.kind]);
+  }, [stage, r.winner, s.kind, me]);
   const last = s.round === ROUNDS - 1;
   const showRank = s.dataVersion === data.meta.dataVersion;
   return (
@@ -397,32 +399,56 @@ function RevealScreen({ s, onNext }: { s: BattleState; onNext: () => void }) {
   );
 }
 
-function ResultScreen({ s, transport }: { s: BattleState; transport: LocalTransport }) {
+export interface OnlineResultOptions extends OnlineRecordOptions {
+  /** 降参・切断で終わったときの勝者（7ラウンド完了時は undefined でスコアから決める） */
+  forcedWinner?: PlayerIndex;
+  /** 勝敗の見出しの下に出す説明（降参・切断など） */
+  note?: string;
+  /** 結果の下に出す追加の内容（再戦の案内など） */
+  extra?: ReactNode;
+  /** 下部のボタン */
+  actions: ReactNode;
+  back: string;
+}
+
+export function ResultScreen({ s, transport, online }: { s: BattleState; transport: BattleTransport; online?: OnlineResultOptions }) {
   const { data, update } = useApp();
-  const sum = useMemo(() => summarize(data, s), [data, s]);
+  const base = useMemo(() => summarize(data, s), [data, s]);
+  const sum = online?.forcedWinner !== undefined ? { ...base, winner: online.forcedWinner } : base;
   const recordedRef = useRef(false);
+  const onlineKey = online?.key;
   useEffect(() => {
     if (s.recorded || recordedRef.current) return;
     recordedRef.current = true;
     const { wins } = scores(s);
+    if (online) {
+      update((d) => recordBattle(d, s, wins, sum.winner, { me: online.me, key: online.key, end: online.end }));
+      sound.play(sum.winner === null ? 'draw' : sum.winner === online.me ? 'fanfare' : 'lose');
+      return;
+    }
     update((d) => recordBattle(d, s, wins, battleWinner(s)));
     transport.dispatch({ type: 'markRecorded' });
     sound.play(sum.winner === null ? 'draw' : s.kind === 'cpu' && sum.winner === 1 ? 'lose' : 'fanfare');
-  }, [s, transport, update, sum.winner]);
+    // オンライン対戦は対戦ごと（onlineKey）に1回だけ記録する
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [s.recorded, onlineKey, transport, update, sum.winner]);
   const showRank = s.dataVersion === data.meta.dataVersion;
   const again = () => go(`/battle/new?kind=${s.kind}`);
   const headline = sum.winner === null ? '引き分け！' : `${s.players[sum.winner].name} の勝利！`;
   return (
     <div className="page result-screen" data-testid="result-screen">
-      <TopBar title="対戦結果" back="/" />
+      <TopBar title="対戦結果" back={online ? online.back : '/'} />
       <div className={`result-hero ${sum.winner === null ? 'draw' : `w${sum.winner}`}`}>
         <div className="trophy">{sum.winner === null ? '🤝' : '🏆'}</div>
         <h2 data-testid="winner">{headline}</h2>
+        {online?.note && <p className="result-note" data-testid="end-note">{online.note}</p>}
         <div className="final-score"><span className="p0">{s.players[0].name}</span> <b>{sum.wins[0]}</b> − <b>{sum.wins[1]}</b> <span className="p1">{s.players[1].name}</span>{sum.draws > 0 && <small>（引き分け{sum.draws}）</small>}</div>
       </div>
 
+      {online?.extra}
+
       <section className="panel">
-        <h2>全7ラウンドの結果</h2>
+        <h2>{s.results.length < ROUNDS ? `ラウンドの結果（${s.results.length} / ${ROUNDS}）` : '全7ラウンドの結果'}</h2>
         <div className="result-table">
           {s.results.map((r) => {
             const st = data.stat(r.topic.statId);
@@ -479,8 +505,12 @@ function ResultScreen({ s, transport }: { s: BattleState; transport: LocalTransp
       )}
 
       <div className="sticky-bar">
-        <button type="button" className="btn primary big" onClick={again} data-testid="play-again">もう一度対戦</button>
-        <a className="btn big" href={href('/')}>メニューへ</a>
+        {online ? online.actions : (
+          <>
+            <button type="button" className="btn primary big" onClick={again} data-testid="play-again">もう一度対戦</button>
+            <a className="btn big" href={href('/')}>メニューへ</a>
+          </>
+        )}
       </div>
     </div>
   );
