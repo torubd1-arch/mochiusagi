@@ -25,7 +25,7 @@ export interface BattleRecord {
   winner: PlayerIndex | null;
   /** オンライン対戦での自分の席 */
   me?: PlayerIndex;
-  /** オンライン対戦の終わり方（complete: 7ラウンド完了／resign: 降参／disconnect: 通信切断による中断） */
+  /** オンライン対戦の終わり方（complete: 勝敗確定まで対戦／resign: 降参／disconnect: 通信切断による中断） */
   end?: 'complete' | 'resign' | 'disconnect';
 }
 

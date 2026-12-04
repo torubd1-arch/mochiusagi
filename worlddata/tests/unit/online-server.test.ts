@@ -4,7 +4,7 @@ import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { createTestDb, type TestDb } from '../../online-dev/pglite-db';
-import { applyAction, createBattle } from '../../src/game/battle/engine';
+import { applyAction, createBattle, isDecided, remainingCards } from '../../src/game/battle/engine';
 import type { BattleState, PlayerIndex } from '../../src/game/battle/types';
 import { handle, type ServerContext } from '../../src/online/server/core';
 import type { ClientRequest, OnlineView, ServerResponse } from '../../src/online/protocol';
@@ -109,7 +109,7 @@ describe('ルーム作成・参加', () => {
 });
 
 describe('対戦の進行', () => {
-  it('10枚から7枚を同時に選抜し、7ラウンドを完走できる', async () => {
+  it('10枚から7枚を同時に選抜し、勝敗が確定するまで対戦できる', async () => {
     const { host, guest, roomId } = await started();
     const players = [host, guest];
     let v0 = await host.view(roomId);
@@ -121,7 +121,8 @@ describe('対戦の進行', () => {
     }
     v0 = await host.view(roomId);
     expect(v0.battle?.phase).toBe('play');
-    for (let r = 0; r < 7; r++) {
+    let played = 0;
+    for (let r = 0; r < 7 && (await host.view(roomId)).status === 'playing'; r++) {
       for (const p of r % 2 ? players : [...players].reverse()) {
         const v = await p.view(roomId);
         await p.ok({ action: 'play', roomId, matchNo, round: r, card: v.battle!.myRemaining[0] });
@@ -132,8 +133,12 @@ describe('対戦の進行', () => {
       await host.ok({ action: 'ack', roomId, matchNo, round: r });
       expect((await host.view(roomId)).battle?.phase).toBe('reveal'); // 相手の確認待ち
       await guest.ok({ action: 'ack', roomId, matchNo, round: r });
+      played = r + 1;
     }
     const fin = await host.view(roomId);
+    // 勝敗が確定した時点で終わる（最大7ラウンド）
+    expect(isDecided(fin.battle!.results)).toBe(true);
+    expect(fin.battle!.results).toHaveLength(played);
     expect(fin.status).toBe('finished');
     expect(fin.end?.reason).toBe('complete');
     expect(fin.battle?.phase).toBe('finished');
@@ -141,7 +146,7 @@ describe('対戦の進行', () => {
     expect(g.battle?.wins).toEqual(fin.battle?.wins);
     // 公開済みラウンド結果が記録されている
     const rows = await db.asUser(host.userId, 'select count(*)::int as n from public.wdb_round_results where room_id = $1', [roomId]);
-    expect(rows[0].n).toBe(7);
+    expect(rows[0].n).toBe(played);
     // JSON の列は文字列ではなくオブジェクト・配列として保存される（クライアントが直接読むため）
     const kinds = await db.admin(`select jsonb_typeof(view) as k from public.wdb_views where room_id = $1
       union all select jsonb_typeof(state) from public.wdb_private_state where room_id = $1
@@ -159,7 +164,7 @@ describe('対戦の進行', () => {
     await guest.ok({ action: 'select', roomId, matchNo, cards: pick(1) });
     s = applyAction(s, { type: 'confirmSelection', player: 0, cards: pick(0) });
     s = applyAction(s, { type: 'confirmSelection', player: 1, cards: pick(1) });
-    for (let r = 0; r < 7; r++) {
+    for (let r = 0; r < 7 && s.phase !== 'finished'; r++) {
       const c0 = pick(0)[r];
       const c1 = pick(1)[6 - r];
       await guest.ok({ action: 'play', roomId, matchNo, round: r, card: c1 });
@@ -172,11 +177,60 @@ describe('対戦の進行', () => {
       s = applyAction(s, { type: 'nextRound', player: 1 });
     }
     const v = await host.view(roomId);
+    expect(v.status).toBe('finished');
+    expect(v.battle?.phase).toBe('finished');
+    expect(v.battle?.results).toHaveLength(s.results.length);
     expect(v.battle?.results.map((r) => r.winner)).toEqual(s.results.map((r) => r.winner));
     expect(v.battle?.results.map((r) => r.values)).toEqual(s.results.map((r) => r.values));
     // 同じシードからはエンジン単体でも同じ配布になる（サーバー側でエンジンを再利用している）
     const again = createBattle(data, { seed: st.seed, mode: st.mode, kind: 'online', players: st.players, now: st.startedAt });
     expect(again.hands).toEqual(st.hands);
+  });
+
+  it('勝敗が確定したらサーバー側で対戦を終え、両端末に同じ結果を返す（残りのラウンドは受け付けない）', async () => {
+    const { host, guest, roomId } = await started();
+    const st = (await db.admin('select state from public.wdb_private_state where room_id = $1', [roomId]))[0].state as BattleState;
+    const matchNo = (await host.view(roomId)).matchNo;
+    // ホストは各お題で最も強いカード、ゲストは最も弱いカードを出す（早く決着させる）
+    const sel = (p: PlayerIndex) => st.hands[p].slice(0, 7);
+    await host.ok({ action: 'select', roomId, matchNo, cards: sel(0) });
+    await guest.ok({ action: 'select', roomId, matchNo, cards: sel(1) });
+    let s = applyAction(applyAction(st, { type: 'confirmSelection', player: 0, cards: sel(0) }), { type: 'confirmSelection', player: 1, cards: sel(1) });
+    const pickBy = (p: PlayerIndex, best: boolean) => {
+      const rem = remainingCards(s, p);
+      return rem.reduce((a, b) => ((s.strength[b][s.round] > s.strength[a][s.round]) === best ? b : a));
+    };
+    let r = 0;
+    for (; r < 7 && s.phase !== 'finished'; r++) {
+      const c0 = pickBy(0, true);
+      const c1 = pickBy(1, false);
+      await host.ok({ action: 'play', roomId, matchNo, round: r, card: c0 });
+      await guest.ok({ action: 'play', roomId, matchNo, round: r, card: c1 });
+      s = applyAction(applyAction(s, { type: 'playCard', player: 0, card: c0 }), { type: 'playCard', player: 1, card: c1 });
+      await host.ok({ action: 'ack', roomId, matchNo, round: r });
+      if (isDecided(s.results)) {
+        // 決着したラウンドでも、相手が確認するまでは終了しない
+        expect((await host.view(roomId)).status).toBe('playing');
+      }
+      await guest.ok({ action: 'ack', roomId, matchNo, round: r });
+      s = applyAction(applyAction(s, { type: 'nextRound', player: 0 }), { type: 'nextRound', player: 1 });
+    }
+    expect(s.results.length).toBeLessThan(7);
+    const [hv, gv] = [await host.view(roomId), await guest.view(roomId)];
+    for (const v of [hv, gv]) {
+      expect(v.status).toBe('finished');
+      expect(v.end?.reason).toBe('complete');
+      expect(v.battle?.phase).toBe('finished');
+      expect(v.battle?.results).toHaveLength(s.results.length);
+    }
+    expect(hv.battle?.wins).toEqual(gv.battle?.wins);
+    expect(hv.battle?.results.map((x) => x.winner)).toEqual(gv.battle?.results.map((x) => x.winner));
+    const rows = await db.admin('select count(*)::int as n from public.wdb_round_results where room_id = $1', [roomId]);
+    expect(rows[0].n).toBe(s.results.length);
+    const wins = await db.admin('select seat, wins from public.wdb_players where room_id = $1 order by seat', [roomId]);
+    expect(wins.map((w) => w.wins)).toEqual(hv.battle!.wins);
+    // 行わないラウンドのカードは受け付けない
+    expect(err(await host.call({ action: 'play', roomId, matchNo, round: r, card: remainingCards(s, 0)[0] }))).toBe('BAD_STATE');
   });
 
   it('配られていないカード・使用済みカード・手番外の操作は拒否される', async () => {

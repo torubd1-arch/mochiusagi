@@ -663,3 +663,22 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
 .fx-cutin-title.long { font-size: clamp(1.8rem, 9vw, 4rem); overflow-wrap: anywhere; }
 /* 負けた側の判定カットイン：金色ではなく落ち着いた青灰色 */
 .fx-cutin.tone-lose .fx-cutin-title { color: #a9bddb; text-shadow: 0 0 14px rgba(120, 150, 200, 0.5), 0 4px 0 #1d2f63; }
+
+/* ---- 勝敗確定で早く終わる対戦（MATCH POINT・GAME SET・未実施ラウンド・完全勝利） ---- */
+.match-point-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; margin: 6px 0; padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255, 207, 74, 0.7); background: linear-gradient(90deg, rgba(255, 207, 74, 0.08), rgba(255, 207, 74, 0.22), rgba(255, 207, 74, 0.08)); font-size: 0.9rem; text-align: center; animation: mpPulse 1.6s ease-in-out infinite; }
+.match-point-banner b { color: var(--gold); letter-spacing: 0.08em; font-weight: 900; }
+@keyframes mpPulse { 0%, 100% { box-shadow: 0 0 0 rgba(255, 207, 74, 0); } 50% { box-shadow: 0 0 16px rgba(255, 207, 74, 0.45); } }
+.game-set-line { font-weight: 900; color: var(--gold); text-align: center; animation: fxPop 0.4s ease-out both; }
+.sticky-bar.game-set-bar { flex-direction: column; align-items: stretch; gap: 6px; background: rgb(8, 20, 40); box-shadow: 0 -12px 18px rgba(8, 20, 40, 0.9); }
+.game-set-line small { display: block; font-weight: 400; font-size: 0.8rem; color: var(--muted, #a9bddb); }
+.early-note { margin: 6px 0 0; opacity: 0.85; }
+.rt-row.skipped { opacity: 0.55; }
+.rt-row.skipped .rt-card { font-size: 0.85rem; }
+.rt-skip-tag { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.3); font-size: 0.75rem; }
+.perfect-badge { display: inline-block; margin-bottom: 4px; padding: 3px 14px; border-radius: 999px; font-weight: 900; letter-spacing: 0.12em; color: #1a1200; background: linear-gradient(90deg, #ff5f6d, #ffc371, #f7ff00, #4ee28a, #4cc3ff, #c79bff); background-size: 200% 100%; animation: perfectShine 3s linear infinite; box-shadow: 0 0 18px rgba(255, 207, 74, 0.6); }
+@keyframes perfectShine { from { background-position: 0% 0; } to { background-position: 200% 0; } }
+.result-hero.perfect { background: radial-gradient(circle at 50% 0%, rgba(255, 207, 74, 0.5), rgba(199, 155, 255, 0.15) 55%, transparent 75%); }
+.result-hero.perfect .trophy { animation: fxStarPop 0.9s ease-out both; }
+.fx-rays.perfect { background: repeating-conic-gradient(from 0deg, rgba(255, 207, 74, 0.24) 0deg 5deg, transparent 5deg 12deg, rgba(199, 155, 255, 0.16) 12deg 15deg, transparent 15deg 20deg); animation-duration: 9s; }
+@media (prefers-reduced-motion: reduce) { .match-point-banner, .perfect-badge { animation: none; } }
+.reveal-screen:has(.game-set-bar) { padding-bottom: 170px; }

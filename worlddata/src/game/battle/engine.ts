@@ -1,7 +1,8 @@
-// 7ラウンド制カードバトルの進行（純粋関数）。画面・通信・保存から独立している。
+// 最大7ラウンド制カードバトルの進行（純粋関数）。画面・通信・保存から独立している。
 import type { DataSet } from '../../data/dataset';
 import { Rng } from '../rng';
 import { dealHands } from './deal';
+import { isDecided } from './finish';
 import { judge, strengthMatrix } from './scoring';
 import { generateTopics } from './topics';
 import {
@@ -84,6 +85,8 @@ export function battleWinner(s: BattleState): PlayerIndex | null {
   return wins[0] > wins[1] ? 0 : 1;
 }
 
+export { isDecided, matchPointPlayers, skippedRounds, WIN_TARGET } from './finish';
+
 export class BattleError extends Error {}
 
 function assert(cond: unknown, msg: string): asserts cond {
@@ -146,12 +149,13 @@ export function applyAction(s: BattleState, a: BattleAction): BattleState {
         acks[a.player] = true;
         if (!acks[0] || !acks[1]) return { ...s, acks };
         const r = s.round + 1;
-        if (r >= ROUNDS) return { ...s, acks: [false, false], phase: 'finished' };
+        // 勝敗が確定したら残りのラウンドは行わない
+        if (r >= ROUNDS || isDecided(s.results)) return { ...s, acks: [false, false], phase: 'finished' };
         return { ...s, acks: [false, false], round: r, phase: 'play', activePlayer: firstPlayer(r) };
       }
       const round = s.round + 1;
-      // 途中で勝敗が決まっても最後の7ラウンドまで行う
-      if (round >= ROUNDS) return { ...s, phase: 'finished' };
+      // 勝敗が確定したら残りのラウンドは行わない（相手が残りをすべて勝っても追いつけない時点で終了）
+      if (round >= ROUNDS || isDecided(s.results)) return { ...s, phase: 'finished' };
       return { ...s, round, phase: 'play', activePlayer: firstPlayer(round) };
     }
 

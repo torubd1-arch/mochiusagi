@@ -79,7 +79,7 @@ async function setup(browser: Browser, baseURL: string, names: [string, string] 
   return { host, guest, code, roomId };
 }
 
-test('2台の端末でルームを作って参加し、7ラウンドを完走できる（相手の未公開カードは通信にも含まれない）', async ({ browser, baseURL }) => {
+test('2台の端末でルームを作って参加し、勝敗が確定するまで対戦できる（相手の未公開カードは通信にも含まれない）', async ({ browser, baseURL }) => {
   const { host, guest, roomId } = await setup(browser, baseURL as string, ['あおい', 'はると']);
   const H = host.page;
   const G = guest.page;
@@ -115,16 +115,28 @@ test('2台の端末でルームを作って参加し、7ラウンドを完走で
     await expect(H.getByTestId('reveal-screen')).toBeVisible();
     await expect(G.getByTestId('reveal-screen')).toBeVisible();
     if (r === 0) await H.screenshot({ path: `${SHOTS}/online-reveal-phone.png` });
-    // 片方だけ「次へ」 → 相手の結果確認待ち
+    // 勝敗の確定は両端末で一致する
+    await expect(H.getByTestId('round-verdict')).toBeVisible();
+    await expect(G.getByTestId('round-verdict')).toBeVisible();
+    const over = (await H.getByTestId('game-set').count()) > 0;
+    expect((await G.getByTestId('game-set').count()) > 0).toBe(over);
+    // 片方だけ「次へ」 → 相手の結果確認待ち（決着したラウンドでも相手の確認を待つ）
     await H.getByTestId('next-round').click();
     await expect(H.getByTestId('wait-ack')).toBeVisible();
+    if (over) await expect(H.getByTestId('wait-ack')).toContainText('最終結果');
     await G.getByTestId('next-round').click();
+    if (over) break;
   }
   await expect(H.getByTestId('result-screen')).toBeVisible();
   await expect(G.getByTestId('result-screen')).toBeVisible();
   const hw = await H.getByTestId('winner').textContent();
   const gw = await G.getByTestId('winner').textContent();
   expect(hw).toBe(gw); // 両端末で同じ判定
+  expect(await H.locator('.final-score').textContent()).toBe(await G.locator('.final-score').textContent());
+  const skipped = await H.getByTestId('rt-skipped').count();
+  await expect(G.getByTestId('rt-skipped')).toHaveCount(skipped);
+  const rows = await sql<{ n: number }>(`select count(*)::int as n from public.wdb_round_results where room_id = $1`, [roomId]);
+  expect(rows[0].n).toBe(7 - skipped);
   await H.screenshot({ path: `${SHOTS}/online-result-phone.png` });
 
   // 端末側のプレイ記録にも保存される

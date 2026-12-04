@@ -119,6 +119,7 @@ test('2人対戦：端末受け渡し画面で相手の手札を隠し、最後�
   expect(p2Hand.filter((x) => p1Hand.includes(x))).toEqual([]);
   await selectSeven(page);
 
+  let played = 0;
   for (let round = 0; round < 7; round++) {
     for (let k = 0; k < 2; k++) {
       await expect(page.getByTestId('handoff')).toBeVisible();
@@ -134,16 +135,23 @@ test('2人対戦：端末受け渡し画面で相手の手札を隠し、最後�
     await page.getByTestId('reveal-go').click();
     await expect(page.getByTestId('round-verdict')).toBeVisible();
     if (round === 0) await page.screenshot({ path: `${SHOTS}/${info.project.name}-reveal.png` });
+    played = round + 1;
+    // 勝敗が確定したら「最終結果へ」で結果画面へ（残りのラウンドは行わない）
+    const over = (await page.getByTestId('game-set').count()) > 0;
+    await expect(page.getByTestId('next-round')).toHaveText(over ? '最終結果へ' : '次のラウンドへ');
     await page.getByTestId('next-round').click();
+    if (over) break;
   }
   await expect(page.getByTestId('result-screen')).toBeVisible();
+  // 全7お題を表示し、行わなかったラウンドは「―」で区別する
   await expect(page.locator('.rt-row')).toHaveCount(7);
+  await expect(page.getByTestId('rt-skipped')).toHaveCount(7 - played);
   await noHorizontalOverflow(page);
   await page.screenshot({ path: `${SHOTS}/${info.project.name}-result.png`, fullPage: true });
   await page.goto('/#/records');
   await expect(page.getByTestId('battle-played')).toHaveText('1');
   await page.goto('/#/collection');
-  expect(Number(await page.getByTestId('collection-count').textContent())).toBeGreaterThanOrEqual(14);
+  expect(Number(await page.getByTestId('collection-count').textContent())).toBeGreaterThanOrEqual(played * 2);
 });
 
 test('CPU対戦（演出あり→スキップ）を最後まで行い、成績が記録される', async ({ page }) => {
@@ -162,7 +170,9 @@ test('CPU対戦（演出あり→スキップ）を最後まで行い、成績�
     // スキップは演出中だけ存在するため、短い待ち時間で押せたら押す
     await page.getByTestId('skip').click({ timeout: 1500 }).catch(() => {});
     await expect(page.getByTestId('round-verdict')).toBeVisible();
+    const over = (await page.getByTestId('game-set').count()) > 0;
     await page.getByTestId('next-round').click();
+    if (over) break;
   }
   await expect(page.getByTestId('winner')).toBeVisible();
   await page.goto('/#/records');
@@ -288,7 +298,9 @@ test('バトル演出：開始・編成完了・ラウンド開始・激突・�
     } else if (verdict.includes('の勝ち')) {
       for (const w of ['完敗', '惜敗', '逆転負け', '大金星を許す', '連勝中']) expect(verdict).not.toContain(w);
     }
+    const over = (await page.getByTestId('game-set').count()) > 0;
     await page.getByTestId('next-round').click();
+    if (over) break;
   }
   // 最終勝利の演出（タップでスキップすると通常の結果画面へ）
   await expect(page.getByTestId('finale-cutin')).toBeVisible();
@@ -347,4 +359,72 @@ test('強いカードの登場演出：光るのは最大2枚で、高速・な�
   await expect(page.getByTestId('hand-card')).toHaveCount(10);
   await expect(page.locator('[data-star="true"]')).toHaveCount(0);
   await expect(page.getByTestId('star-note')).toHaveCount(0);
+});
+
+test('勝敗が確定した時点で終了：MATCH POINT → GAME SET → PERFECT WIN、未実施ラウンドは「―」', async ({ page }, info) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  await fresh(page, '/#/battle/new?kind=cpu');
+  await page.getByTestId('start-battle').click();
+  await page.getByTestId('to-select').click();
+  await selectSeven(page);
+  await expect(page.getByTestId('play-screen')).toBeVisible({ timeout: 15000 });
+  // 保存中の対戦の値を書き換え、自分の手札がどのお題でも勝つようにする（4連勝で決着させるため）
+  await page.evaluate(() => {
+    const key = 'world-data-battle:save';
+    const d = JSON.parse(localStorage.getItem(key) as string);
+    const b = d.inProgress.battle;
+    for (const tp of b.topics) {
+      for (const iso of b.hands[0]) b.snapshot[tp.statId][iso] = tp.reverse ? 1 : 1e9;
+      for (const iso of b.hands[1]) b.snapshot[tp.statId][iso] = tp.reverse ? 1e9 : 1;
+    }
+    localStorage.setItem(key, JSON.stringify(d));
+  });
+  await page.reload();
+  for (let round = 0; round < 4; round++) {
+    await expect(page.getByTestId('play-screen')).toBeVisible({ timeout: 15000 });
+    if (round < 3) {
+      await expect(page.getByTestId('match-point')).toHaveCount(0);
+    } else {
+      // 3勝0敗：このラウンドに勝てば勝利が確定する
+      await expect(page.getByTestId('round-intro')).toContainText('MATCH POINT');
+      await expect(page.getByTestId('match-point')).toContainText('このラウンドに勝てば勝利決定');
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-match-point.png` });
+    }
+    await page.getByTestId('play-card').first().click();
+    await page.getByTestId('confirm-play').click();
+    await expect(page.getByTestId('reveal-screen')).toBeVisible({ timeout: 15000 });
+    await page.getByTestId('skip').click({ timeout: 1500 }).catch(() => {});
+    await expect(page.getByTestId('round-verdict')).toBeVisible();
+    if (round < 3) {
+      await expect(page.getByTestId('game-set')).toHaveCount(0);
+      await expect(page.getByTestId('next-round')).toHaveText('次のラウンドへ');
+    } else {
+      await expect(page.getByTestId('game-set')).toContainText('GAME SET');
+      await expect(page.getByTestId('game-set')).toContainText('残り3ラウンドは行いません');
+      await expect(page.getByTestId('next-round')).toHaveText('最終結果へ');
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-game-set.png` });
+    }
+    await page.getByTestId('next-round').click();
+  }
+  // 4勝0敗0分は完全勝利の演出
+  await expect(page.getByTestId('finale-cutin')).toContainText('PERFECT WIN');
+  await expect(page.getByTestId('finale-cutin')).toContainText('4戦全勝');
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: `${SHOTS}/${info.project.name}-perfect.png` });
+  await page.getByTestId('finale-cutin').click();
+  await expect(page.getByTestId('perfect-badge')).toBeVisible();
+  await expect(page.locator('.final-score')).toContainText('4 − 0');
+  await expect(page.getByTestId('early-finish')).toContainText('4ラウンドで勝敗が決まりました');
+  await expect(page.locator('.rt-row')).toHaveCount(7);
+  await expect(page.getByTestId('rt-skipped')).toHaveCount(3);
+  await expect(page.getByTestId('rt-skipped').first()).toContainText('未実施');
+  await expect(page.getByTestId('rt-skipped').first()).toContainText('―');
+  await noHorizontalOverflow(page);
+  await page.screenshot({ path: `${SHOTS}/${info.project.name}-early-result.png`, fullPage: true });
+  // 記録：1戦・1勝として残る
+  await page.goto('/#/records');
+  await expect(page.getByTestId('battle-played')).toHaveText('1');
+  await expect(page.locator('.history li').first()).toContainText('4');
+  expect(errors).toEqual([]);
 });
