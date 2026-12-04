@@ -1,0 +1,225 @@
+# リリース年表サイト用のメタデータ
+# mochiusagi は複数アプリを収めたリポジトリなので、apps: にアプリごとの情報を並べる。
+# first_release は各フォルダの最初のコミット日（git log）から入れている。
+
+name: もちうさぎ ゲームス
+tagline: ブラウザで遊べるミニゲームと生活ツールのアプリ集
+category: web
+platforms: [web]
+status: released
+url: https://torubd1-arch.github.io/mochiusagi/
+icon: ""
+first_release: 2026-03-01
+highlights: []
+visibility: public
+
+apps:
+  # ── ゲーム（Web） ──
+  - path: choco
+    name: チョコキャッチ！
+    tagline: 落ちてくるチョコをつかまえる 30 秒アクションゲーム
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/choco/
+    first_release: 2026-03-01
+
+  - path: fishing
+    name: ウキウキフィッシング！
+    tagline: 60 秒でどれだけ釣れるか挑戦するのんびり釣りゲーム
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/fishing/
+    first_release: 2026-03-04
+
+  - path: decathlon
+    name: Decathlon ダイスゲーム
+    tagline: 10 種目のスポーツをダイスで競う戦略ゲーム
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/decathlon/
+    first_release: 2026-03-08
+
+  - path: undokai
+    name: うんどうかいダイスゲーム
+    tagline: 運動会の 6 種目をダイスで楽しむクラス対抗バトル
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/undokai/
+    first_release: 2026-03-08
+
+  - path: 10game_2
+    name: テンパズル
+    tagline: 4 つの数字で 10 を作る数字パズル。デイリーチャレンジや図鑑つき
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/10game_2/
+    first_release: 2026-03-19
+
+  - path: worlddata
+    name: 地球データバトル
+    tagline: 195 か国の実際の統計データで勝負する国カードバトルとクイズ
+    category: game
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/worlddata/app/
+    first_release: 2026-12-02
+
+  # ── 学習 ──
+  - path: 10game
+    name: りんごモンスター 10のひきざん
+    tagline: モンスターをたおしながら 10 のひきざんを練習する
+    category: education
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/10game/
+    first_release: 2026-03-19
+
+  - path: hikizan
+    name: ひきざんラッシュ19
+    tagline: 19 までのひきざんをタイムアタックで鍛える
+    category: education
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/hikizan/hikizan19/
+    first_release: 2026-03-20
+
+  # ── ツール（Web） ──
+  - path: molkky
+    name: モルとも
+    tagline: モルックの得点を 1 台で記録し、失格も自動で判定する
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/molkky/
+    first_release: 2026-10-19
+
+  - path: kentei
+    name: 川西モルック検定 記録ツール
+    tagline: 検定のお題を見ながら 1〜4 人の投球結果を記録し、合否を表示する
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/kentei/
+    first_release: 2026-10-20
+
+  - path: taskkun
+    name: タスクくん
+    tagline: 今日のタスクだけを表示し、未完了は翌日へ自動で繰り越す ToDo
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/taskkun/
+    first_release: 2026-10-30
+
+  - path: jinsei
+    name: 人生コレクション100
+    tagline: やりたいことと思い出を写真つきで集め、ガチャや年表で振り返る
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/jinsei/
+    first_release: 2026-11-04
+
+  - path: golf
+    name: ゴルフメモ
+    tagline: 練習で気づいたスイングの注意点をためて、ラウンド前に見返す
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/golf/
+    first_release: 2026-11-04
+
+  - path: approach
+    name: ショートアプローチ30
+    tagline: アプローチ練習を 1 球ずつ記録し、距離別・クラブ別の成功率を見る
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/approach/
+    first_release: 2026-11-17
+
+  - path: distance
+    name: クラブ距離表
+    tagline: クラブごとのキャリーとトータルをひと目で確認する
+    category: tool
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/distance/
+    first_release: 2026-11-20
+
+  - path: ensen
+    name: ぶらり沿線戦国史
+    tagline: 駅を入口に、地域の城・寺社・合戦の歴史を出典つきでたどる
+    category: web
+    platforms: [web]
+    status: released
+    url: https://torubd1-arch.github.io/mochiusagi/ensen/site/
+    first_release: 2026-12-01
+
+  # ── 3DS（自作ソフト .3dsx） ──
+  # 移植版も別項目として載せる。元のアプリは port_of で示す
+  - path: choco3ds
+    name: チョコキャッチ！ 3DS版
+    tagline: Web 版チョコキャッチ！をニンテンドー3DS に移植
+    category: game
+    platforms: [3ds]
+    status: released
+    url: ""
+    first_release: 2026-11-28
+    port_of: choco
+
+  - path: fishing3ds
+    name: わくわくフィッシング3DS
+    tagline: 魚影を狙ってウキを投げ、糸の張りを保って釣り上げる 3DS 釣りゲーム
+    category: game
+    platforms: [3ds]
+    status: released
+    url: ""
+    first_release: 2026-11-28
+
+  - path: ryouri3ds
+    name: りょうりマスター 3DS版
+    tagline: 先生の説明を聞きながらオムライスを作る子ども向け料理アクション
+    category: game
+    platforms: [3ds]
+    status: released
+    url: ""
+    first_release: 2026-11-28
+
+  - path: hoikuen3ds
+    name: わくわく！ほいくえん
+    tagline: 子どもたちのおねがいに応えて保育士の一日を乗りきる職業体験アクション
+    category: game
+    platforms: [3ds]
+    status: released
+    url: ""
+    first_release: 2026-12-01
+
+  # ── 非掲載・開発中 ──
+  - path: katarist
+    name: katarist
+    tagline: 日本株の投資仮説を Web から集めて Markdown にまとめる収集ツール
+    category: cli
+    platforms: [cli]
+    status: development
+    url: ""
+    first_release: ""
+    visibility: private   # 個人用ツールのため非掲載
+
+  - path: doubutsu_battle
+    name: 動物データバトル
+    tagline: 世界の動物の実データで戦うカードバトル
+    category: game
+    platforms: [web]
+    status: development   # 未コミット
+    url: ""
+    first_release: ""
+
+  # npb：独立リポジトリ npb-scoreboard と重複している可能性があるため未掲載（未コミット）
+  # toushi：中身が空のため未掲載
+  # kokuho：トップページからリンクがあるがフォルダがない（kokuho-ios リポジトリ側で扱う想定）
