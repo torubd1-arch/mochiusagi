@@ -1,3 +1,4 @@
+import { t } from '../i18n/lang';
 // 演出用の判定（純粋関数）。勝敗そのものは game/battle が決め、ここでは見せ方の種類だけを決める。
 // 演出の有無や判定結果によって勝敗が変わることはない。
 
@@ -187,5 +188,5 @@ export function mainFx(tags: RoundTag[], comeback: boolean): MainFx {
 /** 勝者の値の比率（圧勝の説明文用）。比率が使えない場合は null */
 export function overwhelmRatioText(f: RoundFacts): string | null {
   const r = ratio(f);
-  return r === null ? null : r >= 10 ? `約${Math.round(r)}倍` : `約${r.toFixed(1)}倍`;
+  return r === null ? null : r >= 10 ? t(`約${Math.round(r)}倍`, `${Math.round(r)}×`) : t(`約${r.toFixed(1)}倍`, `${r.toFixed(1)}×`);
 }

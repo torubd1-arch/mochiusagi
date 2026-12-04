@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import { getLang, subscribeLang, t } from './i18n/lang';
 import { AppProvider } from './app/context';
 import { useRoute } from './app/router';
 import { Loading } from './components/Common';
@@ -19,10 +20,13 @@ export function App() {
   useEffect(() => {
     loadDataSet().then(setData, (e) => setErr(String(e?.message ?? e)));
   }, []);
-  if (err) return <div className="page empty"><p>データを読み込めませんでした。</p><p className="small">{err}</p><button type="button" className="btn" onClick={() => location.reload()}>再読み込み</button></div>;
-  if (!data) return <Loading text="世界のデータを読み込み中…" />;
+  const lang = useSyncExternalStore(subscribeLang, getLang);
+  // 表示名を言語に合わせた DataSet（言語を変えたら画面全体を作り直す）
+  const shown = useMemo(() => data?.localized(lang) ?? null, [data, lang]);
+  if (err) return <div className="page empty"><p>{t('データを読み込めませんでした。', 'Could not load the data.')}</p><p className="small">{err}</p><button type="button" className="btn" onClick={() => location.reload()}>{t('再読み込み', 'Reload')}</button></div>;
+  if (!shown) return <Loading text={t('世界のデータを読み込み中…', 'Loading world data…')} />;
   return (
-    <AppProvider data={data}>
+    <AppProvider key={lang} data={shown}>
       <Routes />
     </AppProvider>
   );

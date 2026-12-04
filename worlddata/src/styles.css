@@ -158,6 +158,7 @@ h1, h2, h3 { line-height: 1.3; }
 /* 補助機能：控えめなコンパクトボタン */
 .util-row { display: flex; gap: 10px; }
 .util-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 52px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03); text-decoration: none; color: var(--muted); font-weight: 700; font-size: 0.92rem; transition: transform 0.12s; }
+button.util-btn { font: inherit; font-weight: 700; font-size: 0.92rem; cursor: pointer; }
 
 @media (min-width: 700px) {
   .mode-online { min-height: 140px; }
@@ -381,7 +382,7 @@ button.country-card:hover:not(:disabled) { transform: translateY(-2px); }
 .choice { position: relative; }
 .choice.correct .country-card { border-color: var(--win); box-shadow: 0 0 0 3px var(--win), var(--shadow); }
 .choice.wrong .country-card { border-color: var(--lose); opacity: 0.8; }
-.mark { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); font-size: 1.4rem; font-weight: 900; padding: 4px 14px; border-radius: 10px; pointer-events: none; }
+.mark { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; font-size: 1.4rem; font-weight: 900; padding: 4px 14px; border-radius: 10px; pointer-events: none; }
 .mark.correct { background: var(--win); color: #062b14; }
 .mark.wrong { background: var(--lose); color: #fff; font-size: 2rem; }
 .answer-panel { margin: 14px auto; max-width: 620px; padding: 14px; border-radius: var(--radius); background: var(--panel); border: 2px solid var(--line); }
@@ -396,6 +397,9 @@ button.country-card:hover:not(:disabled) { transform: translateY(-2px); }
 .new-record { color: var(--gold); font-weight: 900; font-size: 1.2rem; }
 .quiz-over .row { justify-content: center; }
 .small-links { gap: 14px; }
+/* 次の問題ボタンは画面下に固定し、スクロールせずに押せるようにする */
+.quiz-next-bar { justify-content: center; }
+.quiz-next-bar .btn { flex: 1; max-width: 420px; }
 
 /* ---------- 図鑑・ランキング */
 .filters { display: grid; gap: 8px; margin: 8px 0; }
@@ -410,6 +414,29 @@ button.country-card:hover:not(:disabled) { transform: translateY(-2px); }
 .country-list small { margin-left: auto; color: var(--muted); text-align: right; }
 .country-list .locked a { opacity: 0.6; }
 .star { color: var(--gold); }
+/* ---------- 世界地図（図鑑） */
+.wm-land { fill: #3b5a86; }
+#wm-bg, .wm-land.fine, .wm-target { stroke: #1b2f52; stroke-width: 0.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.wm-land.fine { fill: #46689a; }
+.wm-target { fill: #ffd65a; stroke: #fff3c4; }
+.wm-dot { fill: #ffd65a; stroke: #fff; stroke-width: 3; }
+.wm-circle { fill: none; stroke: #ffd65a; stroke-width: 6; opacity: 0.85; }
+.wm-pin { fill: #ff5b6e; stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.wm-pin-ring { fill: none; stroke: #ff5b6e; stroke-width: 2; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; animation: wmPulse 1.8s ease-out infinite; }
+@keyframes wmPulse { 0% { transform: scale(0.6); opacity: 1; } 100% { transform: scale(2.2); opacity: 0; } }
+html[data-fx='off'] .wm-pin-ring { animation: none; }
+@media (prefers-reduced-motion: reduce) { .wm-pin-ring { animation: none; } }
+.mini-map { display: block; width: 100%; aspect-ratio: 1000 / 394; margin: 4px 0 2px; border-radius: 6px; background: #12305a; }
+.mini-map.placeholder { opacity: 0.5; }
+.country-list .mini-map { width: 72px; flex: none; margin: 0; }
+.country-map { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; align-items: stretch; }
+.map-box { display: block; width: 100%; border-radius: 10px; background: #12305a; border: 1px solid var(--line); }
+.map-box.world { aspect-ratio: 1000 / 394; }
+.map-box.zoom { aspect-ratio: 16 / 10; }
+.map-box.placeholder { aspect-ratio: 16 / 7; }
+@media (max-width: 600px) { .country-map { grid-template-columns: 1fr; } }
+.map-panel h3 { margin-top: 0; }
+
 .detail-hero { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
 .detail-hero h2 { margin: 0; font-size: 1.7rem; }
 .detail-hero .en { margin: 0; color: var(--muted); }
@@ -550,6 +577,16 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
 /* カード配布（順番に飛び出す） */
 .deal-slot { display: contents; }
 .deal-slot > .card-wrap { animation: fxDeal 0.5s cubic-bezier(.2, 1.25, .4, 1) both; animation-delay: calc(var(--i, 0) * 70ms); }
+/* 強いカードの登場演出：配り終わったあと、金色に光って弾む。その後も金の縁と ✨ を残す（どのお題かは出さない） */
+.deal-star > .card-wrap { animation: fxDeal 0.5s cubic-bezier(.2, 1.25, .4, 1) both, fxStarPop 0.9s ease-out both; animation-delay: calc(var(--i, 0) * 70ms), var(--star-delay, 1s); z-index: 1; }
+.deal-star > .card-wrap > .country-card:not(.selected) { border-color: #ffd65a; animation: fxStarGlow 1.8s ease-out var(--star-delay, 1s) backwards; }
+.deal-star > .card-wrap::before { content: ''; position: absolute; inset: -6px; border-radius: 16px; pointer-events: none; background: conic-gradient(from 0deg, transparent 0 20%, rgba(255, 214, 90, 0.95) 30%, transparent 40% 70%, rgba(255, 244, 200, 0.9) 80%, transparent 90%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; padding: 3px; opacity: 0; animation: fxStarRing 1.4s linear var(--star-delay, 1s) both; }
+.deal-star > .card-wrap::after { content: '✨'; position: absolute; z-index: 3; top: -14px; left: calc(50% - 0.75rem); font-size: 1.4rem; pointer-events: none; filter: drop-shadow(0 0 6px rgba(255, 214, 90, 0.9)); opacity: 0; animation: fxStarMark 0.6s ease-out var(--star-delay, 1s) both; }
+@keyframes fxStarPop { 0% { transform: none; } 30% { transform: translateY(-10px) scale(1.08); } 60% { transform: translateY(0) scale(0.98); } 100% { transform: none; } }
+@keyframes fxStarGlow { 0% { box-shadow: var(--shadow); } 25% { box-shadow: 0 0 0 3px #ffd65a, 0 0 36px 10px rgba(255, 214, 90, 0.85); } 100% { box-shadow: var(--shadow); } }
+@keyframes fxStarRing { 0% { opacity: 0; transform: rotate(0deg); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: rotate(360deg); } }
+@keyframes fxStarMark { 0% { opacity: 0; transform: scale(0.2) rotate(-40deg); } 70% { opacity: 1; transform: scale(1.3) rotate(10deg); } 100% { opacity: 1; transform: none; } }
+.star-note { color: #ffd65a; margin: 2px 0 6px; }
 @keyframes fxDeal { from { transform: translateY(-70px) scale(0.5) rotate(-6deg); opacity: 0; } to { transform: none; opacity: 1; } }
 
 /* カード選択時：浮き上がり・金色の縁の光 */
@@ -614,7 +651,7 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
   .fx-burst, .fx-confetti, .fx-rays, .fx-pillar { display: none; }
 }
 /* 演出の粒子が画面の横幅からはみ出してもページが横スクロールしないようにする */
-.reveal-screen, .result-screen, .play-screen { overflow-x: clip; }
+.reveal-screen, .result-screen, .play-screen, .select-screen { overflow-x: clip; }
 /* カットインの文字の背後に帯を敷き、下の画面と重なっても読めるようにする */
 .fx-cutin-inner { width: 100%; padding: 14px 16px; background: linear-gradient(90deg, transparent 0%, rgba(5, 12, 26, 0.88) 12%, rgba(5, 12, 26, 0.88) 88%, transparent 100%); }
 /* 対戦開始：名前は1行で。狭い画面では名前を上下に並べる */

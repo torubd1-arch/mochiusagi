@@ -1,7 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { DataSet } from '../data/dataset';
-import { loadSave, writeSave, type SaveData } from '../storage/save';
+import { defaultPlayerNames, loadSave, writeSave, type SaveData } from '../storage/save';
 import { sound } from '../audio/sound';
+import { getLang, setLang, type Lang } from '../i18n/lang';
 
 interface AppCtx {
   data: DataSet;
@@ -36,6 +37,20 @@ export function useApp(): AppCtx {
   const c = useContext(Ctx);
   if (!c) throw new Error('AppProvider がありません');
   return c;
+}
+
+/** 表示言語を切り替える。プレイヤー名が既定値のままなら、新しい言語の既定値に置き換える */
+export function useSwitchLang(): (l: Lang) => void {
+  const { update } = useApp();
+  return useCallback((l: Lang) => {
+    update((d) => {
+      const old = defaultPlayerNames(getLang());
+      const next = defaultPlayerNames(l);
+      const names = d.settings.playerNames.map((n, i) => (n === old[i] ? next[i] : n)) as [string, string];
+      return { ...d, settings: { ...d.settings, playerNames: names } };
+    });
+    setLang(l);
+  }, [update]);
 }
 
 /** 演出の強さ：scale は演出時間の倍率、mul はパーティクル数などの量の倍率 */

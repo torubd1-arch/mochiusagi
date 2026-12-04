@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { sound } from '../audio/sound';
 import type { BattleState } from '../game/battle/types';
 import { modeDef } from '../game/battle/topics';
+import { t } from '../i18n/lang';
 
 const CPU_LABEL = { easy: 'EASY', normal: 'NORMAL', hard: 'HARD' } as const;
 
@@ -36,9 +37,9 @@ export function BattleOpening({ s, scale, onDone }: { s: BattleState; scale: num
         <span className="op-name r">{s.players[1].name}</span>
       </div>
       <div className="op-mode">{modeDef(s.mode).ja}</div>
-      {s.kind === 'cpu' && s.cpuLevel && <div className="op-cpu">CPU レベル：{CPU_LABEL[s.cpuLevel]}</div>}
+      {s.kind === 'cpu' && s.cpuLevel && <div className="op-cpu">{t('CPU レベル：', 'CPU level: ')}{CPU_LABEL[s.cpuLevel]}</div>}
       <div className="op-brand">WORLD DATA BATTLE</div>
-      <div className="op-skip">タップでスキップ</div>
+      <div className="op-skip">{t('タップでスキップ', 'Tap to skip')}</div>
     </div>
   );
 }

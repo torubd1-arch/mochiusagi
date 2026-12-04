@@ -25,10 +25,33 @@ export function useRoute(): Route {
   return r;
 }
 
+// アプリ内で辿った画面の履歴（「戻る」で直前の画面へ戻すために使う）。
+// ブラウザの戻る操作で1つ前のハッシュに戻ったときは取り除く。
+const trail: string[] = [window.location.hash];
+let replacing = false;
+window.addEventListener('hashchange', () => {
+  const h = window.location.hash;
+  if (replacing) {
+    trail[trail.length - 1] = h;
+    replacing = false;
+  } else if (trail.length >= 2 && trail[trail.length - 2] === h) {
+    trail.pop();
+  } else {
+    trail.push(h);
+  }
+});
+
+/** アプリ内に戻れる直前の画面があるか */
+export function canGoBack(): boolean {
+  return trail.length >= 2;
+}
+
 export function go(path: string, replace = false): void {
   const h = path.startsWith('#') ? path : `#${path}`;
-  if (replace) window.location.replace(h);
-  else window.location.hash = h;
+  if (replace) {
+    replacing = true;
+    window.location.replace(h);
+  } else window.location.hash = h;
 }
 
 export function href(path: string): string {

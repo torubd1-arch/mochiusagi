@@ -2,6 +2,7 @@
 import { createClient, type RealtimeChannel, type SupabaseClient } from '@supabase/supabase-js';
 import type { ClientRequest, OnlineView, ServerResponse } from '../protocol';
 import { NetworkError, type OnlineBackend, type RoomConnection, type RoomHandlers } from './backend';
+import { t } from '../../i18n/lang';
 
 export class SupabaseBackend implements OnlineBackend {
   readonly kind = 'supabase' as const;
@@ -21,7 +22,7 @@ export class SupabaseBackend implements OnlineBackend {
         const { data } = await this.sb.auth.getSession();
         if (data.session?.user) return data.session.user.id;
         const r = await this.sb.auth.signInAnonymously();
-        if (r.error || !r.data.user) throw new NetworkError(r.error?.message ?? '匿名ログインに失敗しました');
+        if (r.error || !r.data.user) throw new NetworkError(r.error?.message ?? t('匿名ログインに失敗しました', 'Anonymous sign-in failed'));
         return r.data.user.id;
       })();
       this.userPromise.catch(() => { this.userPromise = null; });
@@ -40,7 +41,7 @@ export class SupabaseBackend implements OnlineBackend {
         const body = (await ctx.json()) as ServerResponse;
         if (body && typeof body === 'object' && 'ok' in body) return body;
       } catch { /* 本文なし */ }
-      if (ctx.status === 401) return { ok: false, error: 'UNAUTHORIZED', message: '接続の確認ができませんでした。' };
+      if (ctx.status === 401) return { ok: false, error: 'UNAUTHORIZED', message: t('接続の確認ができませんでした。', 'Could not verify the connection.') };
     }
     throw new NetworkError(error.message);
   }

@@ -58,6 +58,10 @@ test('二択クイズ：正解で連続記録、不正解で終了し最高記�
     if (!ok) break;
     streak++;
     await expect(page.getByTestId('streak')).toHaveText(`🔥 ${streak}`);
+    // 次の問題ボタンはスクロールしなくても画面内にある
+    const nb = await page.getByTestId('next-question').boundingBox();
+    const vp = page.viewportSize()!;
+    expect(nb && nb.y >= 0 && nb.y + nb.height <= vp.height).toBeTruthy();
     await page.getByTestId('next-question').click();
   }
   if (streak === 6) {
@@ -188,11 +192,27 @@ test('図鑑・ランキング・比較の閲覧', async ({ page }, info) => {
   await fresh(page, '/#/zukan');
   await page.getByTestId('zukan-search').fill('ブラジル');
   await expect(page.getByTestId('zukan-card')).toHaveCount(1);
+  // 一覧のカードにも小さな世界地図が出る
+  await expect(page.getByTestId('zukan-card').locator('svg.mini-map .wm-target')).toHaveCount(1);
   await page.getByTestId('zukan-card').click();
   await expect(page.locator('.detail-hero h2')).toHaveText('ブラジル');
   await expect(page.locator('.facts li').first()).toBeVisible();
+  // 世界地図：国の位置（金色の形）とピンが出る
+  await expect(page.getByTestId('country-map').locator('.wm-target')).toHaveCount(2);
+  await expect(page.getByTestId('country-map').locator('.wm-pin')).toHaveCount(1);
   await noHorizontalOverflow(page);
   await page.screenshot({ path: `${SHOTS}/${info.project.name}-detail.png` });
+  // 図鑑の「意外な上位ランキング」から開いたランキングの「戻る」は、元の国の画面へ戻る
+  await page.locator('.facts li a').first().click();
+  await expect(page.locator('.rank-table')).toBeVisible();
+  await page.getByTestId('topbar-back').click();
+  await expect(page.locator('.detail-hero h2')).toHaveText('ブラジル');
+  // 直前の画面が無い（URLで直接開いた）ときは、従来どおり一覧へ
+  const factHref = await page.locator('.facts li a').first().getAttribute('href');
+  await page.goto('/' + factHref);
+  await page.reload();
+  await page.getByTestId('topbar-back').click();
+  await expect(page).toHaveURL(/#\/ranking$/);
   await page.goto('/#/ranking');
   await page.getByTestId('stat-search').fill('コーヒー');
   await page.getByTestId('stat-link').first().click();
@@ -299,4 +319,32 @@ test('演出プレビュー（開発用）は通常メニューに出ず、URL�
   await page.goto('/#/fx-preview');
   await page.getByTestId('fx-world1').click();
   await expect(page.getByTestId('fx-cutin')).toContainText('WORLD No.1');
+});
+
+test('強いカードの登場演出：光るのは最大2枚で、高速・なしでは光らない', async ({ page }, info) => {
+  // 豪華（初期値）：光るカードは0〜2枚。光ったときだけ説明が出る
+  for (let tries = 0; tries < 3; tries++) {
+    await fresh(page, '/#/battle/new?kind=cpu');
+    await page.getByTestId('start-battle').click();
+    await page.getByTestId('to-select').click();
+    await expect(page.getByTestId('hand-card')).toHaveCount(10);
+    const n = await page.locator('[data-star="true"]').count();
+    expect(n).toBeLessThanOrEqual(2);
+    if (n > 0) {
+      await expect(page.getByTestId('star-note')).toBeVisible();
+      await page.waitForTimeout(2600);
+      await page.screenshot({ path: `${SHOTS}/${info.project.name}-strong-cards.png` });
+      break;
+    }
+    await expect(page.getByTestId('star-note')).toHaveCount(0);
+  }
+  // 高速：光らせない
+  await page.goto('/#/settings');
+  await page.getByTestId('anim-fast').click();
+  await page.goto('/#/battle/new?kind=cpu');
+  await page.getByTestId('start-battle').click();
+  await page.getByTestId('to-select').click();
+  await expect(page.getByTestId('hand-card')).toHaveCount(10);
+  await expect(page.locator('[data-star="true"]')).toHaveCount(0);
+  await expect(page.getByTestId('star-note')).toHaveCount(0);
 });
