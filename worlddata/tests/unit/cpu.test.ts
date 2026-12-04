@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyAction, createBattle, remainingCards, scores } from '../../src/game/battle/engine';
+import { applyAction, createBattle, isDecided, remainingCards, scores } from '../../src/game/battle/engine';
 import type { BattleState, CpuLevel, PlayerIndex } from '../../src/game/battle/types';
 import { getPlayerView, type PlayerView } from '../../src/game/battle/view';
 import { cpuPlayCard, cpuSelectCards } from '../../src/game/cpu/cpu';
@@ -34,9 +34,14 @@ describe('CPU', () => {
     for (const lv of ['easy', 'normal', 'hard'] as CpuLevel[]) {
       for (let seed = 1; seed <= 5; seed++) {
         const s = run('first', lv, seed);
-        expect(s.results).toHaveLength(7);
-        expect(new Set(s.results.map((r) => r.cards[1])).size).toBe(7);
-        expect(remainingCards(s, 1)).toHaveLength(0);
+        // 勝敗が確定した時点で終わる（最大7ラウンド）
+        expect(s.phase).toBe('finished');
+        expect(isDecided(s.results)).toBe(true);
+        const n = s.results.length;
+        expect(n).toBeGreaterThanOrEqual(4);
+        expect(n).toBeLessThanOrEqual(7);
+        expect(new Set(s.results.map((r) => r.cards[1])).size).toBe(n);
+        expect(remainingCards(s, 1)).toHaveLength(7 - n);
       }
     }
   });

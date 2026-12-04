@@ -24,7 +24,7 @@ const SAMPLES: { id: string; title: string; sub: string; tone: CutInTone }[] = [
   { id: 'beatenNo1', title: 'BEATEN BY No.1', sub: '相手のJPNは収録国中1位…', tone: 'lose' },
   { id: 'upset', title: 'UPSET', sub: 'NZL に大金星を許した…', tone: 'lose' },
   { id: 'reversed', title: 'REVERSED', sub: 'はると に逆転された…', tone: 'lose' },
-  { id: 'perfect', title: 'PERFECT WIN', sub: 'あおい の7戦全勝！', tone: 'rainbow' },
+  { id: 'perfect', title: 'PERFECT WIN', sub: 'あおい の4戦全勝！完全勝利！', tone: 'rainbow' },
   { id: 'victory', title: 'VICTORY', sub: 'あおい の勝利！', tone: 'gold' },
 ];
 

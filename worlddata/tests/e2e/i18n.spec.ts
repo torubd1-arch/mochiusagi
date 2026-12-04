@@ -97,7 +97,9 @@ test('英語：CPU対戦を最後まで英語で遊べる', async ({ page }, inf
     await expect(page.getByTestId('round-verdict')).toContainText(/wins|Draw/);
     await noJapanese(page, `ラウンド${round + 1}の結果`);
     if (round === 0) await page.screenshot({ path: `${SHOTS}/${info.project.name}-en-reveal.png` });
+    const over = (await page.getByTestId('game-set').count()) > 0;
     await page.getByTestId('next-round').click();
+    if (over) break;
   }
   await expect(page.getByTestId('winner')).toBeVisible();
   await page.getByTestId('finale-cutin').click({ timeout: 1500 }).catch(() => {});

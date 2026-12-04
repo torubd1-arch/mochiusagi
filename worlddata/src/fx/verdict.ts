@@ -12,9 +12,6 @@ export const FX_THRESHOLDS = {
   giantPopRatio: 10,
   /** 連勝の演出段階（連勝数の下限） */
   streakTiers: [3, 5, 7] as const,
-  /** MATCH POINT：先行者の勝利数の下限と、リード数の下限 */
-  matchPointWins: 3,
-  matchPointLead: 2,
 };
 
 /** 規模そのものを表す統計（大きい国が有利になりやすいので大金星の対象外） */
@@ -156,18 +153,16 @@ export function isComebackVictory(results: { winner: 0 | 1 | null }[], winner: 0
   return trailed;
 }
 
-/** MATCH POINT：先行者が勝利数の下限に達し、リードも十分な場合（勝敗が決まりつつある局面） */
-export function isMatchPoint(wins: [number, number]): boolean {
-  const lead = Math.abs(wins[0] - wins[1]);
-  return Math.max(wins[0], wins[1]) >= FX_THRESHOLDS.matchPointWins && lead >= FX_THRESHOLDS.matchPointLead;
-}
-
 export type FinalKind = 'draw' | 'perfect' | 'comeback' | 'victory';
 
-/** 最終勝利の種類：全勝（PERFECT WIN）＞逆転勝ち＞通常勝利 */
-export function finalKind(results: { winner: 0 | 1 | null }[], winner: 0 | 1 | null, wins: [number, number], total: number): FinalKind {
+/**
+ * 最終勝利の種類：完全勝利（PERFECT WIN）＞逆転勝ち＞通常勝利。
+ * 完全勝利は、負けも引き分けもなく必要な勝ち数（7ラウンド制なら4勝）に達したとき（4勝0敗0分）。
+ * MATCH POINT の判定は game/battle/finish.ts（勝敗確定の条件と同じ計算）。
+ */
+export function finalKind(results: { winner: 0 | 1 | null }[], winner: 0 | 1 | null, wins: [number, number], target: number): FinalKind {
   if (winner === null) return 'draw';
-  if (wins[winner] === total && wins[1 - winner] === 0) return 'perfect';
+  if (wins[winner] >= target && wins[1 - winner] === 0 && results.every((r) => r.winner === winner)) return 'perfect';
   if (isComebackVictory(results, winner)) return 'comeback';
   return 'victory';
 }

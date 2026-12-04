@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  currentStreak, finalKind, FX_THRESHOLDS, isClose, isComebackVictory, isGiantKilling, isMatchPoint,
+  currentStreak, finalKind, isClose, isComebackVictory, isGiantKilling,
   isOverturnAt, isWorldNo1, mainFx, overwhelmRatioText, roundTags, streakTier, type Lookup, type RoundFacts,
 } from '../../src/fx/verdict';
 
@@ -91,16 +91,13 @@ describe('対戦全体の流れ（連勝・逆転・最終勝利）', () => {
     expect(isComebackVictory(W(0, 1), null)).toBe(false);
   });
   it('最終勝利の種類', () => {
-    const seven = (w: 0 | 1) => Array.from({ length: 7 }, () => ({ winner: w as 0 | 1 | null }));
-    expect(finalKind(seven(0), 0, [7, 0], 7)).toBe('perfect');
-    expect(finalKind(W(1, 1, 0, 0, 0), 0, [3, 2], 7)).toBe('comeback');
-    expect(finalKind(W(0, 1, 0, 1, 0, 1, 0), 0, [4, 3], 7)).toBe('victory');
-    expect(finalKind(W(0, 1), null, [1, 1], 2)).toBe('draw');
-  });
-  it('MATCH POINT：3勝以上かつ2勝以上のリード', () => {
-    expect(isMatchPoint([3, 1])).toBe(true);
-    expect(isMatchPoint([3, 2])).toBe(false);
-    expect(isMatchPoint([2, 0])).toBe(false);
-    expect(FX_THRESHOLDS.matchPointWins).toBe(3);
+    expect(finalKind(W(0, 0, 0, 0), 0, [4, 0], 4)).toBe('perfect');
+    expect(finalKind(W(1, 1, 1, 1), 1, [0, 4], 4)).toBe('perfect');
+    // 引き分けを含む全勝・必要な勝ち数に届かない勝ち（降参など）は完全勝利にしない
+    expect(finalKind(W(0, null, 0, 0, 0), 0, [4, 0], 4)).toBe('victory');
+    expect(finalKind(W(0, 0), 0, [2, 0], 4)).toBe('victory');
+    expect(finalKind(W(1, 1, 0, 0, 0), 0, [3, 2], 4)).toBe('comeback');
+    expect(finalKind(W(0, 1, 0, 1, 0, 1, 0), 0, [4, 3], 4)).toBe('victory');
+    expect(finalKind(W(0, 1), null, [1, 1], 4)).toBe('draw');
   });
 });

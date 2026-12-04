@@ -6,6 +6,7 @@ import { go, href, type Route } from '../app/router';
 import { sound } from '../audio/sound';
 import { Modal, TopBar } from '../components/Common';
 import { isModeAvailable, modeDef, MODES } from '../game/battle/topics';
+import { isDecided } from '../game/battle/finish';
 import type { BattleAction, ModeId, PlayerIndex } from '../game/battle/types';
 import { NetworkError, type ConnStatus, type OnlineBackend, type RoomConnection } from '../online/client/backend';
 import { getBackend, onlineConfigured } from '../online/client/config';
@@ -174,7 +175,7 @@ function OnlineHelp() {
               <li>2人とも「準備OK」を押したら、ルームを作った人が「対戦開始」を押します。</li>
               <li>全7ラウンドのお題を見ながら、配られた10枚から7枚を選びます（2人同時）。</li>
               <li>各ラウンドで出すカードを選びます。2人とも決めたら、同時に公開されます。</li>
-              <li>2人とも「次のラウンドへ」を押すと次に進みます。7ラウンドで勝ちの多い方が勝利！</li>
+              <li>2人とも「次のラウンドへ」を押すと次に進みます。先に4勝した方が勝利（最大7ラウンド。勝敗が決まった時点で終了）！</li>
             </>
           ) : (
             <>
@@ -184,7 +185,7 @@ function OnlineHelp() {
               <li>When both players tap "Ready", the room creator taps "Start battle".</li>
               <li>Check all 7 round topics and pick 7 of your 10 cards (both at the same time).</li>
               <li>Each round, choose a card to play. When both have chosen, the cards are revealed together.</li>
-              <li>When both tap "Next round", the battle moves on. Win more of the 7 rounds to win!</li>
+              <li>When both tap "Next round", the battle moves on. First to 4 wins takes the battle (up to 7 rounds; it ends as soon as the winner is decided)!</li>
             </>
           )}
         </ol>
@@ -738,7 +739,7 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
   }
   if (b.phase === 'reveal') {
     if (!b.myAck) return <RevealScreen key={`rev:${matchNo}:${b.round}`} s={s} me={me} onNext={() => { sound.play('tap'); send({ type: 'nextRound', player: me }); }} />;
-    return <WaitScreen icon="👀" testId="wait-ack" s={s} title={t(`${oppName} さんが結果確認中…`, `${oppName} is checking the result…`)} text={t('相手が「次へ」を押すと次に進みます。', 'The battle continues when your opponent taps "Next".')} />;
+    return <WaitScreen icon="👀" testId="wait-ack" s={s} title={t(`${oppName} さんが結果確認中…`, `${oppName} is checking the result…`)} text={isDecided(b.results) ? t('勝敗が決まりました。相手が確認すると最終結果に進みます。', 'The battle is decided. The final result appears when your opponent taps "Next".') : t('相手が「次へ」を押すと次に進みます。', 'The battle continues when your opponent taps "Next".')} />;
   }
   return <OnlineResult view={view} transport={transport} act={act} />;
 }

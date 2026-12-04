@@ -148,6 +148,20 @@ function dealHands(pool, strength, nTopics, rng) {
   return { hands: [a, b], potentials: [pa, pb], swaps };
 }
 
+// src/game/battle/finish.ts
+var WIN_TARGET = Math.floor(ROUNDS / 2) + 1;
+function tally(results) {
+  const w = [0, 0];
+  for (const r of results) if (r.winner !== null) w[r.winner]++;
+  return w;
+}
+function isDecided(results, total = ROUNDS) {
+  const left = total - results.length;
+  if (left <= 0) return true;
+  const [a, b] = tally(results);
+  return Math.abs(a - b) > left;
+}
+
 // src/i18n/lang.ts
 var KEY = "world-data-battle:lang";
 function detectLang() {
@@ -469,11 +483,11 @@ function applyAction(s, a) {
         acks[a.player] = true;
         if (!acks[0] || !acks[1]) return { ...s, acks };
         const r = s.round + 1;
-        if (r >= ROUNDS) return { ...s, acks: [false, false], phase: "finished" };
+        if (r >= ROUNDS || isDecided(s.results)) return { ...s, acks: [false, false], phase: "finished" };
         return { ...s, acks: [false, false], round: r, phase: "play", activePlayer: firstPlayer(r) };
       }
       const round = s.round + 1;
-      if (round >= ROUNDS) return { ...s, phase: "finished" };
+      if (round >= ROUNDS || isDecided(s.results)) return { ...s, phase: "finished" };
       return { ...s, round, phase: "play", activePlayer: firstPlayer(round) };
     }
     case "markRecorded":

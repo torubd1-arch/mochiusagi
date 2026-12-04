@@ -1,6 +1,6 @@
 // オンライン対戦用のエンジン動作（同時選抜・同時選択・両者確認で次へ）と、端末への記録
 import { describe, expect, it } from 'vitest';
-import { applyAction, createBattle, remainingCards } from '../../src/game/battle/engine';
+import { applyAction, createBattle, isDecided, remainingCards } from '../../src/game/battle/engine';
 import type { BattleState } from '../../src/game/battle/types';
 import { getPlayerView } from '../../src/game/battle/view';
 import { defaultSave, recordBattle } from '../../src/storage/save';
@@ -25,7 +25,7 @@ describe('オンライン対戦のエンジン', () => {
     let s = online();
     s = applyAction(s, { type: 'confirmSelection', player: 0, cards: s.hands[0].slice(0, 7) });
     s = applyAction(s, { type: 'confirmSelection', player: 1, cards: s.hands[1].slice(0, 7) });
-    for (let r = 0; r < 7; r++) {
+    for (let r = 0; r < 7 && s.phase !== 'finished'; r++) {
       // 毎ラウンド後手側から出しても良い
       s = applyAction(s, { type: 'playCard', player: 1, card: remainingCards(s, 1)[0] });
       expect(getPlayerView(s, 0).opponentReady).toBe(true);
@@ -36,9 +36,11 @@ describe('オンライン対戦のエンジン', () => {
       expect(s.phase).toBe('reveal');
       expect(getPlayerView(s, 1).opponentAck).toBe(true);
       s = applyAction(s, { type: 'nextRound', player: 1 });
+      // 勝敗が確定したラウンドの後は、両者の確認がそろうと終了する
+      expect(s.phase).toBe(isDecided(s.results) ? 'finished' : 'play');
     }
     expect(s.phase).toBe('finished');
-    expect(s.results).toHaveLength(7);
+    expect(isDecided(s.results)).toBe(true);
   });
 
   it('1台での2人対戦は従来どおり手番制のまま', () => {

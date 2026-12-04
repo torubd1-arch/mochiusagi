@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyAction, battleWinner, createBattle, remainingCards, scores, validateState } from '../../src/game/battle/engine';
+import { applyAction, battleWinner, createBattle, isDecided, remainingCards, scores, validateState } from '../../src/game/battle/engine';
 import { judge, bestAssignment } from '../../src/game/battle/scoring';
 import { generateTopics, isModeAvailable, MODES, viablePool } from '../../src/game/battle/topics';
 import type { BattleState, ModeId, PlayerIndex } from '../../src/game/battle/types';
@@ -19,6 +19,23 @@ function selectBoth(s: BattleState): BattleState {
   s = applyAction(s, { type: 'confirmSelection', player: 0, cards: s.hands[0].slice(0, 7) });
   s = applyAction(s, { type: 'confirmSelection', player: 1, cards: s.hands[1].slice(0, 7) });
   return s;
+}
+
+/**
+ * 各ラウンドの結果を決めるため、スナップショットの値を書き換える（A: プレイヤー1の勝ち、B: プレイヤー2の勝ち、D: 引き分け）。
+ * selectBoth のあと playAll で出す順（選抜の先頭から）に合わせる。
+ */
+function rig(s: BattleState, outcomes: string): BattleState {
+  const snapshot = structuredClone(s.snapshot);
+  [...outcomes].forEach((o, r) => {
+    const tp = s.topics[r];
+    const hi = tp.reverse ? 1 : 100;
+    const lo = tp.reverse ? 100 : 1;
+    const [a, b] = o === 'A' ? [hi, lo] : o === 'B' ? [lo, hi] : [50, 50];
+    snapshot[tp.statId][s.selected[0]![r]] = a;
+    snapshot[tp.statId][s.selected[1]![r]] = b;
+  });
+  return { ...s, snapshot };
 }
 
 function playAll(s: BattleState): BattleState {
@@ -145,7 +162,8 @@ describe('選抜と進行', () => {
     expect(() => applyAction(s, { type: 'playCard', player: who, card: notSelected })).toThrow();
   });
   it('先にカードを選ぶプレイヤーは毎ラウンド交代する', () => {
-    let s = selectBoth(newBattle(8));
+    // 最終ラウンドまで行うよう、全ラウンド引き分けにする
+    let s = rig(selectBoth(newBattle(8)), 'DDDDDDD');
     const firsts: number[] = [];
     while (s.phase !== 'finished') {
       if (s.phase === 'reveal') { s = applyAction(s, { type: 'nextRound' }); continue; }
@@ -154,12 +172,20 @@ describe('選抜と進行', () => {
     }
     expect(firsts).toEqual([0, 1, 0, 1, 0, 1, 0]);
   });
-  it('勝敗が途中で決まっても7ラウンドすべて行い、勝利数で勝者を決める', () => {
+  it('勝敗が確定した時点で終わり（最大7ラウンド）、勝利数で勝者を決める', () => {
+    let early = 0;
     for (let seed = 10; seed < 40; seed++) {
       const s = playAll(selectBoth(newBattle(seed)));
-      expect(s.results).toHaveLength(7);
+      const n = s.results.length;
+      expect(n).toBeGreaterThanOrEqual(4);
+      expect(n).toBeLessThanOrEqual(7);
+      if (n < 7) early++;
+      // 終わった時点で勝敗は確定している。1つ前のラウンドの時点ではまだ確定していない
+      expect(isDecided(s.results)).toBe(true);
+      expect(isDecided(s.results.slice(0, -1))).toBe(false);
       const { wins, draws } = scores(s);
-      expect(wins[0] + wins[1] + draws).toBe(7);
+      expect(wins[0] + wins[1] + draws).toBe(n);
+      if (n < 7) expect(Math.abs(wins[0] - wins[1])).toBeGreaterThan(7 - n);
       const w = battleWinner(s);
       if (wins[0] === wins[1]) expect(w).toBeNull();
       else expect(w).toBe(wins[0] > wins[1] ? 0 : 1);
@@ -167,11 +193,12 @@ describe('選抜と進行', () => {
         const exp = r.values[0] === r.values[1] ? null : (r.topic.reverse ? (r.values[0] < r.values[1] ? 0 : 1) : (r.values[0] > r.values[1] ? 0 : 1));
         expect(r.winner).toBe(exp);
       }
-      // 各プレイヤーは選抜した7枚を1回ずつ使う
+      // 各プレイヤーは選抜したカードを1回ずつ使う（同じカードは2度使わない）
       for (const p of [0, 1] as PlayerIndex[]) {
-        expect(new Set(s.results.map((r) => r.cards[p])).size).toBe(7);
+        expect(new Set(s.results.map((r) => r.cards[p])).size).toBe(n);
       }
     }
+    expect(early).toBeGreaterThan(0);
   });
 });
 

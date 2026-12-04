@@ -6,7 +6,7 @@ import { CardBack, CountryCard, Flag } from '../components/Card';
 import { CompareBars, Modal, TopBar, TopicList } from '../components/Common';
 import { conditionText, formatRank, formatValue } from '../data/format';
 import type { Country } from '../data/types';
-import { battleWinner, scores } from '../game/battle/engine';
+import { battleWinner, isDecided, matchPointPlayers, scores, skippedRounds, WIN_TARGET } from '../game/battle/engine';
 import { summarize } from '../game/battle/summary';
 import { modeDef } from '../game/battle/topics';
 import { PICK_SIZE, ROUNDS, type BattleState, type PlayerIndex } from '../game/battle/types';
@@ -18,7 +18,7 @@ import { BattleOpening } from '../fx/BattleFx';
 import { strongCards } from '../fx/strongCards';
 import { Burst, Confetti, CutIn, useDocFx, useFx, type CutInTone } from '../fx/Fx';
 import {
-  currentStreak, finalKind, isMatchPoint, isOverturnAt, mainFx, overwhelmRatioText, roundTags, streakTier,
+  currentStreak, finalKind, isOverturnAt, mainFx, overwhelmRatioText, roundTags, streakTier,
   type Lookup, type MainFx, type RoundFacts,
 } from '../fx/verdict';
 import { getLang, ordinal, plural, t } from '../i18n/lang';
@@ -314,6 +314,7 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
     if (!intro) return;
     onIntroStart?.();
     if (fx.scale > 0) sound.play('roundIn');
+    if (fx.scale > 0 && matchPointPlayers(s.results).length > 0) window.setTimeout(() => sound.play('tension'), 350);
     // 同じラウンドでは一度だけ出す
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -321,7 +322,13 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
   const stat = data.stat(topic.statId);
   const opp = (1 - player) as PlayerIndex;
   const isFinal = s.round === ROUNDS - 1;
-  const [wa, wb] = scores(s).wins;
+  // MATCH POINT：このラウンドに勝てば勝利が確定するプレイヤー（最終ラウンドで同点なら両者）
+  const mp = matchPointPlayers(s.results);
+  const mpText = mp.length === 2
+    ? t('このラウンドに勝ったほうが勝利！', 'Whoever wins this round wins the battle!')
+    : mp[0] === player
+      ? t('このラウンドに勝てば勝利決定！', 'Win this round to win the battle!')
+      : t(`${s.players[opp].name} はこのラウンドに勝つと勝利決定`, `${s.players[opp].name} wins the battle by taking this round`);
   const confirm = () => {
     if (!choice) return;
     sound.play('confirm');
@@ -333,14 +340,20 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
       {introOn && (
         <CutIn
           testId="round-intro"
-          title={isFinal ? 'FINAL ROUND' : `ROUND ${String(s.round + 1).padStart(2, '0')}`}
-          sub={`${stat.ja}｜${t(topic.reverse ? '少ない方が勝利！' : '多い方が勝利！', `${conditionText(stat, topic.reverse)}!`)}${isMatchPoint([wa, wb]) ? '　MATCH POINT' : ''}`}
-          tone={isFinal ? 'gold' : topic.reverse ? 'red' : 'blue'}
-          ms={1500 * fx.scale}
+          title={isFinal ? 'FINAL ROUND' : mp.length > 0 ? 'MATCH POINT' : `ROUND ${String(s.round + 1).padStart(2, '0')}`}
+          sub={`${!isFinal && mp.length > 0 ? `ROUND ${s.round + 1}｜` : ''}${stat.ja}｜${t(topic.reverse ? '少ない方が勝利！' : '多い方が勝利！', `${conditionText(stat, topic.reverse)}!`)}${isFinal && mp.length > 0 ? '　MATCH POINT' : ''}`}
+          tone={isFinal || mp.length > 0 ? 'gold' : topic.reverse ? 'red' : 'blue'}
+          ms={(mp.length > 0 ? 1800 : 1500) * fx.scale}
           onDone={() => setIntroOn(false)}
         />
       )}
       <Scoreboard s={s} />
+      {mp.length > 0 && (
+        <div className="match-point-banner" data-testid="match-point" aria-live="polite">
+          <b>MATCH POINT</b>
+          <span>{mpText}</span>
+        </div>
+      )}
       <div className={`topic-banner ${topic.reverse ? 'rev' : ''}`} data-testid="topic-banner">
         <div className="tb-round">ROUND {s.round + 1}</div>
         <div className="tb-stat">{stat.ja}</div>
@@ -452,7 +465,11 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
   }, [stage]);
 
   const skip = () => { clearTimers(); setShaking(false); setStage(3); };
-  const last = s.round === ROUNDS - 1;
+  // このラウンドで勝敗が確定したら、次は最終結果へ（残りのラウンドは行わない）
+  const shown = s.results.slice(0, s.round + 1);
+  const last = isDecided(shown);
+  const matchWinner = last ? battleWinner({ ...s, results: shown }) : null;
+  const skipped = skippedRounds(shown);
   const showRank = s.dataVersion === data.meta.dataVersion;
   const viewerLost = r.winner !== null && !viewerWon;
   const cutInSpec = cutInFor(main, r.winner, winnerName, facts, data.country(r.cards[r.winner ?? 0]).ja, viewerLost);
@@ -517,7 +534,16 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
       {cutInOn && cutInSpec && (
         <CutIn testId="verdict-cutin" title={cutInSpec.title} sub={cutInSpec.sub} tone={cutInSpec.tone} ms={1600 * fx.scale} onDone={() => setCutInOn(false)} />
       )}
-      <div className="sticky-bar">
+      <div className={`sticky-bar ${last && stage >= 3 ? 'game-set-bar' : ''}`}>
+        {/* 勝敗が確定したラウンド：ボタンの上に GAME SET を出す（スマホでも隠れないように） */}
+        {last && stage >= 3 && (
+          <div className="game-set-line" data-testid="game-set" aria-live="polite">
+            {matchWinner === null
+              ? t('🏁 全ラウンド終了', '🏁 All rounds complete')
+              : <>🏁 GAME SET　{t(`${s.players[matchWinner].name} の勝利が決定！`, `${s.players[matchWinner].name} wins the battle!`)}</>}
+            {skipped > 0 && <small>{t(`残り${skipped}ラウンドは行いません`, `The remaining ${plural(skipped, 'round')} will not be played`)}</small>}
+          </div>
+        )}
         {stage < 3 ? (
           <button type="button" className="btn big" onClick={skip} data-testid="skip">{t('スキップ ››', 'Skip ››')}</button>
         ) : (
@@ -556,7 +582,7 @@ function cutInFor(main: MainFx, winner: PlayerIndex | null, winnerName: string, 
 }
 
 export interface OnlineResultOptions extends OnlineRecordOptions {
-  /** 降参・切断で終わったときの勝者（7ラウンド完了時は undefined でスコアから決める） */
+  /** 降参・切断で終わったときの勝者（勝敗確定で終わったときは undefined でスコアから決める） */
   forcedWinner?: PlayerIndex;
   /** 勝敗の見出しの下に出す説明（降参・切断など） */
   note?: string;
@@ -577,7 +603,7 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
   const fx = useFx();
   const base = useMemo(() => summarize(data, s), [data, s]);
   const sum = online?.forcedWinner !== undefined ? { ...base, winner: online.forcedWinner } : base;
-  const fk = sum.winner === null ? 'draw' : finalKind(s.results, sum.winner, scores(s).wins, ROUNDS);
+  const fk = sum.winner === null ? 'draw' : finalKind(s.results, sum.winner, scores(s).wins, WIN_TARGET);
   // 見ている人から見た勝ち（オンラインは自分、CPU は自分＝プレイヤー1、ローカルは両方とも勝者として祝う）
   const viewerWon = sum.winner !== null && (online ? sum.winner === online.me : s.kind === 'cpu' ? sum.winner === 0 : true);
   const [finaleOn, setFinaleOn] = useState(fx.scale > 0);
@@ -599,6 +625,8 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [s.recorded, onlineKey, transport, update, sum.winner]);
   const showRank = s.dataVersion === data.meta.dataVersion;
+  // 勝敗が確定して残りのラウンドを行わずに終わったか（降参・切断は除く）
+  const earlyEnd = online?.forcedWinner === undefined && s.results.length < ROUNDS && isDecided(s.results);
   const again = () => go(`/battle/new?kind=${s.kind}`);
   const headline = sum.winner === null ? t('引き分け！', 'Draw!') : t(`${s.players[sum.winner].name} の勝利！`, `${s.players[sum.winner].name} wins!`);
   const winnerName = sum.winner === null ? '' : s.players[sum.winner].name;
@@ -607,7 +635,7 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
     : !viewerWon
       ? { title: 'GAME SET', sub: t(`${winnerName} の勝利。次こそリベンジ！`, `${winnerName} wins. Get your revenge next time!`), tone: 'plain' as const, ms: 2200 }
       : fk === 'perfect'
-        ? { title: 'PERFECT WIN', sub: t(`${winnerName} の7戦全勝！`, `${winnerName} wins all 7 rounds!`), tone: 'rainbow' as const, ms: 3600 }
+        ? { title: 'PERFECT WIN', sub: t(`${winnerName} の${WIN_TARGET}戦全勝！完全勝利！`, `${winnerName} wins ${WIN_TARGET} straight. A flawless victory!`), tone: 'rainbow' as const, ms: 4200 }
         : fk === 'comeback'
           ? { title: 'COMEBACK VICTORY', sub: t(`${winnerName} の逆転勝利！`, `${winnerName} wins from behind!`), tone: 'gold' as const, ms: 3200 }
           : { title: 'VICTORY', sub: t(`${winnerName} の勝利！`, `${winnerName} wins!`), tone: 'gold' as const, ms: 3000 };
@@ -615,25 +643,44 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
     <div className="page result-screen" data-testid="result-screen">
       {finaleOn && (
         <>
-          {viewerWon && fx.mul > 0 && <div className="fx-rays" aria-hidden="true" />}
-          {viewerWon && fx.mul > 0 && <Confetti count={Math.round((fk === 'perfect' ? 140 : 90) * fx.mul)} ms={finale.ms * fx.scale} />}
+          {viewerWon && fx.mul > 0 && <div className={`fx-rays ${fk === 'perfect' ? 'perfect' : ''}`} aria-hidden="true" />}
+          {viewerWon && fx.mul > 0 && <Confetti count={Math.round((fk === 'perfect' ? 200 : 90) * fx.mul)} ms={finale.ms * fx.scale} />}
+          {viewerWon && fk === 'perfect' && fx.mul > 0 && <Burst count={Math.round(120 * fx.mul)} spread={260} colors={['#ffcf4a', '#fff4c2', '#ffffff', '#c79bff', '#4cc3ff']} />}
           <CutIn testId="finale-cutin" title={finale.title} sub={finale.sub} tone={finale.tone} ms={finale.ms * fx.scale} blocking onDone={() => setFinaleOn(false)} />
         </>
       )}
       <TopBar title={t('対戦結果', 'Battle result')} back={online ? online.back : '/'} />
       <div className={`result-hero ${sum.winner === null ? 'draw' : `w${sum.winner}`} ${fk === 'perfect' ? 'perfect' : fk === 'comeback' ? 'comeback' : ''}`}>
-        <div className="trophy">{sum.winner === null ? '🤝' : '🏆'}</div>
+        {fk === 'perfect' && <div className="perfect-badge" data-testid="perfect-badge">PERFECT WIN</div>}
+        <div className="trophy">{sum.winner === null ? '🤝' : fk === 'perfect' ? '👑' : '🏆'}</div>
         <h2 data-testid="winner">{headline}</h2>
         {online?.note && <p className="result-note" data-testid="end-note">{online.note}</p>}
         <div className="final-score"><span className="p0">{s.players[0].name}</span> <b>{sum.wins[0]}</b> − <b>{sum.wins[1]}</b> <span className="p1">{s.players[1].name}</span>{sum.draws > 0 && <small>{t(`（引き分け${sum.draws}）`, ` (${sum.draws} drawn)`)}</small>}</div>
+        {earlyEnd && <p className="small early-note" data-testid="early-finish">{t(`${s.results.length}ラウンドで勝敗が決まりました（残り${skippedRounds(s.results)}ラウンドは行っていません）`, `Decided in ${plural(s.results.length, 'round')} (the remaining ${plural(skippedRounds(s.results), 'round')} were not played)`)}</p>}
       </div>
 
       {online?.extra}
 
       <section className="panel">
-        <h2>{s.results.length < ROUNDS ? t(`ラウンドの結果（${s.results.length} / ${ROUNDS}）`, `Round results (${s.results.length} / ${ROUNDS})`) : t('全7ラウンドの結果', 'All 7 round results')}</h2>
+        <h2>{s.results.length >= ROUNDS ? t('全7ラウンドの結果', 'All 7 round results') : earlyEnd ? t(`ラウンドの結果（${s.results.length}ラウンドで決着）`, `Round results (decided in ${s.results.length})`) : t(`ラウンドの結果（${s.results.length} / ${ROUNDS}）`, `Round results (${s.results.length} / ${ROUNDS})`)}</h2>
         <div className="result-table">
-          {s.results.map((r) => {
+          {s.topics.map((tp, i) => {
+            const r = s.results.find((x) => x.round === i);
+            if (!r) {
+              // 勝敗が決まったため（または降参・切断で）行わなかったラウンド
+              const st = data.stat(tp.statId);
+              return (
+                <div key={i} className="rt-row skipped" data-testid="rt-skipped">
+                  <div className="rt-topic">R{i + 1} {st.ja} <span className={`cond ${tp.reverse ? 'rev' : ''}`}>{tp.reverse ? t('▼少', '▼Low') : t('▲多', '▲High')}</span> <span className="rt-skip-tag">{t('未実施', 'Not played')}</span></div>
+                  {[0, 1].map((p) => (
+                    <div key={p} className="rt-card">
+                      <span className="rt-none">{s.players[p].name}</span>
+                      <span className="rt-val">―</span>
+                    </div>
+                  ))}
+                </div>
+              );
+            }
             const st = data.stat(r.topic.statId);
             return (
               <div key={r.round} className="rt-row">
