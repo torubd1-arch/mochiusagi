@@ -15,6 +15,7 @@ import {
   type ClientRequest, type ErrorCode, type OnlineView, type ServerResponse,
 } from '../online/protocol';
 import { IntroScreen, PlayScreen, ResultScreen, RevealScreen, Scoreboard, SelectScreen } from './Battle';
+import { getLang, t } from '../i18n/lang';
 
 // ---------------------------------------------------------------- 端末に残す「最後のルーム」
 
@@ -57,8 +58,32 @@ function useBackend(): { backend: OnlineBackend | null; error: string } {
   return { backend, error };
 }
 
+/** 利用者向けのエラーメッセージ（英語版。サーバーの詳しい説明は日本語なので、英語表示ではコードごとの文言を使う） */
+const ERROR_MESSAGES_EN: Record<ErrorCode, string> = {
+  UNAUTHORIZED: 'Could not verify the connection. Please reload the page.',
+  BAD_REQUEST: 'Please check what you entered.',
+  RATE_LIMITED: 'Too many actions. Please wait a moment and try again.',
+  NOT_FOUND: 'Room not found. Please check the room code.',
+  EXPIRED: 'This room has expired. Please create a new one.',
+  FULL: 'This room is full (2 players max).',
+  CLOSED: 'This room has been closed.',
+  NOT_MEMBER: 'You are not a member of this room.',
+  NOT_HOST: 'Only the room creator can do this.',
+  NOT_READY: 'Both players must be ready before starting.',
+  NAME_TAKEN: 'You cannot use the same name as your opponent. Please choose another.',
+  BAD_STATE: "You can't do that right now. Refreshing the screen.",
+  INVALID_MOVE: 'That card cannot be used.',
+  STALE: 'The screen is out of date. Refreshing.',
+  TOO_EARLY: 'Waiting for your opponent to come back.',
+  MODE_UNAVAILABLE: 'That battle mode is not available with the current data.',
+  SERVER_ERROR: 'A server error occurred. Please try again later.',
+};
+
 function messageOf(r: ServerResponse): string {
-  return r.ok ? '' : r.message || ERROR_MESSAGES[r.error];
+  if (r.ok) return '';
+  if (getLang() === 'ja') return r.message || ERROR_MESSAGES[r.error];
+  if (r.error === 'TOO_EARLY' && r.waitSeconds) return `Waiting for your opponent to come back (${Math.ceil(r.waitSeconds / 60)} min left).`;
+  return ERROR_MESSAGES_EN[r.error];
 }
 
 // ---------------------------------------------------------------- 入口
@@ -78,11 +103,11 @@ export function OnlinePage({ route }: { route: Route }) {
 function NotConfigured() {
   return (
     <div className="page">
-      <TopBar title="オンライン対戦" />
+      <TopBar title={t('オンライン対戦', 'Online Battle')} />
       <div className="empty">
-        <p>オンライン対戦はサーバーの準備中です。</p>
-        <p className="small">（管理者向け：docs/online-setup.md の手順で Supabase を設定してからビルドしてください）</p>
-        <a className="btn" href={href('/')}>メインメニューへ</a>
+        <p>{t('オンライン対戦はサーバーの準備中です。', 'The online battle server is not ready yet.')}</p>
+        <p className="small">{t('（管理者向け：docs/online-setup.md の手順で Supabase を設定してからビルドしてください）', '(For admins: set up Supabase following docs/online-setup.md, then build.)')}</p>
+        <a className="btn" href={href('/')}>{t('メインメニューへ', 'Main menu')}</a>
       </div>
     </div>
   );
@@ -91,14 +116,14 @@ function NotConfigured() {
 function OnlineMenu() {
   const last = loadLastRoom();
   const items = [
-    { to: '/online/create', icon: '🏠', title: 'ルームを作る', sub: 'コードを相手に伝えて招待', id: 'create' },
-    { to: '/online/join', icon: '🔑', title: 'ルームに参加する', sub: '6桁のルームコードで参加', id: 'join' },
+    { to: '/online/create', icon: '🏠', title: t('ルームを作る', 'Create a room'), sub: t('コードを相手に伝えて招待', 'Share the code to invite a friend'), id: 'create' },
+    { to: '/online/join', icon: '🔑', title: t('ルームに参加する', 'Join a room'), sub: t('6桁のルームコードで参加', 'Join with a 6-digit room code'), id: 'join' },
   ];
   return (
     <div className="page online-menu">
-      <TopBar title="オンライン対戦" />
-      <p className="small center">別々のスマホ・タブレット・PCで、ネット経由で2人対戦できます。会員登録は不要です。</p>
-      <nav className="menu" aria-label="オンライン対戦メニュー">
+      <TopBar title={t('オンライン対戦', 'Online Battle')} />
+      <p className="small center">{t('別々のスマホ・タブレット・PCで、ネット経由で2人対戦できます。会員登録は不要です。', 'Two players battle over the internet on separate phones, tablets or PCs. No sign-up needed.')}</p>
+      <nav className="menu" aria-label={t('オンライン対戦メニュー', 'Online battle menu')}>
         {items.map((m) => (
           <a key={m.id} href={href(m.to)} className="menu-item m-battle" data-testid={`online-${m.id}`}>
             <span className="menu-icon" aria-hidden="true">{m.icon}</span>
@@ -109,25 +134,25 @@ function OnlineMenu() {
         {last ? (
           <a href={href(`/online/room/${last.roomId}`)} className="menu-item m-quiz" data-testid="online-resume">
             <span className="menu-icon" aria-hidden="true">⏯️</span>
-            <span className="menu-title">中断した対戦に戻る</span>
-            <span className="menu-sub">ルーム {last.code}</span>
+            <span className="menu-title">{t('中断した対戦に戻る', 'Return to your battle')}</span>
+            <span className="menu-sub">{t('ルーム', 'Room')} {last.code}</span>
           </a>
         ) : (
           <span className="menu-item disabled" aria-disabled="true" data-testid="online-resume">
             <span className="menu-icon" aria-hidden="true">⏯️</span>
-            <span className="menu-title">中断した対戦に戻る</span>
-            <span className="menu-sub">中断した対戦はありません</span>
+            <span className="menu-title">{t('中断した対戦に戻る', 'Return to your battle')}</span>
+            <span className="menu-sub">{t('中断した対戦はありません', 'No battle to return to')}</span>
           </span>
         )}
         <a href={href('/online/help')} className="menu-item" data-testid="online-help">
           <span className="menu-icon" aria-hidden="true">❓</span>
-          <span className="menu-title">遊び方</span>
-          <span className="menu-sub">オンライン対戦の流れ</span>
+          <span className="menu-title">{t('遊び方', 'How to play')}</span>
+          <span className="menu-sub">{t('オンライン対戦の流れ', 'How online battles work')}</span>
         </a>
         <a href={href('/')} className="menu-item" data-testid="online-back">
           <span className="menu-icon" aria-hidden="true">🏁</span>
-          <span className="menu-title">メインメニューに戻る</span>
-          <span className="menu-sub">地球データバトルのトップへ</span>
+          <span className="menu-title">{t('メインメニューに戻る', 'Back to main menu')}</span>
+          <span className="menu-sub">{t('地球データバトルのトップへ', 'To the World Data Battle top screen')}</span>
         </a>
       </nav>
     </div>
@@ -137,37 +162,61 @@ function OnlineMenu() {
 function OnlineHelp() {
   return (
     <div className="page">
-      <TopBar title="オンライン対戦の遊び方" back="/online" />
+      <TopBar title={t('オンライン対戦の遊び方', 'How to play online')} back="/online" />
       <section className="panel rules">
-        <h2>対戦の流れ</h2>
+        <h2>{t('対戦の流れ', 'How a battle goes')}</h2>
         <ol>
-          <li>1人が「ルームを作る」で名前と対戦モードを決めます。</li>
-          <li>表示された<b>6桁のルームコード</b>か<b>招待URL</b>を相手に伝えます。</li>
-          <li>相手は「ルームに参加する」でコードを入力するか、招待URLを開いて参加します。</li>
-          <li>2人とも「準備OK」を押したら、ルームを作った人が「対戦開始」を押します。</li>
-          <li>全7ラウンドのお題を見ながら、配られた10枚から7枚を選びます（2人同時）。</li>
-          <li>各ラウンドで出すカードを選びます。2人とも決めたら、同時に公開されます。</li>
-          <li>2人とも「次のラウンドへ」を押すと次に進みます。7ラウンドで勝ちの多い方が勝利！</li>
+          {getLang() === 'ja' ? (
+            <>
+              <li>1人が「ルームを作る」で名前と対戦モードを決めます。</li>
+              <li>表示された<b>6桁のルームコード</b>か<b>招待URL</b>を相手に伝えます。</li>
+              <li>相手は「ルームに参加する」でコードを入力するか、招待URLを開いて参加します。</li>
+              <li>2人とも「準備OK」を押したら、ルームを作った人が「対戦開始」を押します。</li>
+              <li>全7ラウンドのお題を見ながら、配られた10枚から7枚を選びます（2人同時）。</li>
+              <li>各ラウンドで出すカードを選びます。2人とも決めたら、同時に公開されます。</li>
+              <li>2人とも「次のラウンドへ」を押すと次に進みます。7ラウンドで勝ちの多い方が勝利！</li>
+            </>
+          ) : (
+            <>
+              <li>One player taps "Create a room" and chooses a name and battle mode.</li>
+              <li>Send the <b>6-digit room code</b> or the <b>invite link</b> to your opponent.</li>
+              <li>Your opponent taps "Join a room" and enters the code, or opens the invite link.</li>
+              <li>When both players tap "Ready", the room creator taps "Start battle".</li>
+              <li>Check all 7 round topics and pick 7 of your 10 cards (both at the same time).</li>
+              <li>Each round, choose a card to play. When both have chosen, the cards are revealed together.</li>
+              <li>When both tap "Next round", the battle moves on. Win more of the 7 rounds to win!</li>
+            </>
+          )}
         </ol>
       </section>
       <section className="panel rules">
-        <h2>通信が切れたとき</h2>
+        <h2>{t('通信が切れたとき', 'If you get disconnected')}</h2>
         <ul>
-          <li>電波が切れたり、画面を閉じたりしても、同じ端末・同じブラウザで開き直せば続きから遊べます（メニューの「中断した対戦に戻る」）。</li>
-          <li>決定したカードや結果はサーバーに保存されています。</li>
-          <li>相手の通信が<b>5分以上</b>戻らないときは、対戦を終了できます（通信切断による中断として記録）。</li>
+          {getLang() === 'ja' ? (
+            <>
+              <li>電波が切れたり、画面を閉じたりしても、同じ端末・同じブラウザで開き直せば続きから遊べます（メニューの「中断した対戦に戻る」）。</li>
+              <li>決定したカードや結果はサーバーに保存されています。</li>
+              <li>相手の通信が<b>5分以上</b>戻らないときは、対戦を終了できます（通信切断による中断として記録）。</li>
+            </>
+          ) : (
+            <>
+              <li>If you lose signal or close the screen, reopen it on the same device and browser to continue ("Return to your battle" in the menu).</li>
+              <li>Your chosen cards and results are saved on the server.</li>
+              <li>If your opponent stays disconnected for <b>5 minutes or more</b>, you can end the battle (recorded as ended by disconnect).</li>
+            </>
+          )}
         </ul>
       </section>
       <section className="panel rules">
-        <h2>注意</h2>
+        <h2>{t('注意', 'Notes')}</h2>
         <ul>
-          <li>相手のカードは、2人とも決定するまで見えません（通信にも含まれません）。</li>
-          <li>使い終わったルームは24時間後に自動で削除されます。</li>
-          <li>対戦結果はこの端末のプレイ記録にも保存されます。</li>
+          <li>{t('相手のカードは、2人とも決定するまで見えません（通信にも含まれません）。', "You can't see your opponent's cards until both have decided (they aren't even sent to your device).")}</li>
+          <li>{t('使い終わったルームは24時間後に自動で削除されます。', 'Rooms are deleted automatically 24 hours after use.')}</li>
+          <li>{t('対戦結果はこの端末のプレイ記録にも保存されます。', 'Battle results are also saved to the records on this device.')}</li>
         </ul>
       </section>
       <div className="sticky-bar">
-        <a className="btn primary big" href={href('/online')}>オンライン対戦メニューへ</a>
+        <a className="btn primary big" href={href('/online')}>{t('オンライン対戦メニューへ', 'Online battle menu')}</a>
       </div>
     </div>
   );
@@ -178,7 +227,7 @@ function OnlineHelp() {
 function NameField({ value, onChange }: { value: string; onChange: (v: string) => void }) {
   return (
     <label className="field">
-      <span>あなたの名前</span>
+      <span>{t('あなたの名前', 'Your name')}</span>
       <input data-testid="online-name" value={value} maxLength={NAME_MAX} autoComplete="nickname" onChange={(e) => onChange(e.target.value)} />
     </label>
   );
@@ -187,13 +236,13 @@ function NameField({ value, onChange }: { value: string; onChange: (v: string) =
 function ModePicker({ mode, onChange }: { mode: ModeId; onChange: (m: ModeId) => void }) {
   const { data } = useApp();
   return (
-    <div className="choices" role="radiogroup" aria-label="対戦モード">
+    <div className="choices" role="radiogroup" aria-label={t('対戦モード', 'Battle mode')}>
       {MODES.map((m) => {
         const av = isModeAvailable(data, m.id);
         return (
           <label key={m.id} className={`choice-item ${mode === m.id ? 'on' : ''} ${av.ok ? '' : 'disabled'}`}>
             <input type="radio" name="mode" disabled={!av.ok} checked={mode === m.id} onChange={() => onChange(m.id)} data-testid={`mode-${m.id}`} />
-            <b>{m.ja}</b><small>{av.ok ? m.desc : `利用不可：${av.reason}`}</small>
+            <b>{m.ja}</b><small>{av.ok ? m.desc : t(`利用不可：${av.reason}`, `Unavailable: ${av.reason}`)}</small>
           </label>
         );
       })}
@@ -220,7 +269,7 @@ function CreateRoom() {
   const [error, setError] = useState('');
   const create = async () => {
     const n = commitName();
-    if (!n) { setError(`名前を1〜${NAME_MAX}文字で入力してください`); return; }
+    if (!n) { setError(t(`名前を1〜${NAME_MAX}文字で入力してください`, `Enter a name of 1–${NAME_MAX} characters`)); return; }
     if (!backend || busy) return;
     setBusy(true);
     setError('');
@@ -231,26 +280,26 @@ function CreateRoom() {
       saveLastRoom({ roomId: r.roomId as string, code: r.view?.code ?? '', at: new Date().toISOString() });
       go(`/online/room/${r.roomId}`);
     } catch {
-      setError('サーバーに接続できませんでした。通信環境を確認してもう一度お試しください。');
+      setError(t('サーバーに接続できませんでした。通信環境を確認してもう一度お試しください。', 'Could not reach the server. Check your connection and try again.'));
     } finally {
       setBusy(false);
     }
   };
   return (
     <div className="page setup">
-      <TopBar title="ルームを作る" back="/online" />
+      <TopBar title={t('ルームを作る', 'Create a room')} back="/online" />
       <section className="panel">
-        <h2>プレイヤー</h2>
+        <h2>{t('プレイヤー', 'Player')}</h2>
         <NameField value={name} onChange={setName} />
       </section>
       <section className="panel">
-        <h2>対戦モード</h2>
+        <h2>{t('対戦モード', 'Battle mode')}</h2>
         <ModePicker mode={mode} onChange={setMode} />
       </section>
-      {(error || initErr) && <p className="error" role="alert" data-testid="online-error">{error || `接続できませんでした：${initErr}`}</p>}
+      {(error || initErr) && <p className="error" role="alert" data-testid="online-error">{error || t(`接続できませんでした：${initErr}`, `Could not connect: ${initErr}`)}</p>}
       <div className="sticky-bar">
         <button type="button" className="btn primary big" disabled={!backend || busy} onClick={create} data-testid="create-room">
-          {busy ? '作成中…' : backend ? 'ルームを作る' : '接続中…'}
+          {busy ? t('作成中…', 'Creating…') : backend ? t('ルームを作る', 'Create a room') : t('接続中…', 'Connecting…')}
         </button>
       </div>
     </div>
@@ -266,9 +315,9 @@ function JoinRoom({ initialCode }: { initialCode: string }) {
   const [error, setError] = useState('');
   const join = async () => {
     const c = code.replace(/\D/g, '');
-    if (!isRoomCode(c)) { setError('ルームコードは6桁の数字です'); return; }
+    if (!isRoomCode(c)) { setError(t('ルームコードは6桁の数字です', 'The room code is 6 digits')); return; }
     const n = commitName();
-    if (!n) { setError(`名前を1〜${NAME_MAX}文字で入力してください`); return; }
+    if (!n) { setError(t(`名前を1〜${NAME_MAX}文字で入力してください`, `Enter a name of 1–${NAME_MAX} characters`)); return; }
     if (!backend || busy) return;
     setBusy(true);
     setError('');
@@ -279,23 +328,23 @@ function JoinRoom({ initialCode }: { initialCode: string }) {
       saveLastRoom({ roomId: r.roomId as string, code: c, at: new Date().toISOString() });
       go(`/online/room/${r.roomId}`, true);
     } catch {
-      setError('サーバーに接続できませんでした。通信環境を確認してもう一度お試しください。');
+      setError(t('サーバーに接続できませんでした。通信環境を確認してもう一度お試しください。', 'Could not reach the server. Check your connection and try again.'));
     } finally {
       setBusy(false);
     }
   };
   return (
     <div className="page setup">
-      <TopBar title="ルームに参加する" back="/online" />
+      <TopBar title={t('ルームに参加する', 'Join a room')} back="/online" />
       <section className="panel">
         {fromUrl ? (
           <>
-            <h2>招待されたルーム</h2>
+            <h2>{t('招待されたルーム', 'Your invitation')}</h2>
             <p className="room-code small-code" data-testid="join-code-fixed">{code}</p>
           </>
         ) : (
           <label className="field">
-            <span>ルームコード（6桁）</span>
+            <span>{t('ルームコード（6桁）', 'Room code (6 digits)')}</span>
             <input
               data-testid="join-code"
               value={code}
@@ -311,10 +360,10 @@ function JoinRoom({ initialCode }: { initialCode: string }) {
         )}
         <NameField value={name} onChange={setName} />
       </section>
-      {(error || initErr) && <p className="error" role="alert" data-testid="online-error">{error || `接続できませんでした：${initErr}`}</p>}
+      {(error || initErr) && <p className="error" role="alert" data-testid="online-error">{error || t(`接続できませんでした：${initErr}`, `Could not connect: ${initErr}`)}</p>}
       <div className="sticky-bar">
         <button type="button" className="btn primary big" disabled={!backend || busy} onClick={join} data-testid="join-room">
-          {busy ? '参加中…' : backend ? 'ルームに参加する' : '接続中…'}
+          {busy ? t('参加中…', 'Joining…') : backend ? t('ルームに参加する', 'Join a room') : t('接続中…', 'Connecting…')}
         </button>
       </div>
     </div>
@@ -441,7 +490,7 @@ function OnlineRoom({ roomId }: { roomId: string }) {
       else if (r.error !== 'TOO_EARLY') { setNotice(messageOf(r)); void refresh(); }
       return r;
     } catch (e) {
-      setNotice(e instanceof NetworkError || e instanceof TypeError ? '通信できませんでした。通信状態を確認して、もう一度押してください。' : String(e));
+      setNotice(e instanceof NetworkError || e instanceof TypeError ? t('通信できませんでした。通信状態を確認して、もう一度押してください。', 'Could not connect. Check your connection and tap again.') : String(e));
       return null;
     } finally {
       busyRef.current = false;
@@ -449,10 +498,10 @@ function OnlineRoom({ roomId }: { roomId: string }) {
     }
   }, [backend, apply, refresh]);
 
-  if (initErr) return <RoomMessage title="接続できませんでした" text={initErr} />;
-  if (fatal) return <RoomMessage title="ルームに入れません" text={fatal} />;
-  if (!view) return <div className="loading"><div className="spinner" /><p>ルームに接続中…</p></div>;
-  if (view.status === 'closed') return <RoomMessage title="ルームは閉じられました" text="ルームを作った人が退出したため、このルームは使えなくなりました。" />;
+  if (initErr) return <RoomMessage title={t('接続できませんでした', 'Could not connect')} text={initErr} />;
+  if (fatal) return <RoomMessage title={t('ルームに入れません', 'Cannot enter the room')} text={fatal} />;
+  if (!view) return <div className="loading"><div className="spinner" /><p>{t('ルームに接続中…', 'Connecting to the room…')}</p></div>;
+  if (view.status === 'closed') return <RoomMessage title={t('ルームは閉じられました', 'The room was closed')} text={t('ルームを作った人が退出したため、このルームは使えなくなりました。', 'The room creator left, so this room can no longer be used.')} />;
 
   const opp = (1 - view.me) as PlayerIndex;
   const oppPlayer = view.players.find((p) => p.seat === opp) ?? null;
@@ -467,11 +516,11 @@ function OnlineRoom({ roomId }: { roomId: string }) {
       playing={view.status === 'playing'}
       onClaim={async () => {
         const r = await act({ action: 'claimAbandon', roomId, matchNo: view.matchNo });
-        if (r && !r.ok && r.error === 'TOO_EARLY') setNotice(r.message);
+        if (r && !r.ok && r.error === 'TOO_EARLY') setNotice(messageOf(r));
       }}
     />
   );
-  const overlay = busy ? <div className="busy-overlay" aria-live="polite" data-testid="sending"><div className="spinner" /><span>送信中…</span></div> : null;
+  const overlay = busy ? <div className="busy-overlay" aria-live="polite" data-testid="sending"><div className="spinner" /><span>{t('送信中…', 'Sending…')}</span></div> : null;
   const noticeEl = notice ? <div className="online-notice" role="alert" data-testid="online-notice" onClick={() => setNotice('')}>{notice}</div> : null;
 
   let body: ReactNode;
@@ -492,12 +541,12 @@ function OnlineRoom({ roomId }: { roomId: string }) {
 function RoomMessage({ title, text }: { title: string; text: string }) {
   return (
     <div className="page">
-      <TopBar title="オンライン対戦" back="/online" />
+      <TopBar title={t('オンライン対戦', 'Online Battle')} back="/online" />
       <div className="empty" data-testid="room-message">
         <h2>{title}</h2>
         <p>{text}</p>
-        <a className="btn primary" href={href('/online')}>オンライン対戦メニューへ</a>
-        <a className="btn" href={href('/')}>メインメニューへ</a>
+        <a className="btn primary" href={href('/online')}>{t('オンライン対戦メニューへ', 'Online battle menu')}</a>
+        <a className="btn" href={href('/')}>{t('メインメニューへ', 'Main menu')}</a>
       </div>
     </div>
   );
@@ -517,7 +566,7 @@ function ConnectionBanner({ meConnected, offline, opponentJoined, opponentOnline
   if (!meConnected) {
     return (
       <div className="conn-banner warn" role="status" data-testid="conn-self">
-        {offline ? '📡 通信が切断されました。電波が戻ると自動で再接続します…' : '🔄 再接続中…'}
+        {offline ? t('📡 通信が切断されました。電波が戻ると自動で再接続します…', '📡 Disconnected. You will reconnect automatically when the signal returns…') : t('🔄 再接続中…', '🔄 Reconnecting…')}
       </div>
     );
   }
@@ -525,8 +574,8 @@ function ConnectionBanner({ meConnected, offline, opponentJoined, opponentOnline
   const left = Math.max(0, GRACE_SECONDS - Math.floor((now - goneAt) / 1000));
   return (
     <div className="conn-banner" role="status" data-testid="conn-opponent">
-      <span>⚠️ 対戦相手の通信が切断されました。復帰を待っています{playing && left > 0 ? `（あと ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}）` : ''}</span>
-      {playing && left === 0 && <button type="button" className="btn small" onClick={onClaim} data-testid="claim-abandon">対戦を終了する</button>}
+      <span>{t('⚠️ 対戦相手の通信が切断されました。復帰を待っています', '⚠️ Your opponent got disconnected. Waiting for them to return')}{playing && left > 0 ? t(`（あと ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}）`, ` (${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')} left)`) : ''}</span>
+      {playing && left === 0 && <button type="button" className="btn small" onClick={onClaim} data-testid="claim-abandon">{t('対戦を終了する', 'End battle')}</button>}
     </div>
   );
 }
@@ -544,13 +593,13 @@ function Lobby({ view, act, oppOnline }: { view: OnlineView; act: Act; oppOnline
       await navigator.clipboard.writeText(text);
       setCopied(what);
     } catch {
-      setCopied('コピーできませんでした。長押しで選択してください');
+      setCopied(t('コピーできませんでした。長押しで選択してください', 'Could not copy. Long-press to select it.'));
     }
     window.setTimeout(() => setCopied(''), 2500);
   };
   const share = async () => {
     try {
-      await navigator.share({ title: '地球データバトル', text: `地球データバトルで対戦しよう！ルームコード：${view.code}`, url });
+      await navigator.share({ title: t('地球データバトル', 'World Data Battle'), text: t(`地球データバトルで対戦しよう！ルームコード：${view.code}`, `Let's battle in World Data Battle! Room code: ${view.code}`), url });
     } catch { /* キャンセル */ }
   };
   const canShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
@@ -561,38 +610,38 @@ function Lobby({ view, act, oppOnline }: { view: OnlineView; act: Act; oppOnline
   };
   return (
     <div className="page lobby" data-testid="lobby">
-      <TopBar title="対戦ルーム" back="/online" />
+      <TopBar title={t('対戦ルーム', 'Battle room')} back="/online" />
       <section className="panel center">
-        <h2>ルームコード</h2>
-        <p className="room-code" data-testid="room-code" aria-label={`ルームコード ${view.code.split('').join(' ')}`}>{view.code}</p>
+        <h2>{t('ルームコード', 'Room code')}</h2>
+        <p className="room-code" data-testid="room-code" aria-label={t(`ルームコード ${view.code.split('').join(' ')}`, `Room code ${view.code.split('').join(' ')}`)}>{view.code}</p>
         <div className="row center wrap">
-          <button type="button" className="btn small" onClick={() => copy(view.code, 'ルームコードをコピーしました')} data-testid="copy-code">📋 コードをコピー</button>
-          <button type="button" className="btn small" onClick={() => copy(url, '招待URLをコピーしました')} data-testid="copy-url">🔗 招待URLをコピー</button>
-          {canShare && <button type="button" className="btn small" onClick={share} data-testid="share">📤 共有</button>}
+          <button type="button" className="btn small" onClick={() => copy(view.code, t('ルームコードをコピーしました', 'Room code copied'))} data-testid="copy-code">📋 {t('コードをコピー', 'Copy code')}</button>
+          <button type="button" className="btn small" onClick={() => copy(url, t('招待URLをコピーしました', 'Invite link copied'))} data-testid="copy-url">🔗 {t('招待URLをコピー', 'Copy invite link')}</button>
+          {canShare && <button type="button" className="btn small" onClick={share} data-testid="share">📤 {t('共有', 'Share')}</button>}
         </div>
-        <input className="invite-url" readOnly value={url} aria-label="招待URL" data-testid="invite-url" onFocus={(e) => e.currentTarget.select()} />
+        <input className="invite-url" readOnly value={url} aria-label={t('招待URL', 'Invite link')} data-testid="invite-url" onFocus={(e) => e.currentTarget.select()} />
         {copied && <p className="small" role="status">{copied}</p>}
-        <p className="small">対戦モード：<b>{modeDef(view.mode).ja}</b>（{modeDef(view.mode).desc}）</p>
+        <p className="small">{t('対戦モード：', 'Battle mode: ')}<b>{modeDef(view.mode).ja}</b>{t('（', ' (')}{modeDef(view.mode).desc}{t('）', ')')}</p>
       </section>
 
       <section className="panel">
-        <h2>プレイヤー</h2>
+        <h2>{t('プレイヤー', 'Players')}</h2>
         <ul className="lobby-players">
-          {me && <li className={`p${me.seat}`}><b>{me.name}</b>（あなた{view.isHost ? '・ルーム作成者' : ''}）<span className={`ready-pill ${me.ready ? 'on' : ''}`} data-testid="my-ready">{me.ready ? '準備OK' : '準備中'}</span></li>}
+          {me && <li className={`p${me.seat}`}><b>{me.name}</b>{t(`（あなた${view.isHost ? '・ルーム作成者' : ''}）`, ` (you${view.isHost ? ', room creator' : ''})`)}<span className={`ready-pill ${me.ready ? 'on' : ''}`} data-testid="my-ready">{me.ready ? t('準備OK', 'Ready') : t('準備中', 'Not ready')}</span></li>}
           {others.length ? others.map((p) => (
             <li key={p.seat} className={`p${p.seat}`} data-testid="opponent-row">
-              <b>{p.name}</b>{!view.isHost && '（ルーム作成者）'}
-              {!oppOnline && <small className="muted">（接続待ち）</small>}
-              <span className={`ready-pill ${p.ready ? 'on' : ''}`} data-testid="opp-ready">{p.ready ? '準備OK' : '準備中'}</span>
+              <b>{p.name}</b>{!view.isHost && t('（ルーム作成者）', ' (room creator)')}
+              {!oppOnline && <small className="muted">{t('（接続待ち）', ' (connecting)')}</small>}
+              <span className={`ready-pill ${p.ready ? 'on' : ''}`} data-testid="opp-ready">{p.ready ? t('準備OK', 'Ready') : t('準備中', 'Not ready')}</span>
             </li>
-          )) : <li className="waiting-row" data-testid="waiting-opponent">⏳ 対戦相手の参加待ち…</li>}
+          )) : <li className="waiting-row" data-testid="waiting-opponent">{t('⏳ 対戦相手の参加待ち…', '⏳ Waiting for an opponent…')}</li>}
         </ul>
-        {view.players.length === 2 && !bothReady && <p className="small">2人とも「準備OK」を押すと、ルーム作成者が対戦を始められます。</p>}
-        {bothReady && !view.isHost && <p className="small" data-testid="wait-host">ルーム作成者が対戦を始めるのを待っています…</p>}
+        {view.players.length === 2 && !bothReady && <p className="small">{t('2人とも「準備OK」を押すと、ルーム作成者が対戦を始められます。', 'When both players tap "Ready", the room creator can start the battle.')}</p>}
+        {bothReady && !view.isHost && <p className="small" data-testid="wait-host">{t('ルーム作成者が対戦を始めるのを待っています…', 'Waiting for the room creator to start the battle…')}</p>}
       </section>
 
       <div className="row center">
-        <button type="button" className="btn small danger" onClick={leave} data-testid="leave-room">ルームを出る</button>
+        <button type="button" className="btn small danger" onClick={leave} data-testid="leave-room">{t('ルームを出る', 'Leave room')}</button>
       </div>
 
       <div className="sticky-bar">
@@ -601,10 +650,10 @@ function Lobby({ view, act, oppOnline }: { view: OnlineView; act: Act; oppOnline
           className={`btn big ${me?.ready ? '' : 'primary'}`}
           onClick={() => { sound.play('tap'); void act({ action: 'ready', roomId: view.roomId, ready: !me?.ready }); }}
           data-testid="toggle-ready"
-        >{me?.ready ? '準備を取り消す' : '準備OK'}</button>
+        >{me?.ready ? t('準備を取り消す', 'Cancel ready') : t('準備OK', 'Ready')}</button>
         {view.isHost && (
           <button type="button" className="btn primary big" disabled={!bothReady} onClick={() => { sound.play('confirm'); void act({ action: 'start', roomId: view.roomId }); }} data-testid="start-online">
-            対戦開始
+            {t('対戦開始', 'Start battle')}
           </button>
         )}
       </div>
@@ -646,19 +695,19 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
 
   const missing = b.topics.filter((t) => !data.statMap.has(t.statId));
   if (missing.length) {
-    return <RoomMessage title="データの版が違います" text="この端末の統計データが古いか新しいため、お題を表示できません。ページを再読み込みしてください。" />;
+    return <RoomMessage title={t('データの版が違います', 'Data version mismatch')} text={t('この端末の統計データが古いか新しいため、お題を表示できません。ページを再読み込みしてください。', 'The statistics on this device are older or newer than the room, so the topics cannot be shown. Please reload the page.')} />;
   }
 
   if (ended) return <OnlineResult view={view} transport={transport} act={act} />;
 
   const resign = (
     <>
-      <button type="button" className="btn small danger resign-btn" onClick={() => setResignOpen(true)} data-testid="resign">降参</button>
-      <Modal open={resignOpen} onClose={() => setResignOpen(false)} title="降参しますか？">
-        <p>この対戦は {oppName} さんの勝ちになります。</p>
+      <button type="button" className="btn small danger resign-btn" onClick={() => setResignOpen(true)} data-testid="resign">{t('降参', 'Resign')}</button>
+      <Modal open={resignOpen} onClose={() => setResignOpen(false)} title={t('降参しますか？', 'Resign?')}>
+        <p>{t(`この対戦は ${oppName} さんの勝ちになります。`, `${oppName} will win this battle.`)}</p>
         <div className="row center">
-          <button type="button" className="btn danger" data-testid="resign-confirm" onClick={() => { setResignOpen(false); void act({ action: 'resign', roomId, matchNo }); }}>降参する</button>
-          <button type="button" className="btn" onClick={() => setResignOpen(false)}>続ける</button>
+          <button type="button" className="btn danger" data-testid="resign-confirm" onClick={() => { setResignOpen(false); void act({ action: 'resign', roomId, matchNo }); }}>{t('降参する', 'Resign')}</button>
+          <button type="button" className="btn" onClick={() => setResignOpen(false)}>{t('続ける', 'Keep playing')}</button>
         </div>
       </Modal>
     </>
@@ -673,8 +722,8 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
     }
     return (
       <WaitScreen icon="🃏" testId="wait-select" s={s}
-        title={b.opponentSelected ? 'まもなくバトル開始！' : `${oppName} さんがカード編成中…`}
-        text="あなたの7枚は決定済みです。相手が選び終わるとバトルが始まります。">
+        title={b.opponentSelected ? t('まもなくバトル開始！', 'The battle starts soon!') : t(`${oppName} さんがカード編成中…`, `${oppName} is building a deck…`)}
+        text={t('あなたの7枚は決定済みです。相手が選び終わるとバトルが始まります。', 'Your 7 cards are locked in. The battle starts when your opponent finishes.')}>
         {resign}
       </WaitScreen>
     );
@@ -682,14 +731,14 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
   if (b.phase === 'play') {
     if (!b.myPending) return <PlayScreen key={`play:${matchNo}:${b.round}`} s={s} player={me} transport={transport} back={back} />;
     return (
-      <WaitScreen icon="🤔" testId="wait-play" s={s} title={`${oppName} さんがカード選択中…`} text={`あなたは「${data.country(b.myPending).ja}」で勝負します。相手が決めたら同時に公開！`}>
+      <WaitScreen icon="🤔" testId="wait-play" s={s} title={t(`${oppName} さんがカード選択中…`, `${oppName} is choosing a card…`)} text={t(`あなたは「${data.country(b.myPending).ja}」で勝負します。相手が決めたら同時に公開！`, `You're playing ${data.country(b.myPending).ja}. Both cards are revealed once your opponent decides!`)}>
         {resign}
       </WaitScreen>
     );
   }
   if (b.phase === 'reveal') {
     if (!b.myAck) return <RevealScreen key={`rev:${matchNo}:${b.round}`} s={s} me={me} onNext={() => { sound.play('tap'); send({ type: 'nextRound', player: me }); }} />;
-    return <WaitScreen icon="👀" testId="wait-ack" s={s} title={`${oppName} さんが結果確認中…`} text="相手が「次へ」を押すと次に進みます。" />;
+    return <WaitScreen icon="👀" testId="wait-ack" s={s} title={t(`${oppName} さんが結果確認中…`, `${oppName} is checking the result…`)} text={t('相手が「次へ」を押すと次に進みます。', 'The battle continues when your opponent taps "Next".')} />;
   }
   return <OnlineResult view={view} transport={transport} act={act} />;
 }
@@ -707,8 +756,8 @@ function OnlineResult({ view, transport, act }: { view: OnlineView; transport: O
   const end = view.end ?? { reason: 'complete' as const, loser: null };
   const forcedWinner = end.reason !== 'complete' && end.loser !== null ? ((1 - end.loser) as PlayerIndex) : undefined;
   let note = '';
-  if (end.reason === 'resign') note = end.loser === me ? 'あなたが降参しました。' : `${oppName} さんが降参しました。`;
-  if (end.reason === 'disconnect') note = end.loser === me ? '通信切断が5分以上続いたため、対戦は中断されました。' : `${oppName} さんの通信が戻らなかったため、対戦を終了しました。`;
+  if (end.reason === 'resign') note = end.loser === me ? t('あなたが降参しました。', 'You resigned.') : t(`${oppName} さんが降参しました。`, `${oppName} resigned.`);
+  if (end.reason === 'disconnect') note = end.loser === me ? t('通信切断が5分以上続いたため、対戦は中断されました。', 'The battle was stopped because you were disconnected for 5 minutes or more.') : t(`${oppName} さんの通信が戻らなかったため、対戦を終了しました。`, `The battle ended because ${oppName} did not reconnect.`);
 
   const rematch = (m: ModeId | null) => { sound.play('tap'); void act({ action: 'rematch', roomId: view.roomId, mode: m }); };
   const leave = async () => {
@@ -719,31 +768,31 @@ function OnlineResult({ view, transport, act }: { view: OnlineView; transport: O
   const oppLeft = !!opp?.left;
   const extra = (
     <section className="panel rematch-panel" data-testid="rematch-panel">
-      <h2>再戦</h2>
-      {oppLeft ? <p data-testid="opp-left">{oppName} さんはルームから退出しました。</p> : (
+      <h2>{t('再戦', 'Rematch')}</h2>
+      {oppLeft ? <p data-testid="opp-left">{t(`${oppName} さんはルームから退出しました。`, `${oppName} left the room.`)}</p> : (
         <>
-          {mine?.rematch && <p data-testid="my-rematch">「{modeDef(mine.rematch).ja}」で再戦を希望しています。{opp?.rematch ? '' : `${oppName} さんの返事を待っています…`}</p>}
+          {mine?.rematch && <p data-testid="my-rematch">{t(`「${modeDef(mine.rematch).ja}」で再戦を希望しています。`, `You asked for a rematch in "${modeDef(mine.rematch).ja}". `)}{opp?.rematch ? '' : t(`${oppName} さんの返事を待っています…`, `Waiting for ${oppName} to reply…`)}</p>}
           {opp?.rematch && opp.rematch !== mine?.rematch && (
             <div className="rematch-offer" data-testid="opp-rematch">
-              <p>{oppName} さんが「<b>{modeDef(opp.rematch).ja}</b>」で再戦を希望しています。</p>
-              <button type="button" className="btn primary" onClick={() => rematch(opp.rematch)} data-testid="accept-rematch">この条件で再戦する</button>
+              <p>{getLang() === 'ja' ? <>{oppName} さんが「<b>{modeDef(opp.rematch).ja}</b>」で再戦を希望しています。</> : <>{oppName} wants a rematch in "<b>{modeDef(opp.rematch).ja}</b>".</>}</p>
+              <button type="button" className="btn primary" onClick={() => rematch(opp.rematch)} data-testid="accept-rematch">{t('この条件で再戦する', 'Accept rematch')}</button>
             </div>
           )}
-          {mine?.rematch && <button type="button" className="btn small" onClick={() => rematch(null)} data-testid="cancel-rematch">再戦の希望を取り消す</button>}
-          {!mine?.rematch && !opp?.rematch && <p className="small">2人とも同じ条件で「再戦」を選ぶと、同じルームで新しいカードとお題の対戦が始まります。</p>}
+          {mine?.rematch && <button type="button" className="btn small" onClick={() => rematch(null)} data-testid="cancel-rematch">{t('再戦の希望を取り消す', 'Cancel rematch request')}</button>}
+          {!mine?.rematch && !opp?.rematch && <p className="small">{t('2人とも同じ条件で「再戦」を選ぶと、同じルームで新しいカードとお題の対戦が始まります。', 'When both players choose a rematch with the same settings, a new battle with new cards and topics starts in the same room.')}</p>}
         </>
       )}
     </section>
   );
   const actions = (
     <>
-      <button type="button" className="btn primary big" disabled={oppLeft} onClick={() => rematch(view.mode)} data-testid="rematch-same">同じ相手と再戦</button>
-      <button type="button" className="btn big" disabled={oppLeft} onClick={() => setModeOpen(true)} data-testid="rematch-mode">モードを変えて再戦</button>
-      <button type="button" className="btn big" onClick={leave} data-testid="online-to-menu">メニューへ</button>
-      <Modal open={modeOpen} onClose={() => setModeOpen(false)} title="対戦モードを変更して再戦">
+      <button type="button" className="btn primary big" disabled={oppLeft} onClick={() => rematch(view.mode)} data-testid="rematch-same">{t('同じ相手と再戦', 'Rematch')}</button>
+      <button type="button" className="btn big" disabled={oppLeft} onClick={() => setModeOpen(true)} data-testid="rematch-mode">{t('モードを変えて再戦', 'Rematch in another mode')}</button>
+      <button type="button" className="btn big" onClick={leave} data-testid="online-to-menu">{t('メニューへ', 'Main menu')}</button>
+      <Modal open={modeOpen} onClose={() => setModeOpen(false)} title={t('対戦モードを変更して再戦', 'Rematch in another mode')}>
         <ModePicker mode={mode} onChange={setMode} />
         <div className="row center">
-          <button type="button" className="btn primary" onClick={() => { setModeOpen(false); rematch(mode); }} data-testid="rematch-mode-go">このモードで再戦を申し込む</button>
+          <button type="button" className="btn primary" onClick={() => { setModeOpen(false); rematch(mode); }} data-testid="rematch-mode-go">{t('このモードで再戦を申し込む', 'Request a rematch in this mode')}</button>
         </div>
       </Modal>
     </>

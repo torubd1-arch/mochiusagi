@@ -15,11 +15,13 @@ import { Rng } from '../game/rng';
 import { recordBattle, type OnlineRecordOptions } from '../storage/save';
 import { LocalTransport, type BattleTransport } from '../transport/transport';
 import { BattleOpening } from '../fx/BattleFx';
+import { strongCards } from '../fx/strongCards';
 import { Burst, Confetti, CutIn, useDocFx, useFx, type CutInTone } from '../fx/Fx';
 import {
   currentStreak, finalKind, isMatchPoint, isOverturnAt, mainFx, overwhelmRatioText, roundTags, streakTier,
   type Lookup, type MainFx, type RoundFacts,
 } from '../fx/verdict';
+import { getLang, ordinal, plural, t } from '../i18n/lang';
 
 export function BattlePage() {
   const { data, save, update } = useApp();
@@ -33,11 +35,11 @@ export function BattlePage() {
   if (!transport || !initial) {
     return (
       <div className="page">
-        <TopBar title="対戦" />
+        <TopBar title={t('対戦', 'Battle')} />
         <div className="empty">
-          <p>進行中の対戦はありません。</p>
-          <a className="btn primary" href={href('/battle/new?kind=pvp')}>2人対戦を始める</a>
-          <a className="btn" href={href('/battle/new?kind=cpu')}>CPUと対戦する</a>
+          <p>{t('進行中の対戦はありません。', 'No battle in progress.')}</p>
+          <a className="btn primary" href={href('/battle/new?kind=pvp')}>{t('2人対戦を始める', 'Start a 2-player battle')}</a>
+          <a className="btn" href={href('/battle/new?kind=cpu')}>{t('CPUと対戦する', 'Battle the CPU')}</a>
         </div>
       </div>
     );
@@ -46,10 +48,10 @@ export function BattlePage() {
   if (missing.length) {
     return (
       <div className="page">
-        <TopBar title="対戦" />
+        <TopBar title={t('対戦', 'Battle')} />
         <div className="empty">
-          <p>統計データが更新され、この対戦のお題の一部が見つかりません。新しい対戦を始めてください。</p>
-          <button type="button" className="btn primary" onClick={() => { update((d) => ({ ...d, inProgress: { ...d.inProgress, battle: null } })); go('/'); }}>対戦を終了する</button>
+          <p>{t('統計データが更新され、この対戦のお題の一部が見つかりません。新しい対戦を始めてください。', 'The statistics were updated and some topics of this battle no longer exist. Please start a new battle.')}</p>
+          <button type="button" className="btn primary" onClick={() => { update((d) => ({ ...d, inProgress: { ...d.inProgress, battle: null } })); go('/'); }}>{t('対戦を終了する', 'End battle')}</button>
         </div>
       </div>
     );
@@ -122,9 +124,9 @@ function BattleRunner({ transport }: { transport: LocalTransport }) {
       return (
         <div className="handoff reveal-gate" data-testid="reveal-gate">
           <div className="handoff-icon">🃏🃏</div>
-          <h2>両者のカードが決まりました！</h2>
-          <p>2人で画面を見ながら公開しましょう。</p>
-          <button type="button" className="btn primary big" data-testid="reveal-go" onClick={() => setGateKey(rkey)}>カードを公開！</button>
+          <h2>{t('両者のカードが決まりました！', 'Both cards are locked in!')}</h2>
+          <p>{t('2人で画面を見ながら公開しましょう。', 'Reveal them together while you both watch the screen.')}</p>
+          <button type="button" className="btn primary big" data-testid="reveal-go" onClick={() => setGateKey(rkey)}>{t('カードを公開！', 'Reveal cards!')}</button>
         </div>
       );
     }
@@ -142,7 +144,7 @@ export function Scoreboard({ s }: { s: BattleState }) {
     <div className="scoreboard" data-testid="scoreboard">
       <span className="sb-name p0">{s.players[0].name}</span>
       {/* 勝ち数が変わったときに key が変わり、加算の演出が再生される */}
-      <span key={`${wins[0]}-${wins[1]}-${draws}`} className={`sb-score ${s.results.length > 0 ? 'pop' : ''}`}><b>{wins[0]}</b> − <b>{wins[1]}</b>{draws > 0 && <small>（分{draws}）</small>}</span>
+      <span key={`${wins[0]}-${wins[1]}-${draws}`} className={`sb-score ${s.results.length > 0 ? 'pop' : ''}`}><b>{wins[0]}</b> − <b>{wins[1]}</b>{draws > 0 && <small>{t(`（分${draws}）`, ` (${draws} D)`)}</small>}</span>
       <span className="sb-name p1">{s.players[1].name}</span>
     </div>
   );
@@ -156,13 +158,13 @@ export function IntroScreen({ s, onStart, title, back = '/' }: { s: BattleState;
         <span className="p0">{s.players[0].name}</span><span className="vs">VS</span><span className="p1">{s.players[1].name}</span>
       </div>
       <section className="panel">
-        <h2>全7ラウンドのお題</h2>
-        <p className="small">お題と勝利条件は対戦中に変わりません。これを見て10枚から7枚を選びましょう。</p>
+        <h2>{t('全7ラウンドのお題', 'All 7 round topics')}</h2>
+        <p className="small">{t('お題と勝利条件は対戦中に変わりません。これを見て10枚から7枚を選びましょう。', 'Topics and win conditions never change during the battle. Use them to pick 7 of your 10 cards.')}</p>
         <TopicList topics={s.topics} />
       </section>
       <div className="sticky-bar">
         <button type="button" className="btn primary big" onClick={onStart} data-testid="to-select">
-          {s.kind === 'pvp' ? `${s.players[0].name}からカード選抜へ` : 'カード選抜へ'}
+          {s.kind === 'pvp' ? t(`${s.players[0].name}からカード選抜へ`, `Card selection: ${s.players[0].name} first`) : t('カード選抜へ', 'Go to card selection')}
         </button>
       </div>
     </div>
@@ -171,14 +173,14 @@ export function IntroScreen({ s, onStart, title, back = '/' }: { s: BattleState;
 
 function Handoff({ s, player, onReady }: { s: BattleState; player: PlayerIndex; onReady: () => void }) {
   const name = s.players[player].name;
-  const what = s.phase === 'select' ? '10枚から7枚を選抜します' : `ラウンド${s.round + 1}のカードを選びます`;
+  const what = s.phase === 'select' ? t('10枚から7枚を選抜します', 'Pick 7 of your 10 cards') : t(`ラウンド${s.round + 1}のカードを選びます`, `Choose your card for round ${s.round + 1}`);
   return (
     <div className="handoff" data-testid="handoff">
       <div className="handoff-icon">📱</div>
-      <p className="handoff-to">端末を渡してください</p>
-      <h2><span className={`p${player}`}>{name}</span> さんの番です</h2>
-      <p>{what}。<br />{s.players[1 - player].name} さんは画面を見ないでください。</p>
-      <button type="button" className="btn primary big" data-testid="handoff-ready" onClick={onReady}>{name} です。準備OK</button>
+      <p className="handoff-to">{t('端末を渡してください', 'Pass the device')}</p>
+      <h2>{getLang() === 'ja' ? <><span className={`p${player}`}>{name}</span> さんの番です</> : <>It's <span className={`p${player}`}>{name}</span>'s turn</>}</h2>
+      <p>{what}{t('。', '.')}<br />{t(`${s.players[1 - player].name} さんは画面を見ないでください。`, `${s.players[1 - player].name}, please don't look at the screen.`)}</p>
+      <button type="button" className="btn primary big" data-testid="handoff-ready" onClick={onReady}>{t(`${name} です。準備OK`, `I'm ${name}. Ready!`)}</button>
       <Scoreboard s={s} />
     </div>
   );
@@ -188,7 +190,7 @@ function CpuThinking({ s }: { s: BattleState }) {
   return (
     <div className="handoff cpu-thinking" data-testid="cpu-thinking">
       <div className="handoff-icon spin">🤖</div>
-      <h2>{s.players[1].name} が考えています…</h2>
+      <h2>{t(`${s.players[1].name} が考えています…`, `${s.players[1].name} is thinking…`)}</h2>
       <Scoreboard s={s} />
     </div>
   );
@@ -198,8 +200,8 @@ export function TopicsButton({ s }: { s: BattleState }) {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <button type="button" className="btn small" onClick={() => setOpen(true)} data-testid="show-topics">📋 全お題</button>
-      <Modal open={open} onClose={() => setOpen(false)} title="全7ラウンドのお題">
+      <button type="button" className="btn small" onClick={() => setOpen(true)} data-testid="show-topics">📋 {t('全お題', 'Topics')}</button>
+      <Modal open={open} onClose={() => setOpen(false)} title={t('全7ラウンドのお題', 'All 7 round topics')}>
         <TopicList topics={s.topics} current={s.phase === 'play' || s.phase === 'reveal' ? s.round : undefined} results={s.results} names={[s.players[0].name, s.players[1].name]} />
       </Modal>
     </>
@@ -212,12 +214,17 @@ function ZoomModal({ country, onClose }: { country: Country | null; onClose: () 
       {country && (
         <div className="zoom">
           <CountryCard country={country} size="lg" />
-          <p className="small">{country.continent}・{country.region}／首都 {country.capital ?? '—'}</p>
-          <p className="small note">レーダーチャートは複数の統計から合成したゲーム用の指標です。勝敗はお題の実際の統計で決まります。</p>
+          <p className="small">{country.continent}{t('・', ' · ')}{country.region}{t('／首都 ', ' / Capital: ')}{country.capital ?? '—'}</p>
+          <p className="small note">{t('レーダーチャートは複数の統計から合成したゲーム用の指標です。勝敗はお題の実際の統計で決まります。', 'The radar chart is a game score combining several statistics. Rounds are decided by the actual statistic of each topic.')}</p>
         </div>
       )}
     </Modal>
   );
+}
+
+/** 強いカードが光り始めるまでの時間（配り終わってから、1枚ずつ順に） */
+function starDelayMs(i: number, k: number): number {
+  return i * 70 + 700 + k * 450;
 }
 
 export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string }) {
@@ -226,9 +233,16 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
   const [picked, setPicked] = useState<string[]>([]);
   const [zoom, setZoom] = useState<Country | null>(null);
   const fx = useFx();
-  // 配布の効果音（画面を開いた時に一度）
+  // 強いカードの登場演出（豪華・標準のときだけ。最大2枚。どのお題で強いかは見せない）
+  const [stars] = useState<string[]>(() => (fx.scale >= 0.7 ? strongCards(data, s.topics, view.myHand) : []));
+  // 配布の効果音（画面を開いた時に一度）と、強いカードが光るときの効果音
   useEffect(() => {
     if (fx.scale > 0) sound.play('deal');
+    const timers = stars.map((iso, k) => {
+      const i = view.myHand.indexOf(iso);
+      return window.setTimeout(() => sound.play('shine'), starDelayMs(i, k));
+    });
+    return () => timers.forEach((x) => window.clearTimeout(x));
     // 画面を開いた時に一度だけ鳴らす
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -246,20 +260,23 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
   };
   return (
     <div className="page select-screen" data-testid="select-screen">
-      <TopBar title={`${s.players[player].name} のカード選抜`} back={back} right={<TopicsButton s={s} />} />
-      <div className="topic-chips" aria-label="全7ラウンドのお題">
-        {s.topics.map((t, i) => {
-          const st = data.stat(t.statId);
-          return <span key={i} className={`chip ${t.reverse ? 'rev' : ''}`}><b>R{i + 1}</b> {st.ja} {t.reverse ? '▼少' : '▲多'}</span>;
+      <TopBar title={t(`${s.players[player].name} のカード選抜`, `${s.players[player].name}: pick your cards`)} back={back} right={<TopicsButton s={s} />} />
+      <div className="topic-chips" aria-label={t('全7ラウンドのお題', 'All 7 round topics')}>
+        {s.topics.map((tp, i) => {
+          const st = data.stat(tp.statId);
+          return <span key={i} className={`chip ${tp.reverse ? 'rev' : ''}`}><b>R{i + 1}</b> {st.ja} {tp.reverse ? t('▼少', '▼Low') : t('▲多', '▲High')}</span>;
         })}
       </div>
-      <p className="small center">お題を見ながら、10枚から<b>7枚</b>を選んでください。🔍で拡大できます。</p>
-      {picked.length === PICK_SIZE && <p className="deck-complete" data-testid="deck-complete">編成完了</p>}
+      <p className="small center">{getLang() === 'ja' ? <>お題を見ながら、10枚から<b>7枚</b>を選んでください。🔍で拡大できます。</> : <>Check the topics and pick <b>7</b> of your 10 cards. Tap 🔍 to zoom in.</>}</p>
+      {stars.length > 0 && <p className="small center star-note" data-testid="star-note">{t('✨ 光ったカードは、どれかのお題でとても強い国です', '✨ Glowing cards are very strong in one of the topics')}</p>}
+      {picked.length === PICK_SIZE && <p className="deck-complete" data-testid="deck-complete">{t('編成完了', 'Deck complete')}</p>}
       <div className="card-grid">
         {view.myHand.map((iso, i) => {
           const idx = picked.indexOf(iso);
+          const k = stars.indexOf(iso);
+          const star = k >= 0;
           return (
-            <div key={iso} className="deal-slot" style={{ '--i': i } as CSSProperties}>
+            <div key={iso} className={`deal-slot${star ? ' deal-star' : ''}`} style={{ '--i': i, ...(star ? { '--star-delay': `${starDelayMs(i, k)}ms` } : {}) } as CSSProperties} data-star={star ? 'true' : undefined}>
               <CountryCard
                 country={data.country(iso)}
                 selected={idx >= 0}
@@ -276,7 +293,7 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
       <div className="sticky-bar">
         <span className={`counter ${picked.length === PICK_SIZE ? 'full' : ''}`} data-testid="pick-counter" aria-live="polite">{picked.length} / {PICK_SIZE}</span>
         <button type="button" className="btn primary big" disabled={picked.length !== PICK_SIZE} onClick={confirm} data-testid="confirm-selection">
-          {picked.length === PICK_SIZE ? 'この7枚で決定' : `あと${PICK_SIZE - picked.length}枚選んでください`}
+          {picked.length === PICK_SIZE ? t('この7枚で決定', 'Lock in these 7') : t(`あと${PICK_SIZE - picked.length}枚選んでください`, `Pick ${plural(PICK_SIZE - picked.length, 'more card', 'more cards')}`)}
         </button>
       </div>
       <ZoomModal country={zoom} onClose={() => setZoom(null)} />
@@ -312,12 +329,12 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
   };
   return (
     <div className="page play-screen" data-testid="play-screen">
-      <TopBar title={`ラウンド ${s.round + 1} / ${ROUNDS}`} back={back} right={<TopicsButton s={s} />} />
+      <TopBar title={t(`ラウンド ${s.round + 1} / ${ROUNDS}`, `Round ${s.round + 1} / ${ROUNDS}`)} back={back} right={<TopicsButton s={s} />} />
       {introOn && (
         <CutIn
           testId="round-intro"
           title={isFinal ? 'FINAL ROUND' : `ROUND ${String(s.round + 1).padStart(2, '0')}`}
-          sub={`${stat.ja}｜${topic.reverse ? '少ない方が勝利！' : '多い方が勝利！'}${isMatchPoint([wa, wb]) ? '　MATCH POINT' : ''}`}
+          sub={`${stat.ja}｜${t(topic.reverse ? '少ない方が勝利！' : '多い方が勝利！', `${conditionText(stat, topic.reverse)}!`)}${isMatchPoint([wa, wb]) ? '　MATCH POINT' : ''}`}
           tone={isFinal ? 'gold' : topic.reverse ? 'red' : 'blue'}
           ms={1500 * fx.scale}
           onDone={() => setIntroOn(false)}
@@ -328,35 +345,35 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
         <div className="tb-round">ROUND {s.round + 1}</div>
         <div className="tb-stat">{stat.ja}</div>
         <div className="tb-cond">{topic.reverse ? '▼' : '▲'} {conditionText(stat, topic.reverse)}</div>
-        <div className="tb-meta">{data.categoryJa(stat.cat)}・{data.yearLabel(stat)}</div>
+        <div className="tb-meta">{data.categoryJa(stat.cat)}{t('・', ' · ')}{data.yearLabel(stat)}</div>
       </div>
       <p className="small center">
-        <b className={`p${player}`}>{s.players[player].name}</b> さん、出すカードを1枚選んでください
-        {view.opponentReady && <span className="ready-tag">（{s.players[opp].name} は決定済み）</span>}
+        <b className={`p${player}`}>{s.players[player].name}</b>{t(' さん、出すカードを1枚選んでください', ', choose one card to play')}
+        {view.opponentReady && <span className="ready-tag">{t(`（${s.players[opp].name} は決定済み）`, ` (${s.players[opp].name} is ready)`)}</span>}
       </p>
       <div className="card-grid">
         {view.myRemaining.map((iso) => (
-          <CountryCard key={iso} country={data.country(iso)} selected={choice === iso} selectedLabel="出す" onClick={() => { setChoice(iso); sound.play('select'); }} onZoom={() => setZoom(data.country(iso))} testId="play-card" />
+          <CountryCard key={iso} country={data.country(iso)} selected={choice === iso} selectedLabel={t('出す', 'Play')} onClick={() => { setChoice(iso); sound.play('select'); }} onZoom={() => setZoom(data.country(iso))} testId="play-card" />
         ))}
       </div>
       <div className="row center">
-        <button type="button" className="btn small" onClick={() => setOppOpen(true)} data-testid="opp-used">相手の使用済みカード（{view.opponentUsed.length}）</button>
+        <button type="button" className="btn small" onClick={() => setOppOpen(true)} data-testid="opp-used">{t(`相手の使用済みカード（${view.opponentUsed.length}）`, `Opponent's used cards (${view.opponentUsed.length})`)}</button>
       </div>
       <div className="sticky-bar">
         <button type="button" className="btn primary big" disabled={!choice} onClick={confirm} data-testid="confirm-play">
-          {choice ? `${data.country(choice).ja}で勝負！` : 'カードを選んでください'}
+          {choice ? t(`${data.country(choice).ja}で勝負！`, `Play ${data.country(choice).ja}!`) : t('カードを選んでください', 'Choose a card')}
         </button>
       </div>
       <ZoomModal country={zoom} onClose={() => setZoom(null)} />
-      <Modal open={oppOpen} onClose={() => setOppOpen(false)} title={`${s.players[opp].name} の使用済みカード`}>
-        {view.results.length === 0 ? <p>まだありません。</p> : (
+      <Modal open={oppOpen} onClose={() => setOppOpen(false)} title={t(`${s.players[opp].name} の使用済みカード`, `${s.players[opp].name}'s used cards`)}>
+        {view.results.length === 0 ? <p>{t('まだありません。', 'None yet.')}</p> : (
           <ul className="used-list">
             {view.results.map((r) => {
               const st = data.stat(r.topic.statId);
               return (
                 <li key={r.round}>
                   <span>R{r.round + 1} {st.ja}</span>
-                  <span><Flag iso={r.cards[opp]} className="flag-xs" /> {data.country(r.cards[opp]).ja}：{formatValue(r.values[opp], st.unit)}</span>
+                  <span><Flag iso={r.cards[opp]} className="flag-xs" /> {data.country(r.cards[opp]).ja}{t('：', ': ')}{formatValue(r.values[opp], st.unit)}</span>
                 </li>
               );
             })}
@@ -441,7 +458,7 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
   const cutInSpec = cutInFor(main, r.winner, winnerName, facts, data.country(r.cards[r.winner ?? 0]).ja, viewerLost);
   return (
     <div className={`page reveal-screen ${stage >= 3 ? 'done' : ''} ${close ? 'close-call' : ''} ${main === 'overwhelm' && stage >= 3 ? 'rout' : ''} ${shaking ? 'fx-shake' : ''}`} data-testid="reveal-screen">
-      <TopBar title={`ラウンド ${s.round + 1} 結果`} back={null} right={<TopicsButton s={s} />} />
+      <TopBar title={t(`ラウンド ${s.round + 1} 結果`, `Round ${s.round + 1} result`)} back={null} right={<TopicsButton s={s} />} />
       <Scoreboard s={s} />
       <div className={`topic-banner ${r.topic.reverse ? 'rev' : ''}`}>
         <div className="tb-stat">{stat.ja}</div>
@@ -482,19 +499,19 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
       )}
       {stage >= 3 && (
         <div className="verdict-line" data-testid="round-verdict" aria-live="polite">
-          {r.winner === null ? '引き分け！（同じ値）' : (
+          {r.winner === null ? t('引き分け！（同じ値）', 'Draw! (same value)') : (
             <>
               {/* 負けた側の画面では、負けた側から見た言葉にする */}
-              {main === 'overwhelm' && <span className="tag rout-tag">{viewerLost ? '完敗…' : '圧勝！'}</span>}
-              {main === 'close' && <span className="tag close-tag">{viewerLost ? '惜敗…' : '僅差！'}</span>}
-              {main === 'worldNo1' && <span className="tag world1-tag">{viewerLost ? '相手が収録国中1位' : '収録国中1位'}</span>}
-              {main === 'giant' && <span className="tag giant-tag">{viewerLost ? '大金星を許す' : '大金星'}</span>}
-              {overturn && <span className="tag comeback-tag">{viewerLost ? '逆転負け' : '逆転'}</span>}
-              <b className={`p${r.winner}`}>{winnerName}</b> の勝ち
-              {tier > 0 && <div className="streak-line" data-testid="streak">{viewerLost ? `🔥 相手 ${streakCount}連勝中` : `🔥 ${streakCount} WIN STREAK`}</div>}
+              {main === 'overwhelm' && <span className="tag rout-tag">{viewerLost ? t('完敗…', 'Crushed…') : t('圧勝！', 'Crushing win!')}</span>}
+              {main === 'close' && <span className="tag close-tag">{viewerLost ? t('惜敗…', 'So close…') : t('僅差！', 'Close call!')}</span>}
+              {main === 'worldNo1' && <span className="tag world1-tag">{viewerLost ? t('相手が収録国中1位', 'Opponent is world No.1') : t('収録国中1位', 'World No.1')}</span>}
+              {main === 'giant' && <span className="tag giant-tag">{viewerLost ? t('大金星を許す', 'Upset by underdog') : t('大金星', 'Giant killing')}</span>}
+              {overturn && <span className="tag comeback-tag">{viewerLost ? t('逆転負け', 'Overtaken') : t('逆転', 'Comeback')}</span>}
+              <b className={`p${r.winner}`}>{winnerName}</b>{t(' の勝ち', ' wins')}
+              {tier > 0 && <div className="streak-line" data-testid="streak">{viewerLost ? t(`🔥 相手 ${streakCount}連勝中`, `🔥 Opponent on a ${streakCount}-win streak`) : `🔥 ${streakCount} WIN STREAK`}</div>}
             </>
           )}
-          <div className="src-line">{data.yearLabel(stat)}・出典：{data.sourceLabel(stat)}</div>
+          <div className="src-line">{data.yearLabel(stat)}{t('・出典：', ' · Source: ')}{data.sourceLabel(stat)}</div>
         </div>
       )}
       {cutInOn && cutInSpec && (
@@ -502,9 +519,9 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
       )}
       <div className="sticky-bar">
         {stage < 3 ? (
-          <button type="button" className="btn big" onClick={skip} data-testid="skip">スキップ ››</button>
+          <button type="button" className="btn big" onClick={skip} data-testid="skip">{t('スキップ ››', 'Skip ››')}</button>
         ) : (
-          <button type="button" className="btn primary big" onClick={onNext} data-testid="next-round">{last ? '最終結果へ' : '次のラウンドへ'}</button>
+          <button type="button" className="btn primary big" onClick={onNext} data-testid="next-round">{last ? t('最終結果へ', 'See final result') : t('次のラウンドへ', 'Next round')}</button>
         )}
       </div>
     </div>
@@ -517,24 +534,24 @@ export function RevealScreen({ s, onNext, me }: { s: BattleState; onNext: () => 
  * 1台で2人対戦するときは両者が同じ画面を見るので、勝者の名前を添えた勝者側の言葉のまま。
  */
 function cutInFor(main: MainFx, winner: PlayerIndex | null, winnerName: string, f: RoundFacts, winnerCountry: string, viewerLost: boolean): { title: string; sub: string; tone: CutInTone } | null {
-  if (winner === null) return { title: 'DRAW', sub: '両者の値が同じ！', tone: 'draw' };
+  if (winner === null) return { title: 'DRAW', sub: t('両者の値が同じ！', 'Both values are equal!'), tone: 'draw' };
   if (viewerLost) {
     switch (main) {
-      case 'giant': return { title: 'UPSET', sub: `${winnerCountry} に大金星を許した…`, tone: 'lose' };
-      case 'worldNo1': return { title: 'BEATEN BY No.1', sub: `相手の${winnerCountry}は収録国中1位…`, tone: 'lose' };
-      case 'comeback': return { title: 'REVERSED', sub: `${winnerName} に逆転された…`, tone: 'lose' };
-      case 'overwhelm': return { title: 'CRUSHING DEFEAT', sub: `完敗… ${overwhelmRatioText(f) ?? ''}の差`, tone: 'lose' };
-      case 'close': return { title: 'NARROW DEFEAT', sub: '惜敗… わずかな差', tone: 'lose' };
-      default: return { title: 'LOSE', sub: `${winnerName} の勝ち`, tone: 'lose' };
+      case 'giant': return { title: 'UPSET', sub: t(`${winnerCountry} に大金星を許した…`, `Upset by ${winnerCountry}…`), tone: 'lose' };
+      case 'worldNo1': return { title: 'BEATEN BY No.1', sub: t(`相手の${winnerCountry}は収録国中1位…`, `Their ${winnerCountry} is world No.1…`), tone: 'lose' };
+      case 'comeback': return { title: 'REVERSED', sub: t(`${winnerName} に逆転された…`, `${winnerName} took the lead…`), tone: 'lose' };
+      case 'overwhelm': return { title: 'CRUSHING DEFEAT', sub: t(`完敗… ${overwhelmRatioText(f) ?? ''}の差`, `Crushed… a ${overwhelmRatioText(f) ?? ''} gap`), tone: 'lose' };
+      case 'close': return { title: 'NARROW DEFEAT', sub: t('惜敗… わずかな差', 'So close… by a hair'), tone: 'lose' };
+      default: return { title: 'LOSE', sub: t(`${winnerName} の勝ち`, `${winnerName} wins`), tone: 'lose' };
     }
   }
   switch (main) {
-    case 'giant': return { title: 'GIANT KILLING', sub: `${winnerCountry} の大金星！`, tone: 'rainbow' };
-    case 'worldNo1': return { title: 'WORLD No.1', sub: `${winnerCountry}：収録国中1位`, tone: 'gold' };
-    case 'comeback': return { title: 'COMEBACK', sub: `${winnerName} の逆転！`, tone: 'blue' };
-    case 'overwhelm': return { title: 'OVERWHELMING WIN', sub: `圧勝！ ${overwhelmRatioText(f) ?? ''}の差`, tone: 'red' };
-    case 'close': return { title: 'CLOSE BATTLE', sub: '僅差の勝負！', tone: 'blue' };
-    default: return { title: 'WIN', sub: `${winnerName} の勝ち`, tone: 'plain' };
+    case 'giant': return { title: 'GIANT KILLING', sub: t(`${winnerCountry} の大金星！`, `${winnerCountry} pulls off an upset!`), tone: 'rainbow' };
+    case 'worldNo1': return { title: 'WORLD No.1', sub: t(`${winnerCountry}：収録国中1位`, `${winnerCountry}: No.1 in the world`), tone: 'gold' };
+    case 'comeback': return { title: 'COMEBACK', sub: t(`${winnerName} の逆転！`, `${winnerName} takes the lead!`), tone: 'blue' };
+    case 'overwhelm': return { title: 'OVERWHELMING WIN', sub: t(`圧勝！ ${overwhelmRatioText(f) ?? ''}の差`, `Crushing win! A ${overwhelmRatioText(f) ?? ''} gap`), tone: 'red' };
+    case 'close': return { title: 'CLOSE BATTLE', sub: t('僅差の勝負！', 'A close fight!'), tone: 'blue' };
+    default: return { title: 'WIN', sub: t(`${winnerName} の勝ち`, `${winnerName} wins`), tone: 'plain' };
   }
 }
 
@@ -583,17 +600,17 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
   }, [s.recorded, onlineKey, transport, update, sum.winner]);
   const showRank = s.dataVersion === data.meta.dataVersion;
   const again = () => go(`/battle/new?kind=${s.kind}`);
-  const headline = sum.winner === null ? '引き分け！' : `${s.players[sum.winner].name} の勝利！`;
+  const headline = sum.winner === null ? t('引き分け！', 'Draw!') : t(`${s.players[sum.winner].name} の勝利！`, `${s.players[sum.winner].name} wins!`);
   const winnerName = sum.winner === null ? '' : s.players[sum.winner].name;
   const finale = sum.winner === null
-    ? { title: 'DRAW', sub: '引き分け！', tone: 'draw' as const, ms: 1600 }
+    ? { title: 'DRAW', sub: t('引き分け！', 'Draw!'), tone: 'draw' as const, ms: 1600 }
     : !viewerWon
-      ? { title: 'GAME SET', sub: `${winnerName} の勝利。次こそリベンジ！`, tone: 'plain' as const, ms: 2200 }
+      ? { title: 'GAME SET', sub: t(`${winnerName} の勝利。次こそリベンジ！`, `${winnerName} wins. Get your revenge next time!`), tone: 'plain' as const, ms: 2200 }
       : fk === 'perfect'
-        ? { title: 'PERFECT WIN', sub: `${winnerName} の7戦全勝！`, tone: 'rainbow' as const, ms: 3600 }
+        ? { title: 'PERFECT WIN', sub: t(`${winnerName} の7戦全勝！`, `${winnerName} wins all 7 rounds!`), tone: 'rainbow' as const, ms: 3600 }
         : fk === 'comeback'
-          ? { title: 'COMEBACK VICTORY', sub: `${winnerName} の逆転勝利！`, tone: 'gold' as const, ms: 3200 }
-          : { title: 'VICTORY', sub: `${winnerName} の勝利！`, tone: 'gold' as const, ms: 3000 };
+          ? { title: 'COMEBACK VICTORY', sub: t(`${winnerName} の逆転勝利！`, `${winnerName} wins from behind!`), tone: 'gold' as const, ms: 3200 }
+          : { title: 'VICTORY', sub: t(`${winnerName} の勝利！`, `${winnerName} wins!`), tone: 'gold' as const, ms: 3000 };
   return (
     <div className="page result-screen" data-testid="result-screen">
       {finaleOn && (
@@ -603,24 +620,24 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
           <CutIn testId="finale-cutin" title={finale.title} sub={finale.sub} tone={finale.tone} ms={finale.ms * fx.scale} blocking onDone={() => setFinaleOn(false)} />
         </>
       )}
-      <TopBar title="対戦結果" back={online ? online.back : '/'} />
+      <TopBar title={t('対戦結果', 'Battle result')} back={online ? online.back : '/'} />
       <div className={`result-hero ${sum.winner === null ? 'draw' : `w${sum.winner}`} ${fk === 'perfect' ? 'perfect' : fk === 'comeback' ? 'comeback' : ''}`}>
         <div className="trophy">{sum.winner === null ? '🤝' : '🏆'}</div>
         <h2 data-testid="winner">{headline}</h2>
         {online?.note && <p className="result-note" data-testid="end-note">{online.note}</p>}
-        <div className="final-score"><span className="p0">{s.players[0].name}</span> <b>{sum.wins[0]}</b> − <b>{sum.wins[1]}</b> <span className="p1">{s.players[1].name}</span>{sum.draws > 0 && <small>（引き分け{sum.draws}）</small>}</div>
+        <div className="final-score"><span className="p0">{s.players[0].name}</span> <b>{sum.wins[0]}</b> − <b>{sum.wins[1]}</b> <span className="p1">{s.players[1].name}</span>{sum.draws > 0 && <small>{t(`（引き分け${sum.draws}）`, ` (${sum.draws} drawn)`)}</small>}</div>
       </div>
 
       {online?.extra}
 
       <section className="panel">
-        <h2>{s.results.length < ROUNDS ? `ラウンドの結果（${s.results.length} / ${ROUNDS}）` : '全7ラウンドの結果'}</h2>
+        <h2>{s.results.length < ROUNDS ? t(`ラウンドの結果（${s.results.length} / ${ROUNDS}）`, `Round results (${s.results.length} / ${ROUNDS})`) : t('全7ラウンドの結果', 'All 7 round results')}</h2>
         <div className="result-table">
           {s.results.map((r) => {
             const st = data.stat(r.topic.statId);
             return (
               <div key={r.round} className="rt-row">
-                <div className="rt-topic">R{r.round + 1} <a href={href(`/ranking/${st.id}`)}>{st.ja}</a> <span className={`cond ${r.topic.reverse ? 'rev' : ''}`}>{r.topic.reverse ? '▼少' : '▲多'}</span></div>
+                <div className="rt-topic">R{r.round + 1} <a href={href(`/ranking/${st.id}`)}>{st.ja}</a> <span className={`cond ${r.topic.reverse ? 'rev' : ''}`}>{r.topic.reverse ? t('▼少', '▼Low') : t('▲多', '▲High')}</span></div>
                 {[0, 1].map((p) => (
                   <div key={p} className={`rt-card ${r.winner === p ? 'win' : ''}`}>
                     <a href={href(`/zukan/${r.cards[p]}`)}><Flag iso={r.cards[p]} className="flag-xs" /> {data.country(r.cards[p]).ja}</a>
@@ -636,19 +653,19 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
       </section>
 
       <section className="panel highlights">
-        <h2>ハイライト</h2>
-        {sum.biggest && <p>💥 <b>最も大差</b>：R{sum.biggest.round + 1} {data.stat(sum.biggest.topic.statId).ja}（{data.country(sum.biggest.cards[sum.biggest.winner!]).ja}）</p>}
-        {sum.closest && sum.closest !== sum.biggest && <p>⚡ <b>最も僅差</b>：R{sum.closest.round + 1} {data.stat(sum.closest.topic.statId).ja}（{data.country(sum.closest.cards[0]).ja} vs {data.country(sum.closest.cards[1]).ja}）</p>}
+        <h2>{t('ハイライト', 'Highlights')}</h2>
+        {sum.biggest && <p>💥 <b>{t('最も大差', 'Biggest gap')}</b>{t('：', ': ')}R{sum.biggest.round + 1} {data.stat(sum.biggest.topic.statId).ja}{t('（', ' (')}{data.country(sum.biggest.cards[sum.biggest.winner!]).ja}{t('）', ')')}</p>}
+        {sum.closest && sum.closest !== sum.biggest && <p>⚡ <b>{t('最も僅差', 'Closest call')}</b>{t('：', ': ')}R{sum.closest.round + 1} {data.stat(sum.closest.topic.statId).ja}{t('（', ' (')}{data.country(sum.closest.cards[0]).ja} vs {data.country(sum.closest.cards[1]).ja}{t('）', ')')}</p>}
         {sum.mvp.length > 0 && (
           <div className="mvp">
-            <b>勝利に貢献したカード</b>
+            <b>{t('勝利に貢献したカード', 'Winning cards')}</b>
             <div className="mvp-list">
               {sum.mvp.slice(0, 4).map((m, i) => (
                 <a key={i} href={href(`/zukan/${m.iso}`)} className="mvp-item">
                   {i === 0 && <span className="mvp-crown">MVP</span>}
                   <Flag iso={m.iso} className="flag-sm" />
                   <span>{data.country(m.iso).ja}</span>
-                  <small>R{m.round + 1}・{s.players[m.player].name}</small>
+                  <small>R{m.round + 1}{t('・', ' · ')}{s.players[m.player].name}</small>
                 </a>
               ))}
             </div>
@@ -658,12 +675,21 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
 
       {sum.discoveries.length > 0 && (
         <section className="panel">
-          <h2>今回発見した意外な国の特徴</h2>
+          <h2>{t('今回発見した意外な国の特徴', 'Surprising facts you discovered')}</h2>
           <ul className="discover">
             {sum.discoveries.map((d) => (
               <li key={d.iso}>
-                <a href={href(`/zukan/${d.iso}`)}><Flag iso={d.iso} className="flag-xs" /> <b>{data.country(d.iso).ja}</b></a> は
-                「<a href={href(`/ranking/${d.statId}`)}>{data.stat(d.statId).ja}</a>」が世界 <b>{d.rank}</b> 位
+                {getLang() === 'ja' ? (
+                  <>
+                    <a href={href(`/zukan/${d.iso}`)}><Flag iso={d.iso} className="flag-xs" /> <b>{data.country(d.iso).ja}</b></a> は
+                    「<a href={href(`/ranking/${d.statId}`)}>{data.stat(d.statId).ja}</a>」が世界 <b>{d.rank}</b> 位
+                  </>
+                ) : (
+                  <>
+                    <a href={href(`/zukan/${d.iso}`)}><Flag iso={d.iso} className="flag-xs" /> <b>{data.country(d.iso).ja}</b></a> ranks <b>{ordinal(d.rank)}</b> in the world in
+                    {' '}<a href={href(`/ranking/${d.statId}`)}>{data.stat(d.statId).ja}</a>
+                  </>
+                )}
               </li>
             ))}
           </ul>
@@ -673,8 +699,8 @@ export function ResultScreen({ s, transport, online }: { s: BattleState; transpo
       <div className="sticky-bar">
         {online ? online.actions : (
           <>
-            <button type="button" className="btn primary big" onClick={again} data-testid="play-again">もう一度対戦</button>
-            <a className="btn big" href={href('/')}>メニューへ</a>
+            <button type="button" className="btn primary big" onClick={again} data-testid="play-again">{t('もう一度対戦', 'Play again')}</button>
+            <a className="btn big" href={href('/')}>{t('メニューへ', 'Main menu')}</a>
           </>
         )}
       </div>

@@ -1,6 +1,7 @@
 // 端末内へのプレイデータ保存（LocalStorage）。バージョン番号付きで、エクスポート・インポートに対応。
 import type { BattleKind, BattleState, CpuLevel, ModeId, PlayerIndex } from '../game/battle/types';
 import type { QuizDifficulty, QuizState } from '../game/quiz/quiz';
+import { getLang, t, type Lang } from '../i18n/lang';
 
 export const SAVE_VERSION = 1;
 const KEY = 'world-data-battle:save';
@@ -53,10 +54,15 @@ export interface SaveData {
   inProgress: { battle: BattleState | null; quiz: QuizState | null };
 }
 
+/** プレイヤー名の既定値（表示言語に合わせる） */
+export function defaultPlayerNames(lang: Lang = getLang()): [string, string] {
+  return lang === 'en' ? ['Player 1', 'Player 2'] : ['プレイヤー1', 'プレイヤー2'];
+}
+
 export function defaultSave(): SaveData {
   return {
     version: SAVE_VERSION,
-    settings: { sound: true, volume: 0.6, animation: 'full', playerNames: ['プレイヤー1', 'プレイヤー2'] },
+    settings: { sound: true, volume: 0.6, animation: 'full', playerNames: defaultPlayerNames() },
     quiz: { best: { intro: 0, standard: 0, master: 0 }, plays: 0, correct: 0 },
     battle: { played: 0, pvp: 0, cpu: { easy: { w: 0, l: 0, d: 0 }, normal: { w: 0, l: 0, d: 0 }, hard: { w: 0, l: 0, d: 0 } }, online: { w: 0, l: 0, d: 0 }, history: [] },
     onlineRecorded: [],
@@ -74,7 +80,7 @@ export function migrate(raw: unknown): SaveData {
   const base = defaultSave();
   if (!isObj(raw)) return base;
   const v = typeof raw.version === 'number' ? raw.version : 0;
-  if (v > SAVE_VERSION) throw new Error('新しいバージョンの保存データです。アプリを更新してください。');
+  if (v > SAVE_VERSION) throw new Error(t('新しいバージョンの保存データです。アプリを更新してください。', 'This save data is from a newer version. Please update the app.'));
   const merge = <T,>(def: T, val: unknown): T => {
     if (isObj(def) && isObj(val)) {
       const out: Record<string, unknown> = { ...(def as Record<string, unknown>) };
@@ -116,7 +122,7 @@ export function exportSave(d: SaveData): string {
 
 export function importSave(text: string): SaveData {
   const raw = JSON.parse(text);
-  if (!isObj(raw) || (raw.app !== undefined && raw.app !== 'world-data-battle')) throw new Error('地球データバトルの保存データではありません');
+  if (!isObj(raw) || (raw.app !== undefined && raw.app !== 'world-data-battle')) throw new Error(t('地球データバトルの保存データではありません', 'This is not World Data Battle save data'));
   const { app: _a, exportedAt: _e, ...rest } = raw;
   void _a; void _e;
   return migrate(rest);

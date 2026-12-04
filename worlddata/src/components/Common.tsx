@@ -1,14 +1,22 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { useApp } from '../app/context';
-import { href } from '../app/router';
+import { canGoBack, href } from '../app/router';
 import { conditionText, formatValue } from '../data/format';
 import type { RoundResult, Topic } from '../game/battle/types';
 import { Flag } from './Card';
+import { t } from '../i18n/lang';
 
-export function TopBar({ title, back = '/', right }: { title: string; back?: string | null; right?: ReactNode }) {
+// prevBack：アプリ内に直前の画面があればそこへ戻る（無ければ back へ）。
+export function TopBar({ title, back = '/', right, prevBack = false }: { title: string; back?: string | null; right?: ReactNode; prevBack?: boolean }) {
+  const onBack = (e: MouseEvent) => {
+    if (prevBack && canGoBack()) {
+      e.preventDefault();
+      window.history.back();
+    }
+  };
   return (
     <header className="topbar">
-      {back !== null ? <a className="back" href={href(back)} aria-label="戻る">‹</a> : <span className="back-spacer" />}
+      {back !== null ? <a className="back" href={href(back)} aria-label={t('戻る', 'Back')} onClick={onBack} data-testid="topbar-back">‹</a> : <span className="back-spacer" />}
       <h1>{title}</h1>
       <div className="topbar-right">{right}</div>
     </header>
@@ -28,7 +36,7 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
       <div className="modal" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
           <h2>{title}</h2>
-          <button type="button" className="icon-btn" onClick={onClose} aria-label="閉じる">✕</button>
+          <button type="button" className="icon-btn" onClick={onClose} aria-label={t('閉じる', 'Close')}>✕</button>
         </div>
         <div className="modal-body">{children}</div>
       </div>
@@ -41,8 +49,8 @@ export function TopicList({ topics, current, results, names }: { topics: Topic[]
   const { data } = useApp();
   return (
     <ol className="topic-list">
-      {topics.map((t, i) => {
-        const s = data.stat(t.statId);
+      {topics.map((tp, i) => {
+        const s = data.stat(tp.statId);
         const r = results?.find((x) => x.round === i);
         return (
           <li key={i} className={`${i === current ? 'current' : ''} ${r ? 'done' : ''}`}>
@@ -51,7 +59,7 @@ export function TopicList({ topics, current, results, names }: { topics: Topic[]
               {s.ja}
               <span className="topic-cat">{data.categoryJa(s.cat)}</span>
             </span>
-            <span className={`cond ${t.reverse ? 'rev' : ''}`}>{t.reverse ? '▼ ' : '▲ '}{conditionText(s, t.reverse)}</span>
+            <span className={`cond ${tp.reverse ? 'rev' : ''}`}>{tp.reverse ? '▼ ' : '▲ '}{conditionText(s, tp.reverse)}</span>
             {r && names && (
               <span className="topic-result">
                 <Flag iso={r.cards[0]} className="flag-xs" /> {formatValue(r.values[0], s.unit)}
@@ -127,7 +135,7 @@ export function CompareBars({ items, unit, reverse, animate = 0, winner }: {
           </div>
         );
       })}
-      {hasNeg && <div className="compare-note">0を中心に、右がプラス・左がマイナス</div>}
+      {hasNeg && <div className="compare-note">{t('0を中心に、右がプラス・左がマイナス', 'Centered on 0: right is positive, left is negative')}</div>}
     </div>
   );
 }
@@ -138,6 +146,6 @@ function CountValue({ value, unit, ms }: { value: number; unit: string; ms: numb
   return <div className="compare-value">{formatValue(ms > 0 && v !== value ? v : value, unit)}</div>;
 }
 
-export function Loading({ text = '読み込み中…' }: { text?: string }) {
-  return <div className="loading"><div className="spinner" />{text}</div>;
+export function Loading({ text }: { text?: string }) {
+  return <div className="loading"><div className="spinner" />{text ?? t('読み込み中…', 'Loading…')}</div>;
 }

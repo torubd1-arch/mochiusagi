@@ -1,5 +1,7 @@
 // 統計データの参照処理。ゲームロジックはこのクラス経由でのみ統計値を読む。
 import type { Category, Country, Meta, RankEntry, StatDef, StatValues } from './types';
+import { t, type Lang } from '../i18n/lang';
+import { localizeRaw } from '../i18n/localizeData';
 
 export interface RawData {
   meta: Meta;
@@ -18,7 +20,10 @@ export class DataSet {
   readonly categoryMap = new Map<string, Category>();
   private rankCache = new Map<string, { list: RankEntry[]; byIso: Map<string, RankEntry> }>();
 
+  private readonly raw: RawData;
+
   constructor(raw: RawData) {
+    this.raw = raw;
     this.meta = raw.meta;
     this.countries = raw.countries;
     this.stats = raw.stats;
@@ -26,6 +31,11 @@ export class DataSet {
     for (const c of raw.countries) this.countryMap.set(c.iso3, c);
     for (const s of raw.stats) this.statMap.set(s.id, s);
     for (const c of raw.meta.categories) this.categoryMap.set(c.id, c);
+  }
+
+  /** 表示名を指定の言語に置き換えた DataSet（日本語ならそのまま） */
+  localized(lang: Lang): DataSet {
+    return lang === 'ja' ? this : new DataSet(localizeRaw(this.raw, lang));
   }
 
   country(iso: string): Country {
@@ -94,11 +104,11 @@ export class DataSet {
     // 原出典の説明は長いことがあるので URL 部分を除いて短くする
     let org = s.srcOrg.replace(/,?\s*(url|uri):?\s*\S+/gi, '').replace(/\s+/g, ' ').trim().replace(/[.,;]$/, '');
     if (org.length > 70) org = org.slice(0, 68) + '…';
-    return `${base}（原出典: ${org}）`;
+    return t(`${base}（原出典: ${org}）`, `${base} (original source: ${org})`);
   }
 
   yearLabel(s: StatDef): string {
-    return s.yearLabel || `${s.year}年`;
+    return s.yearLabel || t(`${s.year}年`, String(s.year));
   }
 }
 
@@ -108,7 +118,7 @@ export function loadDataSet(base = import.meta.env?.BASE_URL ?? './'): Promise<D
   if (!cached) {
     const get = async <T,>(name: string): Promise<T> => {
       const r = await fetch(`${base}data/${name}`);
-      if (!r.ok) throw new Error(`${name} の読み込みに失敗しました (${r.status})`);
+      if (!r.ok) throw new Error(t(`${name} の読み込みに失敗しました (${r.status})`, `Failed to load ${name} (${r.status})`));
       return r.json() as Promise<T>;
     };
     cached = Promise.all([

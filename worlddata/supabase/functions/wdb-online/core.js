@@ -8,10 +8,10 @@ var Rng = class {
     this.state = seed >>> 0;
   }
   next() {
-    let t = this.state = this.state + 1831565813 >>> 0;
-    t = Math.imul(t ^ t >>> 15, t | 1);
-    t ^= t + Math.imul(t ^ t >>> 7, t | 61);
-    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    let t2 = this.state = this.state + 1831565813 >>> 0;
+    t2 = Math.imul(t2 ^ t2 >>> 15, t2 | 1);
+    t2 ^= t2 + Math.imul(t2 ^ t2 >>> 7, t2 | 61);
+    return ((t2 ^ t2 >>> 14) >>> 0) / 4294967296;
   }
   int(n) {
     return Math.floor(this.next() * n);
@@ -56,9 +56,9 @@ function judge(a, b, reverse) {
 function strengthMatrix(data, topics, pool) {
   const out = {};
   for (const iso2 of pool) out[iso2] = [];
-  topics.forEach((t) => {
-    const vals = pool.map((iso2) => ({ iso: iso2, v: data.value(t.statId, iso2) }));
-    vals.sort((x, y) => t.reverse ? x.v - y.v : y.v - x.v);
+  topics.forEach((t2) => {
+    const vals = pool.map((iso2) => ({ iso: iso2, v: data.value(t2.statId, iso2) }));
+    vals.sort((x, y) => t2.reverse ? x.v - y.v : y.v - x.v);
     const n = vals.length;
     let i = 0;
     while (i < n) {
@@ -84,13 +84,13 @@ function bestAssignment(cards, nTopics, score) {
     const par = dp.map((_, mask2) => ({ t: -1, prev: mask2 }));
     for (let mask2 = 0; mask2 <= full; mask2++) {
       if (dp[mask2] === NEG) continue;
-      for (let t = 0; t < nTopics; t++) {
-        if (mask2 & 1 << t) continue;
-        const nm = mask2 | 1 << t;
-        const v = dp[mask2] + score(card, t);
+      for (let t2 = 0; t2 < nTopics; t2++) {
+        if (mask2 & 1 << t2) continue;
+        const nm = mask2 | 1 << t2;
+        const v = dp[mask2] + score(card, t2);
         if (v > next[nm]) {
           next[nm] = v;
-          par[nm] = { t, prev: mask2 };
+          par[nm] = { t: t2, prev: mask2 };
         }
       }
     }
@@ -109,7 +109,7 @@ function bestAssignment(cards, nTopics, score) {
   return { total: dp[full], assign };
 }
 function handPotential(hand, strength, nTopics) {
-  return bestAssignment(hand, nTopics, (c, t) => strength[c][t]).total;
+  return bestAssignment(hand, nTopics, (c, t2) => strength[c][t2]).total;
 }
 
 // src/game/battle/types.ts
@@ -148,13 +148,43 @@ function dealHands(pool, strength, nTopics, rng) {
   return { hands: [a, b], potentials: [pa, pb], swaps };
 }
 
+// src/i18n/lang.ts
+var KEY = "world-data-battle:lang";
+function detectLang() {
+  if (typeof document === "undefined") return "ja";
+  const list = (globalThis.navigator?.languages?.length ? globalThis.navigator.languages : [globalThis.navigator?.language ?? "ja"]) ?? ["ja"];
+  return list[0]?.toLowerCase().startsWith("ja") ? "ja" : "en";
+}
+function loadLang() {
+  try {
+    const v = globalThis.localStorage?.getItem(KEY);
+    if (v === "ja" || v === "en") return v;
+  } catch {
+  }
+  return detectLang();
+}
+var current = loadLang();
+applyDocLang();
+function applyDocLang() {
+  if (typeof document === "undefined") return;
+  document.documentElement.lang = current;
+  document.title = current === "en" ? "World Data Battle" : "\u5730\u7403\u30C7\u30FC\u30BF\u30D0\u30C8\u30EB\uFF5CWORLD DATA BATTLE";
+}
+function t(ja, en) {
+  return current === "en" ? en : ja;
+}
+
 // src/game/battle/topics.ts
 var ANY7 = Array(ROUNDS).fill(null);
 var MODES = [
   {
     id: "standard",
-    ja: "\u30B9\u30BF\u30F3\u30C0\u30FC\u30C9",
-    desc: "\u5168\u5206\u91CE\u304B\u3089\u30D0\u30E9\u30F3\u30B9\u3088\u304F\u51FA\u984C",
+    get ja() {
+      return t("\u30B9\u30BF\u30F3\u30C0\u30FC\u30C9", "Standard");
+    },
+    get desc() {
+      return t("\u5168\u5206\u91CE\u304B\u3089\u30D0\u30E9\u30F3\u30B9\u3088\u304F\u51FA\u984C", "A balanced mix from every field");
+    },
     slots: ["A", "A", "B", "B", "C", "D", "D"],
     filter: () => true,
     weight: (s) => ({ 1: 3, 2: 3, 3: 1 })[s.d],
@@ -162,8 +192,12 @@ var MODES = [
   },
   {
     id: "intro",
-    ja: "\u5165\u9580",
-    desc: "\u4EBA\u53E3\u30FB\u9762\u7A4D\u30FB\u7D4C\u6E08\u306A\u3069\u57FA\u672C\u4E2D\u5FC3",
+    get ja() {
+      return t("\u5165\u9580", "Beginner");
+    },
+    get desc() {
+      return t("\u4EBA\u53E3\u30FB\u9762\u7A4D\u30FB\u7D4C\u6E08\u306A\u3069\u57FA\u672C\u4E2D\u5FC3", "Mostly basics like population, area and economy");
+    },
     slots: ["A", "A", "A", "B", "C", "D", "D"],
     filter: (s) => s.d <= 2,
     weight: (s) => s.d === 1 ? 6 : 1,
@@ -171,8 +205,12 @@ var MODES = [
   },
   {
     id: "maniac",
-    ja: "\u30DE\u30CB\u30A2\u30C3\u30AF",
-    desc: "\u77E5\u540D\u5EA6\u306E\u4F4E\u3044\u7D71\u8A08\u4E2D\u5FC3",
+    get ja() {
+      return t("\u30DE\u30CB\u30A2\u30C3\u30AF", "Geeky");
+    },
+    get desc() {
+      return t("\u77E5\u540D\u5EA6\u306E\u4F4E\u3044\u7D71\u8A08\u4E2D\u5FC3", "Mostly lesser-known statistics");
+    },
     slots: ANY7,
     filter: (s) => s.d >= 2,
     weight: (s) => s.d === 3 ? 4 : 1,
@@ -180,8 +218,12 @@ var MODES = [
   },
   {
     id: "agri",
-    ja: "\u8FB2\u696D\u738B\u6C7A\u5B9A\u6226",
-    desc: "\u8FB2\u696D\u30FB\u755C\u7523\u30FB\u6C34\u7523\u9650\u5B9A",
+    get ja() {
+      return t("\u8FB2\u696D\u738B\u6C7A\u5B9A\u6226", "Farming Kings");
+    },
+    get desc() {
+      return t("\u8FB2\u696D\u30FB\u755C\u7523\u30FB\u6C34\u7523\u9650\u5B9A", "Agriculture, livestock & fishery only");
+    },
     slots: ANY7,
     filter: (s, d) => d.groupOf(s.id) === "B",
     weight: () => 1,
@@ -189,8 +231,12 @@ var MODES = [
   },
   {
     id: "resource",
-    ja: "\u8CC7\u6E90\u738B\u6C7A\u5B9A\u6226",
-    desc: "\u9271\u7269\u30FB\u30A8\u30CD\u30EB\u30AE\u30FC\u9650\u5B9A",
+    get ja() {
+      return t("\u8CC7\u6E90\u738B\u6C7A\u5B9A\u6226", "Resource Kings");
+    },
+    get desc() {
+      return t("\u9271\u7269\u30FB\u30A8\u30CD\u30EB\u30AE\u30FC\u9650\u5B9A", "Minerals & energy only");
+    },
     slots: ANY7,
     filter: (s, d) => d.groupOf(s.id) === "C",
     weight: () => 1,
@@ -198,8 +244,12 @@ var MODES = [
   },
   {
     id: "economy",
-    ja: "\u7D4C\u6E08\u738B\u6C7A\u5B9A\u6226",
-    desc: "\u7D4C\u6E08\u30FB\u7523\u696D\u30FB\u6210\u9577\u6027\u9650\u5B9A",
+    get ja() {
+      return t("\u7D4C\u6E08\u738B\u6C7A\u5B9A\u6226", "Economy Kings");
+    },
+    get desc() {
+      return t("\u7D4C\u6E08\u30FB\u7523\u696D\u30FB\u6210\u9577\u6027\u9650\u5B9A", "Economy, industry & growth only");
+    },
     slots: ANY7,
     filter: (s) => s.cat === "economy" || s.cat === "growth",
     weight: () => 1,
@@ -207,8 +257,12 @@ var MODES = [
   },
   {
     id: "random",
-    ja: "\u5B8C\u5168\u30E9\u30F3\u30C0\u30E0",
-    desc: "\u5BFE\u6226\u306B\u4F7F\u3048\u308B\u5168\u7D71\u8A08\u304B\u3089\u30E9\u30F3\u30C0\u30E0",
+    get ja() {
+      return t("\u5B8C\u5168\u30E9\u30F3\u30C0\u30E0", "Totally Random");
+    },
+    get desc() {
+      return t("\u5BFE\u6226\u306B\u4F7F\u3048\u308B\u5168\u7D71\u8A08\u304B\u3089\u30E9\u30F3\u30C0\u30E0", "Random from every battle statistic");
+    },
     slots: ANY7,
     filter: () => true,
     weight: () => 1,
@@ -272,7 +326,7 @@ function tryGenerate(data, m, cands, rng) {
 }
 function isModeAvailable(data, mode) {
   const c = battleStats(data, mode);
-  if (c.length < ROUNDS) return { ok: false, reason: `\u5BFE\u6226\u306B\u4F7F\u3048\u308B\u7D71\u8A08\u304C\u4E0D\u8DB3\uFF08${c.length}\u7A2E\u985E\uFF09` };
+  if (c.length < ROUNDS) return { ok: false, reason: t(`\u5BFE\u6226\u306B\u4F7F\u3048\u308B\u7D71\u8A08\u304C\u4E0D\u8DB3\uFF08${c.length}\u7A2E\u985E\uFF09`, `Not enough battle statistics (${c.length})`) };
   return { ok: true };
 }
 var MAX_ATTEMPTS = 60;
@@ -283,7 +337,7 @@ function generateTopics(data, mode, rng, needPool = MIN_POOL * 1.5) {
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     const topics2 = tryGenerate(data, m, cands, rng);
     if (!topics2) continue;
-    const pool2 = viablePool(data, topics2.map((t) => t.statId));
+    const pool2 = viablePool(data, topics2.map((t2) => t2.statId));
     if (pool2.length >= needPool) return { topics: topics2, pool: pool2, attempts: attempt, fallback: false };
     if (pool2.length >= MIN_POOL && (!best || pool2.length > best.pool.length)) best = { topics: topics2, pool: pool2 };
   }
@@ -300,7 +354,7 @@ function generateTopics(data, mode, rng, needPool = MIN_POOL * 1.5) {
   }
   if (picked.length < ROUNDS) throw new Error("\u304A\u984C\u3092\u6210\u7ACB\u3055\u305B\u3089\u308C\u308B\u30C7\u30FC\u30BF\u304C\u3042\u308A\u307E\u305B\u3093");
   const topics = rng.shuffle(picked).map((s) => ({ statId: s.id, reverse: false }));
-  const pool = viablePool(data, topics.map((t) => t.statId));
+  const pool = viablePool(data, topics.map((t2) => t2.statId));
   if (pool.length < MIN_POOL) throw new Error("\u304A\u984C\u3092\u6210\u7ACB\u3055\u305B\u3089\u308C\u308B\u30C7\u30FC\u30BF\u304C\u3042\u308A\u307E\u305B\u3093");
   return { topics, pool, attempts: MAX_ATTEMPTS, fallback: true };
 }
@@ -313,9 +367,9 @@ function createBattle(data, opt) {
   const deal = dealHands(pool, strengthAll, topics.length, rng);
   const cards = [...deal.hands[0], ...deal.hands[1]];
   const snapshot = {};
-  for (const t of topics) {
-    snapshot[t.statId] = {};
-    for (const iso2 of cards) snapshot[t.statId][iso2] = data.value(t.statId, iso2);
+  for (const t2 of topics) {
+    snapshot[t2.statId] = {};
+    for (const iso2 of cards) snapshot[t2.statId][iso2] = data.value(t2.statId, iso2);
   }
   const strength = {};
   for (const iso2 of cards) strength[iso2] = strengthAll[iso2];
@@ -436,7 +490,7 @@ function getPlayerView(s, me) {
     mode: s.mode,
     kind: s.kind,
     playerNames: [s.players[0].name, s.players[1].name],
-    topics: s.topics.map((t) => ({ ...t })),
+    topics: s.topics.map((t2) => ({ ...t2 })),
     poolSize: s.poolSize,
     round: s.round,
     phase: s.phase,
@@ -924,8 +978,545 @@ async function dispatch(ctx, action, b) {
   }
 }
 
+// src/i18n/enData.ts
+var STAT_EN = {
+  population: "Population",
+  area: "Land area",
+  density: "Population density",
+  urban_pct: "Urban population share",
+  age65_pct: "Share of people aged 65+",
+  age014_pct: "Share of children aged 0-14",
+  female_pct: "Female population share",
+  migrants: "Immigrant population",
+  gdp: "GDP",
+  gdp_pc: "GDP per capita",
+  exports: "Exports (goods & services)",
+  imports: "Imports (goods & services)",
+  manufacturing: "Manufacturing output",
+  agri_value: "Agriculture, forestry & fishing output",
+  inflation: "Inflation rate",
+  trade_pct: "Trade (% of GDP)",
+  remittances: "Remittances received",
+  reserves: "Foreign reserves",
+  fdi_in: "Foreign direct investment (inflows)",
+  services_pct: "Services (% of GDP)",
+  gdp_growth: "Economic growth rate",
+  pop_growth: "Population growth rate",
+  gdp_pc_growth: "GDP per capita growth",
+  life_exp: "Life expectancy",
+  fertility: "Fertility rate",
+  unemployment: "Unemployment rate",
+  birth_rate: "Birth rate (per 1,000 people)",
+  death_rate: "Death rate (per 1,000 people)",
+  infant_mort: "Infant mortality (per 1,000 births)",
+  female_labor: "Female labor participation",
+  tertiary_enroll: "University enrollment rate",
+  physicians: "Doctors (per 1,000 people)",
+  health_exp_pct: "Health spending (% of GDP)",
+  internet: "Internet users",
+  mobile: "Mobile subscriptions (per 100 people)",
+  broadband: "Broadband subscriptions (per 100 people)",
+  patents: "Patent applications (residents)",
+  rd_pct: "R&D spending (% of GDP)",
+  researchers: "Researchers (per million people)",
+  articles: "Scientific articles",
+  hightech_exports: "High-tech exports",
+  tourist_arrivals: "International tourist arrivals",
+  tourism_receipts: "Tourism revenue",
+  departures: "Outbound travelers",
+  tourism_expend: "Spending on travel abroad",
+  air_passengers: "Air passengers (domestic airlines)",
+  forest_area: "Forest area",
+  forest_pct: "Forest cover",
+  precipitation: "Annual precipitation",
+  agri_land_pct: "Farmland share",
+  arable_land: "Arable land",
+  freshwater: "Renewable freshwater resources",
+  protected_pct: "Protected land share",
+  cereal_prod: "Cereal production (total)",
+  cereal_yield: "Cereal yield (per hectare)",
+  fish_capture: "Fish catch (wild)",
+  fish_aqua: "Aquaculture production",
+  renewable_pct: "Renewable energy share",
+  electricity_access: "Access to electricity",
+  co2: "CO2 emissions",
+  resource_rents: "Natural resource rents (% of GDP)",
+  mineral_rents: "Mineral rents (% of GDP)",
+  ore_exports_pct: "Ores & metals (% of exports)",
+  fuel_exports_pct: "Fuels (% of exports)",
+  rice: "Rice production",
+  wheat: "Wheat production",
+  maize: "Corn production",
+  barley: "Barley production",
+  sorghum: "Sorghum production",
+  millet: "Millet production",
+  oats: "Oat production",
+  rye: "Rye production",
+  buckwheat: "Buckwheat production",
+  quinoa: "Quinoa production",
+  potatoes: "Potato production",
+  sweet_potatoes: "Sweet potato production",
+  cassava: "Cassava production",
+  yams: "Yam production",
+  taro: "Taro production",
+  carrots: "Carrot & turnip production",
+  tomatoes: "Tomato production",
+  onions: "Onion production",
+  cabbages: "Cabbage production",
+  cucumbers: "Cucumber production",
+  eggplants: "Eggplant production",
+  chillies: "Chili & pepper production",
+  garlic: "Garlic production",
+  spinach: "Spinach production",
+  lettuce: "Lettuce production",
+  pumpkins: "Pumpkin & squash production",
+  cauliflower: "Cauliflower & broccoli production",
+  asparagus: "Asparagus production",
+  green_peas: "Green pea production",
+  mushrooms: "Mushroom production",
+  ginger: "Ginger production",
+  bananas: "Banana production",
+  apples: "Apple production",
+  grapes: "Grape production",
+  mangoes: "Mango production",
+  oranges: "Orange production",
+  tangerines: "Tangerine production",
+  lemons: "Lemon & lime production",
+  grapefruit: "Grapefruit & pomelo production",
+  pineapples: "Pineapple production",
+  strawberries: "Strawberry production",
+  watermelons: "Watermelon production",
+  melons: "Melon production",
+  avocados: "Avocado production",
+  dates: "Date production",
+  papayas: "Papaya production",
+  pears: "Pear production",
+  peaches: "Peach production",
+  cherries: "Cherry production",
+  kiwi: "Kiwi production",
+  persimmons: "Persimmon production",
+  plums: "Plum production",
+  plantains: "Plantain production",
+  soybeans: "Soybean production",
+  sugarcane: "Sugarcane production",
+  sugarbeet: "Sugar beet production",
+  cotton: "Cotton production",
+  rubber: "Natural rubber production",
+  oil_palm: "Oil palm fruit production",
+  groundnuts: "Peanut production",
+  sunflower: "Sunflower seed production",
+  rapeseed: "Rapeseed production",
+  olives: "Olive production",
+  coconuts: "Coconut production",
+  tobacco: "Tobacco production",
+  sesame: "Sesame production",
+  almonds: "Almond production",
+  walnuts: "Walnut production",
+  cashews: "Cashew production",
+  pistachios: "Pistachio production",
+  chickpeas: "Chickpea production",
+  lentils: "Lentil production",
+  dry_beans: "Dry bean production",
+  jute: "Jute production",
+  coffee: "Coffee production",
+  tea: "Tea production",
+  cocoa: "Cocoa production",
+  wine: "Wine production",
+  beer: "Beer production",
+  vanilla: "Vanilla production",
+  pepper: "Black pepper production",
+  cinnamon: "Cinnamon production",
+  cloves: "Clove production",
+  hops: "Hop production",
+  honey: "Honey production",
+  cattle: "Cattle",
+  pigs: "Pigs",
+  sheep: "Sheep",
+  goats: "Goats",
+  chickens: "Chickens",
+  ducks: "Ducks",
+  camels: "Camels",
+  horses: "Horses",
+  buffalo: "Water buffalo",
+  milk: "Milk production",
+  eggs: "Egg production",
+  beef: "Beef production",
+  pork: "Pork production",
+  chicken_meat: "Chicken meat production",
+  mutton: "Mutton production",
+  wool: "Wool production",
+  oil_prod: "Crude oil production",
+  gas_prod: "Natural gas production",
+  coal_prod: "Coal production",
+  elec_gen: "Electricity generation",
+  elec_cons: "Electricity consumption",
+  hydro_gen: "Hydropower generation",
+  nuclear_gen: "Nuclear power generation",
+  solar_gen: "Solar power generation",
+  wind_gen: "Wind power generation",
+  oil_cons: "Oil consumption",
+  gas_cons: "Natural gas consumption",
+  coal_cons: "Coal consumption",
+  gold: "Gold mining",
+  silver: "Silver mining",
+  copper: "Copper mining",
+  iron_ore: "Iron ore mining",
+  lithium: "Lithium mining",
+  nickel: "Nickel mining",
+  cobalt: "Cobalt mining",
+  zinc: "Zinc mining",
+  lead: "Lead mining",
+  tin: "Tin mining",
+  bauxite: "Bauxite mining",
+  aluminum: "Aluminum smelting",
+  platinum: "Platinum mining",
+  rare_earths: "Rare earth mining",
+  graphite: "Graphite mining",
+  manganese: "Manganese mining",
+  tungsten: "Tungsten mining",
+  molybdenum: "Molybdenum mining",
+  chromium: "Chromium mining",
+  titanium: "Titanium ore (ilmenite) mining",
+  phosphate: "Phosphate rock mining",
+  potash: "Potash mining",
+  salt: "Salt production",
+  diamond_ind: "Industrial diamond mining",
+  gemstones: "Gemstone mining",
+  cement: "Cement production",
+  steel: "Steel production",
+  helium: "Helium production",
+  gallium: "Gallium production",
+  antimony: "Antimony mining",
+  fluorspar: "Fluorspar mining",
+  gypsum: "Gypsum mining",
+  iodine: "Iodine production",
+  whc_total: "World Heritage Sites",
+  whc_cultural: "World Heritage Sites (cultural)",
+  whc_natural: "World Heritage Sites (natural)"
+};
+var NOTE_EN = {
+  "USGS \u304C\u56FD\u5225\u306B\u793A\u3057\u3066\u3044\u308B\u4E3B\u8981\u7523\u51FA\u56FD\u306E\u307F\u3092\u53CE\u9332\uFF08\u305D\u306E\u4ED6\u306E\u56FD\u306F\u30C7\u30FC\u30BF\u306A\u3057\u6271\u3044\uFF09": "Only major producers listed by USGS are included (other countries are treated as no data).",
+  "\u8907\u6570\u56FD\u306B\u307E\u305F\u304C\u308B\u907A\u7523\u306F\u3001\u305D\u308C\u305E\u308C\u306E\u56FD\u30671\u4EF6\u3068\u3057\u3066\u6570\u3048\u308B": "Sites shared by several countries count once for each country.",
+  "\u5973\u60271\u4EBA\u304C\u751F\u6DAF\u306B\u7523\u3080\u5B50\u3069\u3082\u306E\u6570\u306E\u63A8\u8A08": "Estimated number of children born per woman."
+};
+function yearLabelEn(label) {
+  const m = label.match(/^(\d{4}-\d{2}-\d{2}) 時点（(\d{4})年の登録まで）$/);
+  if (m) return `As of ${m[1]} (through ${m[2]} listings)`;
+  return label;
+}
+var COUNTRY_EN_OVERRIDE = {
+  USA: "United States",
+  GBR: "United Kingdom",
+  COG: "Congo",
+  COD: "DR Congo",
+  BIH: "Bosnia and Herzegovina",
+  ATG: "Antigua and Barbuda",
+  KNA: "St. Kitts and Nevis",
+  VCT: "St. Vincent and the Grenadines",
+  STP: "S\xE3o Tom\xE9 and Pr\xEDncipe",
+  TTO: "Trinidad and Tobago",
+  CIV: "C\xF4te d'Ivoire"
+};
+var CAPITAL_EN = {
+  AFG: "Kabul",
+  ALB: "Tirana",
+  DZA: "Algiers",
+  AND: "Andorra la Vella",
+  AGO: "Luanda",
+  ATG: "St. John's",
+  ARG: "Buenos Aires",
+  ARM: "Yerevan",
+  AUS: "Canberra",
+  AUT: "Vienna",
+  AZE: "Baku",
+  BHS: "Nassau",
+  BHR: "Manama",
+  BGD: "Dhaka",
+  BRB: "Bridgetown",
+  BLR: "Minsk",
+  BEL: "Brussels",
+  BLZ: "Belmopan",
+  BEN: "Porto-Novo",
+  BTN: "Thimphu",
+  BOL: "Sucre",
+  BIH: "Sarajevo",
+  BWA: "Gaborone",
+  BRA: "Bras\xEDlia",
+  BRN: "Bandar Seri Begawan",
+  BGR: "Sofia",
+  BFA: "Ouagadougou",
+  BDI: "Gitega",
+  CPV: "Praia",
+  KHM: "Phnom Penh",
+  CMR: "Yaound\xE9",
+  CAN: "Ottawa",
+  CAF: "Bangui",
+  TCD: "N'Djamena",
+  CHL: "Santiago",
+  CHN: "Beijing",
+  COL: "Bogot\xE1",
+  COM: "Moroni",
+  COG: "Brazzaville",
+  CRI: "San Jos\xE9",
+  CIV: "Yamoussoukro",
+  HRV: "Zagreb",
+  CUB: "Havana",
+  CYP: "Nicosia",
+  CZE: "Prague",
+  PRK: "Pyongyang",
+  COD: "Kinshasa",
+  DNK: "Copenhagen",
+  DJI: "Djibouti",
+  DMA: "Roseau",
+  DOM: "Santo Domingo",
+  ECU: "Quito",
+  EGY: "Cairo",
+  SLV: "San Salvador",
+  GNQ: "Ciudad de la Paz",
+  ERI: "Asmara",
+  EST: "Tallinn",
+  SWZ: "Mbabane",
+  ETH: "Addis Ababa",
+  FJI: "Suva",
+  FIN: "Helsinki",
+  FRA: "Paris",
+  GAB: "Libreville",
+  GMB: "Banjul",
+  GEO: "Tbilisi",
+  DEU: "Berlin",
+  GHA: "Accra",
+  GRC: "Athens",
+  GRD: "St. George's",
+  GTM: "Guatemala City",
+  GIN: "Conakry",
+  GNB: "Bissau",
+  GUY: "Georgetown",
+  HTI: "Port-au-Prince",
+  HND: "Tegucigalpa",
+  HUN: "Budapest",
+  ISL: "Reykjav\xEDk",
+  IND: "New Delhi",
+  IDN: "Jakarta",
+  IRN: "Tehran",
+  IRQ: "Baghdad",
+  IRL: "Dublin",
+  ISR: "Jerusalem (international recognition disputed)",
+  ITA: "Rome",
+  JAM: "Kingston",
+  JPN: "Tokyo",
+  JOR: "Amman",
+  KAZ: "Astana",
+  KEN: "Nairobi",
+  KIR: "Tarawa",
+  KWT: "Kuwait City",
+  KGZ: "Bishkek",
+  LAO: "Vientiane",
+  LVA: "Riga",
+  LBN: "Beirut",
+  LSO: "Maseru",
+  LBR: "Monrovia",
+  LBY: "Tripoli",
+  LIE: "Vaduz",
+  LTU: "Vilnius",
+  LUX: "Luxembourg",
+  MDG: "Antananarivo",
+  MWI: "Lilongwe",
+  MYS: "Kuala Lumpur",
+  MDV: "Mal\xE9",
+  MLI: "Bamako",
+  MLT: "Valletta",
+  MHL: "Majuro",
+  MRT: "Nouakchott",
+  MUS: "Port Louis",
+  MEX: "Mexico City",
+  FSM: "Palikir",
+  MCO: "Monaco",
+  MNG: "Ulaanbaatar",
+  MNE: "Podgorica",
+  MAR: "Rabat",
+  MOZ: "Maputo",
+  MMR: "Naypyidaw",
+  NAM: "Windhoek",
+  NRU: "Yaren (seat of government)",
+  NPL: "Kathmandu",
+  NLD: "Amsterdam",
+  NZL: "Wellington",
+  NIC: "Managua",
+  NER: "Niamey",
+  NGA: "Abuja",
+  MKD: "Skopje",
+  NOR: "Oslo",
+  OMN: "Muscat",
+  PAK: "Islamabad",
+  PLW: "Ngerulmud",
+  PAN: "Panama City",
+  PNG: "Port Moresby",
+  PRY: "Asunci\xF3n",
+  PER: "Lima",
+  PHL: "Manila",
+  POL: "Warsaw",
+  PRT: "Lisbon",
+  QAT: "Doha",
+  KOR: "Seoul",
+  MDA: "Chi\u0219in\u0103u",
+  ROU: "Bucharest",
+  RUS: "Moscow",
+  RWA: "Kigali",
+  KNA: "Basseterre",
+  LCA: "Castries",
+  VCT: "Kingstown",
+  WSM: "Apia",
+  SMR: "San Marino",
+  STP: "S\xE3o Tom\xE9",
+  SAU: "Riyadh",
+  SEN: "Dakar",
+  SRB: "Belgrade",
+  SYC: "Victoria",
+  SLE: "Freetown",
+  SGP: "Singapore",
+  SVK: "Bratislava",
+  SVN: "Ljubljana",
+  SLB: "Honiara",
+  SOM: "Mogadishu",
+  ZAF: "Pretoria",
+  SSD: "Juba",
+  ESP: "Madrid",
+  LKA: "Sri Jayawardenepura Kotte",
+  SDN: "Khartoum",
+  SUR: "Paramaribo",
+  SWE: "Stockholm",
+  CHE: "Bern",
+  SYR: "Damascus",
+  TJK: "Dushanbe",
+  THA: "Bangkok",
+  TLS: "Dili",
+  TGO: "Lom\xE9",
+  TON: "Nuku'alofa",
+  TTO: "Port of Spain",
+  TUN: "Tunis",
+  TUR: "Ankara",
+  TKM: "Ashgabat",
+  TUV: "Funafuti",
+  UGA: "Kampala",
+  UKR: "Kyiv",
+  ARE: "Abu Dhabi",
+  GBR: "London",
+  TZA: "Dodoma",
+  USA: "Washington, D.C.",
+  URY: "Montevideo",
+  UZB: "Tashkent",
+  VUT: "Port Vila",
+  VEN: "Caracas",
+  VNM: "Hanoi",
+  YEM: "Sana'a",
+  ZMB: "Lusaka",
+  ZWE: "Harare",
+  VAT: "Vatican City",
+  PSE: "Ramallah (seat of the Palestinian Authority)"
+};
+var CONTINENT_EN = {
+  "\u30A2\u30B8\u30A2": "Asia",
+  "\u30A2\u30D5\u30EA\u30AB": "Africa",
+  "\u30AA\u30BB\u30A2\u30CB\u30A2": "Oceania",
+  "\u30E8\u30FC\u30ED\u30C3\u30D1": "Europe",
+  "\u5317\u30A2\u30E1\u30EA\u30AB": "North America",
+  "\u5357\u30A2\u30E1\u30EA\u30AB": "South America"
+};
+var REGION_EN = {
+  "\u30AA\u30FC\u30B9\u30C8\u30E9\u30E9\u30B7\u30A2": "Australasia",
+  "\u30AB\u30EA\u30D6": "Caribbean",
+  "\u30DD\u30EA\u30CD\u30B7\u30A2": "Polynesia",
+  "\u30DF\u30AF\u30ED\u30CD\u30B7\u30A2": "Micronesia",
+  "\u30E1\u30E9\u30CD\u30B7\u30A2": "Melanesia",
+  "\u4E2D\u592E\u30A2\u30B8\u30A2": "Central Asia",
+  "\u4E2D\u592E\u30A2\u30E1\u30EA\u30AB": "Central America",
+  "\u4E2D\u90E8\u30A2\u30D5\u30EA\u30AB": "Middle Africa",
+  "\u5317\u30A2\u30D5\u30EA\u30AB": "Northern Africa",
+  "\u5317\u30A2\u30E1\u30EA\u30AB": "Northern America",
+  "\u5317\u30E8\u30FC\u30ED\u30C3\u30D1": "Northern Europe",
+  "\u5357\u30A2\u30B8\u30A2": "Southern Asia",
+  "\u5357\u30A2\u30E1\u30EA\u30AB": "South America",
+  "\u5357\u30E8\u30FC\u30ED\u30C3\u30D1": "Southern Europe",
+  "\u5357\u90E8\u30A2\u30D5\u30EA\u30AB": "Southern Africa",
+  "\u6771\u30A2\u30B8\u30A2": "Eastern Asia",
+  "\u6771\u30A2\u30D5\u30EA\u30AB": "Eastern Africa",
+  "\u6771\u30E8\u30FC\u30ED\u30C3\u30D1": "Eastern Europe",
+  "\u6771\u5357\u30A2\u30B8\u30A2": "South-eastern Asia",
+  "\u897F\u30A2\u30B8\u30A2": "Western Asia",
+  "\u897F\u30A2\u30D5\u30EA\u30AB": "Western Africa",
+  "\u897F\u30E8\u30FC\u30ED\u30C3\u30D1": "Western Europe"
+};
+var CATEGORY_EN = {
+  basic: "Basics",
+  economy: "Economy",
+  growth: "Growth",
+  grain: "Grains",
+  vegetable: "Vegetables & tubers",
+  fruit: "Fruit",
+  crop: "Crops",
+  luxury: "Beverages & spices",
+  livestock: "Livestock",
+  fishery: "Fishery",
+  mineral: "Minerals",
+  energy: "Energy",
+  society: "Society",
+  tech: "Technology",
+  tourism: "Tourism",
+  nature: "Nature"
+};
+var GROUP_EN = {
+  A: "Population, area & economy",
+  B: "Agriculture, livestock & fishery",
+  C: "Minerals & energy",
+  D: "Society, technology, tourism & nature"
+};
+var AXIS_EN = {
+  scale: "Size",
+  economy: "Economy",
+  agri: "Farming",
+  resource: "Resources",
+  tech: "Tech",
+  tourism: "Tourism"
+};
+var SOURCE_EN = {
+  worldbank: { name: "World Bank, World Development Indicators (WDI)", license: "CC BY 4.0 (some indicators follow the terms of the original source)" },
+  faostat: { name: "FAO FAOSTAT (crop and livestock production)", license: "CC BY 4.0" },
+  eia: { name: "U.S. Energy Information Administration (EIA), International Energy Data", license: "U.S. government work (public domain, attribution required)" },
+  usgs: { name: "U.S. Geological Survey (USGS), Mineral Commodity Summaries 2026 data release", license: "U.S. government work (public domain, attribution required)" },
+  unesco: { name: "UNESCO World Heritage List (UNESCO Open Data: whc001)", license: "CC BY-SA 4.0" }
+};
+
+// src/i18n/localizeData.ts
+function localizeRaw(raw, lang) {
+  if (lang === "ja") return raw;
+  const meta = raw.meta;
+  return {
+    values: raw.values,
+    countries: raw.countries.map((c) => ({
+      ...c,
+      ja: COUNTRY_EN_OVERRIDE[c.iso3] ?? c.en,
+      capital: c.capital === null ? null : CAPITAL_EN[c.iso3] ?? c.capital,
+      continent: CONTINENT_EN[c.continent] ?? c.continent,
+      region: REGION_EN[c.region] ?? c.region
+    })),
+    stats: raw.stats.map((s) => ({
+      ...s,
+      ja: STAT_EN[s.id] ?? s.en,
+      note: s.note ? NOTE_EN[s.note] ?? s.note : s.note,
+      yearLabel: s.yearLabel ? yearLabelEn(s.yearLabel) : s.yearLabel
+    })),
+    meta: {
+      ...meta,
+      radarAxes: meta.radarAxes.map((a) => ({ ...a, ja: AXIS_EN[a.id] ?? a.ja })),
+      categories: meta.categories.map((c) => ({ ...c, ja: CATEGORY_EN[c.id] ?? c.ja })),
+      groups: Object.fromEntries(Object.entries(meta.groups).map(([k, v]) => [k, GROUP_EN[k] ?? v])),
+      sources: Object.fromEntries(Object.entries(meta.sources).map(([k, v]) => [k, { ...v, ja: SOURCE_EN[k]?.name ?? v.ja, license: SOURCE_EN[k]?.license ?? v.license }]))
+    }
+  };
+}
+
 // src/data/dataset.ts
-var DataSet = class {
+var DataSet = class _DataSet {
   meta;
   countries;
   stats;
@@ -934,7 +1525,9 @@ var DataSet = class {
   statMap = /* @__PURE__ */ new Map();
   categoryMap = /* @__PURE__ */ new Map();
   rankCache = /* @__PURE__ */ new Map();
+  raw;
   constructor(raw) {
+    this.raw = raw;
     this.meta = raw.meta;
     this.countries = raw.countries;
     this.stats = raw.stats;
@@ -942,6 +1535,10 @@ var DataSet = class {
     for (const c of raw.countries) this.countryMap.set(c.iso3, c);
     for (const s of raw.stats) this.statMap.set(s.id, s);
     for (const c of raw.meta.categories) this.categoryMap.set(c.id, c);
+  }
+  /** 表示名を指定の言語に置き換えた DataSet（日本語ならそのまま） */
+  localized(lang) {
+    return lang === "ja" ? this : new _DataSet(localizeRaw(this.raw, lang));
   }
   country(iso2) {
     const c = this.countryMap.get(iso2);
@@ -999,10 +1596,10 @@ var DataSet = class {
     if (!(s.srcOrg && s.src === "worldbank")) return base;
     let org = s.srcOrg.replace(/,?\s*(url|uri):?\s*\S+/gi, "").replace(/\s+/g, " ").trim().replace(/[.,;]$/, "");
     if (org.length > 70) org = org.slice(0, 68) + "\u2026";
-    return `${base}\uFF08\u539F\u51FA\u5178: ${org}\uFF09`;
+    return t(`${base}\uFF08\u539F\u51FA\u5178: ${org}\uFF09`, `${base} (original source: ${org})`);
   }
   yearLabel(s) {
-    return s.yearLabel || `${s.year}\u5E74`;
+    return s.yearLabel || t(`${s.year}\u5E74`, String(s.year));
   }
 };
 export {

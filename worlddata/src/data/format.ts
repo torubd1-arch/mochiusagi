@@ -1,4 +1,5 @@
 // 数値の表示用フォーマット（勝敗判定には使わない。判定は丸め前の値で行う）
+import { isEn, t } from '../i18n/lang';
 import type { CmpKind, StatDef } from './types';
 
 const CMP: Record<CmpKind, { more: string; less: string }> = {
@@ -9,23 +10,86 @@ const CMP: Record<CmpKind, { more: string; less: string }> = {
   long: { more: '長い', less: '短い' },
 };
 
+const CMP_EN: Record<CmpKind, { more: string; less: string }> = {
+  many: { more: 'higher', less: 'lower' },
+  large: { more: 'larger', less: 'smaller' },
+  wide: { more: 'larger', less: 'smaller' },
+  high: { more: 'higher', less: 'lower' },
+  long: { more: 'longer', less: 'shorter' },
+};
+
 export function cmpWord(stat: StatDef, reverse: boolean): string {
-  const c = CMP[stat.cmp] ?? CMP.many;
+  const c = (isEn() ? CMP_EN : CMP)[stat.cmp] ?? (isEn() ? CMP_EN.many : CMP.many);
   return reverse ? c.less : c.more;
 }
 
-/** 例: 「人口が多い方が勝ち」 */
+/** 英語の文中で使う統計名（先頭を小文字に。GDP・CO2 などの略語はそのまま） */
+export function inSentence(name: string): string {
+  return /^[A-Z][a-z]/.test(name) ? name[0].toLowerCase() + name.slice(1) : name;
+}
+
+/** 例: 「人口が多い方が勝ち」／ Higher wins */
 export function conditionText(stat: StatDef, reverse: boolean): string {
+  if (isEn()) {
+    const w = cmpWord(stat, reverse);
+    return `${w[0].toUpperCase()}${w.slice(1)} wins`;
+  }
   return `${cmpWord(stat, reverse)}方が勝ち`;
 }
 
-/** 例: 「人口が多いのはどちら？」 */
+/** 例: 「人口が多いのはどちら？」／ Which has the higher population? */
 export function questionText(stat: StatDef, ask: 'more' | 'less'): string {
+  if (isEn()) return `Which has the ${cmpWord(stat, ask === 'less')} ${inSentence(stat.ja)}?`;
   return `${stat.ja}が${cmpWord(stat, ask === 'less')}のはどちら？`;
 }
 
 const comma = (n: number, digits = 0) =>
-  n.toLocaleString('ja-JP', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  n.toLocaleString(isEn() ? 'en-US' : 'ja-JP', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+
+/** 英語の大きな数（100万以上を M・B・T で表す） */
+export function bigEn(v: number): string {
+  const sign = v < 0 ? '-' : '';
+  const a = Math.abs(v);
+  if (a >= 1e12) return sign + trim(a / 1e12) + 'T';
+  if (a >= 1e9) return sign + trim(a / 1e9) + 'B';
+  if (a >= 1e6) return sign + trim(a / 1e6) + 'M';
+  if (a >= 100) return sign + comma(Math.round(a));
+  if (a >= 1 || a === 0) return sign + trimSmall(a);
+  return sign + a.toPrecision(2);
+}
+
+const SUFFIX_EN: Record<string, string> = {
+  t: ' t',
+  '頭': ' head',
+  '羽': ' birds',
+  kWh: ' kWh',
+  'm³': ' m³',
+  'カラット': ' carats',
+  'バレル/日': ' bbl/day',
+  ha: ' ha',
+  '件': '',
+  '本': '',
+};
+
+function formatValueEn(v: number, unit: string): string {
+  switch (unit) {
+    case '%': return `${comma(v, Math.abs(v) < 1 ? 2 : 1)}%`;
+    case '年': return `${comma(v, 1)} yrs`;
+    case '‰': return `${comma(v, 1)} per 1,000`;
+    case '人/千人': return `${comma(v, 2)} per 1,000`;
+    case '件/100人': return `${comma(v, 1)} per 100`;
+    case '人/100万人': return `${comma(Math.round(v))} per million`;
+    case '人/km²': return `${comma(v, v < 10 ? 1 : 0)}/km²`;
+    case 'km²': return `${comma(v, v < 10 ? 1 : 0)} km²`;
+    case 'mm': return `${comma(Math.round(v))} mm`;
+    case 'kg/ha': return `${comma(Math.round(v))} kg/ha`;
+    case 'US$': return `${v < 0 ? '-' : ''}$${bigEn(Math.abs(v))}`;
+    case '人':
+      if (Math.abs(v) < 100 && !Number.isInteger(v)) return comma(v, 2);
+      return bigEn(v);
+    default: return `${bigEn(v)}${SUFFIX_EN[unit] ?? ` ${unit}`}`;
+  }
+}
 
 /** 日本語の大きな数（万・億・兆）。有効数字3〜4桁程度に丸める */
 export function bigJa(v: number): string {
@@ -67,7 +131,8 @@ const SUFFIX: Record<string, string> = {
 };
 
 export function formatValue(v: number | undefined | null, unit: string): string {
-  if (v === undefined || v === null || Number.isNaN(v)) return 'データなし';
+  if (v === undefined || v === null || Number.isNaN(v)) return t('データなし', 'No data');
+  if (isEn()) return formatValueEn(v, unit);
   switch (unit) {
     case '%':
       return `${comma(v, Math.abs(v) < 1 ? 2 : 1)}%`;
@@ -100,6 +165,6 @@ export function formatValue(v: number | undefined | null, unit: string): string 
 }
 
 export function formatRank(r: { rank: number; n: number } | null): string {
-  if (!r) return '順位なし';
-  return `${r.n}か国中 ${r.rank}位`;
+  if (!r) return t('順位なし', 'Unranked');
+  return t(`${r.n}か国中 ${r.rank}位`, `#${r.rank} of ${r.n}`);
 }

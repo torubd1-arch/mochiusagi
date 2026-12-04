@@ -3,6 +3,7 @@ import type { DataSet } from '../../data/dataset';
 import type { StatDef } from '../../data/types';
 import { Rng } from '../rng';
 import { MIN_POOL, ROUNDS, type ModeId, type Topic } from './types';
+import { t } from '../../i18n/lang';
 
 type Group = 'A' | 'B' | 'C' | 'D';
 
@@ -21,34 +22,34 @@ const ANY7: null[] = Array(ROUNDS).fill(null);
 
 export const MODES: ModeDef[] = [
   {
-    id: 'standard', ja: 'スタンダード', desc: '全分野からバランスよく出題',
+    id: 'standard', get ja() { return t('スタンダード', 'Standard'); }, get desc() { return t('全分野からバランスよく出題', 'A balanced mix from every field'); },
     slots: ['A', 'A', 'B', 'B', 'C', 'D', 'D'], filter: () => true,
     weight: (s) => ({ 1: 3, 2: 3, 3: 1 })[s.d], reverseCount: 2,
   },
   {
-    id: 'intro', ja: '入門', desc: '人口・面積・経済など基本中心',
+    id: 'intro', get ja() { return t('入門', 'Beginner'); }, get desc() { return t('人口・面積・経済など基本中心', 'Mostly basics like population, area and economy'); },
     slots: ['A', 'A', 'A', 'B', 'C', 'D', 'D'], filter: (s) => s.d <= 2,
     weight: (s) => (s.d === 1 ? 6 : 1), reverseCount: 2,
   },
   {
-    id: 'maniac', ja: 'マニアック', desc: '知名度の低い統計中心',
+    id: 'maniac', get ja() { return t('マニアック', 'Geeky'); }, get desc() { return t('知名度の低い統計中心', 'Mostly lesser-known statistics'); },
     slots: ANY7, filter: (s) => s.d >= 2,
     weight: (s) => (s.d === 3 ? 4 : 1), reverseCount: 2,
   },
   {
-    id: 'agri', ja: '農業王決定戦', desc: '農業・畜産・水産限定',
+    id: 'agri', get ja() { return t('農業王決定戦', 'Farming Kings'); }, get desc() { return t('農業・畜産・水産限定', 'Agriculture, livestock & fishery only'); },
     slots: ANY7, filter: (s, d) => d.groupOf(s.id) === 'B', weight: () => 1, reverseCount: 2,
   },
   {
-    id: 'resource', ja: '資源王決定戦', desc: '鉱物・エネルギー限定',
+    id: 'resource', get ja() { return t('資源王決定戦', 'Resource Kings'); }, get desc() { return t('鉱物・エネルギー限定', 'Minerals & energy only'); },
     slots: ANY7, filter: (s, d) => d.groupOf(s.id) === 'C', weight: () => 1, reverseCount: 2,
   },
   {
-    id: 'economy', ja: '経済王決定戦', desc: '経済・産業・成長性限定',
+    id: 'economy', get ja() { return t('経済王決定戦', 'Economy Kings'); }, get desc() { return t('経済・産業・成長性限定', 'Economy, industry & growth only'); },
     slots: ANY7, filter: (s) => s.cat === 'economy' || s.cat === 'growth', weight: () => 1, reverseCount: 2,
   },
   {
-    id: 'random', ja: '完全ランダム', desc: '対戦に使える全統計からランダム',
+    id: 'random', get ja() { return t('完全ランダム', 'Totally Random'); }, get desc() { return t('対戦に使える全統計からランダム', 'Random from every battle statistic'); },
     slots: ANY7, filter: () => true, weight: () => 1, reverseCount: 2,
   },
 ];
@@ -127,7 +128,7 @@ function tryGenerate(data: DataSet, m: ModeDef, cands: StatDef[], rng: Rng): Top
 /** 対戦モードが成立するか（お題候補が7種類以上あるか） */
 export function isModeAvailable(data: DataSet, mode: ModeId): { ok: boolean; reason?: string } {
   const c = battleStats(data, mode);
-  if (c.length < ROUNDS) return { ok: false, reason: `対戦に使える統計が不足（${c.length}種類）` };
+  if (c.length < ROUNDS) return { ok: false, reason: t(`対戦に使える統計が不足（${c.length}種類）`, `Not enough battle statistics (${c.length})`) };
   return { ok: true };
 }
 

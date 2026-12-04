@@ -1,7 +1,7 @@
 // 効果音（Web Audio で合成。音声ファイルは使わない）
 type Kind =
   | 'tap' | 'select' | 'deselect' | 'confirm' | 'flip' | 'win' | 'lose' | 'draw' | 'fanfare' | 'correct' | 'wrong' | 'tension'
-  | 'opening' | 'deal' | 'roundIn' | 'clash' | 'count' | 'heart' | 'impact' | 'giant' | 'worldNo1' | 'overwhelm' | 'streak' | 'comeback' | 'perfect' | 'victory';
+  | 'opening' | 'deal' | 'roundIn' | 'clash' | 'count' | 'heart' | 'impact' | 'giant' | 'worldNo1' | 'overwhelm' | 'streak' | 'comeback' | 'perfect' | 'victory' | 'shine';
 
 class Sound {
   private ctx: AudioContext | null = null;
@@ -85,6 +85,7 @@ class Sound {
       case 'comeback': [392, 523, 659, 523, 784, 1047].forEach((f, i) => this.tone(f, i * 0.1, 0.26, 'triangle', 0.2)); break;
       case 'perfect': [523, 659, 784, 1047, 784, 1047, 1319, 1568].forEach((f, i) => this.tone(f, i * 0.1, 0.4, 'triangle', 0.22)); this.noise(0.6, 0.5, 0.2); break;
       case 'victory': [523, 659, 784, 1047].forEach((f, i) => this.tone(f, i * 0.14, 0.4, 'triangle', 0.22)); this.noise(0.4, 0.5, 0.15); break;
+      case 'shine': [1319, 1760, 2349, 2637].forEach((f, i) => this.tone(f, i * 0.05, 0.25, 'sine', 0.12)); break;
       case 'fanfare': [523, 659, 784, 1047, 784, 1047].forEach((f, i) => this.tone(f, i * 0.12, 0.25, 'triangle', 0.22)); break;
     }
   }

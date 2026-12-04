@@ -1,15 +1,16 @@
 // 二択クイズ「どっちが上？」
 import type { DataSet } from '../../data/dataset';
-import { formatValue } from '../../data/format';
+import { formatValue, inSentence } from '../../data/format';
 import type { StatDef } from '../../data/types';
 import { Rng } from '../rng';
+import { ordinal, t } from '../../i18n/lang';
 
 export type QuizDifficulty = 'intro' | 'standard' | 'master';
 
 export const QUIZ_DIFFICULTIES: { id: QuizDifficulty; ja: string; desc: string }[] = [
-  { id: 'intro', ja: '入門', desc: '基本的な統計・大きな差。国カードのヒントあり' },
-  { id: 'standard', ja: '標準', desc: '幅広い統計。レーダーチャートあり' },
-  { id: 'master', ja: '達人', desc: 'マニアックな統計・僅差。ヒントなし' },
+  { id: 'intro', get ja() { return t('入門', 'Beginner'); }, get desc() { return t('基本的な統計・大きな差。国カードのヒントあり', 'Basic statistics with big gaps. Country hints shown'); } },
+  { id: 'standard', get ja() { return t('標準', 'Standard'); }, get desc() { return t('幅広い統計。レーダーチャートあり', 'A wide range of statistics. Radar charts shown'); } },
+  { id: 'master', get ja() { return t('達人', 'Master'); }, get desc() { return t('マニアックな統計・僅差。ヒントなし', 'Obscure statistics, close calls. No hints'); } },
 ];
 
 export interface QuizQuestion {
@@ -150,12 +151,13 @@ export function triviaFor(data: DataSet, q: QuizQuestion): string[] {
   const out: string[] = [];
   const top = data.ranking(q.statId)[0];
   if (top) {
-    out.push(`${stat.ja}の世界1位は${data.country(top.iso).ja}（データのある${data.ranking(q.statId).length}か国中）。`);
+    const n = data.ranking(q.statId).length;
+    out.push(t(`${stat.ja}の世界1位は${data.country(top.iso).ja}（データのある${n}か国中）。`, `World No.1 in ${inSentence(stat.ja)}: ${data.country(top.iso).ja} (out of ${n} countries with data).`));
   }
   for (const iso of [q.a, q.b]) {
     const c = data.country(iso);
     const f = c.facts.find((x) => x.s !== q.statId);
-    if (f) out.push(`${c.ja}は「${data.stat(f.s).ja}」が世界${f.r}位。`);
+    if (f) out.push(t(`${c.ja}は「${data.stat(f.s).ja}」が世界${f.r}位。`, `${c.ja} ranks ${ordinal(f.r)} in the world in "${data.stat(f.s).ja}".`));
   }
   return out;
 }

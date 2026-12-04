@@ -1,6 +1,7 @@
 // ローカル疑似サーバー（online-dev/emulator.ts）につなぐ通信層。自動テスト・開発用
 import type { ClientRequest, OnlineView, ServerResponse } from '../protocol';
 import { NetworkError, type OnlineBackend, type RoomConnection, type RoomHandlers } from './backend';
+import { t } from '../../i18n/lang';
 
 const KEY = 'world-data-battle:online-local-auth';
 
@@ -26,7 +27,7 @@ export class LocalBackend implements OnlineBackend {
   async ensureUser(): Promise<string> {
     if (this.auth) return this.auth.userId;
     const r = await this.req('/auth/v1/anon', { method: 'POST' });
-    if (!r.ok) throw new NetworkError(`匿名ログインに失敗しました (${r.status})`);
+    if (!r.ok) throw new NetworkError(t(`匿名ログインに失敗しました (${r.status})`, `Anonymous sign-in failed (${r.status})`));
     this.auth = (await r.json()) as { userId: string; token: string };
     localStorage.setItem(KEY, JSON.stringify(this.auth));
     return this.auth.userId;

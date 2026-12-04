@@ -1,12 +1,14 @@
 import type { AxisId } from '../data/types';
+import { isEn, t } from '../i18n/lang';
 
-export const AXES: { id: AxisId; ja: string }[] = [
-  { id: 'scale', ja: '規模' },
-  { id: 'economy', ja: '経済' },
-  { id: 'agri', ja: '農業' },
-  { id: 'resource', ja: '資源' },
-  { id: 'tech', ja: '技術' },
-  { id: 'tourism', ja: '観光' },
+// ja は表示名、short はチャートの軸に書く短い名前（どちらも表示言語に合わせて返す）
+export const AXES: { id: AxisId; readonly ja: string; readonly short: string }[] = [
+  { id: 'scale', get ja() { return t('規模', 'Size'); }, get short() { return t('規模', 'Size'); } },
+  { id: 'economy', get ja() { return t('経済', 'Economy'); }, get short() { return t('経済', 'Econ.'); } },
+  { id: 'agri', get ja() { return t('農業', 'Farming'); }, get short() { return t('農業', 'Farm'); } },
+  { id: 'resource', get ja() { return t('資源', 'Resources'); }, get short() { return t('資源', 'Resources'); } },
+  { id: 'tech', get ja() { return t('技術', 'Tech'); }, get short() { return t('技術', 'Tech'); } },
+  { id: 'tourism', get ja() { return t('観光', 'Tourism'); }, get short() { return t('観光', 'Travel'); } },
 ];
 
 interface Props {
@@ -31,9 +33,9 @@ export function Radar({ radar, size = 160, compare, showValues = false, label }:
   const poly = (vals: Record<AxisId, number | null>) =>
     AXES.map((a, i) => pt(i, vals[a.id] ?? 0).map((x) => x.toFixed(1)).join(',')).join(' ');
   const fs = size < 120 ? 11 : 12;
-  const desc = AXES.map((a) => `${a.ja}${radar[a.id] === null ? '評価不能' : Math.round(radar[a.id] as number)}`).join('、');
+  const desc = AXES.map((a) => `${a.ja}${radar[a.id] === null ? t('評価不能', ' n/a') : (isEn() ? ' ' : '') + Math.round(radar[a.id] as number)}`).join(t('、', ', '));
   return (
-    <svg viewBox={`0 0 ${W} ${W}`} className="radar" role="img" aria-label={`${label ?? ''}レーダーチャート：${desc}`}>
+    <svg viewBox={`0 0 ${W} ${W}`} className="radar" role="img" aria-label={t(`${label ?? ''}レーダーチャート：${desc}`, `${label ?? ''}radar chart: ${desc}`)}>
       {[25, 50, 75, 100].map((g) => (
         <polygon key={g} points={AXES.map((_, i) => pt(i, g).join(',')).join(' ')} className={g === 100 ? 'radar-grid outer' : 'radar-grid'} />
       ))}
@@ -48,7 +50,7 @@ export function Radar({ radar, size = 160, compare, showValues = false, label }:
         const v = radar[a.id];
         return (
           <text key={a.id} x={x} y={y + fs / 3} textAnchor="middle" className={v === null ? 'radar-label na' : 'radar-label'} fontSize={fs}>
-            {a.ja}
+            {a.short}
             {v === null ? '?' : showValues ? ` ${Math.round(v)}` : ''}
           </text>
         );
