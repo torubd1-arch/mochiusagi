@@ -26,6 +26,8 @@ wsl -d Ubuntu -u root -- bash /mnt/c/mycode/mochiusagi/<フォルダ>/tools/buil
 
 `build.sh` がやること：LÖVE Potion 3.0.2 の公式リリースを取得して SHA-256 を確認（`vendor/lovepotion.3dsx`）→ `game/` を zip（`.love`）→ `smdhtool` でタイトル・アイコンの SMDH を作り `.3dsx` の SMDH だけ差し替え（`patch_smdh.py`）→ `.3dsx` の後ろに `.love` を連結して `dist/sd/3ds/<名前>/<名前>.3dsx` を出す → zip に `main.lua`・`conf.lua` があるか確認。SD にはこの1ファイルを置くだけ。
 
+**絵・音・コードを直したら、毎回 `build.sh` で作り直してから SD にコピーする**。`dist/` は git 管理外なので、修正をコミット・マージしても `.3dsx` は古いまま残り、`git status` にも出ない。`gen_art.py` で PNG を作り直しただけでは実機に反映されない（実機は `build.sh` が作る t3x を読む）。2026-12-04、hoikuen3ds で「タイトルの太陽をにっこりにしたのに実機で変わらない」の原因（`title.png` は 12/03、`.3dsx` は 12/01 のままだった）。実機で直らないときは、まず `dist/sd/.../<名前>.3dsx` の更新日時が修正より新しいかを確かめる。
+
 ## テスト
 
 ```
