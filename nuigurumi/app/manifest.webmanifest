@@ -1,0 +1,17 @@
+{
+  "name": "ぬいぐるみ村",
+  "short_name": "ぬいぐるみ村",
+  "description": "おうちのぬいぐるみたちが暮らす、世界にひとつだけの村",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6ec",
+  "theme_color": "#f6c8b8",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

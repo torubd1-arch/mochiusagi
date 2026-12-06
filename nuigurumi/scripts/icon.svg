@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#fff4e6"/>
+      <stop offset="1" stop-color="#f8cdd8"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- 丘 -->
+  <ellipse cx="256" cy="520" rx="360" ry="150" fill="#cfe8c0"/>
+  <!-- 屋根 -->
+  <path d="M88 236 L256 86 L424 236 Z" fill="#e98a7a" stroke="#8a5a35" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="330" y="104" width="34" height="62" fill="#c98f5a" stroke="#8a5a35" stroke-width="10"/>
+  <!-- クマ -->
+  <circle cx="170" cy="250" r="50" fill="#b98455"/><circle cx="342" cy="250" r="50" fill="#b98455"/>
+  <circle cx="170" cy="252" r="26" fill="#e9c9a3"/><circle cx="342" cy="252" r="26" fill="#e9c9a3"/>
+  <ellipse cx="256" cy="340" rx="132" ry="118" fill="#b98455"/>
+  <circle cx="210" cy="324" r="13" fill="#3a2e2a"/><circle cx="302" cy="324" r="13" fill="#3a2e2a"/>
+  <circle cx="214" cy="319" r="4.5" fill="#fff"/><circle cx="306" cy="319" r="4.5" fill="#fff"/>
+  <ellipse cx="256" cy="378" rx="46" ry="34" fill="#e9c9a3"/>
+  <ellipse cx="256" cy="364" rx="14" ry="10" fill="#5a4038"/>
+  <path d="M256 372 Q256 392 238 394 M256 372 Q256 392 274 394" stroke="#5a4038" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="180" cy="372" rx="22" ry="13" fill="#f7a5b0" opacity=".6"/><ellipse cx="332" cy="372" rx="22" ry="13" fill="#f7a5b0" opacity=".6"/>
+  <!-- ぬい目 -->
+  <ellipse cx="256" cy="340" rx="118" ry="104" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 12" opacity=".55"/>
+  <path d="M330 300 l10 -22 l10 22 l22 4 l-16 15 l4 22 l-20 -11 l-20 11 l4 -22 l-16 -15 Z" fill="#ffd86b" stroke="#e8a93a" stroke-width="4" stroke-linejoin="round" transform="translate(40 -70) scale(.8)"/>
+</svg>
