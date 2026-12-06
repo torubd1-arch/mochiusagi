@@ -163,6 +163,13 @@ button { font: inherit; }
 .route-stop.is-none .stop-body { background: rgba(255, 255, 255, .45); box-shadow: none; }
 .stop-name { margin: 0; font-family: var(--serif); font-size: 1.15rem; font-weight: 700; }
 .stop-name a { color: var(--ink); text-decoration: none; }
+/* 駅名リンクの当たり判定をカード全体に広げる（箱のどこを押しても駅ページへ） */
+.stop-body { position: relative; transition: border-color .15s, box-shadow .15s; }
+.stop-name a::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+.stop-body:hover { border-color: var(--lc, var(--red)); }
+.stop-body:has(a:focus-visible) { outline: 2px solid var(--lc, var(--red)); outline-offset: 2px; }
+.stop-name a:focus-visible { outline: none; }
+.stop-body:active { box-shadow: none; }
 .stop-name .no { font-family: var(--sans); font-size: .72rem; color: var(--ink-2); margin-left: 6px; font-weight: 400; }
 .stop-body .catch { margin: .1em 0; font-family: var(--serif); color: var(--red); }
 .counts { margin: .2em 0; font-size: .82rem; color: var(--ink-2); display: flex; gap: 12px; flex-wrap: wrap; }
