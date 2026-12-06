@@ -1,0 +1,36 @@
+{
+  "name": "nuigurumi-mura",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ぬいぐるみ村：おうちのぬいぐるみたちが暮らす、世界にひとつだけの村",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174 --strictPort",
+    "test": "vitest run",
+    "icons": "node scripts/render-icons.mjs"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4"
+  },
+  "dependencies": {
+    "@xyflow/react": "^13.0.3",
+    "d3-force": "^3.0.1",
+    "fflate": "^0.8.3",
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  }
+}

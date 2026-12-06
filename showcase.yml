@@ -125,6 +125,14 @@ apps:
     url: https://torubd1-arch.github.io/mochiusagi/jinsei/
     first_release: 2026-11-04
 
+  - path: nuigurumi
+    name: ぬいぐるみ村
+    tagline: おうちのぬいぐるみの写真・性格・関係を登録し、相関図などでぬいぐるみたちの世界を育てる
+    category: tool
+    platforms: [web]
+    status: development
+    url: https://torubd1-arch.github.io/mochiusagi/nuigurumi/app/
+
   - path: golf
     name: ゴルフメモ
     tagline: 練習で気づいたスイングの注意点をためて、ラウンド前に見返す
