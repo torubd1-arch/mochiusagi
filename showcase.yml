@@ -2,7 +2,7 @@
 # mochiusagi は複数アプリを収めたリポジトリなので、apps: にアプリごとの情報を並べる。
 # first_release は各フォルダの最初のコミット日（git log）から入れている。
 
-name: もちうさぎ ゲームス
+name: もちうさぎゲーム
 tagline: ブラウザで遊べるミニゲームと生活ツールのアプリ集
 category: web
 platforms: [web]
