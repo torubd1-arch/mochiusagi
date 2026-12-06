@@ -1,9 +1,9 @@
 ---
 name: mochiusagi-dev
-description: もちうさぎ ゲームス（このリポジトリ）でゲーム・アプリを新しく作る、または直すときの共通ルール。フォルダの切り方、ブランチ→PR→マージの流れ、トップページ（index.html）へのカード追加、GitHub Pages での公開、この Windows PC 特有の注意（スマートアプリコントロール・WSL・PowerShell）をまとめる。3DS 作品は 3ds-citro2d / 3ds-lovepotion、Web 作品は web-game-pwa も併せて読む。
+description: もちうさぎゲーム（このリポジトリ）でゲーム・アプリを新しく作る、または直すときの共通ルール。フォルダの切り方、ブランチ→PR→マージの流れ、トップページ（index.html）へのカード追加、GitHub Pages での公開、この Windows PC 特有の注意（スマートアプリコントロール・WSL・PowerShell）をまとめる。3DS 作品は 3ds-citro2d / 3ds-lovepotion、Web 作品は web-game-pwa も併せて読む。
 ---
 
-# もちうさぎ ゲームス：開発の共通ルール
+# もちうさぎゲーム：開発の共通ルール
 
 ## リポジトリの形
 

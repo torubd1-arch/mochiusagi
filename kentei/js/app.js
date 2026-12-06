@@ -489,7 +489,7 @@ function screenBroken() {
 function footer() {
   return h('footer', { class: 'foot' },
     h('p', null, 'お題の出典：川西モルックの会「川西モルック検定」資料。配置図は資料からの切り出しです。'),
-    h('p', null, h('a', { href: '../index.html' }, 'もちうさぎ ゲームス トップへ')));
+    h('p', null, h('a', { href: '../index.html' }, 'もちうさぎゲーム トップへ')));
 }
 
 // ───────────── 起動 ─────────────

@@ -1,6 +1,6 @@
 ---
 name: web-game-pwa
-description: もちうさぎ ゲームスのブラウザ向けゲーム・アプリ（HTML/CSS/JS、ビルド不要、GitHub Pages 配信、iPhone のホーム画面に追加できる PWA）を作る・直すときの手順。フォルダ構成、localStorage とバックアップ、Service Worker の CACHE_VERSION、node --test でのロジックテスト、ローカル確認、トップページへのカード追加をまとめる。golf・molkky・jinsei・taskkun・approach・distance・choco などが実例。
+description: もちうさぎゲームのブラウザ向けゲーム・アプリ（HTML/CSS/JS、ビルド不要、GitHub Pages 配信、iPhone のホーム画面に追加できる PWA）を作る・直すときの手順。フォルダ構成、localStorage とバックアップ、Service Worker の CACHE_VERSION、node --test でのロジックテスト、ローカル確認、トップページへのカード追加をまとめる。golf・molkky・jinsei・taskkun・approach・distance・choco などが実例。
 ---
 
 # Web ゲーム・アプリ（PWA）
