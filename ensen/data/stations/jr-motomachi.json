@@ -1,0 +1,17 @@
+{
+  "id": "jr-motomachi",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "元町",
+  "kana": "もとまち",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市中央区",
+  "lat": 34.689586,
+  "lng": 135.187374,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "地上から消えた「幻の城」花隈城のすぐそば"
+}

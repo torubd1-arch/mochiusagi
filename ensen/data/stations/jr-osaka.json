@@ -6,12 +6,13 @@
   "kana": "おおさか",
   "lines": [
     "line:jr-osaka-loop",
-    "line:jr-kyoto"
+    "line:jr-kyoto",
+    "line:jr-kobe"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市北区",
-  "lat": 34.70238,
-  "lng": 135.496267,
+  "lat": 34.702499,
+  "lng": 135.494641,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
   "old_province": "摂津国"
 }

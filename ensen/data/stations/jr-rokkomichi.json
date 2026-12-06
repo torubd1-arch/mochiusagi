@@ -1,0 +1,16 @@
+{
+  "id": "jr-rokkomichi",
+  "status": "unresearched",
+  "updated": "2026-12-06",
+  "name": "六甲道",
+  "kana": "ろっこうみち",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市灘区",
+  "lat": 34.714805,
+  "lng": 135.238405,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

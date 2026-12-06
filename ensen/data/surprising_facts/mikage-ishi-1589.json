@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "mikage-ishi-1589",
+  "title": "天正17年の御影石が、京都の大橋に使われた",
+  "body": "御影・住吉の山で切り出された花崗岩は「御影石」として知られます。豊臣秀吉の大坂築城に使われ、京都の三条・五条の大橋の架け替えにも使われたとされます。「津国御影、天正十七年」と刻まれた橋脚の石が、いまも京都国立博物館や平安神宮の神苑に残っています。",
+  "refs": [
+    "station:jr-sumiyoshi",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "higashinada-sanpo-kinsei",
+      "locator": "p.68"
+    }
+  ]
+}

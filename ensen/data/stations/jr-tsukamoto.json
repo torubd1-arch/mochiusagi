@@ -1,0 +1,16 @@
+{
+  "id": "jr-tsukamoto",
+  "status": "unresearched",
+  "updated": "2026-12-06",
+  "name": "塚本",
+  "kana": "つかもと",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市淀川区",
+  "lat": 34.712735,
+  "lng": 135.46889,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hanakuma-1580",
+  "year": 1580,
+  "date_text": "天正8年（1580）",
+  "title": "花熊城が落城する",
+  "description": "信長の命を受けた池田信輝（{{warlord:ikeda-tsuneoki}}）・{{warlord:ikeda-terumasa}}父子が{{castle:hanakuma}}を攻め、落とした。神戸市中央区の資料は落城を2月とするが、月日は資料によって異なる。築城からわずか10年ほどの城だった。",
+  "certainty": "theory",
+  "refs": [
+    "castle:hanakuma",
+    "battle:hanakuma-castle",
+    "warlord:ikeda-tsuneoki",
+    "warlord:ikeda-terumasa"
+  ],
+  "sources": [
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    },
+    {
+      "source": "kobe-honnotana-72"
+    }
+  ]
+}

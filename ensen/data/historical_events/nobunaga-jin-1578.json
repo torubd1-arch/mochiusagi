@@ -1,0 +1,26 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "nobunaga-jin-1578",
+  "year": 1578,
+  "date_text": "天正6年（1578）11月末",
+  "title": "信長軍が西宮・住吉・芦屋・生田森などに陣を取る",
+  "description": "荒木村重の謀反に対し、織田信長は滝川一益と丹羽長秀を送り、西宮・住吉・芦屋の里・雀の松原・御影の宿・滝山・生田森に陣を取らせた。村重方の荒木志摩守は{{castle:hanakuma}}に立てこもった（『信長公記』による。神戸市東灘区『東灘歴史散歩』の引用）。",
+  "certainty": "fact",
+  "refs": [
+    "battle:arioka-castle",
+    "castle:hanakuma",
+    "castle:takiyama",
+    "spot:ikuta-jinja",
+    "station:jr-nishinomiya",
+    "station:jr-sumiyoshi",
+    "station:jr-ashiya",
+    "station:jr-sannomiya"
+  ],
+  "sources": [
+    {
+      "source": "higashinada-sanpo-chusei",
+      "locator": "p.48"
+    }
+  ]
+}

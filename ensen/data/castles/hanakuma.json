@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "id": "hanakuma",
   "name": "花隈城",
   "kana": "はなくまじょう",
@@ -59,7 +59,14 @@
   "sources": [
     {
       "source": "wp-hanakuma-jo"
+    },
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    },
+    {
+      "source": "kobe-honnotana-72"
     }
   ],
-  "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できず、Wikipedia（優先度C）のみ。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園）"
+  "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できず、Wikipedia（優先度C）のみ。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園） 2026-12-06：神戸市中央区『中央区のあゆみ』と神戸市立中央図書館「KOBEの本棚」第72号を出典に追加（本文は未変更）。"
 }

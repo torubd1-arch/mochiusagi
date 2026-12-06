@@ -1,0 +1,39 @@
+{
+  "id": "jr-nishinomiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "station": "station:jr-nishinomiya",
+  "catchcopy": "西宮神社の門前町、信長軍も陣を置いた",
+  "body": [
+    {
+      "h": "門前町としての西宮",
+      "p": "西宮の町は、鎌倉時代に{{spot:nishinomiya-jinja}}の門前に広がった市街から始まります。神社は駅の西1.4kmほどにあります。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        }
+      ]
+    },
+    {
+      "h": "越水城と城下町のはじまり",
+      "p": "駅の北西1.4kmほどの丘には{{castle:koshimizu}}がありました。{{warlord:kawarabayashi-masayori}}が築いたこの城は、堀・壁・土居・矢倉をそなえた「本城」の周りに「外城」を構えて家臣の屋敷を置き、ほかの家人たちを西宮に住まわせたといい、城下町の前ぶれともいわれます。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        }
+      ]
+    },
+    {
+      "h": "信長軍の陣",
+      "p": "天正6年（1578）、{{warlord:araki-murashige}}の謀反に対して、織田信長は11月末に滝川一益と丹羽長秀を送り、西宮・住吉・芦屋などに陣を取らせました（『信長公記』による。神戸市東灘区『東灘歴史散歩』の引用）。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-06"
+}

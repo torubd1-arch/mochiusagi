@@ -1,0 +1,48 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "nishinomiya-jinja",
+  "name": "西宮神社",
+  "kana": "にしのみやじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県西宮市社家町1-17",
+  "lat": 34.73516,
+  "lng": 135.334677,
+  "background": [
+    {
+      "p": "えびす信仰の中心となった神社。鎌倉時代には門前に町が広がり、西宮の町の核になった。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        }
+      ]
+    },
+    {
+      "p": "表大門（赤門）と大練塀は国の重要文化財で、室町時代から江戸時代のはじめにかけて神社が整えられたことを伝える。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        }
+      ]
+    },
+    {
+      "p": "表大門と大練塀は令和元年度から3年かけて保存修理された。",
+      "sources": [
+        {
+          "source": "nishinomiya-sitei-2022"
+        }
+      ]
+    }
+  ],
+  "visible_now": "表大門（赤門）・大練塀",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "nishinomiya-shoshi"
+    },
+    {
+      "source": "nishinomiya-sitei-2022"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）。表大門を豊臣秀頼が慶長9年（1604）に寄進したという話は観光サイトにしか見つからず、登録していない。"
+}

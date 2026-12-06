@@ -1,0 +1,48 @@
+{
+  "id": "jr-sakura-shukugawa",
+  "status": "published",
+  "updated": "2026-12-06",
+  "station": "station:jr-sakura-shukugawa",
+  "catchcopy": "えびすさまの赤門と、三好長慶の越水城",
+  "body": [
+    {
+      "h": "西宮神社の赤門と大練塀",
+      "p": "さくら夙川駅の南東500mほどに{{spot:nishinomiya-jinja}}があります。表大門（赤門）と大練塀は国の重要文化財で、室町時代から江戸時代のはじめにかけて神社が整えられたことを伝えています。令和元年度から3年かけて保存修理が行われました。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        },
+        {
+          "source": "nishinomiya-sitei-2022"
+        }
+      ]
+    },
+    {
+      "h": "北東の丘の越水城",
+      "p": "駅の北東900mほど、いまの大社小学校のあたりに{{castle:koshimizu}}がありました。{{warlord:kawarabayashi-masayori}}が築き、のちに{{warlord:miyoshi-nagayoshi}}が居城とした城です。",
+      "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "h": "城と町",
+      "p": "越水城は「本城」の周りに「外城」を構えて家臣の屋敷を置き、ほかの家人たちは西宮に住まわせたといい、城下町の前ぶれともいわれます。西宮市の資料は築城を永正13年（1519年）と書いていますが、永正13年は1516年にあたり、年が合いません（別の西宮市の資料は1519年）。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        },
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-06"
+}

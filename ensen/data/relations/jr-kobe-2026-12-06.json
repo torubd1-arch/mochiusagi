@@ -1,0 +1,151 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "jr-kobe-2026-12-06",
+  "edges": [
+    {
+      "from": "station:jr-motomachi",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kobe",
+      "to": "castle:hyogo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kobe",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sannomiya",
+      "to": "spot:ikuta-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sannomiya",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sannomiya",
+      "to": "castle:takiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ashiya",
+      "to": "castle:takao",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishinomiya",
+      "to": "spot:nishinomiya-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishinomiya",
+      "to": "castle:koshimizu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sakura-shukugawa",
+      "to": "spot:nishinomiya-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sakura-shukugawa",
+      "to": "castle:koshimizu",
+      "type": "nearby"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "station:jr-nishinomiya",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ],
+      "note": "天正6年（1578）11月末、信長が送った滝川一益・丹羽長秀の軍が「西宮」に陣を取った（『信長公記』）"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "station:jr-sumiyoshi",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ],
+      "note": "天正6年（1578）11月末、信長が送った滝川一益・丹羽長秀の軍が「いばら住吉」に陣を取った（『信長公記』）"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "station:jr-ashiya",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ],
+      "note": "天正6年（1578）11月末、信長が送った滝川一益・丹羽長秀の軍が「あし屋の里」に陣を取った（『信長公記』）"
+    },
+    {
+      "from": "battle:arioka-castle",
+      "to": "station:jr-sannomiya",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ],
+      "note": "天正6年（1578）11月末、信長が送った滝川一益・丹羽長秀の軍が「生田森」に陣を取った（『信長公記』）"
+    },
+    {
+      "from": "warlord:ikeda-tsuneoki",
+      "to": "castle:hyogo",
+      "type": "built",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ],
+      "note": "天正9年（1581）、花隈城の遺材で築いた"
+    },
+    {
+      "from": "castle:hanakuma",
+      "to": "castle:hyogo",
+      "type": "other",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        },
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ],
+      "note": "落城した花隈城の遺材で兵庫城が築かれた"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "castle:hanakuma",
+      "type": "built",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        },
+        {
+          "source": "kobe-honnotana-72"
+        }
+      ],
+      "note": "信長の命で築いた（年は諸説）"
+    }
+  ]
+}

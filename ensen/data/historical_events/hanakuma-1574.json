@@ -1,0 +1,23 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hanakuma-1574",
+  "year": 1574,
+  "date_text": "天正2年（1574）ごろ",
+  "title": "荒木村重が花熊城を築く",
+  "description": "{{warlord:araki-murashige}}が織田信長の命で{{castle:hanakuma}}を築き、家老の荒木志摩守元清を置いたとされる。神戸市中央区の資料は天正2年（1574、一説に永禄11年・1568）、神戸市立中央図書館の資料は「天正初年前後」とする。",
+  "certainty": "theory",
+  "refs": [
+    "castle:hanakuma",
+    "warlord:araki-murashige"
+  ],
+  "sources": [
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    },
+    {
+      "source": "kobe-honnotana-72"
+    }
+  ]
+}

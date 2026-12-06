@@ -1,0 +1,16 @@
+{
+  "id": "jr-settsu-motoyama",
+  "status": "unresearched",
+  "updated": "2026-12-06",
+  "name": "摂津本山",
+  "kana": "せっつもとやま",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市東灘区",
+  "lat": 34.726805,
+  "lng": 135.27757,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

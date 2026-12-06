@@ -1,0 +1,17 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hanakuma-park-mogi",
+  "title": "花隈公園の「天守台」は昭和の造成で、本物の花隈城ではない",
+  "body": "JR元町駅の西に見える花隈公園の石垣と、頂上の天守台のような石積みは、昭和44年（1969）に高台を崩して駐車場を造ったときのものです。造成の前に調べても城の遺構は見つからず、本来の{{castle:hanakuma}}ではないとされました。地上に跡を残さないことから「幻の城」と呼ばれてきました。",
+  "refs": [
+    "castle:hanakuma",
+    "station:jr-motomachi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kobe-honnotana-72"
+    }
+  ]
+}

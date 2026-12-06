@@ -1,0 +1,17 @@
+{
+  "id": "jr-ashiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "芦屋",
+  "kana": "あしや",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "芦屋市",
+  "lat": 34.734265,
+  "lng": 135.307395,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "西国街道の芦屋、城山の鷹尾城と信長軍の陣"
+}
