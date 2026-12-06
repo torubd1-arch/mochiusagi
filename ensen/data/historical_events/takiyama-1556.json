@@ -1,0 +1,21 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "takiyama-1556",
+  "year": 1556,
+  "date_text": "弘治2年（1556）",
+  "title": "松永久秀が滝山城に三好長慶を迎える",
+  "description": "{{warlord:matsunaga-hisahide}}が主君{{warlord:miyoshi-nagayoshi}}を{{castle:takiyama}}に迎えたことで、城がはじめて史料に現れる。長慶がこの辺りを治めたときに築き、久秀に守らせたものと考えられている。",
+  "certainty": "fact",
+  "refs": [
+    "castle:takiyama",
+    "warlord:matsunaga-hisahide",
+    "warlord:miyoshi-nagayoshi"
+  ],
+  "sources": [
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.11"
+    }
+  ]
+}

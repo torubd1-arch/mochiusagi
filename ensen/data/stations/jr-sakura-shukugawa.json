@@ -1,0 +1,17 @@
+{
+  "id": "jr-sakura-shukugawa",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "さくら夙川",
+  "kana": "さくらしゅくがわ",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.739035,
+  "lng": 135.331268,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "えびすさまの赤門と、三好長慶の越水城"
+}

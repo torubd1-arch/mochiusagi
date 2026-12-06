@@ -1,0 +1,17 @@
+{
+  "id": "jr-sumiyoshi",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "住吉",
+  "kana": "すみよし",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市東灘区",
+  "lat": 34.719743,
+  "lng": 135.262623,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "「いばら住吉」に信長軍が陣を張った"
+}

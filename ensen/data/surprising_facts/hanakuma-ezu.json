@@ -1,0 +1,18 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hanakuma-ezu",
+  "title": "花隈城の姿は、池田家に伝わった絵図でわかる",
+  "body": "{{warlord:ikeda-terumasa}}の初陣だった花隈城攻めの記録として、岡山藩主池田家に『摂津国花熊之城図』が伝わりました。この絵図から、本丸・二の丸・三の丸のある城の部分が南北約160m・東西約167mで、西に町屋、東に侍町・足軽町があったことがわかります。今の地図と重ねると、道や川の位置がよく一致するといいます。",
+  "refs": [
+    "castle:hanakuma",
+    "warlord:ikeda-terumasa",
+    "station:jr-motomachi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kobe-honnotana-72"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-nishinomiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "西宮",
+  "kana": "にしのみや",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.73901,
+  "lng": 135.34878,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "西宮神社の門前町、信長軍も陣を置いた"
+}

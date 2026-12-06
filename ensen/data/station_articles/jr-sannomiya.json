@@ -1,0 +1,52 @@
+{
+  "id": "jr-sannomiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "station": "station:jr-sannomiya",
+  "catchcopy": "生田の森に、信長軍の陣が置かれた",
+  "body": [
+    {
+      "h": "生田森に置かれた陣",
+      "p": "天正6年（1578）、伊丹城の{{warlord:araki-murashige}}が謀反を起こすと、織田信長はその年の11月末に滝川一益と丹羽長秀を送り、西宮・住吉・芦屋などとともに「生田森」と滝山にも陣を取らせました。『信長公記』は、村重方の荒木志摩守が花熊城に立てこもったと伝えています。生田森は駅の北西400mほどの{{spot:ikuta-jinja}}の森です。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ]
+    },
+    {
+      "h": "北の山の滝山城",
+      "p": "駅の北、布引の滝の西の山には{{castle:takiyama}}がありました。弘治2年（1556）に{{warlord:matsunaga-hisahide}}が主君の{{warlord:miyoshi-nagayoshi}}をこの城に迎えたことで、はじめて史料に登場します。長慶がこの辺りを治めたときに築き、久秀に守らせたものと考えられています。",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.11"
+        }
+      ]
+    },
+    {
+      "h": "城の持ち主が次々と変わる",
+      "p": "久秀の力が強まると三好三人衆が反発し、滝山城は三人衆の手に移りました。最終的には信長の手に入ったといわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ]
+    },
+    {
+      "h": "花熊城の戦い",
+      "p": "駅の西1.3kmほどには、村重方が立てこもった{{castle:hanakuma}}がありました。信長に命じられた{{warlord:ikeda-tsuneoki}}・{{warlord:ikeda-terumasa}}父子が攻め、天正8年（1580）に落城しました（{{battle:hanakuma-castle}}）。",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-06"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "jr-ashiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "station": "station:jr-ashiya",
+  "catchcopy": "西国街道の芦屋、城山の鷹尾城と信長軍の陣",
+  "body": [
+    {
+      "h": "城山の鷹尾城",
+      "p": "芦屋駅の北1.6kmほどにある鷹尾山（標高261.2m）の山頂一帯には、16世紀の山城・{{castle:takao}}の跡があり、山は「城山」と呼ばれています。細川高国方の{{warlord:kawarabayashi-masayori}}が築いた城です。",
+      "sources": [
+        {
+          "source": "ashiya-kouhou-2006-12"
+        },
+        {
+          "source": "ashiya-hiyoshi-sekishi"
+        }
+      ]
+    },
+    {
+      "h": "くり返された攻防",
+      "p": "16世紀のはじめ、細川高国と細川澄元の争いの中で、正頼は鷹尾城で澄元方を迎え撃ちましたが、最後は城を落とされました（{{battle:ashiyagawara}}）。芦屋市史は、鷹尾山を高国・澄元などの攻防がくり返された古城址として紹介しています。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        },
+        {
+          "source": "ashiya-shishi-honpen",
+          "locator": "PDF p.30（観光資源）"
+        }
+      ]
+    },
+    {
+      "h": "「あし屋の里」の陣",
+      "p": "天正6年（1578）、{{warlord:araki-murashige}}の謀反に対して、織田信長は11月末に滝川一益と丹羽長秀を送り、西宮・住吉などとともに「あし屋の里」にも陣を取らせました（『信長公記』による。神戸市東灘区『東灘歴史散歩』の引用）。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei",
+          "locator": "p.48"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-06"
+}

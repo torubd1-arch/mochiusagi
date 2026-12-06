@@ -1,0 +1,43 @@
+{
+  "id": "jr-kobe",
+  "status": "published",
+  "updated": "2026-12-06",
+  "station": "station:jr-kobe",
+  "catchcopy": "花隈城の石で築かれた、池田恒興の兵庫城",
+  "body": [
+    {
+      "h": "港町に築かれた兵庫城",
+      "p": "神戸駅から南西へ1.4kmほど、兵庫運河のほとりに{{castle:hyogo}}がありました。天正8年（1580）に花隈城を落とした池田信輝（{{warlord:ikeda-tsuneoki}}）が、翌天正9年（1581）、花隈城の遺材を使って築いた城です。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        },
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ]
+    },
+    {
+      "h": "城下町になった兵庫",
+      "p": "恒興は城を築くとともに兵庫の町を広げ、町の外側を土塁と堀で囲みました。兵庫が城下町として整えられたのは数年間だけでしたが、この土塁は「外輪堤（そとわづつみ）」と呼ばれ、のちに「都賀堤（とがつつみ）」になったといいます。長さは約1,350mもあったと伝えられます。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    },
+    {
+      "h": "花隈城とのつながり",
+      "p": "駅の北1kmほどには、兵庫城の材料になった{{castle:hanakuma}}がありました。花熊城の陥落後、信輝は兵庫一帯を治め、いまの中央区のあたりも信輝の支配下に入りました。",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-06"
+}

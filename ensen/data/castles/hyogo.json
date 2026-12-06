@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hyogo",
+  "name": "兵庫城",
+  "kana": "ひょうごじょう",
+  "address": "兵庫県神戸市兵庫区中之島（兵庫運河のほとり。跡地の大部分はイオンモール神戸南）",
+  "lat": 34.666874,
+  "lng": 135.175544,
+  "castle_type": "平城",
+  "builder": "池田恒興（信輝）",
+  "abandoned": "不明（江戸時代には城跡となる）",
+  "lords": [
+    {
+      "warlord": "warlord:ikeda-tsuneoki",
+      "faction": "faction:oda",
+      "period": "天正9年（1581）築城〜",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正8年（1580）に花隈城を落とした池田信輝（恒興）が、翌天正9年（1581）、花隈城の遺材を使って築いた城。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    },
+    {
+      "p": "築城とともに兵庫の町を広げ、町の外側を土塁と堀で囲んだ。兵庫は数年間だが城下町として整えられた。土塁はのちに「都賀堤（とがつつみ）」と呼ばれた。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    },
+    {
+      "p": "神戸市中央区の資料は、花熊城の陥落後に信輝が城を解体し、かわって兵庫城を築いて兵庫一帯を治めたとしている。",
+      "sources": [
+        {
+          "source": "kobe-chuoku-ayumi",
+          "locator": "p.12"
+        }
+      ]
+    }
+  ],
+  "current_state": "兵庫運河の対岸に「兵庫城跡 最初の兵庫県庁の地」の石碑がある。",
+  "remains": "地上に遺構はない（発掘調査で石垣などが見つかったと報じられている）",
+  "remains_exist": "なし",
+  "sources": [
+    {
+      "source": "kobe-hyogoku-sentoki"
+    },
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    }
+  ],
+  "notes": "座標は OpenStreetMap（Nominatim）の「兵庫城跡」。築城年は兵庫区の資料（1581）に従った。神戸市教育委員会の発掘資料（1580年とする）は URL が 404 で読めなかった。石碑の文言と発掘の成果は検索結果の要約（神戸新聞）で見ただけで、出典にしていない。"
+}

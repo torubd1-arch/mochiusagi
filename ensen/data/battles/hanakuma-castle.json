@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "id": "hanakuma-castle",
   "name": "花隈城の戦い",
   "kana": "はなくまじょうのたたかい",
@@ -80,7 +80,14 @@
     },
     {
       "source": "smtrc-kobe-ikuta"
+    },
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    },
+    {
+      "source": "kobe-honnotana-72"
     }
   ],
-  "notes": "経過の月日は Wikipedia（優先度C）による。"
+  "notes": "経過の月日は Wikipedia（優先度C）による。 2026-12-06：神戸市中央区『中央区のあゆみ』と神戸市立中央図書館「KOBEの本棚」第72号を出典に追加（本文は未変更）。"
 }

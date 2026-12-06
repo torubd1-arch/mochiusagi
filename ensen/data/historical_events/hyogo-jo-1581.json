@@ -1,0 +1,24 @@
+{
+  "status": "published",
+  "updated": "2026-12-06",
+  "id": "hyogo-jo-1581",
+  "year": 1581,
+  "date_text": "天正9年（1581）",
+  "title": "池田恒興が兵庫城を築く",
+  "description": "花熊城を落とした池田信輝（{{warlord:ikeda-tsuneoki}}）が、その遺材で{{castle:hyogo}}を築き、兵庫の町を土塁と堀で囲んだ。",
+  "certainty": "fact",
+  "refs": [
+    "castle:hyogo",
+    "castle:hanakuma",
+    "warlord:ikeda-tsuneoki"
+  ],
+  "sources": [
+    {
+      "source": "kobe-hyogoku-sentoki"
+    },
+    {
+      "source": "kobe-chuoku-ayumi",
+      "locator": "p.12"
+    }
+  ]
+}

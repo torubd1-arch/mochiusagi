@@ -1,0 +1,17 @@
+{
+  "id": "jr-sannomiya",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "三ノ宮",
+  "kana": "さんのみや",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市中央区",
+  "lat": 34.694795,
+  "lng": 135.19504,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "生田の森に、信長軍の陣が置かれた"
+}

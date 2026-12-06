@@ -1,0 +1,33 @@
+{
+  "id": "jr-kobe",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "JR神戸線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#0072bc",
+  "prefectures": [
+    "大阪府",
+    "兵庫県"
+  ],
+  "stations": [
+    "station:jr-osaka",
+    "station:jr-tsukamoto",
+    "station:jr-amagasaki",
+    "station:jr-tachibana",
+    "station:jr-koshienguchi",
+    "station:jr-nishinomiya",
+    "station:jr-sakura-shukugawa",
+    "station:jr-ashiya",
+    "station:jr-konan-yamate",
+    "station:jr-settsu-motoyama",
+    "station:jr-sumiyoshi",
+    "station:jr-rokkomichi",
+    "station:jr-maya",
+    "station:jr-nada",
+    "station:jr-sannomiya",
+    "station:jr-motomachi",
+    "station:jr-kobe"
+  ],
+  "data_source": "JR西日本 JR神戸線（東海道本線）の大阪〜神戸間の駅順"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-kobe",
+  "status": "published",
+  "updated": "2026-12-06",
+  "name": "神戸",
+  "kana": "こうべ",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市中央区",
+  "lat": 34.67922,
+  "lng": 135.17822,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "花隈城の石で築かれた、池田恒興の兵庫城"
+}
