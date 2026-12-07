@@ -1,4 +1,4 @@
-// 画面の通し確認（iPhone の大きさ）。npm run build && npm run preview のあとに実行する
+﻿// 画面の通し確認（iPhone の大きさ）。npm run build && npm run preview のあとに実行する
 // 使い方: node scripts/e2e.mjs [URL] [スクリーンショットの保存先]
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -19,8 +19,20 @@ const ok = (cond, msg) => {
   if (!cond) fails++;
 };
 
-const browser = await chromium.launch();
-const ctx = await browser.newContext({ ...devices['iPhone 13'], acceptDownloads: true, locale: 'ja-JP' });
+const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
+const ctx = await browser.newContext({ ...devices['iPhone 13'], acceptDownloads: true, locale: 'ja-JP', permissions: ['microphone'] });
+
+// 地図の 絵（OpenStreetMap）は テストでは 白い 絵に おきかえ、外に 出る 通信を ぜんぶ きろくする
+const TILE = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=', 'base64');
+const outside = [];
+const watchOutside = (c) => {
+  c.on('request', (r) => {
+    const u = new URL(r.url());
+    if (!['localhost', '127.0.0.1'].includes(u.hostname) && !u.protocol.startsWith('blob') && !u.protocol.startsWith('data')) outside.push(r.url());
+  });
+  return c.route('https://tile.openstreetmap.org/**', (r) => r.fulfill({ contentType: 'image/png', body: TILE }));
+};
+await watchOutside(ctx);
 const page = await ctx.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
@@ -187,7 +199,227 @@ await page.reload();
 await page.getByTestId('population').waitFor();
 ok((await page.getByTestId('population').innerText()).includes('11'), '読みなおしても 11にん');
 
+// ════════ フェーズ2 ════════
+// P1. 村に さいきんの 思い出
+await page.goto(BASE + '#/');
+await page.getByTestId('population').waitFor();
+ok((await page.locator('.village .mem-card').count()) === 2, '村に さいきんの 思い出 2まい');
+
+// P2. 身分証（5 しゅるい）
+await page.goto(BASE + '#/zukan/sample-momo');
+await page.getByTestId('go-idcard').click();
+await page.getByTestId('idcard-img').waitFor();
+const styles = ['村人カード', 'パスポートふう', '学生しょうふう', 'えほんふう', 'トレカふう'];
+for (let i = 0; i < styles.length; i++) {
+  await page.getByRole('button', { name: styles[i] }).click();
+  await page.waitForTimeout(500);
+  await page.getByTestId('idcard-img').waitFor();
+  await shot(`20-idcard-${i + 1}`);
+}
+const idSize = await page.getByTestId('idcard-img').evaluate((img) => [img.naturalWidth, img.naturalHeight]);
+ok(idSize[0] === 760 && idSize[1] === 1060, `トレカふうの 大きさ ${idSize.join('x')}`);
+const [idDl] = await Promise.all([page.waitForEvent('download'), page.getByTestId('idcard-save').click()]);
+ok(idDl.suggestedFilename().endsWith('.png'), `みぶんしょうを がぞうで ほぞん（${idDl.suggestedFilename()}）`);
+await idDl.saveAs(join(SHOTS, '20-idcard-saved.png'));
+await noHScroll('みぶんしょう');
+
+// P3. おいわい広場
+await page.goto(BASE + '#/oiwai');
+await page.getByTestId('cal-title').waitFor();
+await page.waitForTimeout(300);
+await shot('21-oiwai');
+await page.screenshot({ path: join(SHOTS, '21-oiwai-full.png'), fullPage: true });
+await noHScroll('おいわい広場');
+await page.locator('.oiwai .felt.mint .mini-list button').first().click();
+await page.getByTestId('bday-card').waitFor();
+await page.waitForTimeout(300);
+await shot('21b-bday-card');
+ok(await page.getByTestId('bday-card').isVisible(), 'バースデーカードが できる');
+await page.getByRole('button', { name: 'とじる' }).click();
+
+// P4. 思い出アルバム：書く（しゃしん・子・地図）
+await page.goto(BASE + '#/album');
+await page.getByTestId('memory-card').first().waitFor();
+ok((await page.getByTestId('memory-card').count()) === 4, 'アルバムに サンプルの 思い出 4こ');
+await shot('22-album');
+await noHScroll('アルバム');
+await page.getByTestId('memory-new').click();
+await page.getByLabel('タイトル').fill('こうえんで おにごっこ');
+await page.getByRole('button', { name: 'おでかけ', exact: true }).click();
+await page.getByTestId('memory-photo-input').setInputFiles(join(here, '..', 'public', 'icons', 'icon-512.png'));
+await page.locator('.photo-slot').first().waitFor();
+await page.locator('.pick', { hasText: 'ゆきちゃん' }).click();
+await page.locator('.pick', { hasText: 'ももちゃん' }).click();
+await page.getByLabel('ばしょ', { exact: true }).fill('みどりの こうえん');
+await page.getByTestId('pick-place').click();
+await page.getByTestId('picker-map').waitFor();
+await page.waitForTimeout(700);
+const mb = await page.getByTestId('picker-map').boundingBox();
+await page.mouse.click(mb.x + mb.width / 2, mb.y + mb.height / 2);
+await page.waitForTimeout(300);
+await shot('23-place-picker');
+await page.getByTestId('place-ok').click();
+await page.getByText('地図に しるしを つけたよ').waitFor();
+await shot('23b-memory-edit');
+await page.getByTestId('save-memory').click();
+await page.getByTestId('memory-title').waitFor();
+ok((await page.getByTestId('memory-title').innerText()) === 'こうえんで おにごっこ', '思い出を ほぞん');
+await page.waitForTimeout(300);
+await shot('24-memory-detail');
+await page.goto(BASE + '#/zukan/sample-yuki');
+await page.getByTestId('detail-name').waitFor();
+ok((await page.locator('.detail .mem-card', { hasText: 'こうえんで おにごっこ' }).count()) === 1, 'ゆきちゃんの プロフィールに 新しい 思い出');
+
+// P5. おでかけマップ
+await page.goto(BASE + '#/odekake');
+await page.getByTestId('odekake-map').waitFor();
+await page.locator('.photo-pin').first().waitFor();
+await page.waitForTimeout(800);
+ok((await page.locator('.photo-pin').count()) === 4, `おでかけマップに ピン 4こ（${await page.locator('.photo-pin').count()}）`);
+await shot('25-odekake');
+await noHScroll('おでかけマップ');
+await page.getByTestId('odekake-who').selectOption('sample-penta');
+await page.waitForTimeout(400);
+ok((await page.locator('.photo-pin').count()) === 2, 'ペンタの おでかけは 2か所');
+await page.locator('.photo-pin').first().click();
+await page.waitForTimeout(300);
+ok((await page.locator('.odekake .felt.butter .mem-card').count()) >= 1, 'ピンを おすと その場所の 思い出');
+await shot('25b-odekake-pin');
+
+// P6. 村の れきし
+await page.goto(BASE + '#/rekishi');
+await page.getByTestId('tl-item').first().waitFor();
+const tlAll = await page.getByTestId('tl-item').count();
+ok(tlAll > 25, `れきしに ${tlAll}この できごと`);
+await page.waitForTimeout(300);
+await shot('26-rekishi');
+await page.screenshot({ path: join(SHOTS, '26-rekishi-full.png'), fullPage: true });
+await noHScroll('れきし');
+ok(await page.getByText('2015年ごろ').first().isVisible(), '日付が あいまいな ものは「ごろ」');
+await page.getByTestId('rekishi-who').selectOption('sample-penta');
+await page.waitForTimeout(200);
+const tlPenta = await page.getByTestId('tl-item').count();
+ok(tlPenta > 2 && tlPenta < tlAll, `ペンタで しぼりこみ（${tlPenta}こ）`);
+await page.getByTestId('rekishi-who').selectOption('');
+await page.getByTestId('event-new').click();
+await page.getByPlaceholder('れい：村まつりを した').fill('村まつりを した');
+await page.getByTestId('save-event').click();
+await page.getByText('れきしに のこしたよ').waitFor();
+ok((await page.getByTestId('tl-item').count()) === tlAll + 1, 'とくべつな できごとを ついか');
+
+// P7. ルーレット
+await page.goto(BASE + '#/asobi');
+await page.getByTestId('go-roulette').click();
+await page.getByTestId('spin').click();
+await page.getByTestId('draw-result').waitFor({ timeout: 8000 });
+await page.waitForTimeout(400);
+await shot('27-roulette');
+await noHScroll('ルーレット');
+await page.getByRole('button', { name: /おまかせ チーム分け/ }).click();
+await page.getByTestId('spin').click();
+await page.getByTestId('draw-result').waitFor({ timeout: 8000 });
+ok((await page.locator('.team').count()) === 2, 'チーム分けで 2チーム');
+const members = await page.locator('.team-member').count();
+ok(members === 11, `チームに ぜんいん（${members}にん）`);
+await shot('27b-teams');
+await page.getByRole('button', { name: /今日の しゅやく/ }).click();
+await page.getByTestId('spin').click();
+await page.getByTestId('draw-result').waitFor({ timeout: 8000 });
+const starName = (await page.locator('.result-one strong').innerText()).trim();
+await page.waitForTimeout(500);
+await page.goto(BASE + '#/');
+ok((await page.getByTestId('today-star').innerText()).trim() === starName, `ルーレットの しゅやく（${starName}）が 村の 今日の しゅやくに`);
+
+// P8. 声の ろくおん（マイクは テスト用の 音）
+await page.goto(BASE + '#/zukan/sample-momo');
+await page.getByTestId('voice-rec').click();
+await page.getByTestId('voice-start').click();
+await page.getByTestId('voice-stop').waitFor();
+await page.waitForTimeout(1600);
+await page.getByTestId('voice-stop').click();
+await page.getByTestId('voice-save').waitFor();
+await shot('28-voice-recorded');
+await page.getByTestId('voice-save').click();
+await page.getByText('こえを ほぞん したよ').waitFor();
+ok((await page.locator('.voice-list li').count()) === 1, 'こえが 1こ ほぞん された');
+await page.locator('.voice-list .iconbtn.play').click();
+await page.waitForTimeout(300);
+
+// P9. うちの子クイズ（10もん）
+await page.goto(BASE + '#/asobi/quiz');
+await page.getByTestId('quiz-start').waitFor();
+ok(await page.getByTestId('quiz-mode-voice').isEnabled(), 'こえを ろくおんすると こえ当てが できる');
+await page.getByRole('button', { name: '10もん' }).click();
+await shot('29-quiz-setup');
+await page.getByTestId('quiz-start').click();
+let answered = 0;
+for (let i = 0; i < 10; i++) {
+  await page.getByTestId('quiz-q').waitFor();
+  if (i === 0) await shot('29b-quiz-q');
+  if (await page.getByTestId('order-item').count()) {
+    const n = await page.getByTestId('order-item').count();
+    for (let k = 0; k < n; k++) await page.getByTestId('order-item').nth(k).click();
+    await page.getByTestId('order-ok').click();
+  } else {
+    await page.getByTestId('answer').first().click();
+  }
+  await page.getByTestId('verdict').waitFor();
+  answered++;
+  if (i === 0) await shot('29c-quiz-verdict');
+  await page.getByTestId('quiz-next').click();
+}
+await page.getByTestId('quiz-score').waitFor();
+const score = await page.getByTestId('quiz-score').innerText();
+ok(answered === 10 && /\d+ \/ 10/.test(score), `クイズ 10もん（${score}）`);
+await shot('29d-quiz-result');
+
+// P10. フェーズ2の データも バックアップ → もどす
+await page.goto(BASE + '#/settings');
+const [bk2] = await Promise.all([page.waitForEvent('download'), page.getByTestId('backup-btn').click()]);
+const zip2 = join(SHOTS, 'phase2-' + bk2.suggestedFilename());
+await bk2.saveAs(zip2);
+await page.getByTestId('clear-sample').click();
+await page.getByRole('button', { name: 'けす', exact: true }).click();
+await page.getByText('かえったよ').waitFor();
+await page.getByTestId('restore-input').setInputFiles(zip2);
+await page.getByText('バックアップから もどしますか？').waitFor();
+ok(await page.getByText('思い出 5こ').isVisible(), 'バックアップに 思い出 5こ');
+await page.getByRole('button', { name: 'もどす', exact: true }).click();
+await page.getByText('バックアップから もどしたよ').waitFor();
+await page.goto(BASE + '#/zukan/sample-momo');
+await page.getByTestId('detail-name').waitFor();
+ok((await page.locator('.voice-list li').count()) === 1, 'もどしたあとも こえが ある');
+await page.goto(BASE + '#/album');
+ok((await page.getByTestId('memory-card').count()) === 5, 'もどしたあとも 思い出 5こ');
+
+// P11. おたんじょう日の 演出（日付を 3月12日に して、べつの たんまつで）
+{
+  const c2 = await browser.newContext({ ...devices['iPhone 13'], locale: 'ja-JP' });
+  await watchOutside(c2);
+  const p2 = await c2.newPage();
+  p2.on('pageerror', (e) => errors.push(e.message));
+  await p2.clock.setFixedTime(new Date(2026, 2, 12, 10, 0, 0));
+  await p2.goto(BASE + '#/settings');
+  await p2.getByTestId('load-sample').click();
+  await p2.getByText('サンプルの 10にんが 来たよ').waitFor();
+  await p2.goto(BASE + '#/');
+  await p2.getByTestId('celebrate-btn').waitFor();
+  ok(await p2.getByText('くまきちの').first().isVisible(), '3月12日は くまきちの おたんじょう日の 演出');
+  await p2.getByTestId('celebrate-btn').click();
+  await p2.waitForTimeout(1500);
+  await p2.screenshot({ path: join(SHOTS, '30-birthday.png') });
+  await p2.getByRole('button', { name: /つぎの 子/ }).click();
+  await p2.getByTestId('celebrate-close').click();
+  await p2.waitForTimeout(500);
+  await p2.reload();
+  await p2.getByTestId('population').waitFor();
+  await p2.waitForTimeout(500);
+  ok((await p2.getByTestId('celebrate-btn').count()) === 0, '演出は 1日 1回');
+  await c2.close();
+}
+
 // 11. じゅんびちゅう の しせつ
+await page.goto(BASE + '#/');
 await page.getByTestId('facility-shinbun').click();
 await page.getByText('ただいま じゅんびちゅう').waitFor();
 await shot('12-soon');
@@ -238,6 +470,20 @@ const mapMs = Date.now() - t0;
 ok((await page.locator('.react-flow__node').count()) === 111 && mapMs < 8000, `マップに 111にん（${mapMs}ms）`);
 await page.waitForTimeout(800);
 await shot('13-map-111');
+
+t0 = Date.now();
+await page.goto(BASE + '#/rekishi');
+await page.getByTestId('tl-item').first().waitFor();
+ok(Date.now() - t0 < 5000, `れきし 111にん（${Date.now() - t0}ms・${await page.getByTestId('tl-item').count()}こ）`);
+t0 = Date.now();
+await page.goto(BASE + '#/asobi/quiz');
+await page.getByTestId('quiz-start').click();
+await page.getByTestId('quiz-q').waitFor();
+ok(Date.now() - t0 < 5000, `クイズ 111にん（${Date.now() - t0}ms）`);
+
+// 外に 出た 通信は、地図の 絵（/ずーむ/x/y.png）だけ
+const bad = outside.filter((u) => !/^https:\/\/tile\.openstreetmap\.org\/\d+\/\d+\/\d+\.png$/.test(u));
+ok(bad.length === 0, `外への 通信は 地図の 絵だけ（${outside.length}こ${bad.length ? '・ほか：' + bad.slice(0, 3).join(' ') : ''}）`);
 
 ok(errors.length === 0, `コンソールの エラーなし${errors.length ? '：' + errors.slice(0, 5).join(' / ') : ''}`);
 await browser.close();

@@ -8,7 +8,7 @@ import { saveFile } from '../mapImage';
 
 export function SettingsScreen() {
   const v = useVillage();
-  const { settings, plushies, relations, toast } = v;
+  const { settings, plushies, relations, memories, voices, toast } = v;
   const [name, setName] = useState(settings.villageName);
   const [info, setInfo] = useState<StorageInfo | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
@@ -91,7 +91,7 @@ export function SettingsScreen() {
 
       <section className="felt mint panel">
         <h2>バックアップ（思い出を まもる）</h2>
-        <p>しゃしん・プロフィール・かんけいを ぜんぶ 1つの ファイルに まとめます。iPhone では「ファイルに保存」で しまっておけます。</p>
+        <p>しゃしん・こえ・プロフィール・かんけい・思い出を ぜんぶ 1つの ファイルに まとめます。iPhone では「ファイルに保存」で しまっておけます。</p>
         <p className="muted">さいごの バックアップ：{settings.lastBackupAt ? new Date(settings.lastBackupAt).toLocaleString('ja-JP') : 'まだ していない'}{settings.dirtySinceBackup && settings.lastBackupAt ? '（そのあと かわったところ あり）' : ''}</p>
         <div className="btnrow wrap">
           <button className="btn primary" onClick={doBackup} disabled={!!busy || plushies.length === 0} data-testid="backup-btn">
@@ -119,12 +119,21 @@ export function SettingsScreen() {
         ) : (
           <p className="muted">このブラウザでは ようりょうが 分かりません</p>
         )}
-        <p className="muted small">村人 {plushies.length}にん・かんけい {relations.length}こ</p>
+        <p className="muted small">村人 {plushies.length}にん・かんけい {relations.length}こ・思い出 {memories.length}こ・こえ {voices.length}こ</p>
+      </section>
+
+      <section className="felt butter panel">
+        <h2>おと</h2>
+        <label className="switch">
+          <input type="checkbox" checked={settings.sound} onChange={(e) => void v.patchSettings({ sound: e.target.checked })} data-testid="sound-toggle" />
+          <span>こうかおん（ルーレット・クイズ・おいわい）</span>
+        </label>
+        <p className="muted small">ボタンを おしたときだけ 鳴ります。BGM は これから 作るよ。</p>
       </section>
 
       <section className="felt lilac panel">
         <h2>おためしの サンプル</h2>
-        <p>くまきち・ぱんちゃん など、10にんの サンプルの ぬいぐるみを 村に よびます。あなたの ぬいぐるみとは べつに あつかい、あとで まとめて けせます。</p>
+        <p>くまきち・ぱんちゃん など、10にんの サンプルの ぬいぐるみと 思い出を 村に よびます。あなたの ぬいぐるみとは べつに あつかい、あとで まとめて けせます。</p>
         <div className="btnrow wrap">
           <button
             className="btn"
@@ -160,7 +169,7 @@ export function SettingsScreen() {
           <>
             <p>
               {new Date(parsed.manifest.createdAt).toLocaleString('ja-JP')} の バックアップ<br />
-              村人 {parsed.manifest.counts.plushies}にん・かんけい {parsed.manifest.counts.relations}こ・しゃしんなど {parsed.manifest.counts.media}こ
+              村人 {parsed.manifest.counts.plushies}にん・かんけい {parsed.manifest.counts.relations}こ・思い出 {parsed.manifest.counts.memories ?? 0}こ・しゃしんと こえ {parsed.manifest.counts.media}こ
             </p>
             <p className="warn">いまの 村（村人 {plushies.length}にん）は、この バックアップの 中みに 入れかわります。</p>
             {parsed.notes.map((n) => (
@@ -181,7 +190,7 @@ export function SettingsScreen() {
           toast(`サンプルの ${n}にんが かえったよ`);
         }}
       >
-        <p>サンプルの ぬいぐるみと、その子たちとの かんけいが きえます。あなたが とうろくした ぬいぐるみは のこります。</p>
+        <p>サンプルの ぬいぐるみと、その子たちとの かんけい・サンプルの 思い出が きえます。あなたが とうろくした ぬいぐるみは のこります。</p>
       </Confirm>
     </div>
   );

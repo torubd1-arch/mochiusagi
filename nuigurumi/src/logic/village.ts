@@ -1,12 +1,17 @@
 // 村の画面に出す情報（今日のしゅやく・近いたんじょう日・ニュース）
-import type { Plush, Relation } from '../data/types';
+import type { Memory, Plush, Relation } from '../data/types';
 import { daysUntilNext, daysSince } from './fuzzyDate';
 import { dayString, hashString } from './random';
 import { relationLabel } from './relations';
 
 /** 今日のしゅやく：日付で決まる（同じ日は何回ひらいても同じ子） */
-export function todaysStar(plushies: Plush[], today: Date): Plush | null {
+export function todaysStar(plushies: Plush[], today: Date, override?: { day: string; id: string } | null): Plush | null {
   if (!plushies.length) return null;
+  // ルーレットで 今日の しゅやくを きめたら、その日は その子
+  if (override && override.day === dayString(today)) {
+    const hit = plushies.find((p) => p.id === override.id);
+    if (hit) return hit;
+  }
   // たんじょう日・おむかえきねん日の子がいれば、その子がしゅやく
   const special = plushies.filter((p) => daysUntilNext(p.birthday, today) === 0 || isWelcomeAnniversary(p, today));
   const pool = special.length ? special : plushies;
@@ -60,7 +65,7 @@ export interface NewsItem {
 }
 
 /** 今日のぬいぐるみニュース（登録情報だけから作る。架空の話は入れない） */
-export function todaysNews(plushies: Plush[], relations: Relation[], today: Date, max = 3): NewsItem[] {
+export function todaysNews(plushies: Plush[], relations: Relation[], today: Date, max = 3, memories: Memory[] = []): NewsItem[] {
   const byId = new Map(plushies.map((p) => [p.id, p]));
   const name = (id: string) => byId.get(id)?.name ?? '？';
   const items: NewsItem[] = [];
@@ -97,6 +102,18 @@ export function todaysNews(plushies: Plush[], relations: Relation[], today: Date
       ? `${name(r.from)} と ${name(r.to)} が ${lab} に なりました！`
       : `${name(r.from)} は ${name(r.to)} の ${lab} だと わかりました！`;
     items.push({ id: 'r-' + r.id, icon: r.type === 'bestFriend' ? '💖' : '🤝', plushIds: [r.from, r.to], kind: 'real', text });
+  }
+  // 1 週間いないに 書いた 思い出
+  for (const m of [...memories].filter((x) => x.createdAt >= weekAgo).sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 2)) {
+    const who = m.plushIds.filter((id) => byId.has(id)).map(name);
+    const names = who.length > 3 ? `${who.slice(0, 3).join('・')} たち` : who.join('・');
+    items.push({
+      id: 'm-' + m.id,
+      icon: m.place?.lat !== undefined ? '📍' : '📷',
+      plushIds: m.plushIds,
+      kind: 'real',
+      text: names ? `${names} の 思い出「${m.title}」が アルバムに ふえました` : `思い出「${m.title}」が アルバムに ふえました`,
+    });
   }
   if (!items.length && plushies.length) {
     const star = todaysStar(plushies, today)!;

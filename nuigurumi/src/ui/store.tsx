@@ -1,7 +1,7 @@
 // 村ストア：画面はここだけを通してデータにふれる
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Repo, isQuotaError } from '../data/db';
-import { DEFAULT_SETTINGS, newId, type MediaRecord, type Plush, type Relation, type Settings } from '../data/types';
+import { Repo, isQuotaError, type ListRecords, type ListStore } from '../data/db';
+import { DEFAULT_SETTINGS, newId, type Draw, type MediaRecord, type Memory, type Plush, type QuizPlay, type Relation, type Settings, type VillageEvent, type Voice } from '../data/types';
 import { buildBackup, parseBackup, type ParsedBackup } from '../data/backup';
 import { buildSample } from '../data/sample';
 import { hasRoomFor, requestPersist } from '../data/media';
@@ -18,11 +18,19 @@ interface Village {
   plushies: Plush[];
   relations: Relation[];
   settings: Settings;
+  memories: Memory[];
+  events: VillageEvent[];
+  voices: Voice[];
+  quizPlays: QuizPlay[];
+  draws: Draw[];
   byId: Map<string, Plush>;
   nameOf: (id: string) => string;
   /** 保存。新しい子なら住人番号がつく。newMedia は先に保存し、removedMedia は後で消す */
   savePlush: (p: Plush, newMedia?: MediaRecord[], removedMedia?: string[]) => Promise<Plush>;
   deletePlush: (id: string) => Promise<void>;
+  /** 思い出・声などを保存。newMedia も いっしょに 保存し、removedMedia は消す */
+  saveRecord: <S extends ListStore>(store: S, rec: ListRecords[S], newMedia?: MediaRecord[], removedMedia?: string[]) => Promise<void>;
+  deleteRecord: (store: ListStore, id: string, mediaIds?: string[]) => Promise<void>;
   saveRelation: (r: Relation) => Promise<void>;
   saveRelations: (r: Relation[]) => Promise<void>;
   deleteRelation: (id: string) => Promise<void>;
@@ -60,6 +68,11 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
   const [plushies, setPlushies] = useState<Plush[]>([]);
   const [relations, setRelations] = useState<Relation[]>([]);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
+  const [memories, setMemories] = useState<Memory[]>([]);
+  const [events, setEvents] = useState<VillageEvent[]>([]);
+  const [voices, setVoices] = useState<Voice[]>([]);
+  const [quizPlays, setQuizPlays] = useState<QuizPlay[]>([]);
+  const [draws, setDraws] = useState<Draw[]>([]);
   const [toasts, setToasts] = useState<Toast[]>([]);
 
   const toast = useCallback((text: string, kind: Toast['kind'] = 'info') => {
@@ -73,6 +86,11 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
     setPlushies(all.plushies);
     setRelations(all.relations);
     setSettings(all.settings);
+    setMemories(all.memories);
+    setEvents(all.events);
+    setVoices(all.voices);
+    setQuizPlays(all.quizPlays);
+    setDraws(all.draws);
   }, []);
 
   useEffect(() => {
@@ -96,6 +114,9 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
 
   const repo = () => repoRef.current!;
 
+  // 写真を 読む 関数は かわらないように（画面の effect が 何回も 走らないように）
+  const getMedia = useCallback((id: string) => repoRef.current!.getMedia(id), []);
+
   const byId = useMemo(() => new Map(plushies.map((p) => [p.id, p])), [plushies]);
   const nameOf = useCallback((id: string) => byId.get(id)?.name ?? '（いない子）', [byId]);
 
@@ -105,6 +126,11 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
     plushies,
     relations,
     settings,
+    memories,
+    events,
+    voices,
+    quizPlays,
+    draws,
     byId,
     nameOf,
     toasts,
@@ -120,6 +146,16 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
     },
     async deletePlush(id) {
       await repo().deletePlush(id);
+      await reload();
+    },
+    async saveRecord(store, rec, newMedia = [], removedMedia = []) {
+      const bytes = newMedia.reduce((s, m) => s + m.blob.size + (m.thumb?.size ?? 0), 0);
+      if (bytes && (await hasRoomFor(bytes)) === false) throw new Error(friendlyError({ name: 'QuotaExceededError' }));
+      await repo().putRecord(store, rec, newMedia, removedMedia);
+      await reload();
+    },
+    async deleteRecord(store, id, mediaIds = []) {
+      await repo().deleteRecord(store, id, mediaIds);
       await reload();
     },
     async saveRelation(r) {
@@ -147,6 +183,11 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
         plushies: [...dump.plushies, ...s.plushies],
         relations: [...dump.relations, ...s.relations],
         media: [...dump.media, ...s.media],
+        memories: [...dump.memories, ...s.memories],
+        events: [...dump.events, ...s.events],
+        voices: dump.voices,
+        quizPlays: dump.quizPlays,
+        draws: dump.draws,
         settings: [
           ...dump.settings.filter((x) => x.key !== 'nextResidentNo' && x.key !== 'sampleLoaded'),
           { key: 'nextResidentNo', value: all.settings.nextResidentNo + s.plushies.length },
@@ -178,7 +219,7 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
       });
       await reload();
     },
-    getMedia: (id) => repo().getMedia(id),
+    getMedia,
   };
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
@@ -190,6 +231,25 @@ const pending = new Map<string, Promise<string | null>>();
 
 export function photoUrlKey(id: string, thumb: boolean) {
   return `${id}:${thumb ? 't' : 'f'}`;
+}
+
+/** フックでない ところ（地図の ピンなど）で 写真の URL を 読む */
+export function loadPhotoUrl(getMedia: (id: string) => Promise<MediaRecord | undefined>, id: string, thumb = true): Promise<string | null> {
+  const key = photoUrlKey(id, thumb);
+  const hit = urlCache.get(key);
+  if (hit) return Promise.resolve(hit);
+  let p = pending.get(key);
+  if (!p) {
+    p = getMedia(id).then((m) => {
+      if (!m) return null;
+      const u = URL.createObjectURL(thumb ? m.thumb ?? m.blob : m.blob);
+      urlCache.set(key, u);
+      return u;
+    });
+    pending.set(key, p);
+    p.finally(() => pending.delete(key));
+  }
+  return p;
 }
 
 export function usePhotoUrl(id: string | null | undefined, thumb = true): string | null {

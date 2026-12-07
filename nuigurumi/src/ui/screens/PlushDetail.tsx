@@ -6,14 +6,19 @@ import { Confirm, Empty, MediaImage, PlushPhoto, TopBar } from '../parts/common'
 import { formatFuzzy, daysSince, roughSince, daysUntilNext } from '../../logic/fuzzyDate';
 import { CATEGORY_STYLE, labelFromViewpoint, relationInfo } from '../../logic/relations';
 import type { Plush } from '../../data/types';
+import { VoicePanel } from '../parts/VoicePanel';
+import { MemoryCard } from './Album';
+import { memoriesOf } from '../../logic/memories';
 
 export function PlushDetail({ id }: { id: string }) {
-  const { byId, relations, savePlush, deletePlush, toast } = useVillage();
+  const { byId, relations, memories, voices, savePlush, deletePlush, toast } = useVillage();
   const p = byId.get(id);
   const [photoIdx, setPhotoIdx] = useState(0);
   const [confirmDel, setConfirmDel] = useState(false);
   const today = useMemo(() => new Date(), []);
   const myRels = useMemo(() => relations.filter((r) => r.from === id || r.to === id), [relations, id]);
+  const myMemories = useMemo(() => memoriesOf(memories, id), [memories, id]);
+  const myVoices = voices.filter((v) => v.plushId === id).length;
 
   if (!p) {
     return (
@@ -97,6 +102,10 @@ export function PlushDetail({ id }: { id: string }) {
           {since === null && rough && <span className="fact">おうちに 来て <b>{rough}</b></span>}
           {bday !== null && <span className="fact">{bday === 0 ? '🎂 今日が おたんじょう日！' : `たんじょう日まで あと${bday}日`}</span>}
         </div>
+        <div className="btnrow">
+          <button className="btn small" onClick={() => go(`zukan/${id}/card`)} data-testid="go-idcard">🪪 みぶんしょう</button>
+          {bday === 0 && <button className="btn small" onClick={() => go(`oiwai?card=${id}`)}>🎂 カード</button>}
+        </div>
       </div>
 
       <section className="felt pink panel">
@@ -128,6 +137,25 @@ export function PlushDetail({ id }: { id: string }) {
           <button className="btn primary" onClick={() => go(`map?connect=${id}`)}>かんけいを ふやす</button>
         </div>
       </section>
+
+      <section className="felt butter panel">
+        <h2>思い出・おでかけ <span className="muted small">{myMemories.length ? `${myMemories.length}こ` : ''}</span></h2>
+        {myMemories.length ? (
+          <div className="mem-grid small">
+            {myMemories.slice(0, 4).map((m) => (
+              <MemoryCard key={m.id} m={m} />
+            ))}
+          </div>
+        ) : (
+          <p className="muted">まだ 思い出が ないよ</p>
+        )}
+        <div className="btnrow">
+          {myMemories.length > 4 && <button className="btn" onClick={() => go(`album?who=${id}`)}>ぜんぶ 見る</button>}
+          <button className="btn primary" onClick={() => go(`album/new?with=${id}`)}>思い出を 書く</button>
+        </div>
+      </section>
+
+      <VoicePanel plush={p} />
 
       <InfoTable title="きほん" rows={basicRows} color="mint" />
       <section className="felt sky panel">
@@ -175,13 +203,13 @@ export function PlushDetail({ id }: { id: string }) {
           }
         }}
       >
-        <DeleteSummary p={p} relCount={myRels.length} />
+        <DeleteSummary p={p} relCount={myRels.length} voiceCount={myVoices} memoryCount={myMemories.length} />
       </Confirm>
     </div>
   );
 }
 
-function DeleteSummary({ p, relCount }: { p: Plush; relCount: number }) {
+function DeleteSummary({ p, relCount, voiceCount, memoryCount }: { p: Plush; relCount: number; voiceCount: number; memoryCount: number }) {
   const photos = [p.mainPhotoId, ...p.photoIds].filter(Boolean).length;
   return (
     <>
@@ -189,7 +217,9 @@ function DeleteSummary({ p, relCount }: { p: Plush; relCount: number }) {
       <ul className="del-list">
         <li>しゃしん {photos}まい</li>
         <li>かんけい {relCount}こ</li>
+        <li>こえ {voiceCount}こ</li>
       </ul>
+      {memoryCount > 0 && <p className="muted">思い出 {memoryCount}こは のこります（{p.name}の 名前だけ 外れます）。</p>}
       <p className="muted">しんぱいなら、先に せっていから バックアップを とってね。</p>
     </>
   );

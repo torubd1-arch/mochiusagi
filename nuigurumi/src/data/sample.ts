@@ -1,5 +1,5 @@
 // 動作確認用のサンプルデータ（架空のぬいぐるみ 10 体）。isSample: true で本番データと区別し、まとめて消せる
-import { blankPlush, emptyCharacter, type Character, type MediaRecord, type Plush, type Relation, type RelationType } from './types';
+import { blankPlush, emptyCharacter, type Character, type MediaRecord, type Memory, type Plush, type Relation, type RelationType, type VillageEvent } from './types';
 
 type Kind = 'bear' | 'rabbit' | 'cat' | 'panda' | 'penguin' | 'fox' | 'dog' | 'sheep';
 
@@ -155,7 +155,51 @@ export interface SampleSet {
   plushies: Plush[];
   relations: Relation[];
   media: MediaRecord[];
+  memories: Memory[];
+  events: VillageEvent[];
 }
+
+/** 思い出の しゃしんの 代わりの 絵（けしき） */
+export function sceneSvg(sky: string, ground: string, thing: 'sun' | 'sea' | 'tree' | 'cake'): string {
+  const t = {
+    sun: '<circle cx="300" cy="80" r="40" fill="#ffd86b"/>',
+    sea: '<rect y="150" width="400" height="150" fill="#8cc8ea"/><path d="M0 160 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke="#fff" stroke-width="6" fill="none"/>',
+    tree: '<rect x="80" y="130" width="22" height="80" fill="#9a6a45"/><circle cx="91" cy="120" r="50" fill="#7cc08a"/><rect x="290" y="150" width="16" height="60" fill="#9a6a45"/><circle cx="298" cy="140" r="36" fill="#93cf9e"/>',
+    cake: '<rect x="130" y="150" width="140" height="70" rx="12" fill="#fff3f6" stroke="#e77fa0" stroke-width="6"/><path d="M130 175 q17 14 35 0 q17 14 35 0 q17 14 35 0 q17 14 35 0" stroke="#e77fa0" stroke-width="6" fill="none"/><rect x="195" y="115" width="10" height="35" fill="#a9cdf2"/><path d="M200 95 q9 10 0 20 q-9 -10 0 -20" fill="#ffb04a"/>',
+  }[thing];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="${sky}"/><circle cx="300" cy="80" r="40" fill="#fff6c9"/><path d="M0 180 Q100 130 200 170 T400 160 V300 H0 Z" fill="${ground}"/>${t}</svg>`;
+}
+
+interface MemoryDef {
+  key: string;
+  title: string;
+  date: Memory['date'];
+  who: string[];
+  type: string;
+  place: Memory['place'];
+  comment: string;
+  scene: Parameters<typeof sceneSvg>;
+}
+
+/** サンプルの 思い出（場所は だれでも 知っている 町の あたり） */
+const MEMORIES: MemoryDef[] = [
+  {
+    key: 'zoo', title: 'どうぶつえんに 行ったよ', date: { y: 2024, m: 5, d: 4 }, who: ['kumakichi', 'panchan', 'penta'], type: 'おでかけ',
+    place: { name: 'どうぶつえん', lat: 35.7164, lng: 139.7713 }, comment: 'ぱんちゃんが ほんものの パンダに あいさつ したよ', scene: ['#cfe8fb', '#a9d8a0', 'tree'],
+  },
+  {
+    key: 'sea', title: 'うみで すなあそび', date: { y: 2024, m: 8, d: 12 }, who: ['penta', 'wanta', 'mike'], type: 'りょこう',
+    place: { name: 'うみべの 町', lat: 35.3069, lng: 139.5466 }, comment: 'ペンタが いちばん はしゃいで いた', scene: ['#bfe3f7', '#f3dfae', 'sea'],
+  },
+  {
+    key: 'party', title: 'くまきちの おたんじょう日会', date: { y: 2025, m: 3, d: 12 }, who: ['kumakichi', 'kumao', 'momo', 'yuki', 'panchan'], type: 'おたんじょう日',
+    place: { name: 'おうち' }, comment: 'ももちゃんが ケーキを 作ってくれた', scene: ['#fde3ea', '#f7d0a8', 'cake'],
+  },
+  {
+    key: 'picnic', title: 'こうえんで ピクニック', date: { y: 2025, m: 10 }, who: ['fuwari', 'yuki', 'kon'], type: 'ピクニック',
+    place: { name: 'こうえん', lat: 35.6717, lng: 139.6949 }, comment: 'ふわりは とちゅうで ねちゃった', scene: ['#d6ecfa', '#b8dfa3', 'sun'],
+  },
+];
 
 /** サンプル一式を作る。startNo から住人番号をつける */
 export function buildSample(startNo: number, now = new Date()): SampleSet {
@@ -201,7 +245,20 @@ export function buildSample(startNo: number, now = new Date()): SampleSet {
     createdAt: new Date(now.getTime() - 10 * 86400000).toISOString(),
     isSample: true,
   }));
-  return { plushies, relations, media };
+  const memories: Memory[] = MEMORIES.map((m, i) => {
+    const photoId = `sample-mem-photo-${m.key}`;
+    const blob = new Blob([sceneSvg(...m.scene)], { type: 'image/svg+xml' });
+    media.push({ id: photoId, kind: 'photo', mime: 'image/svg+xml', blob, thumb: blob, width: 400, height: 300, createdAt: now.toISOString(), isSample: true });
+    const at = new Date(now.getTime() - (MEMORIES.length - i) * 3600000).toISOString();
+    return {
+      id: `sample-mem-${m.key}`, date: m.date, title: m.title, photoIds: [photoId], plushIds: m.who.map((k) => idOf.get(k)!),
+      place: m.place, comment: m.comment, eventType: m.type, createdAt: at, updatedAt: at, isSample: true,
+    };
+  });
+  const events: VillageEvent[] = [
+    { id: 'sample-ev-1', date: { y: 2015 }, title: '村が はじまった', comment: 'くまおが さいしょの 村人に なった', plushIds: [idOf.get('kumao')!], createdAt: now.toISOString(), isSample: true },
+  ];
+  return { plushies, relations, media, memories, events };
 }
 
 /** 大量データの確認用（テスト・性能確認だけで使う） */
@@ -226,5 +283,5 @@ export function buildMany(n: number, startNo = 1): SampleSet {
     });
     if (i > 0) relations.push({ id: `${id}-r`, from: `many-${Math.floor((i - 1) / 3)}`, to: id, type: i % 3 === 0 ? 'friend' : i % 3 === 1 ? 'bestFriend' : 'rival', source: 'manual', createdAt: new Date(now).toISOString(), isSample: true });
   }
-  return { plushies, relations, media };
+  return { plushies, relations, media, memories: [], events: [] };
 }

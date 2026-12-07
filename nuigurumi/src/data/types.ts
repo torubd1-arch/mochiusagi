@@ -108,6 +108,73 @@ export interface MediaRecord {
   isSample?: boolean;
 }
 
+/** 地図の上の場所（緯度・経度は手でえらぶか、ゆるしたときだけ GPS） */
+export interface Place {
+  name: string;
+  lat?: number;
+  lng?: number;
+}
+
+/** 思い出・おでかけ（場所に lat/lng があれば、おでかけマップに出る） */
+export interface Memory {
+  id: string;
+  date: FuzzyDate;
+  title: string;
+  photoIds: string[];
+  /** いっしょにいた子 */
+  plushIds: string[];
+  place: Place | null;
+  comment: string;
+  /** りょこう・おでかけ・おたんじょう日… */
+  eventType: string;
+  createdAt: string;
+  updatedAt: string;
+  isSample?: boolean;
+}
+
+/** れきしに入れる、とくべつな できごと（利用者が書く） */
+export interface VillageEvent {
+  id: string;
+  date: FuzzyDate;
+  title: string;
+  comment: string;
+  plushIds: string[];
+  createdAt: string;
+  isSample?: boolean;
+}
+
+/** ぬいぐるみの声（音声は media に入る） */
+export interface Voice {
+  id: string;
+  plushId: string;
+  /** じこしょうかい・おはよう・おやすみ… */
+  label: string;
+  mediaId: string;
+  durationMs: number;
+  createdAt: string;
+  isSample?: boolean;
+}
+
+/** クイズを 1 回 あそんだ きろく */
+export interface QuizPlay {
+  id: string;
+  at: string;
+  mode: string;
+  total: number;
+  correct: number;
+  maxStreak: number;
+}
+
+/** ルーレットの きろく */
+export interface Draw {
+  id: string;
+  at: string;
+  purpose: string;
+  plushIds: string[];
+  /** チーム分けのときの組（plushIds のならび） */
+  teams?: string[][];
+}
+
 /** 相関図で動かした位置（表示モードごと） */
 export type MapPositions = Record<string, Record<string, { x: number; y: number }>>;
 
@@ -121,6 +188,14 @@ export interface Settings {
   dirtySinceBackup: boolean;
   nextResidentNo: number;
   sampleLoaded: boolean;
+  /** ルーレットから一時的に外している子 */
+  drawExcluded: string[];
+  /** ルーレットで決めた「今日のしゅやく」（その日だけ有効） */
+  starOverride: { day: string; id: string } | null;
+  /** おいわいの演出を見せた日（`YYYY-MM-DD`） */
+  celebratedDay: string;
+  /** 効果音 */
+  sound: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -131,6 +206,10 @@ export const DEFAULT_SETTINGS: Settings = {
   dirtySinceBackup: false,
   nextResidentNo: 1,
   sampleLoaded: false,
+  drawExcluded: [],
+  starOverride: null,
+  celebratedDay: '',
+  sound: true,
 };
 
 export function emptyCharacter(): Character {
