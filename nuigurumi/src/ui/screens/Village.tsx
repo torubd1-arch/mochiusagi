@@ -1,5 +1,5 @@
 // 村（トップ画面）
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { useVillage } from '../store';
 import { go } from '../router';
 import { FACILITIES, FacilityArt } from '../parts/facilities';
@@ -7,12 +7,26 @@ import { PlushPhoto } from '../parts/common';
 import { todaysNews, todaysStar, upcomingDays, recentArrivals } from '../../logic/village';
 import { shouldRemindBackup } from '../../data/backup';
 import { daysUntilNext } from '../../logic/fuzzyDate';
+import { todaysCelebrations } from '../../logic/calendar';
+import { recentMemories } from '../../logic/memories';
+import { dayString } from '../../logic/random';
+import { BirthdayOverlay } from '../parts/celebrate';
+import { MemoryCard } from './Album';
 
 export function VillageScreen() {
-  const { plushies, relations, settings, ready } = useVillage();
+  const { plushies, relations, memories, settings, ready, patchSettings } = useVillage();
   const today = useMemo(() => new Date(), []);
-  const star = useMemo(() => todaysStar(plushies, today), [plushies, today]);
-  const news = useMemo(() => todaysNews(plushies, relations, today), [plushies, relations, today]);
+  const star = useMemo(() => todaysStar(plushies, today, settings.starOverride), [plushies, today, settings.starOverride]);
+  const news = useMemo(() => todaysNews(plushies, relations, today, 4, memories), [plushies, relations, today, memories]);
+  const recentMem = useMemo(() => recentMemories(memories, 2), [memories]);
+  const celebrations = useMemo(() => todaysCelebrations(plushies, today), [plushies, today]);
+  // おいわいの 演出は 1 日 1 回（とじたら その日は もう 出さない）
+  const [showParty, setShowParty] = useState(true);
+  const party = showParty && celebrations.length > 0 && settings.celebratedDay !== dayString(today);
+  const closeParty = () => {
+    setShowParty(false);
+    void patchSettings({ celebratedDay: dayString(today) });
+  };
   const upcoming = useMemo(() => upcomingDays(plushies, today, 60).slice(0, 4), [plushies, today]);
   const recent = useMemo(() => recentArrivals(plushies, 4), [plushies]);
   const remind = shouldRemindBackup(settings.lastBackupAt, settings.dirtySinceBackup, plushies.length);
@@ -140,8 +154,30 @@ export function VillageScreen() {
 
       <section className="felt sky panel">
         <h2>さいきんの 思い出</h2>
-        <p className="muted">思い出アルバムが できたら ここに ならぶよ（じゅんびちゅう）</p>
+        {recentMem.length ? (
+          <div className="mem-grid small">
+            {recentMem.map((m) => (
+              <MemoryCard key={m.id} m={m} />
+            ))}
+          </div>
+        ) : (
+          <p className="muted">思い出アルバムに 書くと ここに ならぶよ</p>
+        )}
+        <div className="btnrow">
+          <button className="btn" onClick={() => go('rekishi')} data-testid="go-rekishi">📜 村の れきし</button>
+          <button className="btn primary" onClick={() => go('album/new')}>思い出を 書く</button>
+        </div>
       </section>
+      {party && (
+        <BirthdayOverlay
+          list={celebrations}
+          onClose={closeParty}
+          onCard={(c) => {
+            closeParty();
+            go(`oiwai?card=${c.plush.id}&kind=${c.kind}`);
+          }}
+        />
+      )}
       <footer className="foot">みんなに 名前がある。みんなに ものがたりが ある。</footer>
     </div>
   );

@@ -1,9 +1,11 @@
 // バックアップ（ZIP）の書き出しと読みこみ。形式は docs/DESIGN.md の「バックアップ形式」
 import { zipSync, unzipSync, strToU8, strFromU8 } from 'fflate';
-import type { MediaRecord, Plush, Relation } from './types';
+import type { Draw, MediaRecord, Memory, Plush, QuizPlay, Relation, VillageEvent, Voice } from './types';
+import type { VillageDump } from './db';
 
 export const BACKUP_FORMAT = 'nuigurumi-backup';
-export const BACKUP_VERSION = 1;
+/** 2：思い出・できごと・声・クイズ・ルーレットを足した（1 も読める） */
+export const BACKUP_VERSION = 2;
 
 export interface MediaMeta {
   id: string;
@@ -15,6 +17,8 @@ export interface MediaMeta {
   isSample?: boolean;
   file: string;
   thumbFile?: string;
+  /** サムネイルの 形（版 2 から。ないときは ファイル名から きめる） */
+  thumbMime?: string;
 }
 
 export interface Manifest {
@@ -22,16 +26,11 @@ export interface Manifest {
   version: number;
   createdAt: string;
   app: string;
-  counts: { plushies: number; relations: number; media: number };
+  counts: { plushies: number; relations: number; media: number; memories?: number; voices?: number };
   files: Record<string, string>; // ファイル名 → SHA-256
 }
 
-export interface BackupData {
-  plushies: Plush[];
-  relations: Relation[];
-  media: MediaRecord[];
-  settings: { key: string; value: unknown }[];
-}
+export type BackupData = VillageDump;
 
 function extOf(mime: string): string {
   if (mime.includes('jpeg')) return 'jpg';
@@ -42,6 +41,14 @@ function extOf(mime: string): string {
   if (mime.includes('webm')) return 'webm';
   if (mime.includes('ogg')) return 'ogg';
   return 'bin';
+}
+
+/** ファイル名の 拡張子から 形を きめる（古い バックアップ用） */
+function mimeOfFile(name: string): string {
+  if (name.endsWith('.svg')) return 'image/svg+xml';
+  if (name.endsWith('.png')) return 'image/png';
+  if (name.endsWith('.webp')) return 'image/webp';
+  return 'image/jpeg';
 }
 
 async function sha256(bytes: Uint8Array): Promise<string> {
@@ -65,10 +72,20 @@ export async function buildBackup(data: BackupData, now = new Date()): Promise<U
       thumbFile = `media/${m.id}.thumb.${extOf(m.thumb.type || m.mime)}`;
       files[thumbFile] = await blobBytes(m.thumb);
     }
-    metas.push({ id: m.id, kind: m.kind, mime: m.mime, width: m.width, height: m.height, createdAt: m.createdAt, isSample: m.isSample, file, thumbFile });
+    metas.push({ id: m.id, kind: m.kind, mime: m.mime, width: m.width, height: m.height, createdAt: m.createdAt, isSample: m.isSample, file, thumbFile, thumbMime: m.thumb ? m.thumb.type || m.mime : undefined });
   }
   const settings = data.settings.filter((s) => s.key !== 'lastBackupAt' && s.key !== 'dirtySinceBackup');
-  const json = { plushies: data.plushies, relations: data.relations, media: metas, settings };
+  const json = {
+    plushies: data.plushies,
+    relations: data.relations,
+    media: metas,
+    settings,
+    memories: data.memories,
+    events: data.events,
+    voices: data.voices,
+    quizPlays: data.quizPlays,
+    draws: data.draws,
+  };
   files['data.json'] = strToU8(JSON.stringify(json));
   const hashes: Record<string, string> = {};
   for (const [name, bytes] of Object.entries(files)) hashes[name] = await sha256(bytes);
@@ -77,7 +94,7 @@ export async function buildBackup(data: BackupData, now = new Date()): Promise<U
     version: BACKUP_VERSION,
     createdAt: now.toISOString(),
     app: 'ぬいぐるみ村',
-    counts: { plushies: data.plushies.length, relations: data.relations.length, media: data.media.length },
+    counts: { plushies: data.plushies.length, relations: data.relations.length, media: data.media.length, memories: data.memories.length, voices: data.voices.length },
     files: hashes,
   };
   files['manifest.json'] = strToU8(JSON.stringify(manifest, null, 2));
@@ -145,7 +162,7 @@ export async function parseBackup(bytes: Uint8Array): Promise<ParsedBackup> {
       kind: m.kind === 'audio' ? 'audio' : 'photo',
       mime: m.mime,
       blob: new Blob([body as BlobPart], { type: m.mime }),
-      thumb: thumbBytes ? new Blob([thumbBytes as BlobPart], { type: 'image/jpeg' }) : undefined,
+      thumb: thumbBytes ? new Blob([thumbBytes as BlobPart], { type: m.thumbMime || mimeOfFile(m.thumbFile!) }) : undefined,
       width: m.width,
       height: m.height,
       createdAt: m.createdAt,
@@ -174,7 +191,40 @@ export async function parseBackup(bytes: Uint8Array): Promise<ParsedBackup> {
   if (okRels.length !== json.relations.length) notes.push(`あいてが いない かんけい ${json.relations.length - okRels.length}こを 外しました`);
 
   const settings = (json.settings as unknown[]).filter((s): s is { key: string; value: unknown } => isObj(s) && typeof s.key === 'string');
-  return { manifest, data: { plushies, relations: okRels, media, settings }, notes };
+
+  // ── フェーズ2のデータ（版 1 のバックアップには ないので 空にする） ──
+  const list = (k: string): Record<string, unknown>[] => {
+    const v = json[k];
+    if (v === undefined) return [];
+    if (!Array.isArray(v) || !v.every((x) => isObj(x) && typeof x.id === 'string')) throw new BackupError('バックアップの 中みが こわれています');
+    return v as Record<string, unknown>[];
+  };
+  const onlyIds = (xs: unknown) => (Array.isArray(xs) ? xs.filter((x): x is string => typeof x === 'string') : []);
+  let lostLinks = 0;
+  const memories = list('memories').map((raw) => {
+    const m = raw as unknown as Memory;
+    const photos = onlyIds(m.photoIds);
+    const who = onlyIds(m.plushIds);
+    const okPhotos = photos.filter((id) => mediaIds.has(id));
+    const okWho = who.filter((id) => ids.has(id));
+    lostLinks += photos.length - okPhotos.length + who.length - okWho.length;
+    return { ...m, date: isObj(m.date) ? m.date : {}, photoIds: okPhotos, plushIds: okWho, title: String(m.title ?? ''), comment: String(m.comment ?? ''), eventType: String(m.eventType ?? '') } as Memory;
+  });
+  const events = list('events').map((raw) => {
+    const e = raw as unknown as VillageEvent;
+    const who = onlyIds(e.plushIds);
+    const okWho = who.filter((id) => ids.has(id));
+    lostLinks += who.length - okWho.length;
+    return { ...e, date: isObj(e.date) ? e.date : {}, plushIds: okWho, title: String(e.title ?? ''), comment: String(e.comment ?? '') } as VillageEvent;
+  });
+  if (lostLinks) notes.push(`思い出の 中の 見つからない しゃしん・ぬいぐるみ ${lostLinks}こを 外しました`);
+  const allVoices = list('voices') as unknown as Voice[];
+  const voices = allVoices.filter((v) => ids.has(v.plushId) && mediaIds.has(v.mediaId));
+  if (voices.length !== allVoices.length) notes.push(`あいてが いない 声 ${allVoices.length - voices.length}こを 外しました`);
+  const quizPlays = list('quizPlays') as unknown as QuizPlay[];
+  const draws = list('draws') as unknown as Draw[];
+
+  return { manifest, data: { plushies, relations: okRels, media, settings, memories, events, voices, quizPlays, draws }, notes };
 }
 
 /** バックアップのファイル名（例：nuigurumi-mura-2026-12-06.zip） */

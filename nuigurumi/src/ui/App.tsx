@@ -1,5 +1,5 @@
 // 画面の切りかえ
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { useRoute } from './router';
 import { useVillage } from './store';
 import { SketchFilter } from './parts/facilities';
@@ -12,6 +12,15 @@ import { MapScreen } from './screens/MapScreen';
 import { SuggestScreen } from './screens/Suggest';
 import { SettingsScreen } from './screens/Settings';
 import { ComingSoon } from './screens/ComingSoon';
+import { IdCardScreen } from './screens/IdCard';
+import { OiwaiScreen } from './screens/Oiwai';
+import { AlbumScreen, MemoryDetail, MemoryEdit } from './screens/Album';
+import { RekishiScreen } from './screens/Rekishi';
+import { AsobiScreen, RouletteScreen } from './screens/Asobi';
+import { QuizScreen } from './screens/Quiz';
+
+// 地図は 大きいので、ひらいたときに 読む
+const OdekakeScreen = lazy(() => import('./map/Odekake'));
 
 export function App() {
   const { ready, fatal } = useVillage();
@@ -45,17 +54,30 @@ export function App() {
   else if (a === 'zukan' && !b) screen = <ZukanScreen />;
   else if (a === 'zukan' && b === 'new') screen = <PlushEdit key="new" />;
   else if (a === 'zukan' && c === 'edit') screen = <PlushEdit key={b} id={b} />;
+  else if (a === 'zukan' && c === 'card') screen = <IdCardScreen id={b} />;
   else if (a === 'zukan') screen = <PlushDetail id={b} />;
   else if (a === 'map' && b === 'suggest') screen = <SuggestScreen />;
   else if (a === 'map') screen = <MapScreen key={query.toString()} focus={query.get('focus') ?? undefined} connect={query.get('connect') ?? undefined} />;
   else if (a === 'settings') screen = <SettingsScreen />;
+  else if (a === 'oiwai') screen = <OiwaiScreen cardFor={query.get('card') ?? undefined} cardKind={query.get('kind') ?? undefined} />;
+  else if (a === 'album' && !b) screen = <AlbumScreen plushId={query.get('who') ?? undefined} />;
+  else if (a === 'album' && b === 'new') screen = <MemoryEdit key="new" withIds={query.get('with')?.split(',')} />;
+  else if (a === 'album' && c === 'edit') screen = <MemoryEdit key={b} id={b} />;
+  else if (a === 'album') screen = <MemoryDetail id={b} />;
+  else if (a === 'odekake') screen = <OdekakeScreen focus={query.get('focus') ?? undefined} />;
+  else if (a === 'rekishi') screen = <RekishiScreen />;
+  else if (a === 'asobi' && b === 'roulette') screen = <RouletteScreen />;
+  else if (a === 'asobi' && b === 'quiz') screen = <QuizScreen />;
+  else if (a === 'asobi') screen = <AsobiScreen />;
   else if (a === 'f') screen = <ComingSoon k={b ?? ''} />;
   else screen = <VillageScreen />;
 
   return (
     <>
       <SketchFilter />
-      <main key={key} className="page">{screen}</main>
+      <main key={key + '?' + query.toString()} className="page">
+        <Suspense fallback={<div className="loading"><span className="loading-dot" /><p>地図を ひろげています…</p></div>}>{screen}</Suspense>
+      </main>
       <Toasts />
     </>
   );

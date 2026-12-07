@@ -1,11 +1,13 @@
 // お祝いの演出（お迎え・親友のハート）
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { Plush } from '../../data/types';
 import { PlushPhoto } from './common';
+import type { Celebration } from '../../logic/calendar';
+import { useSound } from './sound';
 
 const COLORS = ['#f7a5b8', '#ffd86b', '#9fd8b4', '#a9cdf2', '#d3b6ee', '#ffb98a'];
 
-function Confetti({ n = 40, hearts = false }: { n?: number; hearts?: boolean }) {
+export function Confetti({ n = 40, hearts = false }: { n?: number; hearts?: boolean }) {
   const pieces = useMemo(
     () =>
       Array.from({ length: n }, (_, i) => ({
@@ -75,6 +77,65 @@ export function HeartOverlay({ a, b, label, onClose }: { a: Plush | undefined; b
           <PlushPhoto plush={b} round />
         </div>
         <p className="celebrate-big">{label}</p>
+      </div>
+    </div>
+  );
+}
+
+/** 今日は おたんじょう日！（アプリを ひらいたとき 1 日 1 回） */
+export function BirthdayOverlay({ list, onClose, onCard }: { list: Celebration[]; onClose: () => void; onCard: (c: Celebration) => void }) {
+  const play = useSound();
+  const [burst, setBurst] = useState(0);
+  const [i, setI] = useState(0);
+  const c = list[i];
+  return (
+    <div className="celebrate birthday" role="dialog" aria-label="おいわい">
+      <Confetti key={burst} n={burst ? 70 : 44} />
+      <div className="celebrate-card">
+        <div className="cake" aria-hidden="true">
+          <span className="candle" />
+          <span className="candle" />
+          <span className="candle" />
+        </div>
+        <p className="celebrate-small">{c.kind === 'birthday' ? '今日は' : `おうちに 来て ${c.years}年`}</p>
+        <p className="celebrate-big">
+          {c.plush.name}の
+          <br />
+          {c.kind === 'birthday' ? 'おたんじょう日！' : 'きねん日！'}
+        </p>
+        <div className="welcome-photo">
+          <PlushPhoto plush={c.plush} round thumb={false} />
+          <span className="sparkle s1">✦</span>
+          <span className="sparkle s2">✧</span>
+          <span className="sparkle s3">✦</span>
+        </div>
+        <p className="welcome-name">おめでとう！</p>
+        <div className="btnrow wrap center">
+          <button
+            className="btn primary"
+            data-testid="celebrate-btn"
+            onClick={() => {
+              play('celebrate');
+              setBurst((b) => b + 1);
+            }}
+          >
+            🎉 おいわいする
+          </button>
+          <button className="btn" onClick={() => onCard(c)}>
+            カードを 作る
+          </button>
+        </div>
+        <div className="btnrow center">
+          {list.length > 1 && i < list.length - 1 ? (
+            <button className="btn link" onClick={() => setI(i + 1)}>
+              つぎの 子（{i + 2}/{list.length}）
+            </button>
+          ) : (
+            <button className="btn link" onClick={onClose} data-testid="celebrate-close">
+              とじる
+            </button>
+          )}
+        </div>
       </div>
     </div>
   );
