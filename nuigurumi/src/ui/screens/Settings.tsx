@@ -91,7 +91,7 @@ export function SettingsScreen() {
 
       <section className="felt mint panel">
         <h2>バックアップ（思い出を まもる）</h2>
-        <p>しゃしん・こえ・プロフィール・かんけい・思い出を ぜんぶ 1つの ファイルに まとめます。iPhone では「ファイルに保存」で しまっておけます。</p>
+        <p>しゃしん・こえ・プロフィール・かんけい・思い出・おへや・ようふく・カルテ・おはなし・新聞を ぜんぶ 1つの ファイルに まとめます。iPhone では「ファイルに保存」で しまっておけます。</p>
         <p className="muted">さいごの バックアップ：{settings.lastBackupAt ? new Date(settings.lastBackupAt).toLocaleString('ja-JP') : 'まだ していない'}{settings.dirtySinceBackup && settings.lastBackupAt ? '（そのあと かわったところ あり）' : ''}</p>
         <div className="btnrow wrap">
           <button className="btn primary" onClick={doBackup} disabled={!!busy || plushies.length === 0} data-testid="backup-btn">
@@ -133,7 +133,7 @@ export function SettingsScreen() {
 
       <section className="felt lilac panel">
         <h2>おためしの サンプル</h2>
-        <p>くまきち・ぱんちゃん など、10にんの サンプルの ぬいぐるみと 思い出を 村に よびます。あなたの ぬいぐるみとは べつに あつかい、あとで まとめて けせます。</p>
+        <p>くまきち・ぱんちゃん など、10にんの サンプルの ぬいぐるみと 思い出・ようふく・カルテを 村に よびます。あなたの ぬいぐるみとは べつに あつかい、あとで まとめて けせます。</p>
         <div className="btnrow wrap">
           <button
             className="btn"
@@ -169,7 +169,7 @@ export function SettingsScreen() {
           <>
             <p>
               {new Date(parsed.manifest.createdAt).toLocaleString('ja-JP')} の バックアップ<br />
-              村人 {parsed.manifest.counts.plushies}にん・かんけい {parsed.manifest.counts.relations}こ・思い出 {parsed.manifest.counts.memories ?? 0}こ・しゃしんと こえ {parsed.manifest.counts.media}こ
+              村人 {parsed.manifest.counts.plushies}にん・かんけい {parsed.manifest.counts.relations}こ・思い出 {parsed.manifest.counts.memories ?? 0}こ・ようふく {parsed.manifest.counts.clothes ?? 0}こ・カルテ {parsed.manifest.counts.careLogs ?? 0}こ・おはなし {parsed.manifest.counts.stories ?? 0}さつ・しゃしんと こえ {parsed.manifest.counts.media}こ
             </p>
             <p className="warn">いまの 村（村人 {plushies.length}にん）は、この バックアップの 中みに 入れかわります。</p>
             {parsed.notes.map((n) => (
@@ -190,7 +190,7 @@ export function SettingsScreen() {
           toast(`サンプルの ${n}にんが かえったよ`);
         }}
       >
-        <p>サンプルの ぬいぐるみと、その子たちとの かんけい・サンプルの 思い出が きえます。あなたが とうろくした ぬいぐるみは のこります。</p>
+        <p>サンプルの ぬいぐるみと、その子たちとの かんけい・サンプルの 思い出・ようふく・カルテ、サンプルの 子が 出てくる おはなしと 新聞が きえます。あなたが とうろくした ぬいぐるみは のこります。</p>
       </Confirm>
     </div>
   );

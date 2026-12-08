@@ -31,11 +31,18 @@ export function ZukanScreen() {
         title="ずかん"
         parent=""
         right={
-          <button className="iconbtn plus" onClick={() => go('zukan/new')} aria-label="なかまを むかえる">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 5v14M5 12h14" />
-            </svg>
-          </button>
+          <>
+            {plushies.length > 0 && (
+              <button className="iconbtn" onClick={() => go('book')} aria-label="ずかんの 本を 作る" data-testid="go-book">
+                📕
+              </button>
+            )}
+            <button className="iconbtn plus" onClick={() => go('zukan/new')} aria-label="なかまを むかえる">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+          </>
         }
       />
       <div className="toolbar">

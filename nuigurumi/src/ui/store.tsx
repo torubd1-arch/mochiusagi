@@ -1,7 +1,7 @@
 // 村ストア：画面はここだけを通してデータにふれる
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Repo, isQuotaError, type ListRecords, type ListStore } from '../data/db';
-import { DEFAULT_SETTINGS, newId, type Draw, type MediaRecord, type Memory, type Plush, type QuizPlay, type Relation, type Settings, type VillageEvent, type Voice } from '../data/types';
+import { Repo, emptyLists, isQuotaError, type ListRecords, type ListStore, type Lists } from '../data/db';
+import { DEFAULT_SETTINGS, newId, type MediaRecord, type Plush, type Relation, type Settings } from '../data/types';
 import { buildBackup, parseBackup, type ParsedBackup } from '../data/backup';
 import { buildSample } from '../data/sample';
 import { hasRoomFor, requestPersist } from '../data/media';
@@ -12,17 +12,12 @@ export interface Toast {
   kind: 'info' | 'error';
 }
 
-interface Village {
+interface Village extends Lists {
   ready: boolean;
   fatal: string | null;
   plushies: Plush[];
   relations: Relation[];
   settings: Settings;
-  memories: Memory[];
-  events: VillageEvent[];
-  voices: Voice[];
-  quizPlays: QuizPlay[];
-  draws: Draw[];
   byId: Map<string, Plush>;
   nameOf: (id: string) => string;
   /** 保存。新しい子なら住人番号がつく。newMedia は先に保存し、removedMedia は後で消す */
@@ -68,11 +63,7 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
   const [plushies, setPlushies] = useState<Plush[]>([]);
   const [relations, setRelations] = useState<Relation[]>([]);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
-  const [memories, setMemories] = useState<Memory[]>([]);
-  const [events, setEvents] = useState<VillageEvent[]>([]);
-  const [voices, setVoices] = useState<Voice[]>([]);
-  const [quizPlays, setQuizPlays] = useState<QuizPlay[]>([]);
-  const [draws, setDraws] = useState<Draw[]>([]);
+  const [lists, setLists] = useState<Lists>(emptyLists);
   const [toasts, setToasts] = useState<Toast[]>([]);
 
   const toast = useCallback((text: string, kind: Toast['kind'] = 'info') => {
@@ -86,11 +77,8 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
     setPlushies(all.plushies);
     setRelations(all.relations);
     setSettings(all.settings);
-    setMemories(all.memories);
-    setEvents(all.events);
-    setVoices(all.voices);
-    setQuizPlays(all.quizPlays);
-    setDraws(all.draws);
+    const { plushies: _p, relations: _r, settings: _s, ...rest } = all;
+    setLists(rest);
   }, []);
 
   useEffect(() => {
@@ -126,11 +114,7 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
     plushies,
     relations,
     settings,
-    memories,
-    events,
-    voices,
-    quizPlays,
-    draws,
+    ...lists,
     byId,
     nameOf,
     toasts,
@@ -180,14 +164,14 @@ export function VillageProvider({ children, dbName }: { children: ReactNode; dbN
       const s = buildSample(all.settings.nextResidentNo);
       const dump = await repo().dumpAll();
       await repo().replaceAll({
+        ...dump,
         plushies: [...dump.plushies, ...s.plushies],
         relations: [...dump.relations, ...s.relations],
         media: [...dump.media, ...s.media],
         memories: [...dump.memories, ...s.memories],
         events: [...dump.events, ...s.events],
-        voices: dump.voices,
-        quizPlays: dump.quizPlays,
-        draws: dump.draws,
+        clothes: [...dump.clothes, ...s.clothes],
+        careLogs: [...dump.careLogs, ...s.careLogs],
         settings: [
           ...dump.settings.filter((x) => x.key !== 'nextResidentNo' && x.key !== 'sampleLoaded'),
           { key: 'nextResidentNo', value: all.settings.nextResidentNo + s.plushies.length },

@@ -1,4 +1,4 @@
-﻿// 画面の通し確認（iPhone の大きさ）。npm run build && npm run preview のあとに実行する
+// 画面の通し確認（iPhone の大きさ）。npm run build && npm run preview のあとに実行する
 // 使い方: node scripts/e2e.mjs [URL] [スクリーンショットの保存先]
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -418,11 +418,179 @@ ok((await page.getByTestId('memory-card').count()) === 5, 'もどしたあとも
   await c2.close();
 }
 
-// 11. じゅんびちゅう の しせつ
+// P12. 新聞社：今日の 新聞が とどく・ほんとう／おはなしの 区別・とくべつごう
 await page.goto(BASE + '#/');
-await page.getByTestId('facility-shinbun').click();
-await page.getByText('ただいま じゅんびちゅう').waitFor();
-await shot('12-soon');
+await page.getByTestId('go-shinbun').click();
+await page.getByTestId('paper').waitFor();
+const paperNo1 = await page.getByTestId('paper-no').innerText();
+ok((await page.getByTestId('article-real').count()) > 0, `新聞に ほんとうの ニュース（${await page.getByTestId('article-real').count()}こ）`);
+ok((await page.getByTestId('article-fiction').count()) > 0, `新聞に おはなし ニュース（${await page.getByTestId('article-fiction').count()}こ）`);
+ok((await page.locator('.article.fiction .ktag.fiction').count()) === (await page.locator('.article.fiction').count()), 'おはなし ニュースには ぜんぶ ラベルが ある');
+await page.waitForTimeout(1300);
+await shot('31-shinbun');
+await page.screenshot({ path: join(SHOTS, '31-shinbun-full.png'), fullPage: true });
+await noHScroll('新聞');
+await page.reload();
+await page.getByTestId('paper').waitFor();
+ok((await page.getByTestId('paper-no').innerText()) === paperNo1, '同じ日は 同じ 新聞');
+const [pimg] = await Promise.all([page.waitForEvent('download'), page.getByTestId('paper-save').click()]);
+ok(/\.png$/.test(pimg.suggestedFilename()), `新聞を がぞうで ほぞん（${pimg.suggestedFilename()}）`);
+await page.getByTestId('paper-special').click();
+ok(await page.getByTestId('paper-no').filter({ hasText: 'とくべつごう' }).waitFor({ timeout: 8000 }).then(() => true, () => false), 'とくべつごうが 出た');
+await page.getByTestId('paper-list').click();
+await page.waitForTimeout(300);
+ok((await page.locator('.paper-list li').count()) >= 2, `むかしの 新聞が 2ごう いじょう（${await page.locator('.paper-list li').count()}）`);
+await shot('31b-shinbun-list');
+await page.keyboard.press('Escape');
+
+// P13. ものがたりの家：作る → ほぞん（プロフィールは かわらない）
+const realBefore = await page.evaluate(async () => {
+  const db = await new Promise((res) => (indexedDB.open('nuigurumi-mura').onsuccess = (e) => res(e.target.result)));
+  const get = (s) => new Promise((res) => (db.transaction(s).objectStore(s).getAll().onsuccess = (e) => res(JSON.stringify(e.target.result))));
+  return (await get('plushies')) + (await get('relations'));
+});
+await page.goto(BASE + '#/monogatari');
+await page.getByTestId('story-new').click();
+await page.getByTestId('genre-bouken').click();
+await page.getByTestId('story-hero').first().click();
+await shot('32-story-maker');
+await noHScroll('ものがたり 作る');
+await page.getByTestId('story-make').click();
+await page.getByTestId('storybook').waitFor();
+ok((await page.locator('.story-part').count()) === 5, 'おはなしは 5つの まとまり');
+await page.getByTestId('story-again').click();
+await page.waitForTimeout(200);
+await shot('32b-story-draft');
+await page.getByTestId('story-save').click();
+await page.getByTestId('story-fav').waitFor();
+await page.getByTestId('story-fav').click();
+await page.getByTestId('story-edit').click();
+await page.getByLabel('タイトル').fill('テストの おはなし');
+await page.getByTestId('story-edit-save').click();
+await page.getByTestId('story-title').waitFor();
+ok((await page.getByTestId('story-title').innerText()) === 'テストの おはなし', 'タイトルを なおせた');
+await page.goto(BASE + '#/monogatari');
+ok((await page.getByTestId('story-item').count()) === 1, 'おはなしが 1つ ほぞん された');
+const realAfter = await page.evaluate(async () => {
+  const db = await new Promise((res) => (indexedDB.open('nuigurumi-mura').onsuccess = (e) => res(e.target.result)));
+  const get = (s) => new Promise((res) => (db.transaction(s).objectStore(s).getAll().onsuccess = (e) => res(JSON.stringify(e.target.result))));
+  return (await get('plushies')) + (await get('relations'));
+});
+ok(realBefore === realAfter, '新聞・おはなしを 作っても プロフィールと かんけいは そのまま');
+
+// P14. みんなのおうち：6へや・ぬいぐるみを おいて うごかす
+{
+await page.goto(BASE + '#/ouchi');
+await page.getByTestId('room-card').first().waitFor();
+await page.waitForFunction(() => document.querySelectorAll('[data-testid=room-card]').length >= 6);
+await page.waitForTimeout(500);
+ok((await page.getByTestId('room-card').count()) === 6, 'さいしょの へやは 6つ');
+await shot('33-ouchi');
+await noHScroll('おうち');
+await page.getByTestId('room-card').first().click();
+await page.getByTestId('room-stage').waitFor();
+await page.getByTestId('room-add-plush').click();
+await page.locator('.sheet .pick-grid .pick').first().click();
+await page.getByTestId('room-plush-ok').click();
+await page.getByTestId('room-plush').first().waitFor();
+const it = page.getByTestId('room-plush').first();
+const b1 = await it.boundingBox();
+const stage = await page.getByTestId('room-stage').boundingBox();
+await page.mouse.move(b1.x + b1.width / 2, b1.y + b1.height / 2);
+await page.mouse.down();
+await page.mouse.move(stage.x + stage.width * 0.2, stage.y + stage.height * 0.75, { steps: 8 });
+await page.mouse.up();
+await page.waitForTimeout(400);
+await page.reload();
+await page.getByTestId('room-plush').first().waitFor();
+const b2 = await page.getByTestId('room-plush').first().boundingBox();
+const st2 = await page.getByTestId('room-stage').boundingBox();
+const cx = (b2.x + b2.width / 2 - st2.x) / st2.width;
+ok(Math.abs(cx - 0.2) < 0.08, `ドラッグした ばしょが のこる（x=${cx.toFixed(2)}）`);
+await page.getByTestId('room-add-thing').click();
+await page.getByTestId('thing-opt').nth(3).click();
+await page.waitForTimeout(300);
+await page.getByTestId('room-plush').first().click();
+await page.getByTestId('room-tools').waitFor();
+await shot('33b-room');
+await noHScroll('へや');
+}
+
+// P15. おしゃれやさん：ようふくを ふやす → きせかえ しゃしん
+await page.goto(BASE + '#/oshare');
+await page.getByTestId('cloth-card').first().waitFor();
+ok((await page.getByTestId('cloth-card').count()) === 3, 'サンプルの ようふく 3つ');
+await shot('34-oshare');
+await noHScroll('おしゃれやさん');
+await page.getByTestId('cloth-new').click();
+await page.getByLabel('名前').fill('きいろい ベスト');
+await page.getByTestId('cloth-owner').selectOption('sample-kumakichi');
+await page.getByTestId('save-cloth').click();
+await page.getByTestId('cloth-name').waitFor();
+ok((await page.getByTestId('cloth-name').innerText()) === 'きいろい ベスト', 'ようふくを とうろく');
+const photosBefore = await page.evaluate(async () => {
+  const db = await new Promise((res) => (indexedDB.open('nuigurumi-mura').onsuccess = (e) => res(e.target.result)));
+  return new Promise((res) => (db.transaction('plushies').objectStore('plushies').get('sample-kumakichi').onsuccess = (e) => res(e.target.result.photoIds.length)));
+});
+await page.getByTestId('dress-up').click();
+await page.locator('.sheet .hero-opt', { hasText: 'くまのすけ' }).first().click();
+await page.getByTestId('dress-photo').setInputFiles(join(here, '..', 'public', 'icons', 'icon-512.png'));
+await page.locator('.dress-preview').waitFor();
+await shot('34b-dress');
+await page.getByTestId('dress-save').click();
+await page.getByText('きせかえ しゃしんを のせたよ').waitFor();
+const photosAfter = await page.evaluate(async () => {
+  const db = await new Promise((res) => (indexedDB.open('nuigurumi-mura').onsuccess = (e) => res(e.target.result)));
+  return new Promise((res) => (db.transaction('plushies').objectStore('plushies').get('sample-kumakichi').onsuccess = (e) => res(e.target.result.photoIds.length)));
+});
+ok(photosAfter === photosBefore + 1, 'きせかえ しゃしんが プロフィールに 足された');
+await page.goto(BASE + '#/album');
+ok(await page.getByText('くまのすけの きせかえ（きいろい ベスト）').first().waitFor({ timeout: 5000 }).then(() => true, () => false), 'きせかえ しゃしんが アルバムに のった');
+
+// P16. びょういん：つぎの おせわ・カルテを 書く
+await page.goto(BASE + '#/byouin');
+await page.getByTestId('care-row').first().waitFor();
+ok((await page.getByTestId('care-row').count()) === 3, 'サンプルの カルテ 3こ');
+ok(await page.getByText('つぎの おせわ').isVisible(), 'つぎの おせわが 出る');
+await shot('35-byouin');
+await noHScroll('びょういん');
+await page.getByTestId('patient').nth(4).click();
+await page.getByTestId('care-new').click();
+await page.getByRole('button', { name: 'おふろ・せんたく' }).first().click();
+const nextVal = await page.getByTestId('care-next').inputValue();
+ok(/^\d{4}-\d{2}-\d{2}$/.test(nextVal), `つぎの おせわの 日が はいる（${nextVal}）`);
+await page.getByLabel('ようす・メモ').fill('ふわふわに なったよ');
+await shot('35b-care-edit');
+await page.getByTestId('save-care').click();
+await page.getByText('カルテに 書いたよ').waitFor();
+ok(await page.getByText('ふわふわに なったよ').waitFor({ timeout: 5000 }).then(() => true, () => false), 'カルテに のった');
+
+// P17. ずかんの 本（A4）
+await page.goto(BASE + '#/zukan');
+await page.getByTestId('go-book').click();
+await page.getByTestId('book').waitFor();
+await page.getByTestId('book-map').waitFor({ timeout: 8000 });
+ok((await page.locator('.bpage').count()) >= 14, `本の ページ（${await page.locator('.bpage').count()}まい）`);
+await shot('36-book');
+await noHScroll('ずかんの 本');
+await page.emulateMedia({ media: 'print' });
+const pdf = join(SHOTS, 'book.pdf');
+await page.pdf({ path: pdf, format: 'A4', printBackground: true });
+await page.emulateMedia({ media: 'screen' });
+ok(true, 'PDF を 作れた（' + pdf + '）');
+
+// P18. フェーズ3の データも バックアップに 入る
+await page.goto(BASE + '#/settings');
+const [bk3] = await Promise.all([page.waitForEvent('download'), page.getByTestId('backup-btn').click()]);
+const zip3 = join(SHOTS, 'phase3-' + bk3.suggestedFilename());
+await bk3.saveAs(zip3);
+await page.getByTestId('restore-input').setInputFiles(zip3);
+await page.getByText('バックアップから もどしますか？').waitFor();
+await shot('37-restore-phase3');
+ok(await page.getByText(/ようふく 4こ/).isVisible(), 'バックアップに ようふく 4つ');
+ok(await page.getByText(/カルテ 4こ/).isVisible(), 'バックアップに カルテ 4こ');
+ok(await page.getByText(/おはなし 1さつ/).isVisible(), 'バックアップに おはなし 1つ');
+await page.getByRole('button', { name: 'やめる' }).click();
 
 // 12. オフライン（Service Worker のキャッシュ）
 await page.goto(BASE);
@@ -480,6 +648,22 @@ await page.goto(BASE + '#/asobi/quiz');
 await page.getByTestId('quiz-start').click();
 await page.getByTestId('quiz-q').waitFor();
 ok(Date.now() - t0 < 5000, `クイズ 111にん（${Date.now() - t0}ms）`);
+
+t0 = Date.now();
+await page.goto(BASE + '#/shinbun');
+await page.getByTestId('paper-special').click();
+await page.getByTestId('paper-no').filter({ hasText: 'とくべつごう' }).waitFor({ timeout: 8000 });
+ok(Date.now() - t0 < 5000, `新聞 111にん（${Date.now() - t0}ms）`);
+t0 = Date.now();
+await page.goto(BASE + '#/monogatari/new');
+await page.getByTestId('story-make').click();
+await page.getByTestId('storybook').waitFor();
+ok(Date.now() - t0 < 5000, `おはなし 111にん（${Date.now() - t0}ms）`);
+t0 = Date.now();
+await page.goto(BASE + '#/book');
+await page.getByTestId('book').waitFor();
+await page.locator('.bpage').nth(20).waitFor();
+ok(Date.now() - t0 < 10000, `ずかんの 本 111にん（${Date.now() - t0}ms・${await page.locator('.bpage').count()}まい）`);
 
 // 外に 出た 通信は、地図の 絵（/ずーむ/x/y.png）だけ
 const bad = outside.filter((u) => !/^https:\/\/tile\.openstreetmap\.org\/\d+\/\d+\/\d+\.png$/.test(u));

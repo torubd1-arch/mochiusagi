@@ -1,11 +1,11 @@
 // バックアップ（ZIP）の書き出しと読みこみ。形式は docs/DESIGN.md の「バックアップ形式」
 import { zipSync, unzipSync, strToU8, strFromU8 } from 'fflate';
-import type { Draw, MediaRecord, Memory, Plush, QuizPlay, Relation, VillageEvent, Voice } from './types';
-import type { VillageDump } from './db';
+import type { CareLog, Clothing, Draw, MediaRecord, Memory, Newspaper, Plush, QuizPlay, Relation, Room, Story, VillageEvent, Voice } from './types';
+import { LIST_STORES, type VillageDump } from './db';
 
 export const BACKUP_FORMAT = 'nuigurumi-backup';
-/** 2：思い出・できごと・声・クイズ・ルーレットを足した（1 も読める） */
-export const BACKUP_VERSION = 2;
+/** 2：思い出・できごと・声・クイズ・ルーレット、3：おへや・ようふく・おせわ・ものがたり・新聞を足した（1・2 も読める） */
+export const BACKUP_VERSION = 3;
 
 export interface MediaMeta {
   id: string;
@@ -26,7 +26,7 @@ export interface Manifest {
   version: number;
   createdAt: string;
   app: string;
-  counts: { plushies: number; relations: number; media: number; memories?: number; voices?: number };
+  counts: { plushies: number; relations: number; media: number; memories?: number; voices?: number; clothes?: number; careLogs?: number; stories?: number; papers?: number };
   files: Record<string, string>; // ファイル名 → SHA-256
 }
 
@@ -75,17 +75,8 @@ export async function buildBackup(data: BackupData, now = new Date()): Promise<U
     metas.push({ id: m.id, kind: m.kind, mime: m.mime, width: m.width, height: m.height, createdAt: m.createdAt, isSample: m.isSample, file, thumbFile, thumbMime: m.thumb ? m.thumb.type || m.mime : undefined });
   }
   const settings = data.settings.filter((s) => s.key !== 'lastBackupAt' && s.key !== 'dirtySinceBackup');
-  const json = {
-    plushies: data.plushies,
-    relations: data.relations,
-    media: metas,
-    settings,
-    memories: data.memories,
-    events: data.events,
-    voices: data.voices,
-    quizPlays: data.quizPlays,
-    draws: data.draws,
-  };
+  const json: Record<string, unknown> = { plushies: data.plushies, relations: data.relations, media: metas, settings };
+  for (const s of LIST_STORES) json[s] = data[s];
   files['data.json'] = strToU8(JSON.stringify(json));
   const hashes: Record<string, string> = {};
   for (const [name, bytes] of Object.entries(files)) hashes[name] = await sha256(bytes);
@@ -94,7 +85,17 @@ export async function buildBackup(data: BackupData, now = new Date()): Promise<U
     version: BACKUP_VERSION,
     createdAt: now.toISOString(),
     app: 'ぬいぐるみ村',
-    counts: { plushies: data.plushies.length, relations: data.relations.length, media: data.media.length, memories: data.memories.length, voices: data.voices.length },
+    counts: {
+      plushies: data.plushies.length,
+      relations: data.relations.length,
+      media: data.media.length,
+      memories: data.memories.length,
+      voices: data.voices.length,
+      clothes: data.clothes.length,
+      careLogs: data.careLogs.length,
+      stories: data.stories.length,
+      papers: data.papers.length,
+    },
     files: hashes,
   };
   files['manifest.json'] = strToU8(JSON.stringify(manifest, null, 2));
@@ -224,7 +225,65 @@ export async function parseBackup(bytes: Uint8Array): Promise<ParsedBackup> {
   const quizPlays = list('quizPlays') as unknown as QuizPlay[];
   const draws = list('draws') as unknown as Draw[];
 
-  return { manifest, data: { plushies, relations: okRels, media, settings, memories, events, voices, quizPlays, draws }, notes };
+  // ── フェーズ3のデータ（版 2 までは ないので 空にする）。見つからない 子・しゃしんは 外す ──
+  let lost3 = 0;
+  const keepIds = (xs: unknown, ok: Set<string>) => {
+    const all = onlyIds(xs);
+    const kept = all.filter((id) => ok.has(id));
+    lost3 += all.length - kept.length;
+    return kept;
+  };
+  const num = (x: unknown, d: number) => (typeof x === 'number' && Number.isFinite(x) ? x : d);
+  const rooms = list('rooms').map((raw) => {
+    const r = raw as unknown as Room;
+    const items = (Array.isArray(r.items) ? r.items : []).filter((it) => isObj(it) && typeof it.ref === 'string' && (it.kind === 'thing' || (it.kind === 'plush' && ids.has(it.ref))));
+    lost3 += (Array.isArray(r.items) ? r.items.length : 0) - items.length;
+    return {
+      ...r,
+      name: String(r.name ?? 'へや'),
+      theme: String(r.theme ?? ''),
+      order: num(r.order, 0),
+      items: items.map((it) => ({ ...it, id: String(it.id ?? it.ref), x: Math.min(1, Math.max(0, num(it.x, 0.5))), y: Math.min(1, Math.max(0, num(it.y, 0.5))), scale: num(it.scale, 1) })),
+    } as Room;
+  });
+  const clothes = list('clothes').map((raw) => {
+    const c = raw as unknown as Clothing;
+    const owner = typeof c.ownerId === 'string' && ids.has(c.ownerId) ? c.ownerId : null;
+    if (c.ownerId && !owner) lost3++;
+    return { ...c, name: String(c.name ?? ''), type: String(c.type ?? ''), memo: String(c.memo ?? ''), ownerId: owner, photoIds: keepIds(c.photoIds, mediaIds), wearableIds: keepIds(c.wearableIds, ids) } as Clothing;
+  });
+  const careLogs = list('careLogs').map((raw) => {
+    const c = raw as unknown as CareLog;
+    return {
+      ...c,
+      date: isObj(c.date) ? c.date : {},
+      kind: String(c.kind ?? ''),
+      comment: String(c.comment ?? ''),
+      nextDate: typeof c.nextDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.nextDate) ? c.nextDate : null,
+      plushIds: keepIds(c.plushIds, ids),
+      photoIds: keepIds(c.photoIds, mediaIds),
+    } as CareLog;
+  });
+  const stories = list('stories').map((raw) => {
+    const s = raw as unknown as Story;
+    const parts = (Array.isArray(s.parts) ? s.parts : []).filter(isObj).map((pt) => ({ text: String(pt.text ?? ''), plushIds: keepIds(pt.plushIds, ids) }));
+    return { ...s, title: String(s.title ?? ''), genre: String(s.genre ?? ''), favorite: !!s.favorite, castIds: keepIds(s.castIds, ids), parts } as Story;
+  });
+  const papers = list('papers').map((raw) => {
+    const n = raw as unknown as Newspaper;
+    const articles = (Array.isArray(n.articles) ? n.articles : []).filter(isObj).map((a) => ({
+      ...a,
+      kind: a.kind === 'real' ? 'real' : 'fiction',
+      headline: String(a.headline ?? ''),
+      body: String(a.body ?? ''),
+      plushIds: keepIds(a.plushIds, ids),
+      photoId: typeof a.photoId === 'string' && mediaIds.has(a.photoId) ? a.photoId : undefined,
+    }));
+    return { ...n, day: String(n.day ?? ''), no: num(n.no, 0), special: !!n.special, favorite: !!n.favorite, name: String(n.name ?? ''), articles } as Newspaper;
+  });
+  if (lost3) notes.push(`おへや・ようふく・おせわ・ものがたり・新聞の 中の 見つからない ぬいぐるみ・しゃしん ${lost3}こを 外しました`);
+
+  return { manifest, data: { plushies, relations: okRels, media, settings, memories, events, voices, quizPlays, draws, rooms, clothes, careLogs, stories, papers }, notes };
 }
 
 /** バックアップのファイル名（例：nuigurumi-mura-2026-12-06.zip） */
