@@ -1,7 +1,7 @@
 // ぬいぐるみ村 Service Worker（ビルド時に生成。バージョンとプリキャッシュ一覧はビルドで埋め込む）
-const VERSION = '492fe1593877';
+const VERSION = '05213eb44835';
 const CACHE = `nui-${VERSION}`;
-const FILES = ["./","assets/Odekake-BDR96wzo.js","assets/PlacePicker-Bw_lOoOd.js","assets/index-BTsGtqxZ.css","assets/index-OHjftW0s.js","assets/leaflet-BYuSk1Zv.js","assets/leaflet-CIGW-MKW.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const FILES = ["./","assets/Odekake-D38fGM1K.js","assets/PlacePicker-B4ePOutH.js","assets/index-Cy8Pe2KU.js","assets/index-DZhmrLro.css","assets/leaflet-B85Es821.js","assets/leaflet-CIGW-MKW.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

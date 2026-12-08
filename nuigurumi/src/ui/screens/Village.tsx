@@ -4,6 +4,7 @@ import { useVillage } from '../store';
 import { go } from '../router';
 import { FACILITIES, FacilityArt } from '../parts/facilities';
 import { PlushPhoto } from '../parts/common';
+import { Meadow } from '../parts/Meadow';
 import { todaysNews, todaysStar, upcomingDays, recentArrivals } from '../../logic/village';
 import { shouldRemindBackup } from '../../data/backup';
 import { daysUntilNext } from '../../logic/fuzzyDate';
@@ -87,9 +88,6 @@ export function VillageScreen() {
       </section>
 
       <nav className="town" aria-label="村の しせつ">
-        <svg className="path" viewBox="0 0 300 600" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M150 0 C 40 80, 260 160, 150 230 S 40 380, 150 450 S 260 560, 150 600" />
-        </svg>
         {FACILITIES.map((f, i) => (
           <button key={f.key} className={`facility ${f.ready ? '' : 'soon'}`} style={{ ['--tilt' as string]: `${((i * 5) % 7) - 3}deg` }} onClick={() => go(f.route)} data-testid={`facility-${f.key}`}>
             <FacilityArt f={f} />
@@ -97,6 +95,7 @@ export function VillageScreen() {
             {!f.ready && <span className="soon-tag">じゅんびちゅう</span>}
           </button>
         ))}
+        <Meadow count={FACILITIES.length} />
       </nav>
 
       <section className="board">
