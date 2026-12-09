@@ -1,12 +1,12 @@
 import 'fake-indexeddb/auto';
 import { describe, it, expect } from 'vitest';
-import { Repo } from '../../src/data/db';
+import { Repo, emptyLists } from '../../src/data/db';
 import { buildBackup, parseBackup, BackupError, shouldRemindBackup } from '../../src/data/backup';
 import { buildSample, buildMany } from '../../src/data/sample';
 import { blankPlush, type Plush } from '../../src/data/types';
 import { zipSync, unzipSync, strToU8, strFromU8 } from 'fflate';
 
-const EMPTY = { memories: [], events: [], voices: [], quizPlays: [], draws: [] };
+const EMPTY = emptyLists();
 let n = 0;
 const fresh = () => Repo.open(`test-${Date.now()}-${n++}`);
 
@@ -101,7 +101,7 @@ describe('バックアップ・復元', () => {
     await repo2.savePlush(newPlush('消える子'));
     const parsed = await parseBackup(zip);
     expect(parsed.notes).toEqual([]);
-    expect(parsed.manifest.counts).toEqual({ plushies: 10, relations: 9, media: 15, memories: 4, voices: 0 });
+    expect(parsed.manifest.counts).toEqual({ plushies: 10, relations: 9, media: 18, memories: 4, voices: 0, clothes: 3, careLogs: 3, stories: 0, papers: 0 });
     await repo2.replaceAll(parsed.data);
     const all = await repo2.loadAll();
     expect(all.plushies.length).toBe(10);

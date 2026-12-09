@@ -1,5 +1,5 @@
 // 動作確認用のサンプルデータ（架空のぬいぐるみ 10 体）。isSample: true で本番データと区別し、まとめて消せる
-import { blankPlush, emptyCharacter, type Character, type MediaRecord, type Memory, type Plush, type Relation, type RelationType, type VillageEvent } from './types';
+import { blankPlush, emptyCharacter, type CareLog, type Character, type Clothing, type MediaRecord, type Memory, type Plush, type Relation, type RelationType, type VillageEvent } from './types';
 
 type Kind = 'bear' | 'rabbit' | 'cat' | 'panda' | 'penguin' | 'fox' | 'dog' | 'sheep';
 
@@ -157,6 +157,8 @@ export interface SampleSet {
   media: MediaRecord[];
   memories: Memory[];
   events: VillageEvent[];
+  clothes: Clothing[];
+  careLogs: CareLog[];
 }
 
 /** 思い出の しゃしんの 代わりの 絵（けしき） */
@@ -258,8 +260,57 @@ export function buildSample(startNo: number, now = new Date()): SampleSet {
   const events: VillageEvent[] = [
     { id: 'sample-ev-1', date: { y: 2015 }, title: '村が はじまった', comment: 'くまおが さいしょの 村人に なった', plushIds: [idOf.get('kumao')!], createdAt: now.toISOString(), isSample: true },
   ];
-  return { plushies, relations, media, memories, events };
+  const clothes: Clothing[] = CLOTHES.map((c) => {
+    const photoId = `sample-cloth-photo-${c.key}`;
+    const blob = new Blob([clothSvg(c.art, c.color)], { type: 'image/svg+xml' });
+    media.push({ id: photoId, kind: 'photo', mime: 'image/svg+xml', blob, thumb: blob, width: 300, height: 300, createdAt: now.toISOString(), isSample: true });
+    return {
+      id: `sample-cloth-${c.key}`, name: c.name, type: c.type, photoIds: [photoId], ownerId: c.owner ? idOf.get(c.owner)! : null,
+      wearableIds: c.wear.map((k) => idOf.get(k)!), memo: c.memo, createdAt: now.toISOString(), updatedAt: now.toISOString(), isSample: true,
+    };
+  });
+  const day = (n: number) => {
+    const d = new Date(now.getTime() + n * 86400000);
+    return { y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() };
+  };
+  const iso = (n: number) => {
+    const d = day(n);
+    return `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`;
+  };
+  const careLogs: CareLog[] = [
+    { id: 'sample-care-1', date: day(-20), kind: 'おふろ・せんたく', plushIds: [idOf.get('kumakichi')!, idOf.get('panchan')!], photoIds: [], comment: 'ネットに 入れて やさしく あらったよ。ふかふかに なった', nextDate: iso(10), createdAt: now.toISOString(), updatedAt: now.toISOString(), isSample: true },
+    { id: 'sample-care-2', date: day(-6), kind: 'しゅうり', plushIds: [idOf.get('penta')!], photoIds: [], comment: 'うでの ほつれを ぬって なおした。ペンタは ちゅうしゃを がまん できたよ', nextDate: null, createdAt: now.toISOString(), updatedAt: now.toISOString(), isSample: true },
+    { id: 'sample-care-3', date: day(-2), kind: 'ブラッシング', plushIds: [idOf.get('fuwari')!], photoIds: [], comment: 'ふわふわの 毛を ブラシで ととのえた', nextDate: iso(5), createdAt: now.toISOString(), updatedAt: now.toISOString(), isSample: true },
+  ];
+  return { plushies, relations, media, memories, events, clothes, careLogs };
 }
+
+/** ようふくの 絵（しゃしんの 代わり） */
+export function clothSvg(art: 'ribbon' | 'hat' | 'scarf', color: string): string {
+  const body = {
+    ribbon: `<path d="M150 150 L70 100 L70 200 Z M150 150 L230 100 L230 200 Z" fill="${color}" stroke="#6b4a3c" stroke-width="6" stroke-linejoin="round"/><circle cx="150" cy="150" r="22" fill="${color}" stroke="#6b4a3c" stroke-width="6"/>`,
+    hat: `<ellipse cx="150" cy="200" rx="110" ry="26" fill="${color}" stroke="#6b4a3c" stroke-width="6"/><path d="M90 196 Q92 90 150 88 Q208 90 210 196 Z" fill="${color}" stroke="#6b4a3c" stroke-width="6"/><rect x="92" y="165" width="116" height="18" fill="#fff6d8"/>`,
+    scarf: `<path d="M60 110 Q150 160 240 110 L240 150 Q150 200 60 150 Z" fill="${color}" stroke="#6b4a3c" stroke-width="6" stroke-linejoin="round"/><path d="M180 150 L200 250 L160 250 L150 160" fill="${color}" stroke="#6b4a3c" stroke-width="6" stroke-linejoin="round"/>`,
+  }[art];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300"><rect width="300" height="300" fill="#fff7ef"/><circle cx="150" cy="150" r="130" fill="#fde9ef"/>${body}</svg>`;
+}
+
+interface ClothDef {
+  key: string;
+  name: string;
+  type: string;
+  art: 'ribbon' | 'hat' | 'scarf';
+  color: string;
+  owner: string | null;
+  wear: string[];
+  memo: string;
+}
+
+const CLOTHES: ClothDef[] = [
+  { key: 'ribbon', name: 'ピンクの リボン', type: 'リボン', art: 'ribbon', color: '#f7a8c0', owner: 'momo', wear: ['momo', 'yuki', 'mike'], memo: 'おでかけの 日に つける' },
+  { key: 'hat', name: 'むぎわら ぼうし', type: 'ぼうし', art: 'hat', color: '#f3d28a', owner: null, wear: [], memo: 'みんなで かしっこ する ぼうし' },
+  { key: 'scarf', name: 'あおい マフラー', type: 'マフラー', art: 'scarf', color: '#8cbde8', owner: 'penta', wear: ['penta', 'wanta'], memo: 'ふゆの おでかけ用' },
+];
 
 /** 大量データの確認用（テスト・性能確認だけで使う） */
 export function buildMany(n: number, startNo = 1): SampleSet {
@@ -283,5 +334,5 @@ export function buildMany(n: number, startNo = 1): SampleSet {
     });
     if (i > 0) relations.push({ id: `${id}-r`, from: `many-${Math.floor((i - 1) / 3)}`, to: id, type: i % 3 === 0 ? 'friend' : i % 3 === 1 ? 'bestFriend' : 'rival', source: 'manual', createdAt: new Date(now).toISOString(), isSample: true });
   }
-  return { plushies, relations, media, memories: [], events: [] };
+  return { plushies, relations, media, memories: [], events: [], clothes: [], careLogs: [] };
 }

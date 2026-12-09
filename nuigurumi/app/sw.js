@@ -1,7 +1,7 @@
 // ぬいぐるみ村 Service Worker（ビルド時に生成。バージョンとプリキャッシュ一覧はビルドで埋め込む）
-const VERSION = '05213eb44835';
+const VERSION = 'c7e15caf92e6';
 const CACHE = `nui-${VERSION}`;
-const FILES = ["./","assets/Odekake-D38fGM1K.js","assets/PlacePicker-B4ePOutH.js","assets/index-Cy8Pe2KU.js","assets/index-DZhmrLro.css","assets/leaflet-B85Es821.js","assets/leaflet-CIGW-MKW.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const FILES = ["./","assets/Book-DWhTk1xF.js","assets/Byouin-BTTFL1XN.js","assets/Monogatari-D0bmBsOO.js","assets/Odekake-ByTyavaK.js","assets/Oshare-D9M9-I5Q.js","assets/Ouchi-HQaAat5s.js","assets/PlacePicker-Cyx-nUgK.js","assets/Shinbun-DZj9Z2LM.js","assets/index-CIKsPhha.css","assets/index-ClQwsbgn.js","assets/leaflet-CIGW-MKW.css","assets/leaflet-DauTRNY3.js","assets/story-BvFSgDlS.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -20,10 +20,11 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-  // ページ本体はネットワーク優先（更新を早く反映）、それ以外はキャッシュ優先
+  // ページ本体はネットワーク優先（更新を早く反映）、それ以外はキャッシュ優先。
+  // ブラウザの HTTP キャッシュ（Pages は 10 分）に古いページが残るので、ページは必ず取りなおす
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req).then((res) => {
+      fetch(req.url, { cache: 'no-store', credentials: 'same-origin' }).then((res) => {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put('./', copy));
         return res;

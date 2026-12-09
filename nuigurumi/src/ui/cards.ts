@@ -2,7 +2,7 @@
 import type { Plush } from '../data/types';
 import { formatFuzzy, precisionOf } from '../logic/fuzzyDate';
 
-const FONT = '"Hiragino Maru Gothic ProN","Kosugi Maru","M PLUS Rounded 1c","BIZ UDPGothic",system-ui,sans-serif';
+export const FONT = '"Hiragino Maru Gothic ProN","Kosugi Maru","M PLUS Rounded 1c","BIZ UDPGothic",system-ui,sans-serif';
 
 export type CardStyle = 'resident' | 'passport' | 'student' | 'ehon' | 'trading';
 
@@ -22,7 +22,7 @@ export interface CardInput {
   friends: number;
 }
 
-function loadImg(url: string | null): Promise<HTMLImageElement | null> {
+export function loadImg(url: string | null): Promise<HTMLImageElement | null> {
   if (!url) return Promise.resolve(null);
   return new Promise((resolve) => {
     const img = new Image();
@@ -33,7 +33,7 @@ function loadImg(url: string | null): Promise<HTMLImageElement | null> {
 }
 
 /** 写真を 枠いっぱいに（はみ出しは 切る） */
-function drawCover(ctx: CanvasRenderingContext2D, img: HTMLImageElement | null, x: number, y: number, w: number, h: number, shape: 'rect' | 'circle' | 'round' = 'rect') {
+export function drawCover(ctx: CanvasRenderingContext2D, img: HTMLImageElement | null, x: number, y: number, w: number, h: number, shape: 'rect' | 'circle' | 'round' = 'rect') {
   ctx.save();
   ctx.beginPath();
   if (shape === 'circle') ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2, 0, Math.PI * 2);

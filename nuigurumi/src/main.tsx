@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { VillageProvider } from './ui/store';
 import { App } from './ui/App';
+import { setupServiceWorker } from './swUpdate';
 import './ui/style.css';
 
 createRoot(document.getElementById('root')!).render(
@@ -13,8 +14,4 @@ createRoot(document.getElementById('root')!).render(
 );
 
 // オフライン用（本番ビルドだけ）
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => undefined);
-  });
-}
+if (import.meta.env.PROD && 'serviceWorker' in navigator) setupServiceWorker();

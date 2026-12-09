@@ -9,6 +9,9 @@ import type { Plush } from '../../data/types';
 import { VoicePanel } from '../parts/VoicePanel';
 import { MemoryCard } from './Album';
 import { memoriesOf } from '../../logic/memories';
+import { clothesOf } from '../../logic/closet';
+import { careIcon, careOf } from '../../logic/care';
+import { roomsOf, sortRooms } from '../../logic/ouchi';
 
 export function PlushDetail({ id }: { id: string }) {
   const { byId, relations, memories, voices, savePlush, deletePlush, toast } = useVillage();
@@ -157,6 +160,8 @@ export function PlushDetail({ id }: { id: string }) {
 
       <VoicePanel plush={p} />
 
+      <LifePanel id={id} />
+
       <InfoTable title="きほん" rows={basicRows} color="mint" />
       <section className="felt sky panel">
         <h2>キャラクター</h2>
@@ -249,4 +254,48 @@ function BigPhoto({ id, name }: { id: string | null; name: string }) {
 function SmallPhoto({ id }: { id: string }) {
   const url = usePhotoUrl(id, true);
   return <MediaImage url={url} alt="" />;
+}
+
+/** この子の くらし（おしゃれ・おせわ・おへや・おはなし） */
+function LifePanel({ id }: { id: string }) {
+  const { clothes, careLogs, rooms, stories } = useVillage();
+  const cl = clothesOf(clothes, id);
+  const care = careOf(careLogs, id);
+  const myRooms = sortRooms(roomsOf(rooms, id));
+  const myStories = stories.filter((s) => s.castIds.includes(id));
+  return (
+    <section className="felt mint panel life">
+      <h2>この子の くらし</h2>
+      <ul className="mini-list">
+        <li>
+          <button onClick={() => go(`oshare?who=${id}`)} data-testid="life-oshare">
+            <span className="life-icon">🎀</span>
+            <span>おしゃれ</span>
+            <b className="days">{cl.own.length ? `じぶんの ${cl.own.length}こ` : ''}{cl.wearable.length ? `・きられる ${cl.wearable.length}こ` : cl.own.length ? '' : 'まだ ないよ'}</b>
+          </button>
+        </li>
+        <li>
+          <button onClick={() => go(`byouin?who=${id}`)} data-testid="life-byouin">
+            <span className="life-icon">🏥</span>
+            <span>カルテ</span>
+            <b className="days">{care[0] ? `${careIcon(care[0].kind)} ${formatFuzzy(care[0].date)}` : 'まだ ないよ'}</b>
+          </button>
+        </li>
+        <li>
+          <button onClick={() => go(myRooms[0] ? `ouchi/${myRooms[0].id}` : 'ouchi')} data-testid="life-ouchi">
+            <span className="life-icon">🏠</span>
+            <span>いる へや</span>
+            <b className="days">{myRooms.length ? myRooms.map((r) => r.name).join('・') : 'まだ ないよ'}</b>
+          </button>
+        </li>
+        <li>
+          <button onClick={() => go(`monogatari/new?hero=${id}`)} data-testid="life-story">
+            <span className="life-icon">📖</span>
+            <span>しゅやくの おはなしを 作る</span>
+            <b className="days">{myStories.length ? `${myStories.length}さつ 出ているよ` : ''}</b>
+          </button>
+        </li>
+      </ul>
+    </section>
+  );
 }

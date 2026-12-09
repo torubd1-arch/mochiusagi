@@ -19,8 +19,23 @@ import { RekishiScreen } from './screens/Rekishi';
 import { AsobiScreen, RouletteScreen } from './screens/Asobi';
 import { QuizScreen } from './screens/Quiz';
 
-// 地図は 大きいので、ひらいたときに 読む
+import { DailyPress } from './parts/DailyPress';
+
+// 地図・フェーズ3の しせつは ひらいたときに 読む（さいしょの 読みこみを かるく）
 const OdekakeScreen = lazy(() => import('./map/Odekake'));
+const ShinbunScreen = lazy(() => import('./screens/Shinbun').then((m) => ({ default: m.ShinbunScreen })));
+const MonogatariScreen = lazy(() => import('./screens/Monogatari').then((m) => ({ default: m.MonogatariScreen })));
+const StoryMaker = lazy(() => import('./screens/Monogatari').then((m) => ({ default: m.StoryMaker })));
+const StoryView = lazy(() => import('./screens/Monogatari').then((m) => ({ default: m.StoryView })));
+const StoryEdit = lazy(() => import('./screens/Monogatari').then((m) => ({ default: m.StoryEdit })));
+const OuchiScreen = lazy(() => import('./screens/Ouchi').then((m) => ({ default: m.OuchiScreen })));
+const RoomScreen = lazy(() => import('./screens/Ouchi').then((m) => ({ default: m.RoomScreen })));
+const OshareScreen = lazy(() => import('./screens/Oshare').then((m) => ({ default: m.OshareScreen })));
+const ClothDetail = lazy(() => import('./screens/Oshare').then((m) => ({ default: m.ClothDetail })));
+const ClothEdit = lazy(() => import('./screens/Oshare').then((m) => ({ default: m.ClothEdit })));
+const ByouinScreen = lazy(() => import('./screens/Byouin').then((m) => ({ default: m.ByouinScreen })));
+const CareEdit = lazy(() => import('./screens/Byouin').then((m) => ({ default: m.CareEdit })));
+const BookScreen = lazy(() => import('./screens/Book').then((m) => ({ default: m.BookScreen })));
 
 export function App() {
   const { ready, fatal } = useVillage();
@@ -69,6 +84,21 @@ export function App() {
   else if (a === 'asobi' && b === 'roulette') screen = <RouletteScreen />;
   else if (a === 'asobi' && b === 'quiz') screen = <QuizScreen />;
   else if (a === 'asobi') screen = <AsobiScreen />;
+  else if (a === 'shinbun') screen = <ShinbunScreen id={b} />;
+  else if (a === 'monogatari' && !b) screen = <MonogatariScreen />;
+  else if (a === 'monogatari' && b === 'new') screen = <StoryMaker heroId={query.get('hero') ?? undefined} />;
+  else if (a === 'monogatari' && c === 'edit') screen = <StoryEdit key={b} id={b} />;
+  else if (a === 'monogatari') screen = <StoryView id={b} />;
+  else if (a === 'ouchi' && !b) screen = <OuchiScreen />;
+  else if (a === 'ouchi') screen = <RoomScreen key={b} id={b} />;
+  else if (a === 'oshare' && !b) screen = <OshareScreen who={query.get('who') ?? undefined} />;
+  else if (a === 'oshare' && b === 'new') screen = <ClothEdit key="new" who={query.get('who') ?? undefined} />;
+  else if (a === 'oshare' && c === 'edit') screen = <ClothEdit key={b} id={b} />;
+  else if (a === 'oshare') screen = <ClothDetail id={b} />;
+  else if (a === 'byouin' && !b) screen = <ByouinScreen who={query.get('who') ?? undefined} />;
+  else if (a === 'byouin' && b === 'new') screen = <CareEdit key="new" who={query.get('who') ?? undefined} kind={query.get('kind') ?? undefined} />;
+  else if (a === 'byouin' && c === 'edit') screen = <CareEdit key={b} id={b} />;
+  else if (a === 'book') screen = <BookScreen />;
   else if (a === 'f') screen = <ComingSoon k={b ?? ''} />;
   else screen = <VillageScreen />;
 
@@ -76,8 +106,9 @@ export function App() {
     <>
       <SketchFilter />
       <main key={key + '?' + query.toString()} className="page">
-        <Suspense fallback={<div className="loading"><span className="loading-dot" /><p>地図を ひろげています…</p></div>}>{screen}</Suspense>
+        <Suspense fallback={<div className="loading"><span className="loading-dot" /><p>じゅんび中…</p></div>}>{screen}</Suspense>
       </main>
+      <DailyPress />
       <Toasts />
     </>
   );

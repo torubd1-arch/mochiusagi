@@ -112,6 +112,11 @@ export function VillageScreen() {
         ) : (
           <p className="muted">まだ ニュースは ないよ</p>
         )}
+        {plushies.length > 0 && (
+          <button className="btn small board-more" onClick={() => go('shinbun')} data-testid="go-shinbun">
+            📰 今日の 新聞を 読む
+          </button>
+        )}
       </section>
 
       <section className="felt pink panel">

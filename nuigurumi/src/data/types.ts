@@ -175,6 +175,112 @@ export interface Draw {
   teams?: string[][];
 }
 
+// ── フェーズ3 ──
+
+/** おへやに おいた もの（x・y は へやの 大きさに たいする わりあい 0〜1） */
+export interface RoomItem {
+  id: string;
+  kind: 'plush' | 'thing';
+  /** plush なら ぬいぐるみの id、thing なら かぐの キー */
+  ref: string;
+  x: number;
+  y: number;
+  /** 大きさ（1 が ふつう） */
+  scale: number;
+  flip?: boolean;
+}
+
+/** みんなのおうちの へや */
+export interface Room {
+  id: string;
+  name: string;
+  /** かべ・ゆかの きせかえ（ROOM_THEMES の キー） */
+  theme: string;
+  order: number;
+  items: RoomItem[];
+  createdAt: string;
+  updatedAt: string;
+  isSample?: boolean;
+}
+
+/** おしゃれやさんの ようふく・こもの */
+export interface Clothing {
+  id: string;
+  name: string;
+  /** ぼうし・ふく・リボン… */
+  type: string;
+  photoIds: string[];
+  /** もちぬし（null は みんなの もの） */
+  ownerId: string | null;
+  /** きられる子（から なら だれでも） */
+  wearableIds: string[];
+  memo: string;
+  createdAt: string;
+  updatedAt: string;
+  isSample?: boolean;
+}
+
+/** びょういん・びよういんの おせわの きろく */
+export interface CareLog {
+  id: string;
+  date: FuzzyDate;
+  /** おふろ・ブラッシング・しゅうり… */
+  kind: string;
+  plushIds: string[];
+  photoIds: string[];
+  comment: string;
+  /** つぎの おせわの よてい日（`YYYY-MM-DD`） */
+  nextDate: string | null;
+  createdAt: string;
+  updatedAt: string;
+  isSample?: boolean;
+}
+
+/** ものがたりの ひとまとまり（だれの 場面かで しゃしんを 出す） */
+export interface StoryPart {
+  text: string;
+  plushIds: string[];
+}
+
+/** 作った おはなし（つくりばなし。プロフィールや かんけいは かえない） */
+export interface Story {
+  id: string;
+  title: string;
+  genre: string;
+  castIds: string[];
+  parts: StoryPart[];
+  favorite: boolean;
+  createdAt: string;
+  updatedAt: string;
+  isSample?: boolean;
+}
+
+/** 新聞の きじ。real は 登録じょうほうから、fiction は つくりばなし */
+export interface Article {
+  id: string;
+  kind: 'real' | 'fiction';
+  size: 'top' | 'mid' | 'small';
+  icon: string;
+  headline: string;
+  body: string;
+  plushIds: string[];
+  photoId?: string;
+}
+
+/** ぬいぐるみ新聞 1 ごう */
+export interface Newspaper {
+  id: string;
+  /** 発行日（`YYYY-MM-DD`） */
+  day: string;
+  no: number;
+  /** とくべつごう（手で 作った） */
+  special: boolean;
+  name: string;
+  articles: Article[];
+  favorite: boolean;
+  createdAt: string;
+}
+
 /** 相関図で動かした位置（表示モードごと） */
 export type MapPositions = Record<string, Record<string, { x: number; y: number }>>;
 
@@ -196,6 +302,12 @@ export interface Settings {
   celebratedDay: string;
   /** 効果音 */
   sound: boolean;
+  /** 新聞の 名前 */
+  paperName: string;
+  /** 新聞が とどく 演出を 見た 日 */
+  paperSeenDay: string;
+  /** はじめの へやを 用意したか（ぜんぶ けしても また 出てこないように） */
+  roomsMade: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -210,6 +322,9 @@ export const DEFAULT_SETTINGS: Settings = {
   starOverride: null,
   celebratedDay: '',
   sound: true,
+  paperName: 'ぬいぐるみ村 しんぶん',
+  paperSeenDay: '',
+  roomsMade: false,
 };
 
 export function emptyCharacter(): Character {

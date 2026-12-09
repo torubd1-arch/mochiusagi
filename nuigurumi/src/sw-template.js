@@ -20,10 +20,11 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-  // ページ本体はネットワーク優先（更新を早く反映）、それ以外はキャッシュ優先
+  // ページ本体はネットワーク優先（更新を早く反映）、それ以外はキャッシュ優先。
+  // ブラウザの HTTP キャッシュ（Pages は 10 分）に古いページが残るので、ページは必ず取りなおす
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req).then((res) => {
+      fetch(req.url, { cache: 'no-store', credentials: 'same-origin' }).then((res) => {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put('./', copy));
         return res;
