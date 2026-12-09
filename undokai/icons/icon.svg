@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ff"/><stop offset=".55" stop-color="#e3f4ff"/><stop offset=".551" stop-color="#9bd68a"/><stop offset="1" stop-color="#5fb554"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ece6de"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6dfd6"/><stop offset="1" stop-color="#cfc6bb"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M0 70 Q256 100 512 70" stroke="#8d6e63" stroke-width="5" fill="none"/>
+  <g>
+    <path d="M10 74 L66 76 L38 128Z" fill="#ef5350"/><path d="M78 78 L134 81 L106 133Z" fill="#ffca28"/><path d="M146 82 L202 84 L174 136Z" fill="#42a5f5"/>
+    <path d="M214 85 L270 86 L242 138Z" fill="#66bb6a"/><path d="M282 86 L338 85 L310 137Z" fill="#ab47bc"/><path d="M350 84 L406 82 L378 134Z" fill="#ff7043"/>
+    <path d="M418 81 L474 78 L446 130Z" fill="#26c6da"/><path d="M486 77 L512 76 L512 112Z" fill="#ef5350"/>
+  </g>
+  <!-- サイコロ（3面） -->
+  <g transform="translate(256 300)">
+    <path d="M0 -150 L130 -80 L0 -10 L-130 -80Z" fill="url(#top)" stroke="#bfb3a6" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-130 -80 L0 -10 L0 150 L-130 80Z" fill="#fffdf9" stroke="#bfb3a6" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M130 -80 L0 -10 L0 150 L130 80Z" fill="url(#side)" stroke="#bfb3a6" stroke-width="4" stroke-linejoin="round"/>
+    <!-- 上：2 -->
+    <ellipse cx="-40" cy="-100" rx="18" ry="11" fill="#222"/><ellipse cx="40" cy="-60" rx="18" ry="11" fill="#222"/>
+    <!-- 左：1（赤） -->
+    <ellipse cx="-65" cy="35" rx="30" ry="36" transform="rotate(28 -65 35)" fill="#e53935"/>
+    <!-- 右：3 -->
+    <ellipse cx="32" cy="18" rx="14" ry="17" transform="rotate(-28 32 18)" fill="#222"/><ellipse cx="65" cy="35" rx="14" ry="17" transform="rotate(-28 65 35)" fill="#222"/><ellipse cx="98" cy="52" rx="14" ry="17" transform="rotate(-28 98 52)" fill="#222"/>
+  </g>
+</svg>
