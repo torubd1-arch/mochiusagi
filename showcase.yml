@@ -44,7 +44,7 @@ apps:
 
   - path: undokai
     name: うんどうかいダイスゲーム
-    tagline: 運動会の 6 種目をダイスで楽しむクラス対抗バトル
+    tagline: 3D サイコロで運動会の 6 種目を戦う紅白対抗戦。CPU 対戦・ホーム画面アプリ対応
     category: game
     platforms: [web]
     status: released
