@@ -35,7 +35,7 @@ apps:
 
   - path: decathlon
     name: Decathlon ダイスゲーム
-    tagline: 10 種目のスポーツをダイスで競う戦略ゲーム
+    tagline: 陸上 10 種目をサイコロで戦う。1〜4 人・ロボくん対戦、3D サイコロ・演出・ホーム画面アプリ対応
     category: game
     platforms: [web]
     status: released
