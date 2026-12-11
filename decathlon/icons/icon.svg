@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd3ff"/><stop offset=".5" stop-color="#d9f0ff"/><stop offset=".501" stop-color="#d4583a"/><stop offset=".62" stop-color="#d4583a"/><stop offset=".621" stop-color="#43a047"/><stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ece6de"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6dfd6"/><stop offset="1" stop-color="#cfc6bb"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- トラックの 線 -->
+  <path d="M0 286 H512 M0 316 H512" stroke="#fff" stroke-width="5" opacity=".85"/>
+  <!-- 10 の 数字（デカ＝10） -->
+  <text x="256" y="128" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="120" font-weight="900" fill="#fff" stroke="#1a237e" stroke-width="12" paint-order="stroke">10</text>
+  <!-- サイコロ -->
+  <g transform="translate(256 340) scale(.78)">
+    <path d="M0 -150 L130 -80 L0 -10 L-130 -80Z" fill="url(#top)" stroke="#bfb3a6" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-130 -80 L0 -10 L0 150 L-130 80Z" fill="#fffdf9" stroke="#bfb3a6" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M130 -80 L0 -10 L0 150 L130 80Z" fill="url(#side)" stroke="#bfb3a6" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="-40" cy="-100" rx="18" ry="11" fill="#222"/><ellipse cx="40" cy="-60" rx="18" ry="11" fill="#222"/>
+    <ellipse cx="-65" cy="35" rx="30" ry="36" transform="rotate(28 -65 35)" fill="#e53935"/>
+    <ellipse cx="32" cy="18" rx="14" ry="17" transform="rotate(-28 32 18)" fill="#222"/><ellipse cx="65" cy="35" rx="14" ry="17" transform="rotate(-28 65 35)" fill="#222"/><ellipse cx="98" cy="52" rx="14" ry="17" transform="rotate(-28 98 52)" fill="#222"/>
+  </g>
+  <!-- メダル -->
+  <g transform="translate(420 410)">
+    <path d="M-22 -70 L0 -20 L22 -70Z" fill="#1e88e5"/>
+    <circle r="40" fill="#ffca28" stroke="#c17900" stroke-width="7"/>
+    <path d="M0 -20 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2z" fill="#fff8e1"/>
+  </g>
+</svg>
