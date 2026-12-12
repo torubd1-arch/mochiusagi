@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-title" content="クラブ距離表">
   <meta name="theme-color" content="#ffffff">
   <title>クラブ距離表</title>
-  <meta name="description" content="クラブごとのキャリーとトータルの飛距離をさっと確認する距離表。">
+  <meta name="description" content="クラブセットごとに、クラブのキャリーとトータルの飛距離をさっと確認する距離表。">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" href="icons/icon-192.png">
@@ -26,6 +26,7 @@
           <h1>クラブ距離表</h1>
           <button id="btn-edit" class="btn-secondary" type="button">編集</button>
         </header>
+        <nav id="table-sets" class="set-tabs" aria-label="クラブセット"></nav>
         <div class="row row-head">
           <div class="cell club">CLUB</div>
           <div class="cell carry">CARRY</div>
@@ -43,12 +44,41 @@
           <h1>編集</h1>
           <button id="btn-done" class="btn-primary" type="button">距離表へ戻る</button>
         </header>
+        <nav id="edit-sets" class="set-tabs" aria-label="編集するクラブセット"></nav>
       </div>
+
+      <div class="set-panel">
+        <label class="set-name-field">
+          <span class="num-label">セット名</span>
+          <input id="set-name" type="text" maxlength="20" autocomplete="off" aria-label="セット名">
+        </label>
+        <div class="set-actions">
+          <button id="btn-set-new" type="button">＋ 新しいセット</button>
+          <button id="btn-set-copy" type="button">複製</button>
+        </div>
+        <div class="set-actions">
+          <button id="btn-set-left" class="btn-move" type="button" aria-label="セットを前へ">←</button>
+          <button id="btn-set-right" class="btn-move" type="button" aria-label="セットを後ろへ">→</button>
+          <button id="btn-set-del" class="btn-del" type="button">このセットを削除</button>
+        </div>
+      </div>
+
       <div id="edit-list"></div>
       <button id="btn-add" class="btn-add" type="button">＋ クラブを追加</button>
+
+      <div class="backup">
+        <h2>バックアップ</h2>
+        <p>機種変更やアプリの削除に備えて、すべてのセットをファイルに書き出せます。</p>
+        <div class="set-actions">
+          <button id="btn-export" type="button">書き出す</button>
+          <button id="btn-import" type="button">読み込む</button>
+        </div>
+        <input id="backup-file" type="file" accept="application/json,.json" hidden>
+      </div>
     </section>
 
   </div>
+  <script src="logic.js"></script>
   <script src="app.js"></script>
   <script>
     /* ホーム画面のアプリでオフラインでも開けるようにする */
