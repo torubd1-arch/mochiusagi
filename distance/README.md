@@ -1,6 +1,29 @@
 # クラブ距離表
 
-クラブごとのキャリー（CARRY）とトータル（TOTAL）の飛距離を、ゴルフ場でさっと確認するための個人用 Web アプリ。サーバー・ログイン不要で、データは端末の localStorage（キー `golfClubDistances.v1`）に保存します。
+クラブごとのキャリー（CARRY）とトータル（TOTAL）の飛距離を、ゴルフ場でさっと確認するための個人用 Web アプリ。サーバー・ログイン不要で、データは端末の localStorage（キー `golfClubDistances.v2`）に保存します。
+
+## クラブセット
+
+クラブセットごとに別々の距離表を持てます（最大20セット）。
+
+- 距離表の上のボタンでセットを切り替える（最後に見たセットを覚えておく）
+- 「編集」画面で、セット名の変更・並べ替え（← →）・削除（最後の1つは消せない）
+- 「＋ 新しいセット」：いまのセットと同じクラブ構成で、距離は空のセットを作る
+- 「複製」：クラブと距離をそのまま写したセットを作る
+- 同じ名前のセットには「 (2)」のように番号が付く
+
+## バックアップ
+
+「編集」画面の下の「書き出す」で、すべてのセットを JSON ファイルに保存します（iPhone では共有シートから「ファイルに保存」）。「読み込む」で、いまのデータをファイルの内容に置き換えます。
+
+## データ形式
+
+```json
+{ "version": 2, "currentId": "s…",
+  "sets": [ { "id": "s…", "name": "マイセット", "clubs": [ { "name": "DR", "carry": 200, "total": 220 } ] } ] }
+```
+
+距離は yd の数値、未入力は `null`。旧版（セット無し）のキー `golfClubDistances.v1`（クラブの配列）が残っていれば、初回起動時に「マイセット」として引き継ぎます（v1 のデータは消しません）。バックアップファイルは `{ "app": "clubdistance", "exportedAt": …, "data": <上の形> }` で、旧版のクラブ配列も読み込めます。
 
 ## 起動方法
 
@@ -8,7 +31,8 @@ Service Worker を使うため、`index.html` を直接開かず、HTTP サー�
 
 ```sh
 cd distance
-npx --yes http-server . -p 8080 -c-1   # http://localhost:8080 で確認
+npm run serve   # http://localhost:8080 で確認
+npm test        # データ処理のテスト（Node 20 以上）
 ```
 
 ## iPhone のホーム画面に追加
@@ -24,4 +48,6 @@ npx --yes http-server . -p 8080 -c-1   # http://localhost:8080 で確認
 ## 構成
 
 - `index.html` / `styles.css` / `app.js` … 画面と操作
+- `logic.js` … データ処理（セットの追加・複製・削除、旧データの移行、バックアップの検証）
+- `tests/logic.test.mjs` … `logic.js` のテスト
 - `sw.js` / `manifest.webmanifest` / `icons/` … ホーム画面追加・オフライン用
