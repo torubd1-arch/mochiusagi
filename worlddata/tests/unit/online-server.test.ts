@@ -429,3 +429,66 @@ describe('切断・降参・再戦・期限', () => {
     expect(err(await client().call({ action: 'join', code, name: 'Z' }))).toBe('CLOSED');
   });
 });
+
+describe('制限時間（選抜・カード選択）', () => {
+  /** 内部状態の締め切りを過去にずらす（実際に90秒待たずに時間切れを再現する） */
+  const expire = (roomId: string, secAgo = 10) =>
+    db.admin(`update public.wdb_private_state set state = jsonb_set(state, '{deadlineAt}', to_jsonb($2::text)) where room_id = $1`,
+      [roomId, new Date(Date.now() - secAgo * 1000).toISOString()]);
+
+  it('選抜には90秒の締め切りが付き、片方が決めても延びない。締め切り前の自動決定は拒否される', async () => {
+    const { host, guest, roomId } = await started();
+    const v = await host.view(roomId);
+    const left = (Date.parse(v.deadline!) - Date.now()) / 1000;
+    expect(left).toBeGreaterThan(80);
+    expect(left).toBeLessThanOrEqual(90);
+    const gv = await guest.view(roomId);
+    await guest.ok({ action: 'select', roomId, matchNo: v.matchNo, cards: gv.battle!.myHand.slice(0, 7) });
+    expect((await host.view(roomId)).deadline).toBe(v.deadline);
+    const r = await guest.call({ action: 'timeout', roomId, matchNo: v.matchNo, phase: 'select', round: 0 });
+    expect(err(r)).toBe('TOO_EARLY');
+    expect(r.ok ? 0 : r.waitSeconds).toBeGreaterThan(80);
+  });
+
+  it('時間切れの選抜は、配られた10枚からランダムに7枚が決まり、カード選択（30秒）へ進む', async () => {
+    const { host, guest, roomId } = await started();
+    const v = await host.view(roomId);
+    const gv = await guest.view(roomId);
+    await guest.ok({ action: 'select', roomId, matchNo: v.matchNo, cards: gv.battle!.myHand.slice(0, 7) });
+    await expire(roomId);
+    await guest.ok({ action: 'timeout', roomId, matchNo: v.matchNo, phase: 'select', round: 0 });
+    const hv = await host.view(roomId);
+    expect(hv.battle?.phase).toBe('play');
+    expect(hv.battle?.mySelected).toHaveLength(7);
+    expect(hv.battle!.mySelected!.every((c) => v.battle!.myHand.includes(c))).toBe(true);
+    const left = (Date.parse(hv.deadline!) - Date.now()) / 1000;
+    expect(left).toBeGreaterThan(20);
+    expect(left).toBeLessThanOrEqual(30);
+    // 2台目の端末からの遅れた依頼は何もしない（二重に決めない）
+    const again = await host.call({ action: 'timeout', roomId, matchNo: v.matchNo, phase: 'select', round: 0 });
+    expect(err(again)).toBe('OK');
+    expect((await host.view(roomId)).battle?.mySelected).toEqual(hv.battle?.mySelected);
+  });
+
+  it('時間切れのカード選択は、残りのカードからランダムに出してラウンドを判定する', async () => {
+    const { host, guest, roomId } = await started();
+    const matchNo = (await host.view(roomId)).matchNo;
+    await expire(roomId);
+    await host.ok({ action: 'timeout', roomId, matchNo, phase: 'select', round: 0 }); // 2人とも未選抜
+    const hv = await host.view(roomId);
+    await host.ok({ action: 'play', roomId, matchNo, round: 0, card: hv.battle!.myRemaining[0] });
+    await expire(roomId);
+    await host.ok({ action: 'timeout', roomId, matchNo, phase: 'play', round: 0 });
+    const after = await guest.view(roomId);
+    expect(after.battle?.phase).toBe('reveal');
+    expect(after.battle?.results).toHaveLength(1);
+    expect(after.battle!.results[0].cards[0]).toBe(hv.battle!.myRemaining[0]);
+    expect(after.deadline).toBeNull(); // 結果の確認には時間制限なし
+    // 次のラウンドでは新しい締め切りが付く
+    await host.ok({ action: 'ack', roomId, matchNo, round: 0 });
+    await guest.ok({ action: 'ack', roomId, matchNo, round: 0 });
+    const r1 = await host.view(roomId);
+    expect(r1.battle?.round).toBe(1);
+    expect(Date.parse(r1.deadline!)).toBeGreaterThan(Date.now() + 20_000);
+  });
+});

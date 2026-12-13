@@ -1,6 +1,6 @@
 // バトル演出の共通部品：カットイン・パーティクル・紙吹雪。
 // 演出は見せ方だけを担当し、勝敗やスコアには一切関与しない。
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { Fragment, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { useFxLevel } from '../app/context';
 
 export type CutInTone = 'gold' | 'blue' | 'red' | 'rainbow' | 'plain' | 'draw' | 'lose';
@@ -56,9 +56,24 @@ export function CutIn({ title, sub, tone = 'gold', ms, blocking = false, onDone,
       aria-live="polite"
     >
       <div className="fx-cutin-inner">
-        <div className={`fx-cutin-title ${title.length > 9 ? 'long' : ''}`}>{title}</div>
+        <CutInTitle title={title} />
         {sub && <div className="fx-cutin-sub">{sub}</div>}
       </div>
+    </div>
+  );
+}
+
+/**
+ * カットインの大見出し。長い英字（OVERWHELMING WIN など）は単語の途中で折り返さず、
+ * 一番長い単語が1行に収まる大きさまで文字を小さくする（--longest で CSS が計算）。
+ */
+function CutInTitle({ title }: { title: string }) {
+  const words = title.split(' ');
+  const longest = Math.max(...words.map((w) => [...w].length));
+  if (title.length <= 9 || words.length < 2) return <div className={`fx-cutin-title ${title.length > 9 ? 'long' : ''}`}>{title}</div>;
+  return (
+    <div className="fx-cutin-title long words" style={{ '--longest': longest } as CSSProperties}>
+      {words.map((w, i) => <Fragment key={i}>{i > 0 && ' '}<span className="w">{w}</span></Fragment>)}
     </div>
   );
 }

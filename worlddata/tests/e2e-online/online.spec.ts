@@ -308,3 +308,56 @@ test('対戦相手の参加待ち・メニュー表示・既存メニューも�
   expect(over).toBeLessThanOrEqual(1);
   await p.ctx.close();
 });
+
+test('制限時間：残り時間が表示され、時間切れなら自動で決定されてバトルが進む', async ({ browser, baseURL }) => {
+  const { host, guest, roomId } = await setup(browser, baseURL as string);
+  await readyAndStart(host.page, guest.page);
+  // 選抜画面に残り時間（90秒）が出る
+  await expect(host.page.locator('.topic-list li')).toHaveCount(7);
+  await expect(host.page.getByTestId('turn-timer')).toContainText(/1:[23]\d/);
+  await host.page.getByTestId('to-select').click();
+  await expect(host.page.getByTestId('turn-timer')).toContainText('残り時間');
+  await expect(host.page.getByTestId('hand-card')).toHaveCount(10);
+  await host.page.waitForTimeout(1500); // 配る演出が終わってから撮る
+  await host.page.screenshot({ path: `${SHOTS}/online-timer-select.png` });
+  // 全お題のモーダルが画面全体に表示される（トップバーの中に閉じ込められない）
+  await host.page.getByTestId('show-topics').click();
+  const modal = host.page.getByRole('dialog');
+  await expect(modal.locator('.topic-list li')).toHaveCount(7);
+  const box = await modal.boundingBox();
+  expect(box!.height).toBeGreaterThan(300);
+  await host.page.screenshot({ path: `${SHOTS}/online-topics-modal.png` });
+  await modal.getByRole('button', { name: '閉じる' }).click();
+  // ゲストだけ選び、ホストは3枚選んだところで時間切れにする
+  await selectSeven(guest.page);
+  await expect(guest.page.getByTestId('wait-select')).toBeVisible();
+  await expect(guest.page.getByTestId('turn-timer')).toContainText('相手の残り時間');
+  const cards = host.page.getByTestId('hand-card');
+  for (let i = 0; i < 3; i++) await cards.nth(i).click();
+  const picked = await Promise.all([0, 1, 2].map(async (i) => (await cards.nth(i).getAttribute('data-iso')) ?? String(i)));
+  const past = new Date(Date.now() - 1000).toISOString();
+  await sql(`update public.wdb_private_state set state = jsonb_set(state, '{deadlineAt}', to_jsonb($2::text)) where room_id = $1`, [roomId, past]);
+  await sql(`update public.wdb_views set view = jsonb_set(view, '{deadline}', to_jsonb($2::text)) where room_id = $1`, [roomId, past]);
+  await sql(`update public.wdb_rooms set rev = rev + 1 where id = $1`, [roomId]);
+  // 画面の取り直しで締め切り切れを知り、選んだ3枚＋ランダム4枚で自動決定 → バトル開始
+  await host.page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(host.page.getByTestId('play-screen')).toBeVisible({ timeout: 15_000 });
+  await expect(guest.page.getByTestId('play-screen')).toBeVisible({ timeout: 15_000 });
+  await expect(host.page.getByTestId('turn-timer')).toContainText(/0:[23]\d/);
+  const remaining = await host.page.getByTestId('play-card').count();
+  expect(remaining).toBe(7);
+  if (picked.every((x) => x.length === 3)) {
+    for (const iso of picked) await expect(host.page.locator(`[data-testid="play-card"][data-iso="${iso}"]`)).toHaveCount(1);
+  }
+  // カード選択：ホストだけ出し、ゲストの端末が止まっている想定で時間切れ → サーバーが自動で出す
+  await playFirst(host.page);
+  await expect(host.page.getByTestId('wait-play')).toBeVisible();
+  await sql(`update public.wdb_private_state set state = jsonb_set(state, '{deadlineAt}', to_jsonb($2::text)) where room_id = $1`, [roomId, new Date(Date.now() - 10_000).toISOString()]);
+  await sql(`update public.wdb_views set view = jsonb_set(view, '{deadline}', to_jsonb($2::text)) where room_id = $1`, [roomId, new Date(Date.now() - 10_000).toISOString()]);
+  await guest.ctx.setOffline(true); // ゲストの端末は通信できない
+  await host.page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(host.page.getByTestId('reveal-screen')).toBeVisible({ timeout: 15_000 });
+  await guest.ctx.setOffline(false);
+  await host.ctx.close();
+  await guest.ctx.close();
+});

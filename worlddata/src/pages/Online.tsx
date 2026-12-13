@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import { useApp } from '../app/context';
 import { go, href, type Route } from '../app/router';
 import { sound } from '../audio/sound';
-import { Modal, TopBar } from '../components/Common';
+import { Modal, TimerBadge, TopBar, useCountdown } from '../components/Common';
 import { isModeAvailable, modeDef, MODES } from '../game/battle/topics';
 import { isDecided } from '../game/battle/finish';
 import type { BattleAction, ModeId, PlayerIndex } from '../game/battle/types';
@@ -12,7 +12,7 @@ import { NetworkError, type ConnStatus, type OnlineBackend, type RoomConnection 
 import { getBackend, onlineConfigured } from '../online/client/config';
 import { OnlineTransport } from '../online/client/transport';
 import {
-  ERROR_MESSAGES, GRACE_SECONDS, NAME_MAX, isRoomCode, normalizeName,
+  ERROR_MESSAGES, GRACE_SECONDS, NAME_MAX, TIMEOUT_GRACE_SECONDS, isRoomCode, normalizeName,
   type ClientRequest, type ErrorCode, type OnlineView, type ServerResponse,
 } from '../online/protocol';
 import { IntroScreen, PlayScreen, ResultScreen, RevealScreen, Scoreboard, SelectScreen } from './Battle';
@@ -693,6 +693,27 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
   const back = '/online';
   const oppName = b.playerNames[1 - me];
   const ended = view.status === 'finished';
+  // 選抜・カード選択の締め切り。旧サーバーは deadline を送らないので、その場合は時間制限なし
+  const deadline = view.deadline && view.status === 'playing' && (b.phase === 'select' || b.phase === 'play') ? Date.parse(view.deadline) : null;
+  const left = useCountdown(deadline);
+  // 締め切りを過ぎても決まっていなければ、サーバーに自動決定を頼む（相手の端末が止まっていても進むように）
+  const claimed = useRef('');
+  useEffect(() => {
+    if (!deadline || (b.phase !== 'select' && b.phase !== 'play')) return;
+    const key = `${matchNo}:${b.phase}:${b.round}`;
+    let timer = 0;
+    const tryClaim = (delayMs: number) => {
+      timer = window.setTimeout(async () => {
+        if (claimed.current === key) return;
+        const r = await act({ action: 'timeout', roomId, matchNo, phase: b.phase as 'select' | 'play', round: b.round });
+        if (r?.ok) { claimed.current = key; return; }
+        // 早すぎた・送信中で送れなかった → 少し待って再試行
+        tryClaim(r && !r.ok && r.waitSeconds ? r.waitSeconds * 1000 + 300 : 2000);
+      }, delayMs);
+    };
+    tryClaim(Math.max(0, deadline + TIMEOUT_GRACE_SECONDS * 1000 + 300 - Date.now()));
+    return () => window.clearTimeout(timer);
+  }, [deadline, b.phase, b.round, matchNo, roomId, act]);
 
   const missing = b.topics.filter((t) => !data.statMap.has(t.statId));
   if (missing.length) {
@@ -717,22 +738,24 @@ function OnlineBattle({ view, act }: { view: OnlineView; act: Act }) {
   if (b.phase === 'select') {
     if (!b.mySelected) {
       if (!introDone) {
-        return <IntroScreen s={s} title={modeDef(view.mode).ja} back={back} onStart={() => { sound.play('confirm'); sessionStorage.setItem(introKey, '1'); setIntroDone(true); }} />;
+        return <IntroScreen s={s} title={modeDef(view.mode).ja} back={back} deadline={deadline} onStart={() => { sound.play('confirm'); sessionStorage.setItem(introKey, '1'); setIntroDone(true); }} />;
       }
-      return <SelectScreen key={`sel:${matchNo}`} s={s} player={me} transport={transport} back={back} />;
+      return <SelectScreen key={`sel:${matchNo}`} s={s} player={me} transport={transport} back={back} deadline={deadline} />;
     }
     return (
       <WaitScreen icon="🃏" testId="wait-select" s={s}
         title={b.opponentSelected ? t('まもなくバトル開始！', 'The battle starts soon!') : t(`${oppName} さんがカード編成中…`, `${oppName} is building a deck…`)}
         text={t('あなたの7枚は決定済みです。相手が選び終わるとバトルが始まります。', 'Your 7 cards are locked in. The battle starts when your opponent finishes.')}>
+        {!b.opponentSelected && <TimerBadge left={left} label={t('相手の残り時間', "Opponent's time")} />}
         {resign}
       </WaitScreen>
     );
   }
   if (b.phase === 'play') {
-    if (!b.myPending) return <PlayScreen key={`play:${matchNo}:${b.round}`} s={s} player={me} transport={transport} back={back} />;
+    if (!b.myPending) return <PlayScreen key={`play:${matchNo}:${b.round}`} s={s} player={me} transport={transport} back={back} deadline={deadline} />;
     return (
       <WaitScreen icon="🤔" testId="wait-play" s={s} title={t(`${oppName} さんがカード選択中…`, `${oppName} is choosing a card…`)} text={t(`あなたは「${data.country(b.myPending).ja}」で勝負します。相手が決めたら同時に公開！`, `You're playing ${data.country(b.myPending).ja}. Both cards are revealed once your opponent decides!`)}>
+        <TimerBadge left={left} label={t('相手の残り時間', "Opponent's time")} />
         {resign}
       </WaitScreen>
     );

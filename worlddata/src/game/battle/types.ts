@@ -56,6 +56,8 @@ export interface BattleState {
   recorded?: boolean;
   /** オンライン対戦：公開フェーズで「次へ」を押したか（両者そろうと次のラウンドへ） */
   acks?: [boolean, boolean];
+  /** オンライン対戦：選抜・カード選択の締め切り（ISO 時刻。サーバーが設定。公開フェーズ等では null） */
+  deadlineAt?: string | null;
 }
 
 export type BattleAction =
