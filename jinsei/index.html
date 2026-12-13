@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>人生コレクション100</title>
-  <meta name="description" content="これからやりたいことと、これまでに経験したことをコレクションする個人用アプリ。">
+  <title>人生スタンプラリー</title>
+  <meta name="description" content="これからやりたいことと、これまでに経験したことをスタンプのように集める個人用アプリ。">
   <meta name="theme-color" content="#fbf8f3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1c1a17" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="人生コレクション">
+  <meta name="apple-mobile-web-app-title" content="人生スタンプラリー">
   <meta name="format-detection" content="telephone=no">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -71,6 +71,15 @@
         <div id="timeline" class="timeline" hidden></div>
       </section>
 
+      <section id="stampView" hidden>
+        <div id="stampSummary" class="stamp-summary"></div>
+        <h2 class="section-title">コンプリート賞</h2>
+        <div id="awardGrid" class="award-grid"></div>
+        <button id="awardMore" class="text-btn award-more" type="button" hidden></button>
+        <h2 class="section-title">スタンプ帳</h2>
+        <div id="stampPages" class="stamp-pages"></div>
+      </section>
+
       <section id="allView" hidden>
         <ul id="allList" class="rows"></ul>
       </section>
@@ -109,7 +118,7 @@
           <li>Safari とホーム画面のアプリでは保存先が別です。ホーム画面に追加して使うのがおすすめです。</li>
           <li>ときどき（月に1回くらい）バックアップを作成しておくと安心です。</li>
         </ul>
-        <p class="version">人生コレクション100 v1.0.0</p>
+        <p class="version">人生スタンプラリー v1.2.0</p>
       </section>
     </main>
 
@@ -121,6 +130,10 @@
       <a href="#/memories" data-tab="memories">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
         <span>思い出</span>
+      </a>
+      <a href="#/stamps" data-tab="stamps">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3.5h5l-.8 6.5h-3.4z"/><path d="M5 14a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2.5H5z"/><path d="M4 20.5h16"/></svg>
+        <span>スタンプ帳</span>
       </a>
       <a href="#/all" data-tab="all">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -234,6 +247,31 @@
       <button id="gachaAgain" class="wide-btn" type="button">🎲 もう一回</button>
       <button id="gachaOpen" class="wide-btn primary" type="button">詳しく見る</button>
       <button class="text-btn" type="button" data-close>閉じる</button>
+    </div>
+  </dialog>
+
+  <!-- 達成のハンコ（タップで閉じる） -->
+  <dialog id="stampDialog" class="stamp-dialog" aria-label="スタンプを押しました">
+    <div class="stamp-stage">
+      <div id="stampHanko" class="hanko big">
+        <span class="hanko-top">達成</span>
+        <span id="stampEmoji" class="hanko-mid"></span>
+        <span id="stampDate" class="hanko-bottom"></span>
+      </div>
+    </div>
+    <p id="stampTitle" class="stamp-title"></p>
+    <p class="stamp-hint">タップで閉じる</p>
+  </dialog>
+
+  <!-- コンプリート賞 -->
+  <dialog id="awardDialog" class="center-dialog award-dialog">
+    <p class="award-label">コンプリート賞！</p>
+    <div id="awardMedal" class="award-medal"></div>
+    <p id="awardTitle" class="award-title"></p>
+    <p id="awardDesc" class="award-desc"></p>
+    <p id="awardNext" class="award-next" hidden></p>
+    <div class="dialog-actions">
+      <button id="awardOk" class="wide-btn primary" type="button">やったね！</button>
     </div>
   </dialog>
 

@@ -8,6 +8,10 @@ import {
 import * as store from './store.js';
 import { processPhoto } from './photo.js';
 import { createZip, readZip } from './zip.js';
+import {
+  computeAwards, newAwards, parseSeen, stampPages, stampTilt, becameStamp, stampItems,
+  CATEGORY_TIERS, TOTAL_GOALS,
+} from './stamps.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -19,6 +23,7 @@ function el(tag, className, text) {
 }
 
 const VIEW_MODE_KEY = 'jinsei.memMode';
+const AWARDS_SEEN_KEY = 'jinsei.awardsSeen'; // お祝いを見せた賞の id（端末ごと。消えても賞は項目から計算し直せる）
 const SNOOZE_DAYS = 7;
 
 const state = {
@@ -36,6 +41,7 @@ const state = {
   detailId: null,
   lastGachaId: null,
   exportFile: null,
+  showAllAwards: false,
 };
 
 function readPref(key) {
@@ -148,11 +154,12 @@ function photoBox(className, item, extraNodes = []) {
 const TITLES = {
   wish: 'やりたいこと',
   memories: '思い出',
+  stamps: 'スタンプ帳',
   all: 'すべて',
   archived: '保管中の項目',
   settings: '設定・バックアップ',
 };
-const TABS = ['wish', 'memories', 'all'];
+const TABS = ['wish', 'memories', 'stamps', 'all'];
 
 function parseRoute() {
   const name = location.hash.replace(/^#\/?/, '');
@@ -172,7 +179,7 @@ function onRoute() {
 
 function render() {
   const { route } = state;
-  document.title = route === 'wish' ? '人生コレクション100' : `${TITLES[route]} - 人生コレクション100`;
+  document.title = route === 'wish' ? '人生スタンプラリー' : `${TITLES[route]} - 人生スタンプラリー`;
   $('pageTitle').textContent = TITLES[route];
   const isTab = TABS.includes(route);
   $('backLink').hidden = isTab;
@@ -182,8 +189,8 @@ function render() {
     if (a.dataset.tab === route) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
-  $('filterBar').hidden = !isTab || !state.ready;
-  for (const v of ['wishView', 'memView', 'allView', 'archivedView', 'settingsView']) $(v).hidden = true;
+  $('filterBar').hidden = !isTab || !state.ready || route === 'stamps';
+  for (const v of ['wishView', 'memView', 'stampView', 'allView', 'archivedView', 'settingsView']) $(v).hidden = true;
   $('emptyText').hidden = true;
   $('archivedLink').hidden = true;
   $('pageCount').textContent = '';
@@ -192,6 +199,7 @@ function render() {
 
   if (route === 'wish') renderWish();
   else if (route === 'memories') renderMemories();
+  else if (route === 'stamps') renderStamps();
   else if (route === 'all') renderAll();
   else if (route === 'archived') renderArchived();
   else renderSettings();
@@ -398,6 +406,204 @@ function renderMemories() {
   if (!base.length) showEmpty('まだ思い出がありません。\nやりたいことを達成するか、＋から「過去に経験した」を選んで登録しましょう。');
   else if (!list.length) showEmpty('条件に合う思い出がありません');
   showArchivedLink();
+}
+
+// ---- スタンプ帳・コンプリート賞 ----
+
+/** ハンコに入れる日付（2024.2.3 / 2024.2 / 2024 / 1990年代） */
+function hankoDate(text) {
+  const d = parseFuzzyDate(text);
+  if (!d || d.precision === 'none') return '';
+  if (d.precision === 'decade') return `${d.year}年代`;
+  return [d.year, d.month, d.day].filter(Boolean).join('.');
+}
+
+/** ハンコ（代表写真があれば写真、なければカテゴリの絵文字） */
+function hanko(item, className = 'hanko') {
+  const h = el('div', className);
+  h.style.setProperty('--tilt', `${stampTilt(item.id)}deg`);
+  h.append(photoBox('hanko-face', item));
+  return h;
+}
+
+function stampCell(item) {
+  const b = el('button', 'stamp-cell');
+  b.type = 'button';
+  b.dataset.open = item.id;
+  b.setAttribute('aria-label', item.title);
+  b.append(hanko(item), el('span', 'stamp-name', item.title));
+  const date = hankoDate(item.date);
+  if (date) b.append(el('span', 'stamp-date', date));
+  return b;
+}
+
+function awardTile(a) {
+  const d = el('div', `award${a.earned ? ' earned' : ''}`);
+  d.append(el('span', 'award-icon', a.earned ? a.medal : (a.emoji || a.medal)));
+  const text = el('div', 'award-text');
+  text.append(el('span', 'award-name', a.title));
+  text.append(el('span', 'award-prog', a.earned ? '達成！' : `${a.count} / ${a.goal}`));
+  if (!a.earned) {
+    const bar = el('span', 'award-bar');
+    const fill = el('span');
+    fill.style.width = `${Math.round((a.count / a.goal) * 100)}%`;
+    bar.append(fill);
+    text.append(bar);
+  }
+  d.append(text);
+  return d;
+}
+
+/** 普段は「取った賞」と「次に目指す賞」だけを出す */
+function visibleAwards(awards) {
+  if (state.showAllAwards) return awards;
+  const out = [];
+  let totalNext = false;
+  for (const a of awards) {
+    if (a.earned) out.push(a);
+    else if (a.id.startsWith('total-') && !totalNext) { out.push(a); totalNext = true; }
+    else if (a.id === 'all-categories' && a.count > 0) out.push(a);
+    else if (a.category && a.count > 0 && !out.some((x) => x.category === a.category && !x.earned)) out.push(a);
+  }
+  return out;
+}
+
+function renderStamps() {
+  $('stampView').hidden = false;
+  const total = stampItems(state.items).length;
+  const awards = computeAwards(state.items);
+  const earned = awards.filter((a) => a.earned).length;
+  $('pageCount').textContent = `スタンプ ${total}個 ・ 賞 ${earned}個`;
+
+  const sum = $('stampSummary');
+  sum.textContent = '';
+  const big = el('div', 'summary-num');
+  big.append(el('strong', '', String(total)), el('span', '', '個'));
+  sum.append(el('span', 'summary-label', '集めたスタンプ'), big);
+
+  const grid = $('awardGrid');
+  grid.textContent = '';
+  grid.append(...visibleAwards(awards).map(awardTile));
+  const more = $('awardMore');
+  more.hidden = false;
+  more.textContent = state.showAllAwards ? '取った賞と次の目標だけ表示' : `すべての賞を見る（${earned} / ${awards.length}）`;
+
+  const pagesBox = $('stampPages');
+  pagesBox.textContent = '';
+  for (const pg of stampPages(state.items)) {
+    const page = el('section', 'stamp-page');
+    const head = el('div', 'stamp-page-head');
+    head.append(el('span', 'stamp-page-title', `${pg.emoji} ${pg.label}`));
+    head.append(el('span', 'stamp-page-count', `${pg.medals.join('')} ${pg.stamps.length}個`));
+    const cells = el('div', 'stamp-grid');
+    cells.append(...pg.stamps.map(stampCell));
+    for (let i = pg.stamps.length; i < pg.goal; i++) {
+      const empty = el('div', 'stamp-cell empty');
+      empty.append(el('div', 'hanko-slot', String(i + 1)));
+      cells.append(empty);
+    }
+    page.append(head, cells);
+    pagesBox.append(page);
+  }
+  if (!total) {
+    pagesBox.append(el('p', 'empty-inline', 'まだスタンプがありません。\nやりたいことを「達成した！」にすると、ここにハンコが押されます。'));
+  }
+}
+
+// 達成したときのハンコの演出。閉じたら resolve
+let stampResolve = null;
+let stampTimer = 0;
+
+function showStamp(item) {
+  return new Promise((resolve) => {
+    const dlg = $('stampDialog');
+    const h = $('stampHanko');
+    h.style.setProperty('--tilt', `${stampTilt(item.id)}deg`);
+    const mid = $('stampEmoji');
+    mid.textContent = '';
+    mid.append(photoBox('hanko-face', item));
+    $('stampDate').textContent = hankoDate(item.date) || '';
+    $('stampTitle').textContent = item.title;
+    h.classList.remove('press');
+    stampResolve = resolve;
+    dlg.showModal();
+    void h.offsetWidth; // アニメーションをやり直す
+    h.classList.add('press');
+    setTimeout(() => { if (navigator.vibrate) navigator.vibrate(35); }, 330);
+    clearTimeout(stampTimer);
+    stampTimer = setTimeout(() => { if (dlg.open) dlg.close(); }, 2600);
+  });
+}
+
+$('stampDialog').addEventListener('click', () => $('stampDialog').close());
+$('stampDialog').addEventListener('close', () => {
+  clearTimeout(stampTimer);
+  const r = stampResolve;
+  stampResolve = null;
+  if (r) r();
+});
+
+function readSeenAwards() {
+  return parseSeen(readPref(AWARDS_SEEN_KEY));
+}
+
+/** いま取っている賞をすべて「見せた」ことにする（初回起動・復元のとき。お祝いを大量に出さない） */
+function markAwardsSeen() {
+  const ids = computeAwards(state.items).filter((a) => a.earned).map((a) => a.id);
+  const seen = readSeenAwards() || [];
+  writePref(AWARDS_SEEN_KEY, JSON.stringify([...new Set([...seen, ...ids])]));
+}
+
+function nextTargetText(a) {
+  if (a.category) {
+    const t = CATEGORY_TIERS.find((x) => x.goal > a.goal);
+    return t ? `次は ${t.name}（${t.goal}個）を目指そう` : '';
+  }
+  if (a.id.startsWith('total-')) {
+    const t = TOTAL_GOALS.find((x) => x.goal > a.goal);
+    return t ? `次は「${t.title}」を目指そう` : '';
+  }
+  return '';
+}
+
+let awardResolve = null;
+
+function showAward(a) {
+  return new Promise((resolve) => {
+    $('awardMedal').textContent = a.medal;
+    $('awardTitle').textContent = a.title;
+    $('awardDesc').textContent = a.desc;
+    const next = nextTargetText(a);
+    $('awardNext').textContent = next;
+    $('awardNext').hidden = !next;
+    awardResolve = resolve;
+    const m = $('awardMedal');
+    m.classList.remove('pop');
+    $('awardDialog').showModal();
+    void m.offsetWidth;
+    m.classList.add('pop');
+  });
+}
+
+$('awardOk').addEventListener('click', () => $('awardDialog').close());
+$('awardDialog').addEventListener('close', () => {
+  const r = awardResolve;
+  awardResolve = null;
+  if (r) r();
+});
+
+/** 新しく取った賞があれば、1つずつお祝いする */
+async function celebrateAwards() {
+  const seen = readSeenAwards();
+  if (!seen) {
+    markAwardsSeen();
+    return;
+  }
+  const fresh = newAwards(computeAwards(state.items), seen);
+  if (!fresh.length) return;
+  writePref(AWARDS_SEEN_KEY, JSON.stringify([...seen, ...fresh.map((a) => a.id)]));
+  for (const a of fresh.slice(0, 3)) await showAward(a);
+  if (fresh.length > 3) toast(`ほかに${fresh.length - 3}個の賞を取りました。スタンプ帳で見られます`);
 }
 
 // ---- すべて・保管中 ----
@@ -853,8 +1059,10 @@ formEl.addEventListener('submit', async (e) => {
   $('formDialog').close();
   render();
   if (state.detailId === item.id) renderDetail();
-  if (current.mode === 'achieve') toast('おめでとうございます！思い出に追加しました');
-  else if (current.mode === 'new') toast(item.kind === 'done' ? '思い出に登録しました' : 'やりたいことに登録しました', '開く', () => openDetail(item.id));
+  if (becameStamp(base, item)) {
+    await showStamp(item);
+    await celebrateAwards();
+  } else if (current.mode === 'new') toast(item.kind === 'done' ? '思い出に登録しました' : 'やりたいことに登録しました', '開く', () => openDetail(item.id));
 });
 
 function discardForm() {
@@ -1186,7 +1394,7 @@ $('importFile').addEventListener('change', async (e) => {
   let backup;
   try {
     zip = readZip(new Uint8Array(await file.arrayBuffer()));
-    if (!zip.has(BACKUP_FILE)) throw new Error('人生コレクションのバックアップではありません');
+    if (!zip.has(BACKUP_FILE)) throw new Error('人生スタンプラリー（旧：人生コレクション）のバックアップではありません');
     backup = parseManifest(new TextDecoder().decode(await zip.read(BACKUP_FILE)), zip.has);
   } catch (err) {
     msg.textContent = `復元できません：${err.message || err}`;
@@ -1231,6 +1439,7 @@ $('importFile').addEventListener('change', async (e) => {
     state.meta.lastChangeAt = new Date().toISOString();
     forgetAllThumbs();
     msg.textContent = `復元しました（項目${items.length}件）。`;
+    markAwardsSeen();
     render();
   } catch (err) {
     msg.textContent = store.isQuotaError(err)
@@ -1245,11 +1454,15 @@ $('importFile').addEventListener('change', async (e) => {
 
 function bindEvents() {
   window.addEventListener('hashchange', onRoute);
-  for (const id of ['wishList', 'cardGrid', 'timeline', 'allList', 'archivedList']) $(id).addEventListener('click', onListClick);
+  for (const id of ['wishList', 'cardGrid', 'timeline', 'stampPages', 'allList', 'archivedList']) $(id).addEventListener('click', onListClick);
   $('searchInput').addEventListener('input', (e) => {
     const f = currentFilter();
     if (!f) return;
     f.query = e.target.value;
+    render();
+  });
+  $('awardMore').addEventListener('click', () => {
+    state.showAllAwards = !state.showAllAwards;
     render();
   });
   $('viewToggle').addEventListener('click', (e) => {
@@ -1274,6 +1487,7 @@ async function init() {
     const [lastBackupAt, lastChangeAt, snoozeUntil] = await Promise.all(['lastBackupAt', 'lastChangeAt', 'snoozeUntil'].map((k) => store.getMeta(k)));
     state.meta = { lastBackupAt, lastChangeAt, snoozeUntil };
     state.ready = true;
+    if (!readSeenAwards()) markAwardsSeen(); // 更新前から取っていた賞は、お祝いせずに記録だけ
     syncFilterBar();
     render();
     if (broken) toast(`読み込めない項目が${broken}件ありました（データは消さずに残しています）`);

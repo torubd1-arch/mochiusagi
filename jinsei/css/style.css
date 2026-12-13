@@ -730,3 +730,212 @@ dialog { color: var(--text); }
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
 }
 .toast-action { flex: none; border: 0; background: none; color: #ffb59f; font-weight: 800; padding: 4px 0; }
+
+/* ===== スタンプ帳・ハンコ・コンプリート賞 ===== */
+:root { --ink: #c7302a; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ff6a5c; } }
+
+#stampView { padding: 0 16px; }
+.stamp-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--accent-soft);
+}
+.summary-label { font-weight: 800; color: var(--sub); }
+.summary-num { color: var(--ink); font-weight: 800; }
+.summary-num strong { font-size: 40px; line-height: 1; font-variant-numeric: tabular-nums; }
+.summary-num span { margin-left: 2px; font-size: 16px; }
+
+/* 賞 */
+.award-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.award {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.award.earned { border: 1px solid var(--star); box-shadow: var(--shadow); }
+.award-icon { flex: none; font-size: 28px; line-height: 1; }
+.award:not(.earned) .award-icon { filter: grayscale(1); opacity: 0.45; }
+.award-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.award-name { font-size: 13px; font-weight: 800; line-height: 1.3; word-break: keep-all; overflow-wrap: anywhere; }
+.award-prog { font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.award.earned .award-prog { color: var(--star); font-weight: 800; }
+.award-bar { display: block; height: 4px; margin-top: 3px; border-radius: 2px; background: var(--surface-2); overflow: hidden; }
+.award-bar span { display: block; height: 100%; background: var(--accent); }
+.award-more { display: block; margin: 8px auto 0; color: var(--accent); font-weight: 700; }
+
+/* 台紙 */
+.stamp-pages { display: flex; flex-direction: column; gap: 14px; }
+.stamp-page {
+  padding: 12px 10px 14px;
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  background-image: radial-gradient(var(--line) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+.stamp-page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0 4px 8px;
+  border-bottom: 2px solid var(--line);
+}
+.stamp-page-title { font-weight: 800; }
+.stamp-page-count { flex: none; font-size: 14px; font-weight: 800; color: var(--ink); }
+.stamp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 6px; margin-top: 12px; }
+.stamp-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: center;
+}
+.stamp-name {
+  width: 100%;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.stamp-date { margin-top: -3px; font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.hanko-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border: 2px dashed var(--line);
+  border-radius: 50%;
+  color: var(--line);
+  font-size: 18px;
+  font-weight: 800;
+}
+.empty-inline { margin: 4px 0; color: var(--sub); white-space: pre-line; text-align: center; }
+
+/* ハンコ：二重の朱色の輪の中に写真か絵文字 */
+.hanko {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  padding: 5px;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  transform: rotate(var(--tilt, -6deg));
+  box-shadow: inset 0 0 0 2px var(--surface), inset 0 0 0 3.5px var(--ink);
+}
+.hanko-face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--accent-soft);
+  font-size: 30px;
+}
+.hanko-face img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.35) saturate(1.1);
+}
+
+/* 達成したときの大きなハンコ */
+.stamp-dialog {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.stamp-dialog[open] { display: flex; }
+.stamp-dialog::backdrop { background: rgba(251, 248, 243, 0.92); }
+@media (prefers-color-scheme: dark) {
+  .stamp-dialog::backdrop { background: rgba(28, 26, 23, 0.94); }
+}
+.stamp-stage { display: flex; align-items: center; justify-content: center; width: 260px; height: 260px; }
+.hanko.big {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 220px;
+  height: 220px;
+  padding: 24px 18px 30px;
+  border-width: 7px;
+  box-shadow: inset 0 0 0 4px var(--bg), inset 0 0 0 7px var(--ink);
+  color: var(--ink);
+  font-weight: 900;
+}
+.hanko-top { font-size: 24px; letter-spacing: 0.3em; margin-left: 0.3em; line-height: 1.2; }
+.hanko-mid { width: 84px; height: 84px; flex: none; }
+.hanko-mid .hanko-face { font-size: 52px; }
+.hanko-bottom { font-size: 17px; line-height: 1.2; font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.hanko.big.press { animation: hanko-press 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+@keyframes hanko-press {
+  0% { transform: scale(2.6) rotate(calc(var(--tilt) - 25deg)); opacity: 0; }
+  55% { transform: scale(0.9) rotate(var(--tilt)); opacity: 1; }
+  70% { transform: scale(1.04) rotate(var(--tilt)); }
+  100% { transform: scale(1) rotate(var(--tilt)); opacity: 1; }
+}
+.stamp-title {
+  max-width: calc(100% - 48px);
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  text-align: center;
+  overflow-wrap: anywhere;
+  animation: fade-up 0.4s 0.45s ease-out both;
+}
+.stamp-hint { margin: 0; font-size: 13px; color: var(--sub); animation: fade-up 0.4s 0.8s ease-out both; }
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* 賞のお祝い */
+.award-dialog { text-align: center; }
+.award-label { margin: 0; font-weight: 800; color: var(--accent); letter-spacing: 0.1em; }
+.award-medal { font-size: 84px; line-height: 1.2; margin: 6px 0; }
+.award-medal.pop { animation: medal-pop 0.6s cubic-bezier(0.2, 0.8, 0.3, 1.3) both; }
+@keyframes medal-pop {
+  0% { transform: scale(0) rotate(-30deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+.award-title { margin: 0; font-size: 22px; font-weight: 800; overflow-wrap: anywhere; }
+.award-desc { margin: 6px 0 0; color: var(--sub); }
+.award-next { margin: 10px 0 0; font-size: 14px; font-weight: 700; color: var(--accent); }
+.award-dialog .dialog-actions { margin-top: 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hanko.big.press, .award-medal.pop, .stamp-title, .stamp-hint { animation: none; }
+}

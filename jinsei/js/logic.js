@@ -302,7 +302,7 @@ export function parseManifest(json, hasFile) {
   } catch {
     throw new Error('バックアップの data.json が読み取れません');
   }
-  if (!data || data.app !== APP_ID) throw new Error('人生コレクションのバックアップではありません');
+  if (!data || data.app !== APP_ID) throw new Error('人生スタンプラリー（旧：人生コレクション）のバックアップではありません');
   if (data.version !== DATA_VERSION) throw new Error('対応していないバージョンのバックアップです');
   if (!Array.isArray(data.items) || !Array.isArray(data.photos)) throw new Error('バックアップの形式が正しくありません');
 

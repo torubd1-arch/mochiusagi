@@ -1,6 +1,6 @@
 // オフライン用の Service Worker。
 // 配信ファイルを変更したら CACHE_VERSION を上げること（上げると次回起動時に新しい版へ切り替わる）。
-const CACHE_VERSION = 'jinsei-v1.0.0';
+const CACHE_VERSION = 'jinsei-v1.2.0';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   './js/store.js',
   './js/photo.js',
   './js/zip.js',
+  './js/stamps.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',

@@ -1,8 +1,8 @@
 {
   "name": "jinsei-collection",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
-  "description": "人生コレクション100（やりたいことと経験したことをコレクションする個人用アプリ）",
+  "description": "人生スタンプラリー（やりたいことと経験したことをスタンプのように集める個人用アプリ）",
   "type": "module",
   "scripts": {
     "test": "node --test \"tests/*.test.js\"",
