@@ -172,7 +172,7 @@ function onRoute() {
 
 function render() {
   const { route } = state;
-  document.title = route === 'wish' ? '人生コレクション100' : `${TITLES[route]} - 人生コレクション100`;
+  document.title = route === 'wish' ? '人生スタンプラリー' : `${TITLES[route]} - 人生スタンプラリー`;
   $('pageTitle').textContent = TITLES[route];
   const isTab = TABS.includes(route);
   $('backLink').hidden = isTab;
@@ -1186,7 +1186,7 @@ $('importFile').addEventListener('change', async (e) => {
   let backup;
   try {
     zip = readZip(new Uint8Array(await file.arrayBuffer()));
-    if (!zip.has(BACKUP_FILE)) throw new Error('人生コレクションのバックアップではありません');
+    if (!zip.has(BACKUP_FILE)) throw new Error('人生スタンプラリー（旧：人生コレクション）のバックアップではありません');
     backup = parseManifest(new TextDecoder().decode(await zip.read(BACKUP_FILE)), zip.has);
   } catch (err) {
     msg.textContent = `復元できません：${err.message || err}`;
