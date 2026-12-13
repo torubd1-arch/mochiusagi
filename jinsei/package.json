@@ -1,6 +1,6 @@
 {
   "name": "jinsei-collection",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "人生スタンプラリー（やりたいことと経験したことをスタンプのように集める個人用アプリ）",
   "type": "module",
