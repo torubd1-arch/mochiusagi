@@ -268,3 +268,51 @@ test('順番の移動と検証', () => {
   assert.equal(L.isValidOrder(g.rosterSnapshot, g), true);
   assert.equal(L.isValidOrder(g.rosterSnapshot, { ...g, teamOrder: ['A', 'A'] }), false);
 });
+
+test('点数の直接入力：ピンの記録なしで得点し、50点超過・勝利・ミスのリセットも同じ規則', () => {
+  const P = (points) => ({ type: 'score', points });
+  const game = makeGame({ A: ['A1'], B: ['B1'] });
+  const { records, state } = play(game, [MISS, S(1), P(12), S(1)]);
+  const r = records[2];
+  assert.deepEqual(r.selectedPins, []);
+  assert.equal(r.earnedPoints, 12);
+  assert.equal(r.missesAfter, 0); // 得点でミスの連続はリセット
+  assert.equal(state.teams.A.score, 12);
+
+  // 50点超過は25点、ちょうど50点で勝利
+  const over = play(game, vsB([P(12), P(12), P(12), P(12), P(12)]).slice(0, 9));
+  assert.equal(over.state.teams.A.score, 25);
+  const win = play(game, vsB([P(12), P(12), P(12), P(12), P(2)]).slice(0, 9));
+  assert.equal(win.outcome.win, true);
+
+  // 範囲外・小数・指定なしは拒否
+  for (const bad of [P(0), P(13), P(2.5), { type: 'score' }, { type: 'score', pins: [] }]) {
+    assert.throws(() => L.evaluateThrow(game, L.createInitialState(game), bad), L.LogicError);
+  }
+  // ピンが指定されていればピンを優先
+  const both = L.evaluateThrow(game, L.createInitialState(game), { type: 'score', pins: [3, 4], points: 9 });
+  assert.equal(both.record.earnedPoints, 2);
+});
+
+test('点数の直接入力を含む履歴を再計算できる', () => {
+  const game = makeGame({ A: ['A1'], B: ['B1'] });
+  const inputs = [{ type: 'score', points: 7 }, S(5, 6), MISS, { type: 'score', points: 11 }];
+  const { records, state } = play(game, inputs);
+  assert.deepEqual(L.replay(game, records), state);
+  assert.equal(L.isDirectPoints(records[0]), true);
+  assert.equal(L.isDirectPoints(records[1]), false);
+  assert.equal(L.isDirectPoints(records[2]), false);
+});
+
+test('手番の「第何投」は選手ごとに数える', () => {
+  const game = makeGame({ A: ['A1', 'A2'], B: ['B1'] });
+  const seen = [];
+  let state = L.createInitialState(game);
+  for (let i = 0; i < 6; i++) {
+    const turn = L.currentTurn(game, state);
+    seen.push(`${turn.memberId}:${turn.memberThrowNumber}`);
+    state = L.evaluateThrow(game, state, S(1)).state;
+  }
+  // A1・B1・A2・B1・A1・B1 の順。B1は1人チームなので毎回進む
+  assert.deepEqual(seen, ['A1:1', 'B1:1', 'A2:1', 'B1:2', 'A1:2', 'B1:3']);
+});

@@ -127,7 +127,9 @@ function validateGame(g, throws, where) {
     if (t.sequence !== i + 1) fail(`${where}：投擲番号が連続していません`);
     if (!L.THROW_TYPES.includes(t.type)) fail(`${where}：投擲の種別が不正です`);
     if (!Array.isArray(t.selectedPins)) fail(`${where}：ピンの記録が不正です`);
-    if (t.type === 'score' ? !L.isValidPins(t.selectedPins) : t.selectedPins.length !== 0) fail(`${where}：ピンの記録が不正です`);
+    // 得点はピンの記録か、点数の直接入力（ピンの記録なし・1〜12点）のどちらか
+    const scoreOk = t.selectedPins.length > 0 ? L.isValidPins(t.selectedPins) : L.isValidPoints(t.earnedPoints);
+    if (t.type === 'score' ? !scoreOk : t.selectedPins.length !== 0) fail(`${where}：ピンの記録が不正です`);
   });
 
   // 投擲履歴を再計算し、記録された値と一致するか確認する
@@ -135,7 +137,7 @@ function validateGame(g, throws, where) {
   for (const t of sorted) {
     let r;
     try {
-      r = L.evaluateThrow(g, state, { type: t.type, pins: t.selectedPins });
+      r = L.evaluateThrow(g, state, L.inputOfRecord(t));
     } catch {
       fail(`${where}：投擲履歴を再現できません`);
     }
