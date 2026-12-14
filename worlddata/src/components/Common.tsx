@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { useApp } from '../app/context';
 import { canGoBack, href } from '../app/router';
 import { conditionText, formatValue } from '../data/format';
@@ -31,7 +32,9 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
     return () => window.removeEventListener('keydown', on);
   }, [open, onClose]);
   if (!open) return null;
-  return (
+  // body 直下に出す。上部バー（.topbar）の backdrop-filter の中に置くと、
+  // position: fixed がバーの枠に閉じ込められて小さく切れて表示されるため。
+  return createPortal(
     <div className="modal-back" onClick={onClose} role="presentation">
       <div className="modal" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
@@ -40,7 +43,8 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
         </div>
         <div className="modal-body">{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
