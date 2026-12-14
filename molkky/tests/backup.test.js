@@ -4,7 +4,7 @@ import { MemoryStore } from '../js/store.js';
 import * as Svc from '../js/service.js';
 import * as L from '../js/logic.js';
 import * as B from '../js/backup.js';
-import { sessionToCsv, neutralizeFormula } from '../js/format.js';
+import { sessionToCsv, neutralizeFormula, rosterLookup, describeThrow } from '../js/format.js';
 import { makeTeams, S, MISS, FF } from './helpers.js';
 
 async function sampleStore() {
@@ -101,4 +101,48 @@ test('CSV：BOM付き、エスケープ、数式注入対策、投擲行と結�
   assert.ok(csv.includes(',ー,'));
   assert.equal(neutralizeFormula('-1'), "'-1");
   assert.equal(neutralizeFormula('太郎'), '太郎');
+});
+
+test('点数の直接入力を含むデータの出力・取り込み・CSV', async () => {
+  const store = new MemoryStore();
+  const teams = makeTeams({ A: ['A1'], B: ['B1'] });
+  const { session, game } = await Svc.createSession(store, { name: '簡易', teams, order: L.defaultOrder(teams) });
+  const ctl = new Svc.GameController(store, session, game, []);
+  for (const i of [{ type: 'score', points: 9 }, S(2), MISS]) await ctl.submit(i, ctl.state.sequence + 1);
+
+  const data = B.buildExport(await store.getAll());
+  const fresh = new MemoryStore();
+  assert.equal((await B.importData(fresh, structuredClone(data))).status, 'imported');
+  assert.deepEqual(await fresh.getAll(), await store.getAll());
+
+  // 点数入力の得点が範囲外なら取り込まない
+  const bad = structuredClone(data);
+  const direct = bad.throws.find((t) => t.type === 'score' && t.selectedPins.length === 0);
+  direct.earnedPoints = 13;
+  assert.throws(() => B.validateData(bad), B.ImportError);
+
+  const bundle = await Svc.loadSessionBundle(store, session.id);
+  const csv = sessionToCsv(bundle.session, bundle.games, bundle.throwsByGame);
+  assert.ok(csv.includes(',得点,,9,9,'));
+});
+
+test('履歴の文言とCSVの投擲番号は選手ごとに数え、通し番号は末尾の列に残す', async () => {
+  const store = new MemoryStore();
+  const teams = makeTeams({ A: ['A1', 'A2'], B: ['B1'] });
+  const { session, game } = await Svc.createSession(store, { name: '番号', teams, order: L.defaultOrder(teams) });
+  const ctl = new Svc.GameController(store, session, game, []);
+  for (const i of [S(1), S(2), S(3), S(4), S(5)]) await ctl.submit(i, ctl.state.sequence + 1);
+  // 順番：A1, B1, A2, B1, A1
+  const lookup = rosterLookup(ctl.game);
+  assert.deepEqual(ctl.throws.map((t) => describeThrow(t, lookup).split('／').slice(0, 3).join('／')), [
+    '第1投／チームA／A1', '第1投／チームB／B1', '第1投／チームA／A2', '第2投／チームB／B1', '第2投／チームA／A1',
+  ]);
+
+  const bundle = await Svc.loadSessionBundle(store, session.id);
+  const lines = sessionToCsv(bundle.session, bundle.games, bundle.throwsByGame).slice(1).split('\r\n').filter(Boolean);
+  const header = lines[0].split(',');
+  const throwRows = lines.filter((l) => l.startsWith('throw,')).map((l) => l.split(','));
+  assert.deepEqual(throwRows.map((r) => r[header.indexOf('投擲番号')]), ['1', '1', '1', '2', '2']);
+  assert.deepEqual(throwRows.map((r) => r[header.indexOf('通し番号')]), ['1', '2', '3', '4', '5']);
+  for (const l of lines) assert.equal(l.split(',').length, header.length);
 });

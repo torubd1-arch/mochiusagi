@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.1.2';
+const APP_VERSION = '1.2.3';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -16,6 +16,26 @@ const PIN_LAYOUT = [
   [[3, -1], [10, 0], [4, 1]],
   [[1, -0.5], [2, 0.5]],
 ];
+
+const INPUT_MODE_KEY = 'molkky-input-mode';
+const POINT_NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+
+/** 前回使った入力方法（端末ごとに記憶する） */
+function loadInputMode() {
+  try {
+    return localStorage.getItem(INPUT_MODE_KEY) === 'points' ? 'points' : 'pins';
+  } catch {
+    return 'pins';
+  }
+}
+
+function saveInputMode(mode) {
+  try {
+    localStorage.setItem(INPUT_MODE_KEY, mode);
+  } catch {
+    // 保存できなくても入力には影響しない
+  }
+}
 
 const root = document.getElementById('app');
 const live = document.getElementById('live');
@@ -29,6 +49,8 @@ const ui = {
   order: null,
   ctl: null,
   selected: new Set(),
+  points: null, // 点数入力モードで選んだ点数（1〜12）
+  inputMode: loadInputMode(), // 'pins'（ピンを選ぶ）か 'points'（点数を直接入力）
   restoredType: null,
   notice: null,
   saveError: null,
@@ -260,6 +282,7 @@ async function resumeActive() {
     const game = bundle.games[bundle.games.length - 1];
     ui.ctl = new Svc.GameController(ui.store, bundle.session, game, bundle.throwsByGame[game.id]);
     ui.selected = new Set();
+    ui.points = null;
     ui.restoredType = null;
     ui.notice = null;
     if (game.status === 'completed') await openGameEnd();
@@ -464,6 +487,7 @@ async function startGameFromOrder() {
   ui.activeSession = result.session;
   ui.ctl = new Svc.GameController(ui.store, result.session, result.game, []);
   ui.selected = new Set();
+  ui.points = null;
   ui.restoredType = null;
   ui.notice = null;
   ui.saveError = null;
@@ -482,6 +506,7 @@ async function backToOrderFromPlay() {
   if (!r) return;
   const order = { teamOrder: [...game.teamOrder], memberOrders: JSON.parse(JSON.stringify(game.memberOrders)) };
   ui.selected = new Set();
+  ui.points = null;
   ui.notice = null;
   ui.saveError = null;
   if (!r.session) {
@@ -541,7 +566,11 @@ function screenPlay() {
   const cur = state.teams[turn.teamId];
   const locked = !ctl.canInput();
   const pins = [...ui.selected].sort((a, b) => a - b);
-  const pv = pins.length ? ctl.preview({ type: 'score', pins }) : null;
+  const byPoints = ui.inputMode === 'points';
+  const input = byPoints
+    ? (ui.points ? { type: 'score', points: ui.points } : null)
+    : (pins.length ? { type: 'score', pins } : null);
+  const pv = input ? ctl.preview(input) : null;
   const last = ctl.throws[ctl.throws.length - 1];
 
   return h(
@@ -576,8 +605,8 @@ function screenPlay() {
     ),
     // 2〜3. 現在の手番と得点
     h('section', { class: 'turn', style: teamColor(colorIdx.get(turn.teamId)), 'aria-live': 'polite' },
-      h('div', { class: 'turn-who' }, `${lookup.team(turn.teamId)} ／ ${lookup.member(turn.memberId)}さんの番`),
-      h('div', { class: 'turn-sub' }, '現在 ', h('strong', null, `${cur.score}点`), `　あと${L.TARGET_SCORE - cur.score}点で50点`, h('span', { class: 'muted small' }, `（第${turn.sequence}投）`)),
+      h('div', { class: 'turn-who' }, `${lookup.team(turn.teamId)} ／ ${lookup.member(turn.memberId)}さんの番`, h('span', { class: 'turn-count' }, `第${turn.memberThrowNumber}投`)),
+      h('div', { class: 'turn-sub' }, '現在 ', h('strong', null, `${cur.score}点`), `　あと${L.TARGET_SCORE - cur.score}点で50点`),
       cur.misses === L.MISS_LIMIT - 1 && h('div', { class: 'badge badge-danger', style: 'margin-top:4px' }, '連続ミス2回：次のミスで失格'),
     ),
     ui.saveError && h('div', { class: 'banner banner-error stack', role: 'alert' },
@@ -589,7 +618,74 @@ function screenPlay() {
       ),
     ),
     ui.notice && h('div', { class: `banner banner-${ui.notice.kind}`, role: 'status' }, ui.notice.text),
-    // 4. スキットル選択
+    // 4. 入力方法の切り替えと入力欄
+    inputModeSwitch(locked),
+    byPoints ? pointsPad(locked) : pinsPad(locked),
+    // 5. プレビュー
+    h('section', { class: `preview ${pv ? 'has' : ''}`, 'aria-live': 'polite', 'aria-label': '今回の得点' },
+      pv ? previewContent(input, pv) : h('p', { class: 'muted' }, byPoints ? '点数を選ぶと確定後の累計が表示されます' : '番号を選ぶと今回の得点が表示されます'),
+    ),
+    // 6. 操作
+    h('section', { class: `actions ${byPoints ? 'actions-2' : ''}` },
+      h('button', {
+        class: 'btn btn-primary btn-lg decide', type: 'button', disabled: locked || !input, 'data-fk': 'decide',
+        onclick: () => input && decide(input),
+      }, input ? `得点を決定（${pv ? pv.record.earnedPoints : 0}点）` : '得点を決定'),
+      h('button', {
+        class: 'btn', type: 'button', disabled: locked || !!input, 'data-fk': 'miss',
+        title: input ? '選択を解除してから押してください' : null,
+        onclick: () => decide({ type: 'miss' }),
+      }, 'ミス（0点）', ui.restoredType === 'miss' && h('span', { class: 'restored-tag' }, '取消前')),
+      !byPoints && h('button', {
+        class: 'btn', type: 'button', disabled: locked, 'data-fk': 'invert',
+        title: '選択中の番号と未選択の番号を入れ替えます',
+        onclick: invertSelection,
+      }, '選択反転'),
+      h('button', {
+        class: 'btn', type: 'button', disabled: locked || !input, 'data-fk': 'clear',
+        onclick: () => { ui.selected.clear(); ui.points = null; render(); },
+      }, '選択解除'),
+    ),
+    input && h('p', { class: 'small muted center' }, 'ミスを記録するには選択を解除してください'),
+    // 7. 直近と取り消し
+    h('section', { class: 'recent' },
+      h('div', { class: 'recent-text' }, last ? `直近：${F.describeThrow(last, lookup)}` : 'まだ投擲はありません'),
+      h('div', { class: 'recent-actions' },
+        ctl.throws.length === 0
+          ? h('button', { class: 'btn btn-sm', type: 'button', disabled: locked, onclick: backToOrderFromPlay }, '← 戻る')
+          : h('button', { class: 'btn btn-sm', type: 'button', disabled: !ctl.canUndo(), onclick: undoLast }, '1投戻す'),
+        h('button', { class: 'btn btn-sm', type: 'button', onclick: () => openGameDetail(ctl.session.id, game.id, 'play') }, 'スコア表'),
+        h('button', { class: 'btn btn-sm', type: 'button', onclick: () => openSessionDetail(ctl.session.id, 'play') }, '対戦の記録'),
+      ),
+    ),
+  );
+}
+
+/** 「ピンで入力」「点数で入力」の切り替え */
+function inputModeSwitch(locked) {
+  const opt = (mode, label) => h('button', {
+    class: 'seg-btn', type: 'button', role: 'radio', 'aria-checked': ui.inputMode === mode ? 'true' : 'false',
+    disabled: locked, 'data-fk': `mode-${mode}`, onclick: () => setInputMode(mode),
+  }, label);
+  return h('div', { class: 'seg', role: 'radiogroup', 'aria-label': '入力方法' },
+    opt('pins', 'ピンで入力'),
+    opt('points', '点数で入力'),
+  );
+}
+
+function setInputMode(mode) {
+  if (ui.inputMode === mode || !ui.ctl.canInput()) return;
+  ui.inputMode = mode;
+  saveInputMode(mode);
+  ui.selected = new Set();
+  ui.points = null;
+  ui.restoredType = null;
+  render();
+}
+
+/** ピンの配置どおりに番号を並べた入力欄 */
+function pinsPad(locked) {
+  return [
     h('p', { class: 'pin-hint' }, '得点として数えるピンを選択'),
     h('div', { class: 'pin-legend', 'aria-hidden': 'true' }, '↑ 奥'),
     h('div', { class: 'pins', role: 'group', 'aria-label': 'スキットル（ピン）の番号' },
@@ -605,49 +701,35 @@ function screenPlay() {
       ),
     ),
     h('div', { class: 'pin-legend', 'aria-hidden': 'true' }, '↓ 投擲者側'),
-    // 5. プレビュー
-    h('section', { class: `preview ${pv ? 'has' : ''}`, 'aria-live': 'polite', 'aria-label': '今回の得点' },
-      pv ? previewContent(pins, pv) : h('p', { class: 'muted' }, '番号を選ぶと今回の得点が表示されます'),
-    ),
-    // 6. 操作
-    h('section', { class: 'actions' },
-      h('button', {
-        class: 'btn btn-primary btn-lg decide', type: 'button', disabled: locked || pins.length === 0, 'data-fk': 'decide',
-        onclick: () => decide({ type: 'score', pins: [...ui.selected] }),
-      }, pins.length ? `得点を決定（${pv ? pv.record.earnedPoints : 0}点）` : '得点を決定'),
-      h('button', {
-        class: 'btn', type: 'button', disabled: locked || pins.length > 0, 'data-fk': 'miss',
-        title: pins.length ? '選択を解除してから押してください' : null,
-        onclick: () => decide({ type: 'miss' }),
-      }, 'ミス（0点）', ui.restoredType === 'miss' && h('span', { class: 'restored-tag' }, '取消前')),
-      h('button', {
-        class: 'btn', type: 'button', disabled: locked, 'data-fk': 'invert',
-        title: '選択中の番号と未選択の番号を入れ替えます',
-        onclick: invertSelection,
-      }, '選択反転'),
-      h('button', {
-        class: 'btn', type: 'button', disabled: locked || pins.length === 0, 'data-fk': 'clear',
-        onclick: () => { ui.selected.clear(); render(); },
-      }, '選択解除'),
-    ),
-    pins.length > 0 && h('p', { class: 'small muted center' }, 'ミスを記録するには選択を解除してください'),
-    // 7. 直近と取り消し
-    h('section', { class: 'recent' },
-      h('div', { class: 'recent-text' }, last ? `直近：${F.describeThrow(last, lookup)}` : 'まだ投擲はありません'),
-      h('div', { class: 'recent-actions' },
-        ctl.throws.length === 0
-          ? h('button', { class: 'btn btn-sm', type: 'button', disabled: locked, onclick: backToOrderFromPlay }, '← 戻る')
-          : h('button', { class: 'btn btn-sm', type: 'button', disabled: !ctl.canUndo(), onclick: undoLast }, '1投戻す'),
-        h('button', { class: 'btn btn-sm', type: 'button', onclick: () => openGameDetail(ctl.session.id, game.id, 'play') }, 'スコア表'),
-        h('button', { class: 'btn btn-sm', type: 'button', onclick: () => openSessionDetail(ctl.session.id, 'play') }, '対戦の記録'),
-      ),
-    ),
-  );
+  ];
 }
 
-function previewContent(pins, pv) {
+/** 点数（1〜12）を直接選ぶ入力欄。ピンの記録は残らない */
+function pointsPad(locked) {
+  return [
+    h('p', { class: 'pin-hint' }, '今回の得点を選択'),
+    h('div', { class: 'points-pad', role: 'radiogroup', 'aria-label': '今回の得点' },
+      POINT_NUMBERS.map((n) => h('button', {
+        class: 'pt', type: 'button', role: 'radio', 'aria-checked': ui.points === n ? 'true' : 'false',
+        'aria-label': `${n}点`, disabled: locked, 'data-fk': `pt-${n}`,
+        onclick: () => selectPoints(n),
+      }, String(n))),
+    ),
+    h('p', { class: 'small muted center' }, '1本倒したらその番号、2本以上なら倒した本数'),
+  ];
+}
+
+function selectPoints(n) {
+  if (!ui.ctl.canInput()) return;
+  ui.points = ui.points === n ? null : n;
+  ui.restoredType = null;
+  render();
+}
+
+function previewContent(input, pv) {
   const r = pv.record;
-  const head = pins.length === 1 ? `${pins[0]}番 → ${r.earnedPoints}点` : `${pins.length}本 → ${r.earnedPoints}点`;
+  const pins = input.pins ?? [];
+  const head = pins.length === 0 ? `${r.earnedPoints}点` : pins.length === 1 ? `${pins[0]}番 → ${r.earnedPoints}点` : `${pins.length}本 → ${r.earnedPoints}点`;
   return [
     h('div', { class: 'preview-main' }, head),
     h('div', null, `確定後の累計 ${r.scoreBefore} → ${r.scoreAfter}点`, pins.length > 1 ? h('span', { class: 'small muted' }, `（${pins.join('・')}）`) : null),
@@ -673,6 +755,49 @@ async function decide(input) {
   handleSaveResult(await pending);
 }
 
+/**
+ * 失格の演出。画面の描き直しに巻き込まれないよう body 直下に重ねる。
+ * 読み上げは announce が担うので、演出そのものは支援技術から隠す。タップで閉じられる。
+ */
+function showEliminationFx(teamName, colorIndex) {
+  document.querySelector('.fx-out')?.remove();
+  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const shards = reduce ? [] : Array.from({ length: 14 }, (_, i) => {
+    const angle = (360 / 14) * i + Math.random() * 12;
+    const dist = 120 + Math.random() * 120;
+    return h('span', {
+      class: 'fx-shard',
+      style: `--dx:${Math.cos((angle * Math.PI) / 180) * dist}px;--dy:${Math.sin((angle * Math.PI) / 180) * dist}px;--r:${Math.round(Math.random() * 360)}deg`,
+    });
+  });
+  const el = h('div', { class: `fx-out ${reduce ? 'reduce' : ''}`, style: teamColor(colorIndex), 'aria-hidden': 'true' },
+    h('div', { class: 'fx-out-flash' }),
+    shards,
+    h('div', { class: 'fx-out-body' },
+      h('div', { class: 'fx-out-team' }, teamName),
+      h('div', { class: 'fx-out-stamp' }, '失格'),
+      h('div', { class: 'fx-out-sub' }, '3回連続ミス'),
+    ),
+  );
+  let closed = false;
+  const close = () => {
+    if (closed) return;
+    closed = true;
+    el.classList.add('closing');
+    setTimeout(() => el.remove(), 250);
+  };
+  el.addEventListener('click', close);
+  document.body.append(el);
+  if (!reduce) {
+    document.body.classList.remove('fx-shake');
+    void document.body.offsetWidth; // 連続で失格したときもアニメーションをやり直す
+    document.body.classList.add('fx-shake');
+    setTimeout(() => document.body.classList.remove('fx-shake'), 600);
+    navigator.vibrate?.([90, 50, 200]);
+  }
+  setTimeout(close, 2400);
+}
+
 async function retrySave() {
   const pending = ui.ctl.retry();
   render();
@@ -689,13 +814,17 @@ function handleSaveResult(r) {
   const ctl = ui.ctl;
   if (r.status === 'saved') {
     ui.selected = new Set();
+    ui.points = null;
     ui.restoredType = null;
     ui.saveError = null;
     ui.notice = null;
     const lookup = F.rosterLookup(ctl.game);
     const t = r.record;
     let msg = `${lookup.team(t.teamId)} ${F.pinsLabel(t)} ${t.earnedPoints}点、累計${t.scoreAfter}点。`;
-    if (t.eliminatedAfter) msg += '失格。';
+    if (t.eliminatedAfter) {
+      msg += '失格。';
+      showEliminationFx(lookup.team(t.teamId), teamColorIndex(ctl.session).get(t.teamId));
+    }
     if (r.outcome.finished) {
       announce(`${msg}ゲーム終了`);
       openGameEnd();
@@ -745,16 +874,22 @@ async function undoLast() {
   }
   const u = r.undone;
   ui.saveError = null;
-  if (u.type === 'score') {
+  ui.selected = new Set();
+  ui.points = null;
+  ui.restoredType = null;
+  if (L.isDirectPoints(u)) {
+    // 点数入力の投擲は点数入力モードで戻す（記憶している入力方法は変えない）
+    ui.inputMode = 'points';
+    ui.points = u.earnedPoints;
+  } else if (u.type === 'score') {
+    ui.inputMode = 'pins';
     ui.selected = new Set(u.selectedPins);
-    ui.restoredType = null;
   } else {
-    ui.selected = new Set();
     ui.restoredType = u.type;
   }
   ui.notice = {
     kind: 'info',
-    text: `取り消しました（${F.describeThrow(u, lookup)}）。${u.type === 'score' ? '番号を選択し直した状態です。' : `「${F.TYPE_LABEL[u.type]}」でした。`}修正して決定してください。`,
+    text: `取り消しました（${F.describeThrow(u, lookup)}）。${u.type === 'score' ? (L.isDirectPoints(u) ? '点数を選択し直した状態です。' : '番号を選択し直した状態です。') : `「${F.TYPE_LABEL[u.type]}」でした。`}修正して決定してください。`,
   };
   announce('1投取り消しました');
   go('play');

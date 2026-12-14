@@ -35,6 +35,11 @@ export function isValidPins(pins) {
   return true;
 }
 
+/** 点数を直接入力したときの値（1〜12の整数）として正しいか */
+export function isValidPoints(points) {
+  return Number.isInteger(points) && points >= 1 && points <= 12;
+}
+
 /** 1本なら番号、2本以上なら本数 */
 export function pointsForPins(pins) {
   return pins.length === 1 ? pins[0] : pins.length;
@@ -54,7 +59,17 @@ function cloneState(s) {
   return { ...s, teams };
 }
 
-/** 現在の手番（チーム・予定選手・そのチームの何投目か） */
+/** チームの何投目か（teamTurnNumber）から、その選手にとって何投目かを求める（チーム内は選手が順番に投げる） */
+export function memberThrowNumber(memberCount, teamTurnNumber) {
+  return Math.floor((teamTurnNumber - 1) / memberCount) + 1;
+}
+
+/** 投擲記録が、投げた選手にとって何投目か */
+export function memberThrowNumberOf(game, t) {
+  return memberThrowNumber(game.memberOrders[t.teamId].length, t.teamTurnNumber);
+}
+
+/** 現在の手番（チーム・予定選手・そのチームの何投目か・その選手の何投目か） */
 export function currentTurn(game, state) {
   if (state.finished) return null;
   const teamId = game.teamOrder[state.currentPos];
@@ -64,13 +79,16 @@ export function currentTurn(game, state) {
     teamId,
     memberId: members[t.throwsMade % members.length],
     teamTurnNumber: t.throwsMade + 1,
+    // その選手にとって何投目か（チーム内で選手が順番に投げるため、チームの投擲数から求まる）
+    memberThrowNumber: memberThrowNumber(members.length, t.throwsMade + 1),
     sequence: state.sequence + 1,
   };
 }
 
 /**
  * 1投を評価する（仕様6.2の優先順）。状態は変更せず、新しい状態と投擲記録を返す。
- * input: { type: 'score'|'miss'|'footFault', pins?: number[] }
+ * input: { type: 'score'|'miss'|'footFault', pins?: number[], points?: number }
+ * 得点は pins（倒したピン）か points（点数の直接入力。記録上は selectedPins が空）のどちらかで指定する。
  */
 export function evaluateThrow(game, state, input) {
   if (state.finished) throw new LogicError('ゲームはすでに終了しています');
@@ -87,9 +105,15 @@ export function evaluateThrow(game, state, input) {
   let footFaultReset = false;
 
   if (type === 'score') {
-    if (!isValidPins(input.pins)) throw new LogicError('ピンの選択が不正です');
-    pins = [...input.pins].sort((a, b) => a - b);
-    earned = pointsForPins(pins);
+    if (Array.isArray(input.pins) && input.pins.length > 0) {
+      if (!isValidPins(input.pins)) throw new LogicError('ピンの選択が不正です');
+      pins = [...input.pins].sort((a, b) => a - b);
+      earned = pointsForPins(pins);
+    } else if (isValidPoints(input.points)) {
+      earned = input.points;
+    } else {
+      throw new LogicError('得点の入力が不正です');
+    }
     misses = 0;
     const sum = before.score + earned;
     overshoot = sum > TARGET_SCORE;
@@ -165,12 +189,23 @@ export function evaluateThrow(game, state, input) {
   return { record, state: next, outcome };
 }
 
+/** 保存済みの投擲記録を、再計算用の入力に戻す */
+export function inputOfRecord(t) {
+  if (t.type !== 'score') return { type: t.type };
+  return t.selectedPins.length > 0 ? { type: 'score', pins: t.selectedPins } : { type: 'score', points: t.earnedPoints };
+}
+
+/** 点数を直接入力した投擲か（ピンの記録がない得点） */
+export function isDirectPoints(t) {
+  return t.type === 'score' && t.selectedPins.length === 0;
+}
+
 /** 投擲履歴からゲーム状態を再計算する */
 export function replay(game, throws) {
   let state = createInitialState(game);
   const sorted = [...throws].sort((a, b) => a.sequence - b.sequence);
   for (const t of sorted) {
-    const { record, state: next } = evaluateThrow(game, state, { type: t.type, pins: t.selectedPins });
+    const { record, state: next } = evaluateThrow(game, state, inputOfRecord(t));
     if (record.sequence !== t.sequence || record.teamId !== t.teamId) {
       throw new LogicError('投擲履歴の順番が一致しません');
     }
