@@ -9,6 +9,12 @@ export const NAME_MAX = 12;
 export const GRACE_SECONDS = 5 * 60;
 /** 終了済み・放置ルームを削除するまでの時間（時間） */
 export const ROOM_TTL_HOURS = 24;
+/** 7枚の選抜の制限時間（秒）。対戦開始（お題の公開）から数える */
+export const SELECT_SECONDS = 90;
+/** 各ラウンドのカード選択の制限時間（秒） */
+export const PLAY_SECONDS = 30;
+/** 時間切れの自動決定をサーバーが受け付けるまでの猶予（秒）。本人の端末からの自動送信を優先するため */
+export const TIMEOUT_GRACE_SECONDS = 3;
 
 export type RoomStatus = 'lobby' | 'playing' | 'finished' | 'closed';
 export type EndReason = 'complete' | 'resign' | 'disconnect';
@@ -42,6 +48,8 @@ export interface OnlineView {
   /** 対戦が終わった理由と、降参・切断で負けた席 */
   end: { reason: EndReason; loser: PlayerIndex | null } | null;
   expiresAt: string;
+  /** 選抜・カード選択の締め切り（ISO 時刻）。時間制限のない場面や旧サーバーでは null/未定義 */
+  deadline?: string | null;
 }
 
 export type ClientRequest =
@@ -54,6 +62,8 @@ export type ClientRequest =
   | { action: 'ack'; roomId: string; matchNo: number; round: number }
   | { action: 'resign'; roomId: string; matchNo: number }
   | { action: 'claimAbandon'; roomId: string; matchNo: number }
+  /** 締め切りを過ぎても決めていない人のカードを、サーバーがランダムに決める */
+  | { action: 'timeout'; roomId: string; matchNo: number; phase: 'select' | 'play'; round: number }
   | { action: 'rematch'; roomId: string; mode: ModeId | null }
   | { action: 'leave'; roomId: string }
   | { action: 'ping'; roomId: string }

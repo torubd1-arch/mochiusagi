@@ -3,7 +3,7 @@ import { useAnimScale, useApp } from '../app/context';
 import { go, href } from '../app/router';
 import { sound } from '../audio/sound';
 import { CardBack, CountryCard, Flag } from '../components/Card';
-import { CompareBars, Modal, TopBar, TopicList } from '../components/Common';
+import { CompareBars, Modal, TimerBadge, TopBar, TopicList, useCountdown } from '../components/Common';
 import { conditionText, formatRank, formatValue } from '../data/format';
 import type { Country } from '../data/types';
 import { battleWinner, isDecided, matchPointPlayers, scores, skippedRounds, WIN_TARGET } from '../game/battle/engine';
@@ -150,10 +150,12 @@ export function Scoreboard({ s }: { s: BattleState }) {
   );
 }
 
-export function IntroScreen({ s, onStart, title, back = '/' }: { s: BattleState; onStart: () => void; title: string; back?: string }) {
+export function IntroScreen({ s, onStart, title, back = '/', deadline }: { s: BattleState; onStart: () => void; title: string; back?: string; deadline?: number | null }) {
+  const left = useCountdown(deadline);
   return (
     <div className="page battle-intro">
       <TopBar title={title} back={back} />
+      <TimerRow left={left} />
       <div className="vs-title">
         <span className="p0">{s.players[0].name}</span><span className="vs">VS</span><span className="p1">{s.players[1].name}</span>
       </div>
@@ -196,6 +198,12 @@ function CpuThinking({ s }: { s: BattleState }) {
   );
 }
 
+/** 制限時間の行（オンライン対戦のみ。トップバーの直下に固定表示） */
+function TimerRow({ left }: { left: number | null }) {
+  if (left === null) return null;
+  return <div className="timer-row"><TimerBadge left={left} label={t('残り時間', 'Time left')} /></div>;
+}
+
 export function TopicsButton({ s }: { s: BattleState }) {
   const [open, setOpen] = useState(false);
   return (
@@ -227,7 +235,7 @@ function starDelayMs(i: number, k: number): number {
   return i * 70 + 700 + k * 450;
 }
 
-export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string }) {
+export function SelectScreen({ s, player, transport, back = '/', deadline }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string; deadline?: number | null }) {
   const { data } = useApp();
   const view = transport.view(player);
   const [picked, setPicked] = useState<string[]>([]);
@@ -258,9 +266,21 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
     sound.play('confirm');
     transport.dispatch({ type: 'confirmSelection', player, cards: picked });
   };
+  // 時間切れ：選んだ分はそのまま、足りない分を残りのカードからランダムに補って決定する
+  const left = useCountdown(deadline);
+  const timedOut = useRef(false);
+  useEffect(() => {
+    if (left !== 0 || timedOut.current) return;
+    timedOut.current = true;
+    const rest = view.myHand.filter((c) => !picked.includes(c)).sort(() => Math.random() - 0.5);
+    const cards = [...picked, ...rest].slice(0, PICK_SIZE);
+    sound.play('confirm');
+    transport.dispatch({ type: 'confirmSelection', player, cards });
+  }, [left, picked, view.myHand, transport, player]);
   return (
     <div className="page select-screen" data-testid="select-screen">
       <TopBar title={t(`${s.players[player].name} のカード選抜`, `${s.players[player].name}: pick your cards`)} back={back} right={<TopicsButton s={s} />} />
+      <TimerRow left={left} />
       <div className="topic-chips" aria-label={t('全7ラウンドのお題', 'All 7 round topics')}>
         {s.topics.map((tp, i) => {
           const st = data.stat(tp.statId);
@@ -301,7 +321,7 @@ export function SelectScreen({ s, player, transport, back = '/' }: { s: BattleSt
   );
 }
 
-export function PlayScreen({ s, player, transport, back = '/', intro = false, onIntroStart }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string; intro?: boolean; onIntroStart?: () => void }) {
+export function PlayScreen({ s, player, transport, back = '/', intro = false, onIntroStart, deadline }: { s: BattleState; player: PlayerIndex; transport: BattleTransport; back?: string; intro?: boolean; onIntroStart?: () => void; deadline?: number | null }) {
   const { data } = useApp();
   const fx = useFx();
   const view = transport.view(player);
@@ -334,9 +354,20 @@ export function PlayScreen({ s, player, transport, back = '/', intro = false, on
     sound.play('confirm');
     transport.dispatch({ type: 'playCard', player, card: choice });
   };
+  // 時間切れ：選びかけのカードがあればそれを、なければ残りからランダムに出す
+  const left = useCountdown(deadline);
+  const timedOut = useRef(false);
+  useEffect(() => {
+    if (left !== 0 || timedOut.current || view.myRemaining.length === 0) return;
+    timedOut.current = true;
+    const card = choice ?? view.myRemaining[Math.floor(Math.random() * view.myRemaining.length)];
+    sound.play('confirm');
+    transport.dispatch({ type: 'playCard', player, card });
+  }, [left, choice, view.myRemaining, transport, player]);
   return (
     <div className="page play-screen" data-testid="play-screen">
       <TopBar title={t(`ラウンド ${s.round + 1} / ${ROUNDS}`, `Round ${s.round + 1} / ${ROUNDS}`)} back={back} right={<TopicsButton s={s} />} />
+      <TimerRow left={left} />
       {introOn && (
         <CutIn
           testId="round-intro"

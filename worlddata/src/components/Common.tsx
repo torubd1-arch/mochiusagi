@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { useApp } from '../app/context';
 import { canGoBack, href } from '../app/router';
 import { conditionText, formatValue } from '../data/format';
@@ -31,7 +32,9 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
     return () => window.removeEventListener('keydown', on);
   }, [open, onClose]);
   if (!open) return null;
-  return (
+  // body 直下に描画する。トップバー（backdrop-filter あり）の中に置くと、position: fixed が
+  // トップバーの枠を基準にしてしまい、モーダルが画面全体に広がらないため
+  return createPortal(
     <div className="modal-back" onClick={onClose} role="presentation">
       <div className="modal" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
@@ -40,6 +43,33 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
         </div>
         <div className="modal-body">{children}</div>
       </div>
+    </div>,
+    document.body,
+  );
+}
+
+/** 締め切り（エポックミリ秒）までの残り秒数。締め切りがなければ null */
+export function useCountdown(deadline: number | null | undefined): number | null {
+  const calc = () => (deadline ? Math.max(0, Math.ceil((deadline - Date.now()) / 1000)) : null);
+  const [left, setLeft] = useState(calc);
+  useEffect(() => {
+    setLeft(calc());
+    if (!deadline) return;
+    const id = window.setInterval(() => setLeft(calc()), 250);
+    return () => window.clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [deadline]);
+  return left;
+}
+
+/** 残り時間の表示（10秒以下で赤く点滅） */
+export function TimerBadge({ left, label }: { left: number | null; label?: string }) {
+  if (left === null) return null;
+  const mm = Math.floor(left / 60);
+  const ss = String(left % 60).padStart(2, '0');
+  return (
+    <div className={`timer-badge ${left <= 10 ? 'hurry' : ''}`} role="timer" aria-live={left <= 10 ? 'assertive' : 'off'} data-testid="turn-timer">
+      ⏱ {label ? <span className="timer-label">{label}</span> : null}<b>{mm}:{ss}</b>
     </div>
   );
 }

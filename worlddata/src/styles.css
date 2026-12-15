@@ -661,6 +661,9 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
 }
 /* 長い英字のカットイン（OVERWHELMING WIN など）は小さめにし、単語の区切りで折り返す */
 .fx-cutin-title.long { font-size: clamp(1.8rem, 9vw, 4rem); overflow-wrap: anywhere; }
+/* 英単語が複数ある見出しは、単語の区切りでだけ改行する（単語の途中では折らない） */
+.fx-cutin-title.long.words { overflow-wrap: normal; font-size: min(4rem, 9vw, calc(88vw / (var(--longest) * 0.8))); text-wrap: balance; }
+.fx-cutin-title.words .w { white-space: nowrap; }
 /* 負けた側の判定カットイン：金色ではなく落ち着いた青灰色 */
 .fx-cutin.tone-lose .fx-cutin-title { color: #a9bddb; text-shadow: 0 0 14px rgba(120, 150, 200, 0.5), 0 4px 0 #1d2f63; }
 
@@ -682,3 +685,16 @@ html[data-fx='off'] .deal-slot > .card-wrap, html[data-fx='off'] .duel-side, htm
 .fx-rays.perfect { background: repeating-conic-gradient(from 0deg, rgba(255, 207, 74, 0.24) 0deg 5deg, transparent 5deg 12deg, rgba(199, 155, 255, 0.16) 12deg 15deg, transparent 15deg 20deg); animation-duration: 9s; }
 @media (prefers-reduced-motion: reduce) { .match-point-banner, .perfect-badge { animation: none; } }
 .reveal-screen:has(.game-set-bar) { padding-bottom: 170px; }
+
+/* ---- オンライン対戦の制限時間 ---- */
+.timer-badge { display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.06); font-size: 0.95rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.timer-badge b { font-weight: 900; color: var(--gold); }
+.timer-badge .timer-label { font-size: 0.8rem; color: var(--muted); }
+.timer-badge.hurry { border-color: var(--p1); background: rgba(255, 95, 109, 0.18); animation: timerHurry 1s ease-in-out infinite; }
+.timer-badge.hurry b { color: #ff8a8a; }
+@keyframes timerHurry { 50% { box-shadow: 0 0 12px rgba(255, 95, 109, 0.6); } }
+.online-wait .timer-badge { margin: 4px auto 8px; }
+@media (prefers-reduced-motion: reduce) { .timer-badge.hurry { animation: none; } }
+.timer-row { position: sticky; top: 61px; z-index: 15; display: flex; justify-content: center; margin: -4px 0 6px; pointer-events: none; }
+.timer-row .timer-badge { background: rgb(14, 30, 58); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); }
+.timer-row .timer-badge.hurry { background: rgb(70, 24, 38); }

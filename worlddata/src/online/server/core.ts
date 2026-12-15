@@ -4,12 +4,13 @@
 // * 各プレイヤーには、その人が見てよい情報（OnlineView）だけを書き出す。
 import type { DataSet } from '../../data/dataset';
 import { applyAction, BattleError, createBattle, remainingCards } from '../../game/battle/engine';
+import { PICK_SIZE } from '../../game/battle/types';
 import { isModeAvailable, MODES } from '../../game/battle/topics';
 import type { BattleState, ModeId, PlayerIndex } from '../../game/battle/types';
 import { getPlayerView } from '../../game/battle/view';
 import { newSeed } from '../../game/rng';
 import {
-  ERROR_MESSAGES, GRACE_SECONDS, ROOM_TTL_HOURS, isRoomCode, isUuid, normalizeName,
+  ERROR_MESSAGES, GRACE_SECONDS, PLAY_SECONDS, ROOM_TTL_HOURS, SELECT_SECONDS, TIMEOUT_GRACE_SECONDS, isRoomCode, isUuid, normalizeName,
   type ErrorCode, type OnlineView, type RoomStatus, type ServerResponse,
 } from '../protocol';
 
@@ -205,6 +206,7 @@ export function buildView(room: RoomRow, players: PlayerRow[], state: BattleStat
     battle: state ? getPlayerView(state, me.seat) : null,
     end: room.end_reason ? { reason: room.end_reason, loser: room.loser_seat as PlayerIndex | null } : null,
     expiresAt: room.expires_at,
+    deadline: state?.deadlineAt ?? null,
   };
 }
 
@@ -238,7 +240,7 @@ async function newMatch(q: Sql, data: DataSet, room: RoomRow, players: PlayerRow
     kind: 'online',
     players: [{ name: p0.name, isCpu: false }, { name: p1.name, isCpu: false }],
   });
-  s = applyAction(s, { type: 'start' }); // お題を公開して選抜フェーズへ
+  s = stampDeadline(null, applyAction(s, { type: 'start' })); // お題を公開して選抜フェーズへ
   const matchNo = room.match_no + 1;
   await q(
     `update public.wdb_rooms set status = 'playing', mode = $2, match_no = $3, round = 0, topics = $4::text::jsonb,
@@ -252,8 +254,45 @@ async function newMatch(q: Sql, data: DataSet, room: RoomRow, players: PlayerRow
   return s;
 }
 
-/** 対戦中の操作をエンジンに渡し、結果を保存する */
-async function applyBattle(q: Sql, room: RoomRow, players: PlayerRow[], s: BattleState, next: BattleState): Promise<void> {
+/**
+ * 選抜・カード選択の締め切りを付け直す。フェーズ（またはラウンド）が変わったときだけ新しく設定し、
+ * 片方だけが決めた段階では締め切りを延ばさない。公開フェーズ・終了後は締め切りなし。
+ */
+export function stampDeadline(prev: BattleState | null, next: BattleState, nowMs = Date.now()): BattleState {
+  if (next.phase !== 'select' && next.phase !== 'play') return { ...next, deadlineAt: null };
+  const same = prev && prev.phase === next.phase && prev.round === next.round && prev.deadlineAt;
+  if (same) return { ...next, deadlineAt: prev.deadlineAt };
+  const sec = next.phase === 'select' ? SELECT_SECONDS : PLAY_SECONDS;
+  return { ...next, deadlineAt: new Date(nowMs + sec * 1000).toISOString() };
+}
+
+function randomPick<T>(items: T[], n: number): T[] {
+  const a = items.slice();
+  const r = new Uint32Array(a.length);
+  crypto.getRandomValues(r);
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = r[i] % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a.slice(0, n);
+}
+
+/** 締め切りを過ぎても決めていない席のカードをランダムに決める */
+export function forceTimeout(s: BattleState): BattleState {
+  let next = s;
+  for (const seat of [0, 1] as PlayerIndex[]) {
+    if (next.phase === 'select' && !next.selected[seat]) {
+      next = applyAction(next, { type: 'confirmSelection', player: seat, cards: randomPick(next.hands[seat], PICK_SIZE) });
+    } else if (next.phase === 'play' && next.round === s.round && next.pending[seat] === null) {
+      next = applyAction(next, { type: 'playCard', player: seat, card: randomPick(remainingCards(next, seat), 1)[0] });
+    }
+  }
+  return next;
+}
+
+/** 対戦中の操作をエンジンに渡し、結果を保存する。締め切りを付け直した状態を返す */
+async function applyBattle(q: Sql, room: RoomRow, players: PlayerRow[], s: BattleState, raw: BattleState): Promise<BattleState> {
+  const next = stampDeadline(s, raw);
   // ラウンドの決着がついたら公開結果を記録
   if (next.results.length > s.results.length) {
     const r = next.results[next.results.length - 1];
@@ -272,6 +311,7 @@ async function applyBattle(q: Sql, room: RoomRow, players: PlayerRow[], s: Battl
   }
   await saveState(q, room.id, room.match_no, next);
   await writeHands(q, room.id, players, room.match_no, next);
+  return next;
 }
 
 function engine(s: BattleState, a: Parameters<typeof applyAction>[1]): BattleState {
@@ -436,8 +476,7 @@ async function dispatch(ctx: ServerContext, action: unknown, b: Body): Promise<D
         }
         if (s.phase !== 'select') throw new Fail('BAD_STATE');
         const next = engine(s, { type: 'confirmSelection', player: me.seat, cards: cards as string[] });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
       });
 
     case 'play':
@@ -458,8 +497,7 @@ async function dispatch(ctx: ServerContext, action: unknown, b: Body): Promise<D
           throw new Fail('BAD_STATE', 'このラウンドのカードは決定済みです');
         }
         const next = engine(s, { type: 'playCard', player: me.seat, card: b.card });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
       });
 
     case 'ack':
@@ -471,8 +509,20 @@ async function dispatch(ctx: ServerContext, action: unknown, b: Body): Promise<D
         // すでに次へ進んでいる・確認済みなら何もしない（二重送信）
         if (!s || room.status !== 'playing' || s.phase !== 'reveal' || s.round !== b.round || s.acks?.[me.seat]) return noop();
         const next = engine(s, { type: 'nextRound', player: me.seat });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
+      });
+
+    case 'timeout':
+      return db.tx(async (q) => {
+        const { room, players } = await enter(q, b.roomId, uid);
+        if (b.matchNo !== room.match_no || (b.phase !== 'select' && b.phase !== 'play') || typeof b.round !== 'number') throw new Fail('STALE');
+        const s = await loadState(q, room.id);
+        const noop = async () => ({ roomId: room.id, rev: room.rev, notify: false, view: await ownView(q, room.id, uid) });
+        // すでに決まって次へ進んでいる（相手の端末が先に送った・本人が間に合った）なら何もしない
+        if (!s || room.status !== 'playing' || s.phase !== b.phase || s.round !== b.round || !s.deadlineAt) return noop();
+        const wait = Math.ceil((Date.parse(s.deadlineAt) + TIMEOUT_GRACE_SECONDS * 1000 - Date.now()) / 1000);
+        if (wait > 0) throw new Fail('TOO_EARLY', ERROR_MESSAGES.TOO_EARLY, wait);
+        return done(q, room.id, await applyBattle(q, room, players, s, forceTimeout(s)));
       });
 
     case 'resign':

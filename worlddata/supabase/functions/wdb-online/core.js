@@ -528,6 +528,9 @@ function getPlayerView(s, me) {
 var NAME_MAX = 12;
 var GRACE_SECONDS = 5 * 60;
 var ROOM_TTL_HOURS = 24;
+var SELECT_SECONDS = 90;
+var PLAY_SECONDS = 30;
+var TIMEOUT_GRACE_SECONDS = 3;
 var ERROR_MESSAGES = {
   UNAUTHORIZED: "\u63A5\u7D9A\u306E\u78BA\u8A8D\u304C\u3067\u304D\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u30DA\u30FC\u30B8\u3092\u518D\u8AAD\u307F\u8FBC\u307F\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
   BAD_REQUEST: "\u5165\u529B\u5185\u5BB9\u3092\u78BA\u8A8D\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
@@ -684,7 +687,8 @@ function buildView(room, players, state, me) {
     startedAt: room.started_at,
     battle: state ? getPlayerView(state, me.seat) : null,
     end: room.end_reason ? { reason: room.end_reason, loser: room.loser_seat } : null,
-    expiresAt: room.expires_at
+    expiresAt: room.expires_at,
+    deadline: state?.deadlineAt ?? null
   };
 }
 async function commit(q, roomId, state) {
@@ -715,7 +719,7 @@ async function newMatch(q, data, room, players, mode) {
     kind: "online",
     players: [{ name: p0.name, isCpu: false }, { name: p1.name, isCpu: false }]
   });
-  s = applyAction(s, { type: "start" });
+  s = stampDeadline(null, applyAction(s, { type: "start" }));
   const matchNo = room.match_no + 1;
   await q(
     `update public.wdb_rooms set status = 'playing', mode = $2, match_no = $3, round = 0, topics = $4::text::jsonb,
@@ -728,7 +732,36 @@ async function newMatch(q, data, room, players, mode) {
   await writeHands(q, room.id, players, matchNo, s);
   return s;
 }
-async function applyBattle(q, room, players, s, next) {
+function stampDeadline(prev, next, nowMs = Date.now()) {
+  if (next.phase !== "select" && next.phase !== "play") return { ...next, deadlineAt: null };
+  const same = prev && prev.phase === next.phase && prev.round === next.round && prev.deadlineAt;
+  if (same) return { ...next, deadlineAt: prev.deadlineAt };
+  const sec = next.phase === "select" ? SELECT_SECONDS : PLAY_SECONDS;
+  return { ...next, deadlineAt: new Date(nowMs + sec * 1e3).toISOString() };
+}
+function randomPick(items, n) {
+  const a = items.slice();
+  const r = new Uint32Array(a.length);
+  crypto.getRandomValues(r);
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = r[i] % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a.slice(0, n);
+}
+function forceTimeout(s) {
+  let next = s;
+  for (const seat of [0, 1]) {
+    if (next.phase === "select" && !next.selected[seat]) {
+      next = applyAction(next, { type: "confirmSelection", player: seat, cards: randomPick(next.hands[seat], PICK_SIZE) });
+    } else if (next.phase === "play" && next.round === s.round && next.pending[seat] === null) {
+      next = applyAction(next, { type: "playCard", player: seat, card: randomPick(remainingCards(next, seat), 1)[0] });
+    }
+  }
+  return next;
+}
+async function applyBattle(q, room, players, s, raw) {
+  const next = stampDeadline(s, raw);
   if (next.results.length > s.results.length) {
     const r = next.results[next.results.length - 1];
     await q(
@@ -746,6 +779,7 @@ async function applyBattle(q, room, players, s, next) {
   }
   await saveState(q, room.id, room.match_no, next);
   await writeHands(q, room.id, players, room.match_no, next);
+  return next;
 }
 function engine(s, a) {
   try {
@@ -882,8 +916,7 @@ async function dispatch(ctx, action, b) {
         }
         if (s.phase !== "select") throw new Fail("BAD_STATE");
         const next = engine(s, { type: "confirmSelection", player: me.seat, cards });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
       });
     case "play":
       return db.tx(async (q) => {
@@ -903,8 +936,7 @@ async function dispatch(ctx, action, b) {
           throw new Fail("BAD_STATE", "\u3053\u306E\u30E9\u30A6\u30F3\u30C9\u306E\u30AB\u30FC\u30C9\u306F\u6C7A\u5B9A\u6E08\u307F\u3067\u3059");
         }
         const next = engine(s, { type: "playCard", player: me.seat, card: b.card });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
       });
     case "ack":
       return db.tx(async (q) => {
@@ -914,8 +946,18 @@ async function dispatch(ctx, action, b) {
         const noop = async () => ({ roomId: room.id, rev: room.rev, notify: false, view: await ownView(q, room.id, uid) });
         if (!s || room.status !== "playing" || s.phase !== "reveal" || s.round !== b.round || s.acks?.[me.seat]) return noop();
         const next = engine(s, { type: "nextRound", player: me.seat });
-        await applyBattle(q, room, players, s, next);
-        return done(q, room.id, next);
+        return done(q, room.id, await applyBattle(q, room, players, s, next));
+      });
+    case "timeout":
+      return db.tx(async (q) => {
+        const { room, players } = await enter(q, b.roomId, uid);
+        if (b.matchNo !== room.match_no || b.phase !== "select" && b.phase !== "play" || typeof b.round !== "number") throw new Fail("STALE");
+        const s = await loadState(q, room.id);
+        const noop = async () => ({ roomId: room.id, rev: room.rev, notify: false, view: await ownView(q, room.id, uid) });
+        if (!s || room.status !== "playing" || s.phase !== b.phase || s.round !== b.round || !s.deadlineAt) return noop();
+        const wait = Math.ceil((Date.parse(s.deadlineAt) + TIMEOUT_GRACE_SECONDS * 1e3 - Date.now()) / 1e3);
+        if (wait > 0) throw new Fail("TOO_EARLY", ERROR_MESSAGES.TOO_EARLY, wait);
+        return done(q, room.id, await applyBattle(q, room, players, s, forceTimeout(s)));
       });
     case "resign":
       return db.tx(async (q) => {
