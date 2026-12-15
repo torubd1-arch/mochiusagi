@@ -1,0 +1,29 @@
+{
+  "name": "tani-dash",
+  "private": true,
+  "version": "1.0.0",
+  "description": "たんいダッシュ！：小学2年生までの「量と測定」（かさ・時刻と時間・長さ）のタイムアタックゲーム",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4180 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/render-icons.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
+  }
+}

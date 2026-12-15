@@ -1,0 +1,17 @@
+{
+  "name": "たんいダッシュ！",
+  "short_name": "たんいダッシュ",
+  "description": "かさ・時こく・長さの たんいを ロボットと いっしょに おぼえる ゲーム（小学2年生むけ）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eaf4ff",
+  "theme_color": "#1b6fd8",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
