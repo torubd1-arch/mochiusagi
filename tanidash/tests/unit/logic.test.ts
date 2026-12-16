@@ -1,0 +1,186 @@
+import { describe, expect, it } from 'vitest';
+import { newSession, reduce, totalMs, liveMs, fmtSec, restore, type SessionState } from '../../src/game/session';
+import { correctResponse, type Question, type Response } from '../../src/core/question';
+import { buildCourse, buildDaily } from '../../src/gen';
+import { emptyData, validate, type SaveData } from '../../src/store/data';
+import { addDays, availableSkills, dailyCandidates, finishSession, isUnlocked, parentStats } from '../../src/store/progress';
+import { exportJson, importJson } from '../../src/store/storage';
+import { CONFIG } from '../../src/config';
+import { handAngles, fmtClockAmPm, fmt, q2 } from '../../src/core/units';
+
+function wrongResponse(q: Question): Response {
+  switch (q.kind) {
+    case 'choice': return { kind: 'choice', index: (q.answer + 1) % 3 };
+    case 'compare': return { kind: 'compare', side: q.answer === 'left' ? 'right' : 'left' };
+    case 'order': return { kind: 'order', order: [...q.answer].reverse() };
+    case 'number': return { kind: 'number', value: q.answer + 1 };
+    case 'clockSet': return { kind: 'clockSet', time: { h: q.target.h, m: (q.target.m + 5) % 60 } };
+  }
+}
+
+/** 1問 1000ms で こたえ、wrongAt の問題だけ 1回 まちがえる */
+function play(courseId: string, qs: Question[], wrongAt: number[] = []): SessionState {
+  let s = newSession('attack', courseId, qs);
+  let t = 0;
+  s = reduce(s, { type: 'go', now: t });
+  for (let i = 0; i < qs.length; i++) {
+    if (wrongAt.includes(i)) {
+      t += 1000;
+      s = reduce(s, { type: 'answer', response: wrongResponse(qs[i]), now: t });
+      t += 5000; // 解説を読む時間は はからない
+      s = reduce(s, { type: 'confirm', now: t });
+      continue;
+    }
+    t += 1000;
+    s = reduce(s, { type: 'answer', response: correctResponse(qs[i]), now: t });
+    t += 650; // 正解演出
+    s = reduce(s, { type: 'next', now: t });
+  }
+  return s;
+}
+
+describe('セッション', () => {
+  const qs = buildCourse('water', 1, 1);
+  it('こたえる時間だけ はかる・誤答は +3秒', () => {
+    const s = play('water-1', qs, [2, 5]);
+    expect(s.phase).toBe('finished');
+    expect(s.answerMs).toBe(10000);
+    expect(s.penalties).toBe(2);
+    expect(totalMs(s)).toBe(10000 + 2 * CONFIG.PENALTY_SEC * 1000);
+    expect(s.records.filter((r) => r.firstCorrect).length).toBe(8);
+  });
+  it('二重タップは うけつけない', () => {
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    s = reduce(s, { type: 'answer', response: correctResponse(qs[0]), now: 500 });
+    const s2 = reduce(s, { type: 'answer', response: wrongResponse(qs[0]), now: 510 });
+    expect(s2).toBe(s);
+  });
+  it('一時停止中は 時間が すすまない', () => {
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    s = reduce(s, { type: 'pause', now: 1000 });
+    expect(liveMs(s, 99999)).toBe(1000);
+    s = reduce(s, { type: 'resume', now: 50000 });
+    expect(liveMs(s, 50500)).toBe(1500);
+  });
+  it('コンボ 3・5・10', () => {
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    const ev: number[] = [];
+    for (let i = 0; i < 10; i++) {
+      s = reduce(s, { type: 'answer', response: correctResponse(qs[i]), now: i * 10 + 5 });
+      if (s.comboEvent) ev.push(s.comboEvent);
+      s = reduce(s, { type: 'next', now: i * 10 + 9 });
+    }
+    expect(ev).toEqual([3, 5, 10]);
+  });
+  it('秒は 小数1けた', () => {
+    expect(fmtSec(12345)).toBe('12.3');
+    expect(fmtSec(9999)).toBe('9.9');
+  });
+});
+
+describe('記録・解放・復習', () => {
+  const day1 = '2026-04-01';
+  it('ベスト・ノーミス・はじめてのクリア', () => {
+    const { data, result } = finishSession(emptyData(), play('water-1', buildCourse('water', 1, 1)), day1, 1);
+    expect(result.official).toBe(true);
+    expect(result.newBest).toBe(true);
+    expect(result.newBestPerfect).toBe(true);
+    expect(result.noMiss).toBe(true);
+    expect(result.rewards.map((r) => r.label)).toContain('はじめての クリア');
+    expect(data.courses['water-1'].best['1']).toBe(10000);
+    expect(data.crystals).toBe(result.crystals);
+  });
+  it('初回正解 8問は ベストにならない', () => {
+    const { data, result } = finishSession(emptyData(), play('water-1', buildCourse('water', 1, 1), [0, 1]), day1, 1);
+    expect(result.bestEligible).toBe(false);
+    expect(data.courses['water-1'].best['1']).toBeUndefined();
+  });
+  it('9問以上を ちがう2日で 達成すると つぎのレベル', () => {
+    let d: SaveData = emptyData();
+    expect(isUnlocked(d, 'water', 2)).toBe(false);
+    d = finishSession(d, play('water-1', buildCourse('water', 1, 1), [3]), day1, 1).data;
+    d = finishSession(d, play('water-1', buildCourse('water', 1, 2)), day1, 2).data;
+    expect(isUnlocked(d, 'water', 2)).toBe(false);
+    const r = finishSession(d, play('water-1', buildCourse('water', 1, 3)), addDays(day1, 1), 3);
+    expect(r.result.unlocked).toEqual(['water-2']);
+    expect(isUnlocked(r.data, 'water', 2)).toBe(true);
+    expect(isUnlocked(r.data, 'water', 3)).toBe(false);
+  });
+  it('ミックスは 3つの国の Lv1 を クリアで ひらく', () => {
+    let d = emptyData();
+    for (const w of ['water', 'clock'] as const) d = finishSession(d, play(`${w}-1`, buildCourse(w, 1, 1), [0, 1, 2]), day1, 1).data;
+    expect(isUnlocked(d, 'mix', 1)).toBe(false);
+    d = finishSession(d, play('length-1', buildCourse('length', 1, 1), [0, 1, 2]), day1, 1).data;
+    expect(isUnlocked(d, 'mix', 1)).toBe(true);
+  });
+  it('中断から再開した回は 公式記録にしない', () => {
+    const s = { ...play('water-1', buildCourse('water', 1, 1)), resumed: true };
+    const { data, result } = finishSession(emptyData(), restore(s), day1, 1);
+    expect(result.official).toBe(false);
+    expect(data.courses['water-1']).toBeUndefined();
+    expect(data.crystals).toBe(0);
+  });
+  it('復習の間隔：誤答→翌日、正解→3・7・14日', () => {
+    const qs = buildCourse('water', 1, 1);
+    const sk = qs[9].skill; // ボス（1問だけの技能）
+    let d = finishSession(emptyData(), play('water-1', qs, [9]), day1, 1).data;
+    expect(d.skills[sk].due).toBe(addDays(day1, 1));
+    d = finishSession(d, play('water-1', qs), day1, 2).data; // 同じ日は更新しない
+    expect(d.skills[sk].due).toBe(addDays(day1, 1));
+    let day = addDays(day1, 1);
+    for (const gap of [3, 7, 14, 14]) {
+      d = finishSession(d, play('water-1', qs), day, 3).data;
+      expect(d.skills[sk].due).toBe(addDays(day, gap));
+      day = addDays(day, gap);
+    }
+  });
+  it('きょうのぼうけん：はじめは 新しい技能から', () => {
+    const d = emptyData();
+    const c = dailyCandidates(d, day1);
+    expect(c.every((x) => x.kind === 'fresh')).toBe(true);
+    expect(availableSkills(d).every((x) => x.level === 1)).toBe(true);
+    expect(buildDaily(c, 3).length).toBe(10);
+  });
+  it('保護者の集計', () => {
+    let d = emptyData();
+    d = finishSession(d, play('water-1', buildCourse('water', 1, 1), [0]), day1, 1).data;
+    const st = parentStats(d, day1, 7);
+    expect(st.sessions.length).toBe(1);
+    expect(st.courseTrends[0].points.length).toBe(1);
+    expect(st.accuracy[0].rate).toBeCloseTo(0.9);
+  });
+});
+
+describe('バックアップ', () => {
+  it('書き出し → 読みこみで もとどおり', () => {
+    const d = finishSession(emptyData(), play('water-1', buildCourse('water', 1, 1)), '2026-04-01', 1).data;
+    const back = importJson(exportJson(d));
+    expect(back.sessions).toEqual(d.sessions);
+    expect(back.courses).toEqual(d.courses);
+    expect(back.crystals).toBe(d.crystals);
+  });
+  it('ちがうデータは はじく', () => {
+    expect(() => importJson('{')).toThrow();
+    expect(() => importJson('{"app":"other"}')).toThrow();
+    const bad = JSON.parse(exportJson(emptyData()));
+    bad.sessions = [{ id: 1 }];
+    expect(() => importJson(JSON.stringify(bad))).toThrow();
+    expect(() => validate({ ...JSON.parse(exportJson(emptyData())), schema: 99 })).toThrow();
+  });
+});
+
+describe('単位・時計', () => {
+  it('針の角度', () => {
+    expect(handAngles({ h: 3, m: 0 })).toEqual({ hour: 90, minute: 0 });
+    expect(handAngles({ h: 15, m: 30 })).toEqual({ hour: 105, minute: 180 });
+  });
+  it('午前・午後・正午', () => {
+    expect(fmtClockAmPm({ h: 12, m: 0 })).toBe('正午');
+    expect(fmtClockAmPm({ h: 7, m: 30 })).toBe('午前7時30分');
+    expect(fmtClockAmPm({ h: 19, m: 0 })).toBe('午後7時');
+  });
+  it('表記', () => {
+    expect(fmt(q2(1, '時間', 30, '分'))).toBe('1時間30分');
+    expect(fmt(q2(1, 'L', 2, 'dL'))).toBe('1 L 2 dL');
+  });
+});
