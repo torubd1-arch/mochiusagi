@@ -51,6 +51,23 @@ describe('問題生成（大量ランダム）', () => {
     }
   });
 
+  it('いちばんやさしいレベル（Lv1）は すべて えらぶ問題（数の入力・針あわせなし）', () => {
+    for (const w of COURSE_WORLDS) for (let s = 0; s < 500; s++) {
+      for (const q of buildCourse(w, 1, s)) expect(['choice', 'compare', 'order']).toContain(q.kind);
+    }
+    const rng = makeRng(7);
+    for (const sk of ALL_SKILLS) {
+      if (!skillLevels(sk.id).includes(1)) continue;
+      for (let i = 0; i < 300; i++) expect(['choice', 'compare', 'order']).toContain(sk.gen(rng, 1).kind);
+    }
+  });
+
+  it('解説には かならず 絵が ある', () => {
+    for (const w of COURSE_WORLDS) for (const lv of LEVELS) for (let s = 0; s < 200; s++) {
+      for (const q of buildCourse(w, lv, s)) expect(q.explain.visual).toBeTruthy();
+    }
+  });
+
   it('比較には「おなじ」も出る・左右どちらも出る', () => {
     const seen = new Set<string>();
     for (let s = 0; s < 300; s++) for (const q of buildCourse('water', 3, s)) if (q.kind === 'compare') seen.add(q.answer);

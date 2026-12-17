@@ -31,7 +31,12 @@ body {
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
+  /* 文は ことばの まとまりごとに 空白で区切っているので、そこでだけ改行する（はみ出すときだけ どこでも） */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-break: strict;
 }
+h1, h2, h3, .prompt, .hero-text, figcaption { text-wrap: balance; }
 #root { min-height: 100dvh; }
 .app { max-width: 1180px; margin: 0 auto; padding: max(12px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
 h1, h2, h3 { margin: 0.2em 0; line-height: 1.3; }
@@ -140,7 +145,7 @@ small { font-size: 0.8em; }
 }
 
 .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.choice { font-size: clamp(24px, 3.2vw, 34px); min-height: 110px; position: relative; white-space: nowrap; }
+.choice { font-size: clamp(24px, 3.2vw, 34px); min-height: 110px; position: relative; }
 .choices.pictures .choice { padding: 6px; }
 .compare { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; }
 .cmp { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100px; position: relative; }
@@ -176,11 +181,49 @@ small { font-size: 0.8em; }
 .fx-text { font-size: 28px; font-weight: 900; color: var(--good); }
 .fx-combo { font-size: 30px; font-weight: 900; color: #b45309; }
 .explain { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.45); display: grid; place-items: end center; z-index: 40; padding: 12px; overflow-y: auto; }
-.explain-box { background: var(--surface); border-radius: 20px; border: 4px solid #60a5fa; padding: 14px 20px; width: min(760px, 100%); max-height: 92dvh; overflow-y: auto; }
-.explain-box ul { font-size: 20px; padding-left: 1.2em; }
+.explain-box { background: var(--surface); border-radius: 20px; border: 4px solid #60a5fa; padding: 14px 20px; width: min(1000px, 100%); max-height: 94dvh; overflow-y: auto; }
+.ex-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.ex-main { display: grid; gap: 14px; align-items: center; margin: 8px 0; }
+.ex-pics { display: grid; gap: 12px; justify-items: center; background: #f8fafc; border-radius: 16px; padding: 12px; }
+.ex-text ul { font-size: 21px; line-height: 1.6; padding-left: 1.2em; margin: 0 0 8px; }
+.ex-text li { margin-bottom: 4px; }
 .pen-note { color: var(--ink-2); font-size: 15px; margin: 0; }
-.ex-answer { font-size: 24px; text-align: center; }
-.ex-visual { display: flex; justify-content: center; }
+.ex-answer { font-size: 26px; text-align: center; margin: 6px 0; display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; }
+.ex-answer span { background: var(--good); color: #fff; border-radius: 999px; padding: 2px 14px; font-size: 18px; font-weight: 800; }
+.ex-answer b { background: var(--good-bg); border: 3px solid var(--good); border-radius: 12px; padding: 2px 14px; }
+.ex-visual { display: flex; justify-content: center; width: 100%; }
+@media (orientation: landscape) and (min-width: 900px) {
+  .ex-main { grid-template-columns: 3fr 2fr; }
+}
+
+/* 単位の絵 */
+.vis-units { margin: 0; display: grid; justify-items: center; gap: 6px; }
+.urow { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.useg { display: flex; align-items: center; gap: 8px; }
+.uop { font-size: 30px; font-weight: 900; color: var(--ink-2); }
+.uop.eq { color: var(--primary); }
+.ugroup { display: grid; justify-items: center; gap: 4px; }
+.uicons { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; max-width: 420px; align-items: flex-end; }
+.uicons.col { flex-direction: column; align-items: center; }
+.uitem { display: grid; justify-items: center; gap: 2px; }
+.unote { font-size: 13px; font-weight: 800; background: #eef2ff; border: 1.5px solid #a5b4fc; border-radius: 8px; padding: 0 5px; white-space: nowrap; }
+.ulabel { font-size: 17px; font-weight: 800; }
+.ucap { font-size: 20px; font-weight: 800; background: #fefce8; border: 2px solid #facc15; border-radius: 12px; padding: 4px 14px; text-align: center; }
+.ucards { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.ucard { position: relative; display: grid; justify-items: center; gap: 2px; min-width: 110px; padding: 10px; border: 2px solid var(--line); border-radius: 14px; background: #fff; }
+.ucard.hl { border: 4px solid var(--good); background: var(--good-bg); }
+.ustar { position: absolute; top: 2px; left: 8px; color: var(--good); font-size: 20px; }
+.usym { font-size: 26px; }
+.uread { font-size: 14px; color: var(--ink-2); font-weight: 700; }
+.vis-dayline { max-width: 600px; }
+.vis-span { display: grid; justify-items: center; }
+.span-cap { font-size: 18px; font-weight: 700; text-align: center; margin: 4px 0 0; }
+.span-sw { display: inline-block; width: 18px; height: 18px; border-radius: 4px; background: #fde047; border: 2px solid #ca8a04; vertical-align: -3px; }
+.clock-legend { display: grid; gap: 2px; font-size: 15px; font-weight: 700; margin-top: 4px; }
+.clock-legend .hand { display: inline-block; width: 26px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+.clock-legend .hand.short { height: 7px; background: #0f172a; width: 18px; }
+.clock-legend .hand.long { height: 4px; background: #2563eb; }
+figcaption .sub, .bar-label .sub { display: block; font-size: 15px; color: var(--ink-2); font-weight: 700; }
 .explain-box .btn { display: block; margin: 6px auto 0; }
 .pause-box { background: var(--surface); border-radius: 20px; padding: 20px 24px; text-align: center; display: grid; gap: 12px; width: min(420px, 100%); }
 .note { font-size: 14px; color: var(--ink-2); }
@@ -195,6 +238,7 @@ small { font-size: 0.8em; }
 
 /* ---- 図 ---- */
 .vis-row { display: flex; gap: 16px; justify-content: center; align-items: flex-end; flex-wrap: wrap; }
+.vis-row.beakers { align-items: flex-start; }
 .beaker, .clock-fig { margin: 0; text-align: center; }
 figcaption { font-weight: 800; font-size: 18px; }
 .vis-pour { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center; }
@@ -203,7 +247,7 @@ figcaption { font-weight: 800; font-size: 18px; }
 .cup-label.big { font-size: 22px; }
 .arrow { font-size: 30px; }
 .vis-bars { width: min(560px, 100%); display: grid; gap: 8px; }
-.bar-row { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 8px; font-weight: 800; }
+.bar-row { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 8px; font-weight: 800; }
 .bar-track { background: #f1f5f9; border-radius: 6px; height: 26px; }
 .bar { display: block; height: 100%; background: var(--length); border-radius: 0 6px 6px 0; }
 .vis-ruler { max-width: 640px; }

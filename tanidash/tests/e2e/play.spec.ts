@@ -80,7 +80,7 @@ test('まちがえると 解説 → +3びょう → こたえを たしかめて
   await answer(page, false);
   const ex = page.getByRole('dialog', { name: 'かいせつ' });
   await expect(ex).toBeVisible();
-  await expect(ex).toContainText('こたえ：');
+  await expect(ex.locator('.ex-answer')).toContainText('こたえ');
   await expect(ex).toContainText('+3びょう');
   await expect(page.locator('.is-answer').first()).toBeVisible();
   await expect(page.locator('.t-pen')).toContainText('+3');

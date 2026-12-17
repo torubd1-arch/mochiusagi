@@ -9,6 +9,7 @@ import { finishSession } from '../store/progress';
 import { AnswerArea } from '../ui/Answers';
 import { Robot } from '../ui/Robot';
 import { VisualView } from '../ui/Visuals';
+import { nb } from '../ui/text';
 import type { GameSetup } from '../app/ctx';
 
 const WORLD_EMOJI: Record<string, string> = { water: '💧', clock: '⏰', length: '📏' };
@@ -148,7 +149,7 @@ export function Game({ setup }: { setup: GameSetup }) {
           {s.combo >= 2 && <span className="combo">{s.combo} れんぞく！</span>}
         </div>
         <div className={`q-body ${q.visual && q.visual.type !== 'ruler' && q.visual.type !== 'bars' ? 'has-visual' : ''}`}>
-          <h2 className="prompt">{q.prompt}</h2>
+          <h2 className="prompt">{nb(q.prompt)}</h2>
           {q.visual && <div className="q-visual"><VisualView v={q.visual} /></div>}
           <AnswerArea key={q.id} q={q} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
         </div>
@@ -173,11 +174,22 @@ export function Game({ setup }: { setup: GameSetup }) {
       {s.phase === 'explain' && (
         <div className="explain" role="dialog" aria-label="かいせつ">
           <div className="explain-box">
-            <h3>こうやって かんがえよう</h3>
-            {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう（まつ ひつようは ないよ）</p>}
-            <ul>{q.explain.lines.map((l, i) => <li key={i}>{l}</li>)}</ul>
-            {q.explain.visual && <div className="ex-visual"><VisualView v={q.explain.visual} /></div>}
-            <p className="ex-answer">こたえ：<b>{q.explain.answerText}</b></p>
+            <div className="ex-head">
+              <h3>こうやって かんがえよう</h3>
+              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう（まつ ひつようは ないよ）</p>}
+            </div>
+            <div className="ex-main">
+              {(q.explain.visual || q.explain.extra) && (
+                <div className="ex-pics">
+                  {q.explain.visual && <div className="ex-visual"><VisualView v={q.explain.visual} explain /></div>}
+                  {q.explain.extra && <div className="ex-visual"><VisualView v={q.explain.extra} explain /></div>}
+                </div>
+              )}
+              <div className="ex-text">
+                <ul>{q.explain.lines.map((l, i) => <li key={i}>{nb(l)}</li>)}</ul>
+                <p className="ex-answer"><span>こたえ</span><b>{nb(q.explain.answerText)}</b></p>
+              </div>
+            </div>
             <button type="button" className="btn primary big" onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
               こたえを たしかめた！ つぎへ
             </button>

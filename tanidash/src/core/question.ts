@@ -1,6 +1,6 @@
 // 問題の型と採点。画面からは独立（tests/ でテストする）。
 import type { Tier } from '../config';
-import { sameOnDial, type ClockTime } from './units';
+import { sameOnDial, type ClockTime, type Unit } from './units';
 
 export type World = 'water' | 'clock' | 'length';
 export type CourseWorld = World | 'mix';
@@ -8,12 +8,20 @@ export type Level = 1 | 2 | 3;
 
 /** 図。量の比が正しくなるように描く（見た目の形で量を決めさせない） */
 export type Visual =
-  /** 同じ形のビーカーに、基準単位（mL）に比例した量を入れて並べる */
-  | { type: 'beakers'; items: { label: string; mL: number }[] }
+  /** 同じ形のビーカーに、基準単位（mL）に比例した量を入れて並べる。sub は そろえた単位での量 */
+  | { type: 'beakers'; items: { label: string; mL: number; sub?: string }[] }
+  /** 単位の絵（1 L のパック・1 dL のコップ・1 m のテープ・時計 など）を かずだけ ならべる。right があれば 左 = 右 */
+  | { type: 'units'; left: UnitGroup[]; right?: UnitGroup[]; caption?: string }
+  /** 単位カード（絵・きごう・よみかた）。highlight を目立たせる */
+  | { type: 'unitCards'; units: Unit[]; highlight?: Unit }
+  /** 1日の帯（午前・正午・午後）と、その時刻の位置 */
+  | { type: 'dayline'; time: ClockTime; label?: string }
+  /** 時計の上に、from から to まで長い針が すすんだ ぶんを色でぬる（60分まで） */
+  | { type: 'clockSpan'; from: ClockTime; to: ClockTime; label: string }
   /** 小さなますを n こ並べて大きなますに入れる（1 dL × 10 = 1 L など） */
   | { type: 'pour'; small: string; count: number; big: string }
   /** 長さの棒（mm に比例） */
-  | { type: 'bars'; dim: 'length' | 'time'; items: { label: string; value: number }[] }
+  | { type: 'bars'; dim: 'length' | 'time'; items: { label: string; value: number; sub?: string }[] }
   | { type: 'clock'; time: ClockTime; label?: string }
   | { type: 'clocks'; items: { time: ClockTime; label: string }[] }
   /** ものさし：fromMm〜toMm の範囲の目盛り、物は startMm〜endMm */
@@ -23,10 +31,19 @@ export type Visual =
   /** 単位の関係のはしご（1 L = 10 dL = 1000 mL など） */
   | { type: 'ladder'; dim: 'volume' | 'length' | 'time' };
 
+/** 単位の絵の まとまり。note は 絵1つぶんの ちがう単位での量（例 1 L の下に「10 dL」） */
+export interface UnitGroup {
+  u: Unit;
+  n: number;
+  note?: string;
+}
+
 export interface Explain {
   /** 短い理由（1〜3行） */
   lines: string[];
   visual?: Visual;
+  /** 2つめの絵（あれば） */
+  extra?: Visual;
   /** 正しい答えの表示 */
   answerText: string;
 }

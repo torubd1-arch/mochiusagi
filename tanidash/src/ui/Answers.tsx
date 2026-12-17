@@ -3,6 +3,7 @@ import { useState } from 'react';
 import type { ClockSetQ, CompareQ, NumberQ, OrderQ, ChoiceQ, Question, Response } from '../core/question';
 import type { ClockTime } from '../core/units';
 import { ClockSetter, VisualView } from './Visuals';
+import { nb } from './text';
 
 interface Props<Q> {
   q: Q;
@@ -34,7 +35,7 @@ function Choice({ q, disabled, reveal, onAnswer }: Props<ChoiceQ>) {
           onClick={() => onAnswer({ kind: 'choice', index: i })}
           aria-label={c.label}
         >
-          {c.visual ? <VisualView v={c.visual} small /> : c.label}
+          {c.visual ? <VisualView v={c.visual} small /> : nb(c.label)}
           {reveal && i === q.answer && <span className="mark" aria-hidden="true">◎</span>}
         </button>
       ))}
@@ -60,7 +61,7 @@ function Compare({ q, disabled, reveal, onAnswer }: Props<CompareQ>) {
           aria-label={o.side === 'same' ? 'おなじ' : `${o.side === 'left' ? 'ひだり' : 'みぎ'} ${o.label}`}
         >
           {o.side !== 'same' && <span className="cmp-dir" aria-hidden="true">{o.side === 'left' ? '◀ ひだり' : 'みぎ ▶'}</span>}
-          <span className="cmp-val">{o.label}</span>
+          <span className="cmp-val">{nb(o.label)}</span>
           {reveal && q.answer === o.side && <span className="mark" aria-hidden="true">◎</span>}
         </button>
       ))}
@@ -94,12 +95,12 @@ function Order({ q, disabled, reveal, onAnswer }: Props<OrderQ>) {
             <button key={i} type="button" className={`btn order-item ${n >= 0 ? 'picked' : ''}`} disabled={disabled} onClick={() => tap(i)}
               aria-label={`${it}${n >= 0 ? `（${n + 1}ばんめ）` : ''}`} aria-pressed={n >= 0}>
               <span className="badge" aria-hidden="true">{n >= 0 ? n + 1 : '・'}</span>
-              {it}
+              {nb(it)}
             </button>
           );
         })}
       </div>
-      <p className="hint">{reveal ? `こたえ：${q.answer.map((i) => q.items[i]).join(' → ')}` : 'もういちど タップすると とりけせるよ'}</p>
+      <p className="hint">{reveal ? nb(`こたえ：${q.answer.map((i) => q.items[i]).join(' → ')}`) : 'もういちど タップすると とりけせるよ'}</p>
     </div>
   );
 }
@@ -111,7 +112,7 @@ function NumberPad({ q, disabled, reveal, onAnswer }: Props<NumberQ>) {
   return (
     <div className="numpad">
       <div className="num-line" aria-live="polite">
-        {q.before && <span>{q.before}</span>}
+        {q.before && <span>{nb(q.before)}</span>}
         <span className={`num-box ${reveal ? 'is-answer' : ''}`} aria-label="こたえの かず">{text || '　'}</span>
         <span>{q.after}</span>
       </div>

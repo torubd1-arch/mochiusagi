@@ -3,7 +3,7 @@ import { fmt, q, q2, type Unit } from '../core/units';
 import type { Rng } from '../core/rng';
 import type { Visual } from '../core/question';
 import { slot, type Plan, type SkillDef } from './types';
-import { choice3, compareDraft, orderDraft, type Draft } from './util';
+import { choice3, compareDraft, groupsOf, numberOrChoice, orderDraft, type Draft } from './util';
 import { baseRel, compoundChoice, compoundInput, convChoice, convInput, unitChoose, unitRead } from './water';
 
 const LEN: Unit[] = ['m', 'cm', 'mm'];
@@ -16,14 +16,14 @@ function ruler(fromMm: number, toMm: number, startMm: number, endMm: number, ite
 }
 
 /** 0 から はかる（cm ちょうど） */
-function rulerCm(rng: Rng): Draft {
+function rulerCm(rng: Rng, level: number): Draft {
   const k = rng.int(2, 12);
   const item = rng.pick(THINGS);
   const v = ruler(0, 150, 0, k * 10, item);
-  return {
+  return numberOrChoice(rng, level, {
     kind: 'number', key: `rcm:${k}`, prompt: `${item}の ながさは なん cm？`, visual: v, before: '', after: 'cm', answer: k,
-    explain: { lines: ['0 の めもりから はかるよ。', `おおきい めもり（1 cm）が ${k}こ → ${k} cm`], visual: v, answerText: `${k} cm` },
-  };
+    explain: { lines: ['0 の めもりから はかるよ。', `1 cm の めもりが ${k}こ → ${k} cm`], visual: v, extra: groupsOf('cm', k, 'mm'), answerText: `${k} cm` },
+  }, [k + 1, k - 1, k * 10, k + 2]);
 }
 
 /** 0 から はかる（cm と mm） */
@@ -38,21 +38,21 @@ function rulerCmMm(rng: Rng): Draft {
   const c = choice3(rng, correct, pool);
   return {
     kind: 'choice', key: `rcmmm:${mm}`, prompt: `${item}の ながさは？`, visual: v, ...c,
-    explain: { lines: [`1 cm の めもりが ${k}こで ${k} cm。`, `のこりの ちいさい めもり（1 mm）が ${j}こ → ${correct}`], visual: v, answerText: correct },
+    explain: { lines: [`1 cm の めもりが ${k}こで ${k} cm。`, `のこりの ちいさい めもり（1 mm）が ${j}こ → ${correct}`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: correct },
   };
 }
 
 /** mm で こたえる */
-function rulerMm(rng: Rng): Draft {
+function rulerMm(rng: Rng, level: number): Draft {
   const k = rng.int(1, 9);
   const j = rng.int(1, 9);
   const mm = k * 10 + j;
   const item = rng.pick(THINGS);
   const v = ruler(0, 100, 0, mm, item);
-  return {
+  return numberOrChoice(rng, level, {
     kind: 'number', key: `rmm:${mm}`, prompt: `${item}の ながさは なん mm？`, visual: v, before: '', after: 'mm', answer: mm,
-    explain: { lines: ['1 cm = 10 mm', `${k} cm ${j} mm = ${k * 10} mm + ${j} mm = ${mm} mm`], visual: v, answerText: `${mm} mm` },
-  };
+    explain: { lines: ['1 cm = 10 mm', `${k} cm ${j} mm = ${k * 10} mm + ${j} mm = ${mm} mm`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: `${mm} mm` },
+  }, [k + j, mm + 10, mm - 10, k * 100 + j]);
 }
 
 /** 0 から はじまらない ものさし */
@@ -128,9 +128,9 @@ export const LENGTH_SKILLS: SkillDef[] = [
   { id: 'length.base.cm_mm', world: 'length', name: '1 cm = 10 mm', gen: (r) => baseRel(r, 'cm', 'mm', [100, 1000, 1], [10, 100]) },
   { id: 'length.base.m_cm', world: 'length', name: '1 m = 100 cm', gen: (r) => baseRel(r, 'm', 'cm', [10, 1000, 1], [10, 100]) },
   { id: 'length.base.m_mm', world: 'length', name: '1 m = 1000 mm', gen: (r) => baseRel(r, 'm', 'mm', [100, 10, 10000], [10, 100]) },
-  { id: 'length.ruler.cm', world: 'length', name: 'ものさしで はかる（cm）', gen: (r) => rulerCm(r) },
+  { id: 'length.ruler.cm', world: 'length', name: 'ものさしで はかる（cm）', gen: (r, lv) => rulerCm(r, lv) },
   { id: 'length.ruler.cmmm', world: 'length', name: 'ものさしで はかる（cm と mm）', gen: (r) => rulerCmMm(r) },
-  { id: 'length.ruler.mm', world: 'length', name: 'ものさしで はかる（mm で こたえる）', gen: (r) => rulerMm(r) },
+  { id: 'length.ruler.mm', world: 'length', name: 'ものさしで はかる（mm で こたえる）', gen: (r, lv) => rulerMm(r, lv) },
   { id: 'length.ruler.offset', world: 'length', name: '0から はじまらない ものさし', gen: (r, lv) => rulerOffset(r, lv) },
   {
     id: 'length.compare.base', world: 'length', name: 'm・cm・mm の おおきさくらべ',

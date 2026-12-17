@@ -2,25 +2,24 @@
 import { fmt, q, q2, toBase, UNIT_BASE, UNIT_READING, type Unit } from '../core/units';
 import type { Rng } from '../core/rng';
 import { slot, type Plan, type SkillDef } from './types';
-import { choice3, compareDraft, ladder, orderDraft, type Draft } from './util';
+import { choice3, compareDraft, groupsOf, numberOrChoice, orderDraft, relationVisual, type Draft } from './util';
 
 const V: Unit[] = ['L', 'dL', 'mL'];
 
-function unitRead(rng: Rng, prefix: 'volume' | 'length', units: Unit[]): Draft {
+function unitRead(rng: Rng, _prefix: 'volume' | 'length', units: Unit[]): Draft {
   const u = rng.pick(units);
   const reading = UNIT_READING[u]!;
-  const dim = prefix;
   if (rng.chance(0.5)) {
     const c = choice3(rng, reading, units.map((x) => UNIT_READING[x]!));
     return {
       kind: 'choice', key: `read:${u}`, prompt: `「${u}」の よみかたは？`, ...c,
-      explain: { lines: [`${u} は「${reading}」と よむよ。`], visual: ladder(dim), answerText: reading },
+      explain: { lines: [`${u} は「${reading}」と よむよ。`], visual: { type: 'unitCards', units, highlight: u }, answerText: reading },
     };
   }
   const c = choice3(rng, u, units);
   return {
     kind: 'choice', key: `write:${u}`, prompt: `「${reading}」を たんいの きごうで かくと？`, ...c,
-    explain: { lines: [`「${reading}」は ${u} と かくよ。`], visual: ladder(dim), answerText: u },
+    explain: { lines: [`「${reading}」は ${u} と かくよ。`], visual: { type: 'unitCards', units, highlight: u }, answerText: u },
   };
 }
 
@@ -31,19 +30,16 @@ function baseRel(rng: Rng, big: Unit, small: Unit, wrongNums: number[], wrongBig
     const c = choice3(rng, fmt(q(n, small)), wrongNums.map((w) => fmt(q(w, small))));
     return {
       kind: 'choice', key: `rel:${big}>${small}`, prompt: `1 ${big} は なん ${small}？`, ...c,
-      explain: { lines: [`1 ${big} = ${n} ${small}`, ...extraLines], visual: ladder(dimOfUnit(big)), answerText: `${n} ${small}` },
+      explain: { lines: [`1 ${big} = ${n} ${small}`, ...extraLines], visual: relationVisual(big, small), answerText: `${n} ${small}` },
     };
   }
   const c = choice3(rng, fmt(q(1, big)), wrongBig.map((w) => fmt(q(w, big))));
   return {
     kind: 'choice', key: `rel:${small}>${big}`, prompt: `${n} ${small} は なん ${big}？`, ...c,
-    explain: { lines: [`1 ${big} = ${n} ${small}`, `だから ${n} ${small} は 1 ${big}。`, ...extraLines], visual: ladder(dimOfUnit(big)), answerText: `1 ${big}` },
+    explain: { lines: [`1 ${big} = ${n} ${small}`, `だから ${n} ${small} は 1 ${big}。`, ...extraLines], visual: relationVisual(big, small), answerText: `1 ${big}` },
   };
 }
 
-function dimOfUnit(u: Unit): 'volume' | 'length' {
-  return ['L', 'dL', 'mL'].includes(u) ? 'volume' : 'length';
-}
 
 /** 整数倍の換算（選択・入力） */
 type Conv = { from: [number, Unit]; to: Unit };
@@ -67,6 +63,12 @@ function convCases(rng: Rng, prefix: 'volume' | 'length'): Conv {
   return rng.pick(cases);
 }
 
+/** 換算の絵：大きいほうの単位の絵を ならべる */
+function convVisual(c: Conv, ans: number) {
+  const [n, u] = c.from;
+  return UNIT_BASE[u] > UNIT_BASE[c.to] ? groupsOf(u, n, c.to) : groupsOf(c.to, ans, u);
+}
+
 function convExplain(c: Conv, ans: number): string[] {
   const [n, u] = c.from;
   const bigger = UNIT_BASE[u] > UNIT_BASE[c.to];
@@ -83,7 +85,7 @@ export function convChoice(rng: Rng, prefix: 'volume' | 'length'): Draft {
   const ch = choice3(rng, fmt(q(ans, c.to)), wrong.map((w) => fmt(q(w, c.to))));
   return {
     kind: 'choice', key: `conv:${n}${u}>${c.to}`, prompt: `${fmt(q(n, u))} は なん ${c.to}？`, ...ch,
-    explain: { lines: convExplain(c, ans), visual: ladder(prefix), answerText: fmt(q(ans, c.to)) },
+    explain: { lines: convExplain(c, ans), visual: convVisual(c, ans), answerText: fmt(q(ans, c.to)) },
   };
 }
 
@@ -94,7 +96,7 @@ export function convInput(rng: Rng, prefix: 'volume' | 'length'): Draft {
   return {
     kind: 'number', key: `convin:${n}${u}>${c.to}`, prompt: '□に はいる かずは？',
     before: `${fmt(q(n, u))} =`, after: c.to, answer: ans,
-    explain: { lines: convExplain(c, ans), visual: ladder(prefix), answerText: fmt(q(ans, c.to)) },
+    explain: { lines: convExplain(c, ans), visual: convVisual(c, ans), answerText: fmt(q(ans, c.to)) },
   };
 }
 
@@ -141,29 +143,29 @@ function compoundInput(rng: Rng, prefix: 'volume' | 'length'): Draft {
   if (prefix === 'volume') {
     if (v === 0) {
       const a = rng.int(1, 3), b = rng.int(1, 9);
-      return numQ(`cmpd:${a}${big}${b}${mid}`, `${a} ${big} ${b} ${mid} =`, mid, a * 10 + b, [`1 ${big} = 10 ${mid}`, `${a} ${big} = ${a * 10} ${mid}、${a * 10} + ${b} = ${a * 10 + b}`], prefix);
+      return numQ(`cmpd:${a}${big}${b}${mid}`, `${a} ${big} ${b} ${mid} =`, mid, a * 10 + b, [`1 ${big} = 10 ${mid}`, `${a} ${big} = ${a * 10} ${mid}、${a * 10} + ${b} = ${a * 10 + b}`], groupsOf(big, a, mid, { u: mid, n: b }));
     }
     if (v === 1) {
       const a = rng.int(1, 3), b = rng.int(1, 9);
-      return numQ(`cmpd2:${a * 10 + b}${mid}`, `${a * 10 + b} ${mid} = ${a} ${big}`, mid, b, [`1 ${big} = 10 ${mid}`, `${a * 10 + b} ${mid} = ${a} ${big} と ${b} ${mid}`], prefix);
+      return numQ(`cmpd2:${a * 10 + b}${mid}`, `${a * 10 + b} ${mid} = ${a} ${big}`, mid, b, [`1 ${big} = 10 ${mid}`, `${a * 10 + b} ${mid} = ${a} ${big} と ${b} ${mid}`], groupsOf(big, a, mid, { u: mid, n: b }));
     }
     const a = 1, b = rng.int(1, 9);
-    return numQ(`cmpd3:${a}${big}${b}`, `${a} ${big} ${b * 100} ${small} =`, small, a * 1000 + b * 100, [`1 ${big} = 1000 ${small}`, `1000 + ${b * 100} = ${1000 + b * 100}`], prefix);
+    return numQ(`cmpd3:${a}${big}${b}`, `${a} ${big} ${b * 100} ${small} =`, small, a * 1000 + b * 100, [`1 ${big} = 1000 ${small}`, `1000 + ${b * 100} = ${1000 + b * 100}`], groupsOf(big, a, small, { u: small, n: b * 100 }));
   }
   if (v === 0) {
     const a = rng.int(1, 2), b = rng.int(1, 9) * 10 + rng.pick([0, 5]);
-    return numQ(`cmpd:${a}${big}${b}`, `${a} ${big} ${b} ${mid} =`, mid, a * 100 + b, [`1 ${big} = 100 ${mid}`, `${a * 100} + ${b} = ${a * 100 + b}`], prefix);
+    return numQ(`cmpd:${a}${big}${b}`, `${a} ${big} ${b} ${mid} =`, mid, a * 100 + b, [`1 ${big} = 100 ${mid}`, `${a * 100} + ${b} = ${a * 100 + b}`], groupsOf(big, a, mid, { u: mid, n: b }));
   }
   if (v === 1) {
     const b = rng.int(11, 99);
-    return numQ(`cmpd2:${100 + b}`, `${100 + b} ${mid} = 1 ${big}`, mid, b, [`1 ${big} = 100 ${mid}`, `${100 + b} ${mid} = 1 ${big} と ${b} ${mid}`], prefix);
+    return numQ(`cmpd2:${100 + b}`, `${100 + b} ${mid} = 1 ${big}`, mid, b, [`1 ${big} = 100 ${mid}`, `${100 + b} ${mid} = 1 ${big} と ${b} ${mid}`], groupsOf(big, 1, mid, { u: mid, n: b }));
   }
   const a = rng.int(2, 9), b = rng.int(1, 9);
-  return numQ(`cmpd3:${a}${mid}${b}`, `${a} ${mid} ${b} ${small} =`, small, a * 10 + b, [`1 ${mid} = 10 ${small}`, `${a * 10} + ${b} = ${a * 10 + b}`], prefix);
+  return numQ(`cmpd3:${a}${mid}${b}`, `${a} ${mid} ${b} ${small} =`, small, a * 10 + b, [`1 ${mid} = 10 ${small}`, `${a * 10} + ${b} = ${a * 10 + b}`], groupsOf(mid, a, small, { u: small, n: b }));
 }
 
-function numQ(key: string, before: string, after: Unit, answer: number, lines: string[], prefix: 'volume' | 'length'): Draft {
-  return { kind: 'number', key, prompt: '□に はいる かずは？', before, after, answer, explain: { lines, visual: ladder(prefix), answerText: `${answer} ${after}` } };
+function numQ(key: string, before: string, after: Unit, answer: number, lines: string[], visual: ReturnType<typeof groupsOf>): Draft {
+  return { kind: 'number', key, prompt: '□に はいる かずは？', before, after, answer, explain: { lines, visual, answerText: `${answer} ${after}` } };
 }
 
 function compoundChoice(rng: Rng, prefix: 'volume' | 'length'): Draft {
@@ -177,7 +179,7 @@ function compoundChoice(rng: Rng, prefix: 'volume' | 'length'): Draft {
   const c = choice3(rng, correct, pool);
   return {
     kind: 'choice', key: `cmpc:${x}${mid}`, prompt: `${x} ${mid} と おなじ ものは？`, ...c,
-    explain: { lines: [`1 ${big} = ${r} ${mid}`, `${x} ${mid} = ${a * r} ${mid} と ${b} ${mid} = ${correct}`], visual: ladder(prefix), answerText: correct },
+    explain: { lines: [`1 ${big} = ${r} ${mid}`, `${x} ${mid} = ${a * r} ${mid} と ${b} ${mid} = ${correct}`], visual: groupsOf(big, a, mid, { u: mid, n: b }), answerText: correct },
   };
 }
 
@@ -190,7 +192,7 @@ export function unitChoose(rng: Rng, items: { emoji: string; what: string; n: nu
   return {
     kind: 'choice', key: `unit:${it.what}`, prompt: `${it.what}は ${it.n}（　）。あう たんいは？`, ...c,
     visual: { type: 'scene', emoji: it.emoji, caption: `${it.what}：${it.n}（　）` },
-    explain: { lines: [`${it.what}は ${it.n} ${it.u} くらい。`, ...other], visual: { type: 'scene', emoji: it.emoji, caption: `${it.what}：${it.n} ${it.u}` }, answerText: it.u },
+    explain: { lines: [`${it.what}は ${it.n} ${it.u} くらい。`, ...other], visual: { type: 'scene', emoji: it.emoji, caption: `${it.what}：${it.n} ${it.u}` }, extra: { type: 'unitCards', units, highlight: it.u }, answerText: it.u },
   };
 }
 
@@ -224,17 +226,17 @@ export const WATER_SKILLS: SkillDef[] = [
   { id: 'volume.base.L_mL', world: 'water', name: '1 L = 1000 mL', gen: (r) => baseRel(r, 'L', 'mL', [100, 10, 10000], [10, 100]) },
   {
     id: 'volume.base.count', world: 'water', name: 'いくつ あつめると 1 L / 1 dL',
-    gen: (r) => {
+    gen: (r, lv) => {
       const v = r.int(0, 2);
       const cases = [
         { key: 'cnt:dL>L', text: '1 dL の コップで なんばい くむと 1 L に なる？', lines: ['1 L = 10 dL', '1 dL を 10ぱいで 1 L。'], pour: { small: '1 dL', count: 10, big: '1 L' } },
         { key: 'cnt:100mL>L', text: '100 mL の コップで なんばい くむと 1 L に なる？', lines: ['1 L = 1000 mL', '100 mL を 10ぱいで 1000 mL = 1 L。'], pour: { small: '100 mL', count: 10, big: '1 L' } },
         { key: 'cnt:10mL>dL', text: '10 mL ずつ いれると、なんかいで 1 dL に なる？', lines: ['1 dL = 100 mL', '10 mL を 10かいで 100 mL = 1 dL。'], pour: { small: '10 mL', count: 10, big: '1 dL' } },
       ][v];
-      return {
+      return numberOrChoice(r, lv, {
         kind: 'number', key: cases.key, prompt: cases.text, before: '', after: v === 2 ? 'かい' : 'はい', answer: 10,
         explain: { lines: cases.lines, visual: { type: 'pour', ...cases.pour }, answerText: v === 2 ? '10かい' : '10ぱい' },
-      } as Draft;
+      }, [100, 1, 5, 1000]);
     },
   },
   {
