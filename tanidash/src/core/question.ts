@@ -11,7 +11,7 @@ export type Visual =
   /** 同じ形のビーカーに、基準単位（mL）に比例した量を入れて並べる。sub は そろえた単位での量 */
   | { type: 'beakers'; items: { label: string; mL: number; sub?: string }[] }
   /** 単位の絵（1 L のパック・1 dL のコップ・1 m のテープ・時計 など）を かずだけ ならべる。right があれば 左 = 右 */
-  | { type: 'units'; left: UnitGroup[]; right?: UnitGroup[]; caption?: string }
+  | { type: 'units'; left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean }
   /** 単位カード（絵・きごう・よみかた）。highlight を目立たせる */
   | { type: 'unitCards'; units: Unit[]; highlight?: Unit }
   /** 1日の帯（午前・正午・午後）と、その時刻の位置 */
@@ -64,6 +64,8 @@ interface Base {
   tier: Tier;
   prompt: string;
   visual?: Visual;
+  /** Lv1 で 問題に そえる ヒントの絵（visual が ないとき）。絵を見れば こたえが わかるように する */
+  hint?: Visual;
   explain: Explain;
 }
 

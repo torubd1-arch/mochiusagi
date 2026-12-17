@@ -12,13 +12,13 @@ function unitRead(rng: Rng, _prefix: 'volume' | 'length', units: Unit[]): Draft 
   if (rng.chance(0.5)) {
     const c = choice3(rng, reading, units.map((x) => UNIT_READING[x]!));
     return {
-      kind: 'choice', key: `read:${u}`, prompt: `「${u}」の よみかたは？`, ...c,
+      kind: 'choice', key: `read:${u}`, prompt: `「${u}」の よみかたは？`, ...c, hint: { type: 'unitCards', units },
       explain: { lines: [`${u} は「${reading}」と よむよ。`], visual: { type: 'unitCards', units, highlight: u }, answerText: reading },
     };
   }
   const c = choice3(rng, u, units);
   return {
-    kind: 'choice', key: `write:${u}`, prompt: `「${reading}」を たんいの きごうで かくと？`, ...c,
+    kind: 'choice', key: `write:${u}`, prompt: `「${reading}」を たんいの きごうで かくと？`, ...c, hint: { type: 'unitCards', units },
     explain: { lines: [`「${reading}」は ${u} と かくよ。`], visual: { type: 'unitCards', units, highlight: u }, answerText: u },
   };
 }
@@ -29,13 +29,13 @@ function baseRel(rng: Rng, big: Unit, small: Unit, wrongNums: number[], wrongBig
   if (rng.chance(0.5)) {
     const c = choice3(rng, fmt(q(n, small)), wrongNums.map((w) => fmt(q(w, small))));
     return {
-      kind: 'choice', key: `rel:${big}>${small}`, prompt: `1 ${big} は なん ${small}？`, ...c,
+      kind: 'choice', key: `rel:${big}>${small}`, prompt: `1 ${big} は なん ${small}？`, ...c, hint: relationVisual(big, small),
       explain: { lines: [`1 ${big} = ${n} ${small}`, ...extraLines], visual: relationVisual(big, small), answerText: `${n} ${small}` },
     };
   }
   const c = choice3(rng, fmt(q(1, big)), wrongBig.map((w) => fmt(q(w, big))));
   return {
-    kind: 'choice', key: `rel:${small}>${big}`, prompt: `${n} ${small} は なん ${big}？`, ...c,
+    kind: 'choice', key: `rel:${small}>${big}`, prompt: `${n} ${small} は なん ${big}？`, ...c, hint: relationVisual(big, small),
     explain: { lines: [`1 ${big} = ${n} ${small}`, `だから ${n} ${small} は 1 ${big}。`, ...extraLines], visual: relationVisual(big, small), answerText: `1 ${big}` },
   };
 }
@@ -234,7 +234,7 @@ export const WATER_SKILLS: SkillDef[] = [
         { key: 'cnt:10mL>dL', text: '10 mL ずつ いれると、なんかいで 1 dL に なる？', lines: ['1 dL = 100 mL', '10 mL を 10かいで 100 mL = 1 dL。'], pour: { small: '10 mL', count: 10, big: '1 dL' } },
       ][v];
       return numberOrChoice(r, lv, {
-        kind: 'number', key: cases.key, prompt: cases.text, before: '', after: v === 2 ? 'かい' : 'はい', answer: 10,
+        kind: 'number', key: cases.key, prompt: cases.text, before: '', after: v === 2 ? 'かい' : 'はい', answer: 10, hint: { type: 'pour', ...cases.pour },
         explain: { lines: cases.lines, visual: { type: 'pour', ...cases.pour }, answerText: v === 2 ? '10かい' : '10ぱい' },
       }, [100, 1, 5, 1000]);
     },

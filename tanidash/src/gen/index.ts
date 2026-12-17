@@ -58,7 +58,10 @@ export function makeQuestion(rng: Rng, slot: Slot, level: Level, used: Set<strin
       const key = `${slot.skill}|${d.key}`;
       if (used.has(key)) continue;
       used.add(key);
-      return { ...d, key, id: `${idx}-${key}`, skill: slot.skill, world: def.world, level, tier: slot.tier } as Question;
+      const { hint, ...rest } = d;
+      // いちばん やさしい レベルでは、絵を 見て こたえが わかるように する（くりかえして 絵で おぼえる）
+      const visual = rest.visual ?? (level === 1 ? hint : undefined);
+      return { ...rest, visual, key, id: `${idx}-${key}`, skill: slot.skill, world: def.world, level, tier: slot.tier } as Question;
     } catch (e) {
       last = e as Error;
     }

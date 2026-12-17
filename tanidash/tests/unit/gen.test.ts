@@ -68,6 +68,16 @@ describe('問題生成（大量ランダム）', () => {
     }
   });
 
+  it('Lv1 は 問題にも 絵が ある（clock.match は せんたくしが 絵）', () => {
+    for (const w of COURSE_WORLDS) for (let s = 0; s < 200; s++) {
+      for (const q of buildCourse(w, 1, s)) {
+        const pics = q.kind === 'choice' && q.choices.every((c) => c.visual);
+        expect(q.visual || pics, q.skill).toBeTruthy();
+        expect('hint' in q, q.skill).toBe(false);
+      }
+    }
+  });
+
   it('比較には「おなじ」も出る・左右どちらも出る', () => {
     const seen = new Set<string>();
     for (let s = 0; s < 300; s++) for (const q of buildCourse('water', 3, s)) if (q.kind === 'compare') seen.add(q.answer);

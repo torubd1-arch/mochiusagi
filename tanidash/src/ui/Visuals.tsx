@@ -15,7 +15,7 @@ export function VisualView({ v, small = false, explain = false }: { v: Visual; s
     case 'ruler': return <Ruler {...v} />;
     case 'scene': return <div className="vis-scene"><span className="scene-emoji" aria-hidden="true">{v.emoji}</span><span>{nb(v.caption)}</span></div>;
     case 'ladder': return <Ladder dim={v.dim} />;
-    case 'units': return <UnitsView left={v.left} right={v.right} caption={v.caption} />;
+    case 'units': return <UnitsView left={v.left} right={v.right} caption={v.caption} list={v.list} />;
     case 'unitCards': return <UnitCards units={v.units} highlight={v.highlight} />;
     case 'dayline': return <DayLine time={v.time} label={v.label} />;
     case 'clockSpan': return <ClockSpan from={v.from} to={v.to} label={v.label} />;
@@ -117,16 +117,16 @@ function Group({ g }: { g: UnitGroup }) {
   );
 }
 
-function UnitsView({ left, right, caption }: { left: UnitGroup[]; right?: UnitGroup[]; caption?: string }) {
+function UnitsView({ left, right, caption, list }: { left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean }) {
   const side = (gs: UnitGroup[]) => gs.map((g, i) => (
     <div key={i} className="useg">
-      {i > 0 && <span className="uop" aria-hidden="true">＋</span>}
+      {i > 0 && !list && <span className="uop" aria-hidden="true">＋</span>}
       <Group g={g} />
     </div>
   ));
   return (
     <figure className="vis-units" role="img" aria-label={caption ?? ''}>
-      <div className="urow">
+      <div className={`urow ${list ? 'list' : ''}`}>
         {side(left)}
         {right && <><span className="uop eq" aria-hidden="true">＝</span>{side(right)}</>}
       </div>
@@ -235,7 +235,7 @@ function Pour({ small, count, big }: { small: string; count: number; big: string
             <path d="M3 3 L6 33 H24 L27 3" fill="#bae6fd" stroke="#334155" strokeWidth="2" />
           </svg>
         ))}
-        <div className="cup-label">{small} × {count}</div>
+        <div className="cup-label">{small} が {count}こ</div>
       </div>
       <span className="arrow" aria-hidden="true">➡</span>
       <div className="big-cup">

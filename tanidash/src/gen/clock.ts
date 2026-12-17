@@ -90,6 +90,7 @@ function orderTimes(rng: Rng): Draft {
   return {
     kind: 'order', key: `ordt:${offs.join(',')}:${h}`, prompt: 'はやい じこく じゅんに タップしよう（おなじ 日の ごぜん）',
     items: shown.map((s) => fmtClock12(s.t)), answer,
+    hint: { type: 'clocks', items: shown.map((s) => ({ time: s.t, label: fmtClock12(s.t) })) },
     explain: {
       lines: [`はやい じゅん：${times.map(fmtClock12).join(' → ')}`, 'まず「時」を くらべて、おなじなら「分」を くらべるよ。'],
       visual: { type: 'clocks', items: times.map((t) => ({ time: t, label: fmtClock12(t) })) },

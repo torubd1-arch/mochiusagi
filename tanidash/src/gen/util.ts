@@ -38,13 +38,27 @@ export function qtyVisual(items: { label: string; x: Qty }[]): Visual {
   return { type: 'bars', dim: d, items: items.map((it) => ({ label: it.label, value: toBase(it.x), sub: sub(it.x) })) };
 }
 
+/** Lv1 の ヒントの絵。大きさが 10倍いじょう ちがうときは 単位の絵（パック・コップ・スプーン など）で ならべる */
+export function hintVisual(xs: Qty[]): Visual {
+  const bs = xs.map(toBase);
+  const simple = xs.every((x) => x.parts.length === 1 && x.parts[0].n === 1);
+  if (simple && Math.max(...bs) / Math.min(...bs) >= 10 && dimOf(xs[0]) !== 'time') {
+    const u = xs.map((x) => x.parts[0].u).reduce((m, uu) => (UNIT_BASE[uu] < UNIT_BASE[m] ? uu : m));
+    return {
+      type: 'units', list: true,
+      left: xs.map((x) => ({ u: x.parts[0].u, n: 1, note: x.parts[0].u === u ? undefined : `＝ ${inUnit(x, u)}` })),
+    };
+  }
+  return qtyVisual(xs.map((x) => ({ label: fmt(x), x })));
+}
+
 /** 数を入れる問題。いちばんやさしいレベル（Lv1）では 3択に かえる */
 export function numberOrChoice(rng: Rng, level: number, d: Extract<Draft, { kind: 'number' }>, wrong: number[]): Draft {
   if (level >= 2) return d;
   const metric = ['L', 'dL', 'mL', 'm', 'cm', 'mm'].includes(d.after);
   const lab = (n: number) => (metric ? `${n} ${d.after}` : `${n}${d.after}`);
   const c = choice3(rng, lab(d.answer), wrong.filter((w) => Number.isInteger(w) && w > 0 && w !== d.answer).map(lab));
-  return { kind: 'choice', key: `c:${d.key}`, prompt: d.prompt, visual: d.visual, ...c, explain: d.explain };
+  return { kind: 'choice', key: `c:${d.key}`, prompt: d.prompt, visual: d.visual, hint: d.hint, ...c, explain: d.explain };
 }
 
 /** 2つの量を同じ単位（小さい方）にそろえた表示 */
@@ -87,6 +101,7 @@ export function compareDraft(a: Qty, b: Qty, key: string): Draft {
     left: fmt(a),
     right: fmt(b),
     answer,
+    hint: hintVisual([a, b]),
     explain: {
       lines,
       visual: qtyVisual([{ label: fmt(a), x: a }, { label: fmt(b), x: b }]),
@@ -111,6 +126,7 @@ export function orderDraft(rng: Rng, xs: Qty[], key: string): Draft {
     prompt: `${small} じゅんに タップしよう`,
     items: shown.map(fmt),
     answer: sorted.map((s) => s.i),
+    hint: hintVisual(shown),
     explain: {
       lines: [
         ...(conv.length ? [`${unitName(u)}に そろえると：${conv.join('、')}`] : []),
