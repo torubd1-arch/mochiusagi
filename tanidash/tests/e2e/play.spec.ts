@@ -80,7 +80,7 @@ test('まちがえると 解説 → +3びょう → こたえを たしかめて
   await answer(page, false);
   const ex = page.getByRole('dialog', { name: 'かいせつ' });
   await expect(ex).toBeVisible();
-  await expect(ex).toContainText('こたえ：');
+  await expect(ex.locator('.ex-answer')).toContainText('こたえ');
   await expect(ex).toContainText('+3びょう');
   await expect(page.locator('.is-answer').first()).toBeVisible();
   await expect(page.locator('.t-pen')).toContainText('+3');
@@ -144,6 +144,38 @@ test('音の設定・保護者画面・レベル自由選択が 保存される'
   await page.getByRole('button', { name: 'ひらく' }).click();
   await expect(page.getByRole('heading', { name: '保護者向けの記録' })).toBeVisible();
   await page.getByRole('tab', { name: '30日' }).click();
+  await noHorizontalScroll(page);
+});
+
+test('絵で おぼえる：だんかいが すすむ・絵なしでは ヒント・たんいずかん', async ({ page }) => {
+  // はじめは 絵つき。ノーミスで クリアすると だんかいが すすむ
+  await startCourse(page, /水の国 Lv1/);
+  await current(page);
+  await expect(page.locator('.q-visual')).toBeVisible();
+  for (let i = 0; i < 10; i++) await answer(page, true);
+  await expect(page.getByRole('heading', { name: 'ゴール！' })).toBeVisible();
+  const pics = await page.evaluate(() => JSON.parse(localStorage.getItem('tanidash.v1')!).pics);
+  expect(Object.values(pics).some((p) => (p as { stage: number }).stage >= 1)).toBe(true);
+  // 絵なしの だんかいにして、ヒントを おすと 絵が でる
+  await page.evaluate(() => {
+    const d = JSON.parse(localStorage.getItem('tanidash.v1')!);
+    for (const k of Object.keys(d.pics)) d.pics[k] = { stage: 2, streak: 0, best: 2 };
+    localStorage.setItem('tanidash.v1', JSON.stringify(d));
+  });
+  await page.reload();
+  await startCourse(page, /水の国 Lv1/);
+  await current(page);
+  const hint = page.getByRole('button', { name: /ヒント/ });
+  await expect(hint).toBeVisible();
+  await expect(page.locator('.q-visual')).toHaveCount(0);
+  await hint.click();
+  await expect(page.locator('.q-visual')).toBeVisible();
+  await page.getByRole('button', { name: 'とめる' }).click();
+  await page.getByRole('button', { name: /やめて もどる/ }).click();
+  // ずかん：ハンコ
+  await page.getByRole('button', { name: /たんいずかん/ }).click();
+  await expect(page.getByRole('heading', { name: 'たんいずかん' })).toBeVisible();
+  await expect(page.locator('.zcard.done').first()).toBeVisible();
   await noHorizontalScroll(page);
 });
 

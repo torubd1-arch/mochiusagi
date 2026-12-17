@@ -7,6 +7,9 @@ import { addDays, availableSkills, dailyCandidates, finishSession, isUnlocked, p
 import { exportJson, importJson } from '../../src/store/storage';
 import { CONFIG } from '../../src/config';
 import { handAngles, fmtClockAmPm, fmt, q2 } from '../../src/core/units';
+import { maskVisual, nextPic, questionVisual } from '../../src/core/pics';
+import { unitOfLabel } from '../../src/ui/Answers';
+import { ZUKAN, zukanStatus } from '../../src/gen/zukan';
 
 function wrongResponse(q: Question): Response {
   switch (q.kind) {
@@ -158,6 +161,12 @@ describe('バックアップ', () => {
     expect(back.sessions).toEqual(d.sessions);
     expect(back.courses).toEqual(d.courses);
     expect(back.crystals).toBe(d.crystals);
+    expect(back.pics).toEqual(d.pics);
+    expect(Object.keys(d.pics).length).toBeGreaterThan(0);
+    // 絵の だんかいが ない 古い データも よめる
+    const old = JSON.parse(exportJson(d));
+    delete old.pics;
+    expect(validate(old).pics).toEqual({});
   });
   it('ちがうデータは はじく', () => {
     expect(() => importJson('{')).toThrow();
@@ -166,6 +175,78 @@ describe('バックアップ', () => {
     bad.sessions = [{ id: 1 }];
     expect(() => importJson(JSON.stringify(bad))).toThrow();
     expect(() => validate({ ...JSON.parse(exportJson(emptyData())), schema: 99 })).toThrow();
+  });
+});
+
+describe('絵で おぼえる', () => {
+  it('せいかい 2かいで「？」、さらに 3かいで 絵なし。まちがえると もどる', () => {
+    let p = nextPic(undefined, true, false);
+    expect(p).toEqual({ stage: 0, streak: 1, best: 0 });
+    p = nextPic(p, true, false);
+    expect(p).toEqual({ stage: 1, streak: 0, best: 1 });
+    p = nextPic(nextPic(nextPic(p, true, false), true, false), true, false);
+    expect(p).toEqual({ stage: 2, streak: 0, best: 2 });
+    expect(nextPic(p, true, true)).toEqual(p); // ヒントを みた
+    p = nextPic(p, false, false);
+    expect(p).toEqual({ stage: 1, streak: 0, best: 2 }); // もどっても ハンコは のこる
+    expect(nextPic({ stage: 1, streak: 2, best: 1 }, true, true)).toEqual({ stage: 1, streak: 2, best: 1 });
+    expect(nextPic({ stage: 0, streak: 1, best: 0 }, false, false)).toEqual({ stage: 0, streak: 0, best: 0 });
+  });
+
+  it('プレイの おわりに 技能ごとの だんかいが すすむ（中断・たしかめでも）', () => {
+    const qs = buildCourse('water', 1, 3);
+    const picIdx = qs.map((q, i) => (q.hint ? i : -1)).filter((i) => i >= 0);
+    expect(picIdx.length).toBeGreaterThan(3);
+    const d = finishSession(emptyData(), play('water-1', qs, [picIdx[0]]), '2026-04-01', 1).data;
+    const wrongSkill = qs[picIdx[0]].skill;
+    expect(d.pics[wrongSkill].stage).toBe(0);
+    for (const i of picIdx.slice(1)) expect(d.pics[qs[i].skill]).toBeTruthy();
+    // 絵の ない 問題（時計を よむ など）は かわらない
+    for (const [i, q] of qs.entries()) if (!q.hint && !picIdx.includes(i)) expect(d.pics[q.skill]).toBeUndefined();
+  });
+
+  it('ヒントを みた 問題は すすまない', () => {
+    const qs = buildCourse('length', 1, 2);
+    const i = qs.findIndex((q) => q.hint);
+    let s = newSession('attack', 'length-1', qs);
+    s = reduce(s, { type: 'go', now: 0 });
+    for (let k = 0; k < qs.length; k++) {
+      if (k === i) s = reduce(s, { type: 'hint' });
+      s = reduce(s, { type: 'answer', response: correctResponse(qs[k]), now: k * 10 + 5 });
+      s = reduce(s, { type: 'next', now: k * 10 + 9 });
+    }
+    expect(s.records[i].hint).toBe(true);
+    const before = emptyData();
+    before.pics[qs[i].skill] = { stage: 2, streak: 0, best: 2 };
+    const d = finishSession(before, s, '2026-04-01', 1).data;
+    expect(d.pics[qs[i].skill]).toEqual({ stage: 2, streak: 0, best: 2 });
+  });
+
+  it('だんかいで 問題の 絵が かわる・「？」の 絵は こたえの 数字を かくす', () => {
+    for (let seed = 0; seed < 50; seed++) for (const q of buildCourse('water', 1, seed)) {
+      if (!q.hint) continue;
+      expect(questionVisual(q, 0)).toEqual({ visual: q.hint, hintButton: false });
+      expect(questionVisual(q, 2)).toEqual({ hintButton: true });
+      const m = JSON.stringify(questionVisual(q, 1).visual);
+      if (q.kind === 'choice' && q.key.includes('rel:')) {
+        const ans = q.explain.answerText;
+        expect(m.includes(`"label":"${ans}"`), m).toBe(false);
+      }
+    }
+    expect(maskVisual({ type: 'unitCards', units: ['L', 'dL'] }, { key: 'x|write:dL', explain: { answerText: 'dL' } } as Question))
+      .toEqual({ type: 'unitCards', units: ['L', 'dL'], hide: 'symbol' });
+  });
+
+  it('せんたくしの 単位の絵・ずかん', () => {
+    expect(unitOfLabel('3 dL')).toBe('dL');
+    expect(unitOfLabel('デシリットル')).toBe('dL');
+    expect(unitOfLabel('1 L 2 dL')).toBeNull();
+    expect(unitOfLabel('3時25分')).toBeNull();
+    const pics = { 'volume.compare.base': { stage: 2 as const, streak: 0, best: 2 as const } };
+    const order = ZUKAN.find((e) => e.id === 'v-order')!;
+    expect(zukanStatus(pics, order).done).toBe(false);
+    expect(zukanStatus({ ...pics, 'volume.order.base': { stage: 1, streak: 0, best: 2 } }, order)).toEqual({ done: true, stage: 1 });
+    expect(zukanStatus({}, order)).toEqual({ done: false, stage: null });
   });
 });
 

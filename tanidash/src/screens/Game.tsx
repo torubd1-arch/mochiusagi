@@ -5,10 +5,12 @@ import { CONFIG } from '../config';
 import { useApp } from '../app/ctx';
 import { liveMs, fmtSec, newSession, reduce, type Action, type SessionState } from '../game/session';
 import type { Response } from '../core/question';
-import { finishSession } from '../store/progress';
+import { applyPics, finishSession } from '../store/progress';
+import { questionVisual } from '../core/pics';
 import { AnswerArea } from '../ui/Answers';
 import { Robot } from '../ui/Robot';
 import { VisualView } from '../ui/Visuals';
+import { nb } from '../ui/text';
 import type { GameSetup } from '../app/ctx';
 
 const WORLD_EMOJI: Record<string, string> = { water: '💧', clock: '⏰', length: '📏' };
@@ -22,6 +24,14 @@ export function Game({ setup }: { setup: GameSetup }) {
   const timed = setup.mode !== 'check';
   const doneRef = useRef(false);
   const q = s.questions[s.index];
+  const [showHint, setShowHint] = useState(false);
+  useEffect(() => setShowHint(false), [s.index]);
+  // 絵の だんかい（このプレイの あいだは かわらない。おわりに すすむ）
+  const stage = data.pics[q.skill]?.stage ?? 0;
+  const qv = questionVisual(q, stage);
+  const visual = qv.visual ?? (showHint ? q.hint : undefined);
+  // せんたくしの 単位の絵：絵なしの だんかいでは ださない
+  const icons = !qv.hintButton;
 
   // 3・2・1
   useEffect(() => {
@@ -85,7 +95,7 @@ export function Game({ setup }: { setup: GameSetup }) {
     if (s.phase !== 'finished' || doneRef.current) return;
     doneRef.current = true;
     if (setup.mode === 'check') {
-      update((d) => ({ ...d, inProgress: null }));
+      update((d) => ({ ...applyPics(d, s), inProgress: null }));
       go({ name: 'checkDone', correct: s.records.filter((r) => r.firstCorrect).length, total: s.records.length, back: setup.back ?? { name: 'practice' } });
       return;
     }
@@ -147,10 +157,16 @@ export function Game({ setup }: { setup: GameSetup }) {
           <span className="q-world" aria-hidden="true">{WORLD_EMOJI[q.world]}</span>
           {s.combo >= 2 && <span className="combo">{s.combo} れんぞく！</span>}
         </div>
-        <div className={`q-body ${q.visual && q.visual.type !== 'ruler' && q.visual.type !== 'bars' ? 'has-visual' : ''}`}>
-          <h2 className="prompt">{q.prompt}</h2>
-          {q.visual && <div className="q-visual"><VisualView v={q.visual} /></div>}
-          <AnswerArea key={q.id} q={q} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
+        <div className={`q-body ${visual && visual.type !== 'ruler' && visual.type !== 'bars' ? 'has-visual' : ''}`}>
+          <h2 className="prompt">{nb(q.prompt)}</h2>
+          {visual && <div className="q-visual"><VisualView v={visual} /></div>}
+          {qv.hintButton && !showHint && (
+            <div className="q-hint">
+              <button type="button" className="btn hint-btn" disabled={s.phase !== 'answer' || s.paused}
+                onClick={() => { sound.se('tap'); setShowHint(true); dispatch({ type: 'hint' }); }}>💡 ヒント（え を みる）</button>
+            </div>
+          )}
+          <AnswerArea key={q.id} q={q} icons={icons} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
         </div>
       </main>
 
@@ -173,11 +189,22 @@ export function Game({ setup }: { setup: GameSetup }) {
       {s.phase === 'explain' && (
         <div className="explain" role="dialog" aria-label="かいせつ">
           <div className="explain-box">
-            <h3>こうやって かんがえよう</h3>
-            {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう（まつ ひつようは ないよ）</p>}
-            <ul>{q.explain.lines.map((l, i) => <li key={i}>{l}</li>)}</ul>
-            {q.explain.visual && <div className="ex-visual"><VisualView v={q.explain.visual} /></div>}
-            <p className="ex-answer">こたえ：<b>{q.explain.answerText}</b></p>
+            <div className="ex-head">
+              <h3>こうやって かんがえよう</h3>
+              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう（まつ ひつようは ないよ）</p>}
+            </div>
+            <div className="ex-main">
+              {(q.explain.visual || q.explain.extra) && (
+                <div className="ex-pics">
+                  {q.explain.visual && <div className="ex-visual"><VisualView v={q.explain.visual} explain /></div>}
+                  {q.explain.extra && <div className="ex-visual"><VisualView v={q.explain.extra} explain /></div>}
+                </div>
+              )}
+              <div className="ex-text">
+                <ul>{q.explain.lines.map((l, i) => <li key={i}>{nb(l)}</li>)}</ul>
+                <p className="ex-answer"><span>こたえ</span><b>{nb(q.explain.answerText)}</b></p>
+              </div>
+            </div>
             <button type="button" className="btn primary big" onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
               こたえを たしかめた！ つぎへ
             </button>

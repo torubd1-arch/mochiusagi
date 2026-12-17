@@ -1,5 +1,6 @@
 // 保存データの形・初期値・検証。端末の中（localStorage）だけに保存する。個人情報は持たない。
 import type { SessionState } from '../game/session';
+import type { PicStage, PicStat } from '../core/pics';
 
 export const SCHEMA_VERSION = 1;
 export const APP_ID = 'tani-dash';
@@ -71,6 +72,8 @@ export interface SaveData {
   rewards: string[];
   robot: { color: string; acc: string };
   settings: Settings;
+  /** 絵で おぼえる だんかい（技能ごと） */
+  pics: Record<string, PicStat>;
   /** 途中のプレイ（再読みこみ後に再開できる。公式記録にはしない） */
   inProgress: { state: SessionState; savedAt: number } | null;
 }
@@ -80,7 +83,7 @@ export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, redu
 export function emptyData(): SaveData {
   return {
     app: APP_ID, schema: SCHEMA_VERSION, sessions: [], skills: {}, courses: {}, playDays: [], crystals: 0, rewards: [],
-    robot: { color: 'blue', acc: 'none' }, settings: { ...DEFAULT_SETTINGS }, inProgress: null,
+    robot: { color: 'blue', acc: 'none' }, settings: { ...DEFAULT_SETTINGS }, pics: {}, inProgress: null,
   };
 }
 
@@ -169,6 +172,16 @@ export function validate(raw: unknown): SaveData {
       showTimer: isBool(s.showTimer) ? s.showTimer : DEFAULT_SETTINGS.showTimer,
       freeLevel: isBool(s.freeLevel) ? s.freeLevel : DEFAULT_SETTINGS.freeLevel,
     };
+  }
+  // 絵の だんかい（古い データには ない）
+  if (raw.pics !== undefined) {
+    if (!isObj(raw.pics)) fail('絵の だんかいの データが ちがいます');
+    const st = (x: unknown): PicStage => (isNum(x) ? (Math.max(0, Math.min(2, Math.floor(x))) as PicStage) : 0);
+    for (const [k, v] of Object.entries(raw.pics)) {
+      if (!isObj(v) || !isNum(v.stage) || !isNum(v.streak)) fail(`絵の だんかい ${k} の データが ちがいます`);
+      const stage = st(v.stage);
+      d.pics[k] = { stage, streak: Math.max(0, Math.floor(v.streak)), best: Math.max(stage, st(v.best)) as PicStage };
+    }
   }
   // 途中のプレイは バックアップの対象外（読みこみ時は すてる）
   d.inProgress = isObj(raw.inProgress) && isObj(raw.inProgress.state) && isNum(raw.inProgress.savedAt)

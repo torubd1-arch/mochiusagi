@@ -1,3 +1,4 @@
+import { isPicSkill, PIC_SKILLS } from '../../src/core/pics';
 import { describe, expect, it } from 'vitest';
 import { buildCourse, buildDaily, COURSE_WORLDS, LEVELS, ALL_SKILLS, skillLevels, type DailyCandidate } from '../../src/gen';
 import { correctResponse, isCorrect, type Question } from '../../src/core/question';
@@ -48,6 +49,47 @@ describe('問題生成（大量ランダム）', () => {
     for (const sk of ALL_SKILLS) for (const lv of LEVELS) for (let i = 0; i < 3000; i++) {
       const d = sk.gen(rng, lv);
       checkQ({ ...d, id: 'x', skill: sk.id, world: sk.world, level: lv, tier: 'basic' } as Question);
+    }
+  });
+
+  it('いちばんやさしいレベル（Lv1）は すべて えらぶ問題（数の入力・針あわせなし）', () => {
+    for (const w of COURSE_WORLDS) for (let s = 0; s < 500; s++) {
+      for (const q of buildCourse(w, 1, s)) expect(['choice', 'compare', 'order']).toContain(q.kind);
+    }
+    const rng = makeRng(7);
+    for (const sk of ALL_SKILLS) {
+      if (!skillLevels(sk.id).includes(1)) continue;
+      for (let i = 0; i < 300; i++) expect(['choice', 'compare', 'order']).toContain(sk.gen(rng, 1).kind);
+    }
+  });
+
+  it('解説には かならず 絵が ある', () => {
+    for (const w of COURSE_WORLDS) for (const lv of LEVELS) for (let s = 0; s < 200; s++) {
+      for (const q of buildCourse(w, lv, s)) expect(q.explain.visual).toBeTruthy();
+    }
+  });
+
+  it('Lv1 は 問題にも 絵が ある（ヒントの絵・clock.match は せんたくしが 絵）', () => {
+    for (const w of COURSE_WORLDS) for (let s = 0; s < 200; s++) {
+      for (const q of buildCourse(w, 1, s)) {
+        const pics = q.kind === 'choice' && q.choices.every((c) => c.visual);
+        expect(q.visual || q.hint || pics, q.skill).toBeTruthy();
+      }
+    }
+  });
+
+  it('ヒントの絵は 絵で おぼえる 技能だけ・ほかの絵と かさならない', () => {
+    for (const w of COURSE_WORLDS) for (const lv of LEVELS) for (let s = 0; s < 100; s++) {
+      for (const q of buildCourse(w, lv, s)) {
+        if (q.hint) {
+          expect(isPicSkill(q.skill), q.skill).toBe(true);
+          expect(q.visual, q.skill).toBeUndefined();
+        }
+      }
+    }
+    for (const sk of PIC_SKILLS) {
+      const def = ALL_SKILLS.find((d) => d.id === sk)!;
+      expect(def, sk).toBeTruthy();
     }
   });
 

@@ -5,6 +5,7 @@ import { makeRng, type Rng } from '../core/rng';
 import { CLOCK_PLAN, CLOCK_SKILLS } from './clock';
 import { LENGTH_PLAN, LENGTH_SKILLS } from './length';
 import type { Plan, SkillDef, Slot } from './types';
+import { isPicSkill } from '../core/pics';
 import { WATER_PLAN, WATER_SKILLS } from './water';
 
 export const ALL_SKILLS: SkillDef[] = [...WATER_SKILLS, ...CLOCK_SKILLS, ...LENGTH_SKILLS];
@@ -58,7 +59,10 @@ export function makeQuestion(rng: Rng, slot: Slot, level: Level, used: Set<strin
       const key = `${slot.skill}|${d.key}`;
       if (used.has(key)) continue;
       used.add(key);
-      return { ...d, key, id: `${idx}-${key}`, skill: slot.skill, world: def.world, level, tier: slot.tier } as Question;
+      const { hint, ...rest } = d;
+      // 絵で おぼえる 技能だけ ヒントの絵を のこす（だす かどうかは だんかいで きめる）
+      const keep = isPicSkill(slot.skill) && !rest.visual && hint ? { hint } : {};
+      return { ...rest, ...keep, key, id: `${idx}-${key}`, skill: slot.skill, world: def.world, level, tier: slot.tier } as Question;
     } catch (e) {
       last = e as Error;
     }

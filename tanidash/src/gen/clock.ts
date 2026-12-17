@@ -3,7 +3,7 @@ import type { Rng } from '../core/rng';
 import type { ChoiceOption } from '../core/question';
 import { fmtClock12, fmtClockAmPm, fmtDuration, fromMin, q, q2, toMin, type ClockTime, type Qty } from '../core/units';
 import { slot, type Plan, type SkillDef } from './types';
-import { choice3, choice3Visual, compareDraft, orderDraft, type Draft } from './util';
+import { choice3, choice3Visual, compareDraft, groupsOf, orderDraft, type Draft } from './util';
 
 const next12 = (h: number) => (h % 12) + 1;
 const prev12 = (h: number) => ((h + 10) % 12) + 1;
@@ -12,10 +12,10 @@ function clockVisual(t: ClockTime, label?: string) {
   return { type: 'clock' as const, time: t, label };
 }
 
-function hourHint(t: ClockTime): string {
-  if (t.m === 0) return `ながい はりが 12、みじかい はりが ${t.h % 12 || 12} → ${fmtClock12(t)}`;
+function hourHint(t: ClockTime): string[] {
   const h = t.h % 12 || 12;
-  return `みじかい はりは ${h} と ${next12(h)} の あいだ → ${h}時。ながい はりは ${t.m}分。`;
+  if (t.m === 0) return [`ながい はりが 12 → ちょうど`, `みじかい はりが ${h} → ${fmtClock12(t)}`];
+  return [`みじかい はりは ${h} と ${next12(h)} の あいだ → ${h}時`, `ながい はりは ${t.m}分の ところ → ${t.m}分`];
 }
 
 function readClock(rng: Rng, kind: 'hour' | 'half' | 'five' | 'minute'): Draft {
@@ -39,7 +39,7 @@ function readClock(rng: Rng, kind: 'hour' | 'half' | 'five' | 'minute'): Draft {
   const c = choice3(rng, correct, pool);
   return {
     kind: 'choice', key: `read:${h}:${m}`, prompt: 'とけいは なん時なん分？', visual: clockVisual(t), ...c,
-    explain: { lines: [hourHint(t)], visual: clockVisual(t), answerText: correct },
+    explain: { lines: hourHint(t), visual: clockVisual(t), answerText: correct },
   };
 }
 
@@ -56,7 +56,7 @@ function matchClock(rng: Rng): Draft {
   const c = choice3Visual(rng, opt(t), wrongs.map(opt));
   return {
     kind: 'choice', key: `match:${h}:${m}`, prompt: `「${fmtClock12(t)}」の とけいは どれ？`, ...c,
-    explain: { lines: [hourHint(t)], visual: clockVisual(t), answerText: fmtClock12(t) },
+    explain: { lines: hourHint(t), visual: clockVisual(t), answerText: fmtClock12(t) },
   };
 }
 
@@ -68,7 +68,7 @@ function setClock(rng: Rng, level: number): Draft {
     return {
       kind: 'clockSet', key: `setafter:${start.h}:${start.m}:${d}`, prompt: `いまは ${fmtClock12(start)}。${d}分後に はりを あわせよう`,
       target, start, step: 5,
-      explain: { lines: [`${fmtClock12(start)} から ${d}分 すすめると ${fmtClock12(target)}。`, hourHint(target)], visual: clockVisual(target), answerText: fmtClock12(target) },
+      explain: { lines: [`${fmtClock12(start)} から ${d}分 すすめると ${fmtClock12(target)}。`, ...hourHint(target)], visual: { type: 'clockSpan', from: start, to: target, label: `${d}分` }, answerText: fmtClock12(target) },
     };
   }
   const target = { h: rng.int(1, 12), m: rng.pick([0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]) };
@@ -76,7 +76,7 @@ function setClock(rng: Rng, level: number): Draft {
   return {
     kind: 'clockSet', key: `set:${target.h}:${target.m}`, prompt: `とけいの はりを ${fmtClock12(target)} に あわせよう`,
     target, start, step: 5,
-    explain: { lines: [hourHint(target)], visual: clockVisual(target), answerText: fmtClock12(target) },
+    explain: { lines: hourHint(target), visual: clockVisual(target), answerText: fmtClock12(target) },
   };
 }
 
@@ -90,6 +90,7 @@ function orderTimes(rng: Rng): Draft {
   return {
     kind: 'order', key: `ordt:${offs.join(',')}:${h}`, prompt: 'はやい じこく じゅんに タップしよう（おなじ 日の ごぜん）',
     items: shown.map((s) => fmtClock12(s.t)), answer,
+    hint: { type: 'clocks', items: shown.map((s) => ({ time: s.t, label: fmtClock12(s.t) })) },
     explain: {
       lines: [`はやい じゅん：${times.map(fmtClock12).join(' → ')}`, 'まず「時」を くらべて、おなじなら「分」を くらべるよ。'],
       visual: { type: 'clocks', items: times.map((t) => ({ time: t, label: fmtClock12(t) })) },
@@ -104,14 +105,14 @@ function hToM(rng: Rng): Draft {
     const n = v + 1;
     const c = choice3(rng, `${n * 60}分`, [`${n * 100}分`, `${n * 30}分`, `${n * 10}分`, `${n * 24}分`]);
     return {
-      kind: 'choice', key: `h2m:${n}`, prompt: `${n}時間は なん分？`, ...c,
-      explain: { lines: ['1時間 = 60分', ...(n > 1 ? [`${n}時間 = 60分 が ${n}つ = ${n * 60}分`] : [])], visual: { type: 'ladder', dim: 'time' }, answerText: `${n * 60}分` },
+      kind: 'choice', key: `h2m:${n}`, prompt: `${n}時間は なん分？`, ...c, hint: groupsOf('時間', n, '分'),
+      explain: { lines: ['1時間 = 60分', ...(n > 1 ? [`${n}時間 = 60分 が ${n}つ = ${n * 60}分`] : [])], visual: groupsOf('時間', n, '分'), answerText: `${n * 60}分` },
     };
   }
   const c = choice3(rng, '2時間', ['12時間', '20時間', '1時間']);
   return {
-    kind: 'choice', key: 'm2h:120', prompt: '120分は なん時間？', ...c,
-    explain: { lines: ['60分 = 1時間', '120分 = 60分 が 2つ = 2時間'], visual: { type: 'ladder', dim: 'time' }, answerText: '2時間' },
+    kind: 'choice', key: 'm2h:120', prompt: '120分は なん時間？', ...c, hint: groupsOf('時間', 2, '分'),
+    explain: { lines: ['60分 = 1時間', '120分 = 60分 が 2つ = 2時間'], visual: groupsOf('時間', 2, '分'), answerText: '2時間' },
   };
 }
 
@@ -119,13 +120,13 @@ function dayHours(rng: Rng): Draft {
   const v = rng.int(0, 2);
   if (v === 0) {
     const c = choice3(rng, '24時間', ['12時間', '60時間', '10時間']);
-    return { kind: 'choice', key: 'day:24', prompt: '1日は なん時間？', ...c, explain: { lines: ['1日 = 24時間', '午前が 12時間、午後が 12時間で 24時間。'], visual: { type: 'ladder', dim: 'time' }, answerText: '24時間' } };
+    return { kind: 'choice', key: 'day:24', prompt: '1日は なん時間？', ...c, hint: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, explain: { lines: ['1日 = 24時間', '午前が 12時間、午後が 12時間で 24時間。'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '24時間' } };
   }
   const which = v === 1 ? '午前' : '午後';
   const c = choice3(rng, '12時間', ['24時間', '6時間', '60時間']);
   return {
-    kind: 'choice', key: `day:${which}`, prompt: `${which}は なん時間？`, ...c,
-    explain: { lines: [`${which}は 12時間。`, '1日 = 午前 12時間 + 午後 12時間 = 24時間'], visual: { type: 'ladder', dim: 'time' }, answerText: '12時間' },
+    kind: 'choice', key: `day:${which}`, prompt: `${which}は なん時間？`, ...c, hint: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' },
+    explain: { lines: [`${which}は 12時間。`, '1日 = 午前 12時間 + 午後 12時間 = 24時間'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '12時間' },
   };
 }
 
@@ -137,13 +138,13 @@ function mToHm(rng: Rng): Draft {
     const c = choice3(rng, fmtDuration(n), [fmtDuration(n + 10), fmtDuration(n - 10), `${Math.floor(n / 10)}時間${n % 10 ? `${n % 10}分` : ''}`]);
     return {
       kind: 'choice', key: `m2hm:${n}`, prompt: `${n}分は なん時間なん分？`, ...c,
-      explain: { lines: ['60分 = 1時間', `${n}分 = 60分 × ${h} と ${m}分 → ${fmtDuration(n)}`], visual: { type: 'bars', dim: 'time', items: [{ label: `${n}分`, value: n }, { label: '1時間', value: 60 }] }, answerText: fmtDuration(n) },
+      explain: { lines: ['60分 = 1時間', `${n}分 = ${Array(h).fill('60分').join(' と ')} と ${m}分`, `→ ${fmtDuration(n)}`], visual: groupsOf('時間', h, '分', { u: '分', n: m }), answerText: fmtDuration(n) },
     };
   }
   const c = choice3(rng, `${n}分`, [`${h * 100 + m}分`, `${n + 10}分`, `${n - 10}分`, `${h + m}分`]);
   return {
     kind: 'choice', key: `hm2m:${n}`, prompt: `${fmtDuration(n)}は なん分？`, ...c,
-    explain: { lines: ['1時間 = 60分', `${fmtDuration(n)} = ${h * 60}分 + ${m}分 = ${n}分`], visual: { type: 'bars', dim: 'time', items: [{ label: fmtDuration(n), value: n }, { label: '1時間', value: 60 }] }, answerText: `${n}分` },
+    explain: { lines: ['1時間 = 60分', `${fmtDuration(n)} = ${h * 60}分 + ${m}分 = ${n}分`], visual: groupsOf('時間', h, '分', { u: '分', n: m }), answerText: `${n}分` },
   };
 }
 
@@ -169,7 +170,7 @@ function amPm(rng: Rng): Draft {
   return {
     kind: 'choice', key: `ampm:${it.what}`, prompt: `${it.what}。とけいは ${fmtClock12(it.t)}。ただしい いいかたは？`, ...c,
     visual: { type: 'scene', emoji: it.emoji, caption: `${it.what}（${fmtClock12(it.t)}）` },
-    explain: { lines, visual: clockVisual(it.t, correct), answerText: correct },
+    explain: { lines, visual: { type: 'dayline', time: it.t, label: it.what }, extra: clockVisual(it.t, correct), answerText: correct },
   };
 }
 
@@ -177,13 +178,13 @@ function durInput(rng: Rng): Draft {
   const v = rng.int(0, 2);
   if (v === 0) {
     const n = rng.int(2, 3);
-    return { kind: 'number', key: `din:${n}h`, prompt: '□に はいる かずは？', before: `${n}時間 =`, after: '分', answer: n * 60, explain: { lines: ['1時間 = 60分', `${n}時間 = ${n * 60}分`], visual: { type: 'ladder', dim: 'time' }, answerText: `${n * 60}分` } };
+    return { kind: 'number', key: `din:${n}h`, prompt: '□に はいる かずは？', before: `${n}時間 =`, after: '分', answer: n * 60, explain: { lines: ['1時間 = 60分', `${n}時間 = ${n * 60}分`], visual: groupsOf('時間', n, '分'), answerText: `${n * 60}分` } };
   }
   if (v === 1) {
     const m = rng.pick([10, 15, 20, 30, 40, 45, 50]);
-    return { kind: 'number', key: `din:1h${m}`, prompt: '□に はいる かずは？', before: `1時間${m}分 =`, after: '分', answer: 60 + m, explain: { lines: ['1時間 = 60分', `60分 + ${m}分 = ${60 + m}分`], visual: { type: 'ladder', dim: 'time' }, answerText: `${60 + m}分` } };
+    return { kind: 'number', key: `din:1h${m}`, prompt: '□に はいる かずは？', before: `1時間${m}分 =`, after: '分', answer: 60 + m, explain: { lines: ['1時間 = 60分', `60分 + ${m}分 = ${60 + m}分`], visual: groupsOf('時間', 1, '分', { u: '分', n: m }), answerText: `${60 + m}分` } };
   }
-  return { kind: 'number', key: 'din:day', prompt: '□に はいる かずは？', before: '1日 =', after: '時間', answer: 24, explain: { lines: ['1日 = 24時間'], visual: { type: 'ladder', dim: 'time' }, answerText: '24時間' } };
+  return { kind: 'number', key: 'din:day', prompt: '□に はいる かずは？', before: '1日 =', after: '時間', answer: 24, explain: { lines: ['1日 = 24時間'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '24時間' } };
 }
 
 function durQty(min: number, style: 'hm' | 'm'): Qty {
@@ -218,7 +219,12 @@ function elapsed(rng: Rng): Draft {
     visual: { type: 'clocks', items: [{ time: t1, label: scene[0] }, { time: t2, label: scene[1] }] },
     explain: {
       lines: [`${fmtClock12(t1)} から ${fmtClock12(t2)} まで、ながい はりが すすんだ ぶんが じかん。`, `かかった じかんは ${fmtDuration(d)}（「${fmtClock12(t2)}」は じこく）。`],
-      visual: { type: 'clocks', items: [{ time: t1, label: fmtClock12(t1) }, { time: t2, label: fmtClock12(t2) }] },
+      visual: d <= 60
+        ? { type: 'clockSpan', from: t1, to: t2, label: fmtDuration(d) }
+        : { type: 'clocks', items: [{ time: t1, label: fmtClock12(t1) }, { time: t2, label: fmtClock12(t2) }] },
+      extra: d <= 60
+        ? { type: 'clocks', items: [{ time: t1, label: fmtClock12(t1) }, { time: t2, label: fmtClock12(t2) }] }
+        : groupsOf('時間', Math.floor(d / 60), '分', { u: '分', n: d % 60 }),
       answerText: fmtDuration(d),
     },
   };
@@ -236,7 +242,8 @@ function afterBefore(rng: Rng): Draft {
     kind: 'choice', key: `ab:${t.h}:${t.m}:${after ? '+' : '-'}${d}`, prompt: `${fmtClock12(t)}の ${d}分${word}の じこくは？`, visual: clockVisual(t), ...c,
     explain: {
       lines: [`${fmtClock12(t)} から ながい はりを ${d}分 ${after ? 'すすめる' : 'もどす'} と ${fmtClock12(r)}。`],
-      visual: { type: 'clocks', items: [{ time: t, label: fmtClock12(t) }, { time: r, label: `${d}分${word}` }] },
+      visual: after ? { type: 'clockSpan', from: t, to: r, label: `${d}分` } : { type: 'clockSpan', from: r, to: t, label: `${d}分` },
+      extra: { type: 'clocks', items: [{ time: t, label: `いま ${fmtClock12(t)}` }, { time: r, label: `${d}分${word} ${fmtClock12(r)}` }] },
       answerText: fmtClock12(r),
     },
   };
@@ -284,13 +291,13 @@ export const CLOCK_PLAN: Plan = {
   1: [
     ...slot('intro', 'clock.read.hour', 'clock.read.half'),
     ...slot('basic', 'clock.read.five', 'clock.match', 'clock.read.five', 'clock.read.half'),
-    ...slot('applied', 'clock.read.minute', 'clock.set', 'clock.read.minute'),
+    ...slot('applied', 'clock.read.minute', 'clock.match', 'clock.read.minute'),
     ...slot('boss', 'clock.order.time'),
   ],
   2: [
     ...slot('intro', 'clock.read.five', 'clock.match'),
     ...slot('basic', 'clock.dur.h_to_m', 'clock.dur.day', 'clock.dur.m_to_hm', 'clock.ampm'),
-    ...slot('applied', 'clock.dur.input', 'clock.ampm', 'clock.dur.m_to_hm'),
+    ...slot('applied', 'clock.dur.input', 'clock.ampm', 'clock.set'),
     ...slot('boss', 'clock.order.dur'),
   ],
   3: [

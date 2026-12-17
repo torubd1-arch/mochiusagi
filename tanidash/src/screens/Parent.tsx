@@ -5,6 +5,7 @@ import { parseCourseId } from '../gen';
 import { fmtSec } from '../game/session';
 import { parentStats } from '../store/progress';
 import { LineChart } from '../ui/LineChart';
+import { ZUKAN, zukanStatus } from '../gen/zukan';
 import { LEVEL_NAME, WORLD_INFO } from './Worlds';
 
 const PERIODS = [
@@ -41,6 +42,19 @@ export function Parent() {
         <div className="tile"><span className="tile-v">{st.sessions.length}</span><span className="tile-l">プレイ回数</span></div>
         <div className="tile"><span className="tile-v">{pct(st.firstRate)}</span><span className="tile-l">初回正解率</span></div>
         <div className="tile"><span className="tile-v">{data.playDays.length}</span><span className="tile-l">累計の遊んだ日数</span></div>
+      </section>
+
+      <section className="card-box">
+        <h2>絵なしでできる単位（たんいずかん）</h2>
+        <p className="hint">基本の単位は、絵を見て答える → 数字を「？」にした絵で答える → 絵なしで答える、と段階的に進みます。1回目の正解が続くと進み（絵あり2回・「？」3回）、まちがえると1段階もどります。絵なしでヒントを見た回は進みません。</p>
+        <p><b>{ZUKAN.filter((e) => zukanStatus(data.pics, e).done).length} / {ZUKAN.length}</b> 項目を絵なしで答えられるようになりました。</p>
+        <table className="data-table"><thead><tr><th>項目</th><th>いまの段階</th></tr></thead>
+          <tbody>{ZUKAN.map((e) => {
+            const z = zukanStatus(data.pics, e);
+            const now = z.stage == null ? 'まだ出題なし' : ['絵を見て答える', '「？」の絵で答える', '絵なしで答える'][z.stage];
+            return <tr key={e.id}><td>{e.title}</td><td>{now}{z.done ? ' ✔ 達成' : ''}</td></tr>;
+          })}</tbody>
+        </table>
       </section>
 
       <section className="card-box">
