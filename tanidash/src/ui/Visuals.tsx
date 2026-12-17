@@ -8,15 +8,15 @@ import { nb } from './text';
 export function VisualView({ v, small = false, explain = false }: { v: Visual; small?: boolean; explain?: boolean }) {
   switch (v.type) {
     case 'beakers': return <Beakers items={v.items} />;
-    case 'pour': return <Pour small={v.small} count={v.count} big={v.big} />;
+    case 'pour': return <Pour small={v.small} count={v.count} big={v.big} masked={v.masked} />;
     case 'bars': return <Bars items={v.items} />;
     case 'clock': return <ClockFace time={v.time} label={v.label} size={small ? 150 : explain ? 220 : 250} legend={explain} />;
     case 'clocks': return <div className="vis-row">{v.items.map((it, i) => <ClockFace key={i} time={it.time} label={it.label} size={explain ? 160 : 190} />)}</div>;
     case 'ruler': return <Ruler {...v} />;
     case 'scene': return <div className="vis-scene"><span className="scene-emoji" aria-hidden="true">{v.emoji}</span><span>{nb(v.caption)}</span></div>;
     case 'ladder': return <Ladder dim={v.dim} />;
-    case 'units': return <UnitsView left={v.left} right={v.right} caption={v.caption} list={v.list} />;
-    case 'unitCards': return <UnitCards units={v.units} highlight={v.highlight} />;
+    case 'units': return <UnitsView left={v.left} right={v.right} caption={v.caption} list={v.list} masked={v.masked} />;
+    case 'unitCards': return <UnitCards units={v.units} highlight={v.highlight} hide={v.hide} />;
     case 'dayline': return <DayLine time={v.time} label={v.label} />;
     case 'clockSpan': return <ClockSpan from={v.from} to={v.to} label={v.label} />;
   }
@@ -92,13 +92,14 @@ export function UnitIcon({ u, scale = 1, frac = 1 }: { u: Unit; scale?: number; 
 
 const COMPACT: Unit[] = ['mL', '分'];
 
-function Group({ g }: { g: UnitGroup }) {
+/** masked：かずを「？」に する（絵は そのまま） */
+function Group({ g, masked = false }: { g: UnitGroup; masked?: boolean }) {
   const compact = g.n > 12 || COMPACT.includes(g.u);
   if (compact) {
     return (
       <div className="ugroup compact">
         <div className="uicons"><UnitIcon u={g.u} scale={g.u === '分' ? 1.6 : 1.4} frac={g.u === '分' ? g.n / 60 : 1} /></div>
-        <div className="ulabel">{nb(fmtPart(g.n, g.u))}</div>
+        <div className="ulabel">{nb(masked ? fmtPart(g.n, g.u).replace(/\d+/g, '？') : fmtPart(g.n, g.u))}</div>
       </div>
     );
   }
@@ -112,16 +113,16 @@ function Group({ g }: { g: UnitGroup }) {
           </div>
         ))}
       </div>
-      <div className="ulabel">{g.n === 1 ? nb(fmtPart(1, g.u)) : <>{nb(fmtPart(1, g.u))} が {g.n}こ</>}</div>
+      <div className="ulabel">{g.n === 1 ? nb(fmtPart(1, g.u)) : <>{nb(fmtPart(1, g.u))} が {masked ? '？' : g.n}こ</>}</div>
     </div>
   );
 }
 
-function UnitsView({ left, right, caption, list }: { left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean }) {
+function UnitsView({ left, right, caption, list, masked }: { left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean; masked?: boolean }) {
   const side = (gs: UnitGroup[]) => gs.map((g, i) => (
     <div key={i} className="useg">
       {i > 0 && !list && <span className="uop" aria-hidden="true">＋</span>}
-      <Group g={g} />
+      <Group g={g} masked={masked} />
     </div>
   ));
   return (
@@ -135,15 +136,15 @@ function UnitsView({ left, right, caption, list }: { left: UnitGroup[]; right?: 
   );
 }
 
-function UnitCards({ units, highlight }: { units: Unit[]; highlight?: Unit }) {
+function UnitCards({ units, highlight, hide }: { units: Unit[]; highlight?: Unit; hide?: 'reading' | 'symbol' }) {
   return (
     <div className="ucards">
       {units.map((u) => (
         <div key={u} className={`ucard ${u === highlight ? 'hl' : ''}`}>
           {u === highlight && <span className="ustar" aria-hidden="true">★</span>}
           <UnitIcon u={u} scale={u === 'm' ? 0.8 : 1.2} />
-          <b className="usym">{u}</b>
-          <span className="uread">{UNIT_READING[u] ?? ''}</span>
+          <b className="usym">{hide === 'symbol' ? '？' : u}</b>
+          <span className="uread">{hide === 'reading' ? '？' : UNIT_READING[u] ?? ''}</span>
         </div>
       ))}
     </div>
@@ -226,16 +227,16 @@ export function Beakers({ items }: { items: { label: string; mL: number; sub?: s
   );
 }
 
-function Pour({ small, count, big }: { small: string; count: number; big: string }) {
+function Pour({ small, count, big, masked = false }: { small: string; count: number; big: string; masked?: boolean }) {
   return (
-    <div className="vis-pour" role="img" aria-label={`${small} が ${count}こで ${big}`}>
+    <div className="vis-pour" role="img" aria-label={masked ? `${small} を なんこで ${big}？` : `${small} が ${count}こで ${big}`}>
       <div className="cups">
         {Array.from({ length: count }, (_, i) => (
           <svg key={i} viewBox="0 0 30 36" width="30" height="36" aria-hidden="true">
             <path d="M3 3 L6 33 H24 L27 3" fill="#bae6fd" stroke="#334155" strokeWidth="2" />
           </svg>
         ))}
-        <div className="cup-label">{small} が {count}こ</div>
+        <div className="cup-label">{small} が {masked ? '？' : count}こ</div>
       </div>
       <span className="arrow" aria-hidden="true">➡</span>
       <div className="big-cup">

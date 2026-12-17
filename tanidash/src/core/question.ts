@@ -11,15 +11,15 @@ export type Visual =
   /** 同じ形のビーカーに、基準単位（mL）に比例した量を入れて並べる。sub は そろえた単位での量 */
   | { type: 'beakers'; items: { label: string; mL: number; sub?: string }[] }
   /** 単位の絵（1 L のパック・1 dL のコップ・1 m のテープ・時計 など）を かずだけ ならべる。right があれば 左 = 右 */
-  | { type: 'units'; left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean }
+  | { type: 'units'; left: UnitGroup[]; right?: UnitGroup[]; caption?: string; list?: boolean; masked?: boolean }
   /** 単位カード（絵・きごう・よみかた）。highlight を目立たせる */
-  | { type: 'unitCards'; units: Unit[]; highlight?: Unit }
+  | { type: 'unitCards'; units: Unit[]; highlight?: Unit; hide?: 'reading' | 'symbol' }
   /** 1日の帯（午前・正午・午後）と、その時刻の位置 */
   | { type: 'dayline'; time: ClockTime; label?: string }
   /** 時計の上に、from から to まで長い針が すすんだ ぶんを色でぬる（60分まで） */
   | { type: 'clockSpan'; from: ClockTime; to: ClockTime; label: string }
   /** 小さなますを n こ並べて大きなますに入れる（1 dL × 10 = 1 L など） */
-  | { type: 'pour'; small: string; count: number; big: string }
+  | { type: 'pour'; small: string; count: number; big: string; masked?: boolean }
   /** 長さの棒（mm に比例） */
   | { type: 'bars'; dim: 'length' | 'time'; items: { label: string; value: number; sub?: string }[] }
   | { type: 'clock'; time: ClockTime; label?: string }
@@ -64,7 +64,7 @@ interface Base {
   tier: Tier;
   prompt: string;
   visual?: Visual;
-  /** Lv1 で 問題に そえる ヒントの絵（visual が ないとき）。絵を見れば こたえが わかるように する */
+  /** 絵で おぼえる 技能の ヒントの絵（visual が ないとき）。だんかいに おうじて そのまま・？つき・ヒントボタン で だす（core/pics） */
   hint?: Visual;
   explain: Explain;
 }

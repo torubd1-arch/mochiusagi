@@ -14,6 +14,8 @@ export interface QRecord {
   wrong: number;
   /** この問題に こたえていた時間（ミリ秒） */
   ms: number;
+  /** 絵なしの だんかいで「ヒント」の 絵を みた */
+  hint?: boolean;
 }
 
 export interface SessionState {
@@ -65,6 +67,7 @@ export type Action =
   | { type: 'confirm'; now: number } // 解説を見て、こたえを たしかめた
   | { type: 'next'; now: number } // 正解演出が終わった
   | { type: 'pause'; now: number }
+  | { type: 'hint' } // ヒントの 絵を みた
   | { type: 'resume'; now: number };
 
 export function reduce(s: SessionState, a: Action): SessionState {
@@ -99,6 +102,9 @@ export function reduce(s: SessionState, a: Action): SessionState {
     case 'next':
       if (s.phase !== 'correct') return s;
       return advance(s, a.now);
+    case 'hint':
+      if (s.phase !== 'answer') return s;
+      return { ...s, records: s.records.map((r, i) => (i === s.index ? { ...r, hint: true } : r)) };
     case 'pause':
       if (s.paused || s.phase === 'finished') return s;
       return { ...stop(s, a.now), paused: true };

@@ -105,13 +105,13 @@ function hToM(rng: Rng): Draft {
     const n = v + 1;
     const c = choice3(rng, `${n * 60}分`, [`${n * 100}分`, `${n * 30}分`, `${n * 10}分`, `${n * 24}分`]);
     return {
-      kind: 'choice', key: `h2m:${n}`, prompt: `${n}時間は なん分？`, ...c,
+      kind: 'choice', key: `h2m:${n}`, prompt: `${n}時間は なん分？`, ...c, hint: groupsOf('時間', n, '分'),
       explain: { lines: ['1時間 = 60分', ...(n > 1 ? [`${n}時間 = 60分 が ${n}つ = ${n * 60}分`] : [])], visual: groupsOf('時間', n, '分'), answerText: `${n * 60}分` },
     };
   }
   const c = choice3(rng, '2時間', ['12時間', '20時間', '1時間']);
   return {
-    kind: 'choice', key: 'm2h:120', prompt: '120分は なん時間？', ...c,
+    kind: 'choice', key: 'm2h:120', prompt: '120分は なん時間？', ...c, hint: groupsOf('時間', 2, '分'),
     explain: { lines: ['60分 = 1時間', '120分 = 60分 が 2つ = 2時間'], visual: groupsOf('時間', 2, '分'), answerText: '2時間' },
   };
 }
@@ -120,12 +120,12 @@ function dayHours(rng: Rng): Draft {
   const v = rng.int(0, 2);
   if (v === 0) {
     const c = choice3(rng, '24時間', ['12時間', '60時間', '10時間']);
-    return { kind: 'choice', key: 'day:24', prompt: '1日は なん時間？', ...c, explain: { lines: ['1日 = 24時間', '午前が 12時間、午後が 12時間で 24時間。'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '24時間' } };
+    return { kind: 'choice', key: 'day:24', prompt: '1日は なん時間？', ...c, hint: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, explain: { lines: ['1日 = 24時間', '午前が 12時間、午後が 12時間で 24時間。'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '24時間' } };
   }
   const which = v === 1 ? '午前' : '午後';
   const c = choice3(rng, '12時間', ['24時間', '6時間', '60時間']);
   return {
-    kind: 'choice', key: `day:${which}`, prompt: `${which}は なん時間？`, ...c,
+    kind: 'choice', key: `day:${which}`, prompt: `${which}は なん時間？`, ...c, hint: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' },
     explain: { lines: [`${which}は 12時間。`, '1日 = 午前 12時間 + 午後 12時間 = 24時間'], visual: { type: 'dayline', time: { h: 12, m: 0 }, label: '正午' }, answerText: '12時間' },
   };
 }

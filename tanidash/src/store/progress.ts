@@ -3,6 +3,7 @@ import { CONFIG, COURSE_VERSION } from '../config';
 import type { CourseWorld, Level } from '../core/question';
 import { courseId, LEVELS, parseCourseId, skillLevels, SKILL, WORLD_PLAN, WORLDS, type DailyCandidate } from '../gen';
 import { firstCorrectCount, isNoMiss, totalMs, type SessionState } from '../game/session';
+import { nextPic } from '../core/pics';
 import { emptyCourse, type SaveData, type SessionRecord, type SkillStat } from './data';
 
 // ---- 日付（端末の日付） ----
@@ -109,10 +110,20 @@ function updateSkill(prev: SkillStat | undefined, allFirst: boolean, n: number, 
   return { ...s, box, due: addDays(today, iv[box]), lastDay: today };
 }
 
+/** 絵で おぼえる だんかいを すすめる・もどす（れんしゅうの たしかめでも つかう）。data は 書きかえない */
+export function applyPics(data: SaveData, s: SessionState): SaveData {
+  const pics = { ...data.pics };
+  s.records.forEach((r, i) => {
+    if (!s.questions[i]?.hint || r.firstCorrect == null) return;
+    pics[r.skill] = nextPic(pics[r.skill], r.firstCorrect, r.hint === true);
+  });
+  return { ...data, pics };
+}
+
 /** 1回のプレイの終わり。新しい SaveData と結果を返す（data は書きかえない） */
 export function finishSession(data0: SaveData, s: SessionState, today: string, nowTs: number): { data: SaveData; result: FinishResult } {
   if (s.phase !== 'finished') throw new Error('まだ おわって いません');
-  const data: SaveData = structuredClone(data0);
+  const data: SaveData = structuredClone(applyPics(data0, s));
   const official = !s.resumed;
   const timeMs = Math.floor(totalMs(s));
   const fc = firstCorrectCount(s);

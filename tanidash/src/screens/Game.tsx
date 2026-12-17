@@ -5,7 +5,8 @@ import { CONFIG } from '../config';
 import { useApp } from '../app/ctx';
 import { liveMs, fmtSec, newSession, reduce, type Action, type SessionState } from '../game/session';
 import type { Response } from '../core/question';
-import { finishSession } from '../store/progress';
+import { applyPics, finishSession } from '../store/progress';
+import { questionVisual } from '../core/pics';
 import { AnswerArea } from '../ui/Answers';
 import { Robot } from '../ui/Robot';
 import { VisualView } from '../ui/Visuals';
@@ -23,6 +24,14 @@ export function Game({ setup }: { setup: GameSetup }) {
   const timed = setup.mode !== 'check';
   const doneRef = useRef(false);
   const q = s.questions[s.index];
+  const [showHint, setShowHint] = useState(false);
+  useEffect(() => setShowHint(false), [s.index]);
+  // 絵の だんかい（このプレイの あいだは かわらない。おわりに すすむ）
+  const stage = data.pics[q.skill]?.stage ?? 0;
+  const qv = questionVisual(q, stage);
+  const visual = qv.visual ?? (showHint ? q.hint : undefined);
+  // せんたくしの 単位の絵：絵なしの だんかいでは ださない
+  const icons = !qv.hintButton;
 
   // 3・2・1
   useEffect(() => {
@@ -86,7 +95,7 @@ export function Game({ setup }: { setup: GameSetup }) {
     if (s.phase !== 'finished' || doneRef.current) return;
     doneRef.current = true;
     if (setup.mode === 'check') {
-      update((d) => ({ ...d, inProgress: null }));
+      update((d) => ({ ...applyPics(d, s), inProgress: null }));
       go({ name: 'checkDone', correct: s.records.filter((r) => r.firstCorrect).length, total: s.records.length, back: setup.back ?? { name: 'practice' } });
       return;
     }
@@ -148,10 +157,16 @@ export function Game({ setup }: { setup: GameSetup }) {
           <span className="q-world" aria-hidden="true">{WORLD_EMOJI[q.world]}</span>
           {s.combo >= 2 && <span className="combo">{s.combo} れんぞく！</span>}
         </div>
-        <div className={`q-body ${q.visual && q.visual.type !== 'ruler' && q.visual.type !== 'bars' ? 'has-visual' : ''}`}>
+        <div className={`q-body ${visual && visual.type !== 'ruler' && visual.type !== 'bars' ? 'has-visual' : ''}`}>
           <h2 className="prompt">{nb(q.prompt)}</h2>
-          {q.visual && <div className="q-visual"><VisualView v={q.visual} /></div>}
-          <AnswerArea key={q.id} q={q} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
+          {visual && <div className="q-visual"><VisualView v={visual} /></div>}
+          {qv.hintButton && !showHint && (
+            <div className="q-hint">
+              <button type="button" className="btn hint-btn" disabled={s.phase !== 'answer' || s.paused}
+                onClick={() => { sound.se('tap'); setShowHint(true); dispatch({ type: 'hint' }); }}>💡 ヒント（え を みる）</button>
+            </div>
+          )}
+          <AnswerArea key={q.id} q={q} icons={icons} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
         </div>
       </main>
 

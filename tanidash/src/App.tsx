@@ -14,6 +14,7 @@ import { Records } from './screens/Records';
 import { Parent } from './screens/Parent';
 import { Settings } from './screens/Settings';
 import { Collection } from './screens/Collection';
+import { Zukan } from './screens/Zukan';
 
 export function App() {
   const [initial] = useState(load);
@@ -79,6 +80,7 @@ export function App() {
     case 'parent': body = <Parent />; break;
     case 'settings': body = <Settings />; break;
     case 'collection': body = <Collection />; break;
+    case 'zukan': body = <Zukan />; break;
   }
 
   return (

@@ -1,8 +1,8 @@
 // こたえる部品：3択・くらべる・ならべる・かずを いれる・時計あわせ
 import { useState } from 'react';
 import type { ClockSetQ, CompareQ, NumberQ, OrderQ, ChoiceQ, Question, Response } from '../core/question';
-import type { ClockTime } from '../core/units';
-import { ClockSetter, VisualView } from './Visuals';
+import { UNIT_READING, type ClockTime, type Unit } from '../core/units';
+import { ClockSetter, UnitIcon, VisualView } from './Visuals';
 import { nb } from './text';
 
 interface Props<Q> {
@@ -11,6 +11,27 @@ interface Props<Q> {
   /** 解説のあと、正しい答えを しめす */
   reveal: boolean;
   onAnswer: (r: Response) => void;
+  /** 単位の絵を ボタンに そえる（絵なしの だんかいでは false） */
+  icons?: boolean;
+}
+
+const METRIC: Unit[] = ['L', 'dL', 'mL', 'm', 'cm', 'mm'];
+/** 「3 dL」「デシリットル」「dL」のような 1つの単位だけの ラベルなら その単位 */
+export function unitOfLabel(label: string): Unit | null {
+  const m = /^(?:\d+\s?)?(L|dL|mL|m|cm|mm)$/.exec(label.trim());
+  if (m) return m[1] as Unit;
+  return METRIC.find((u) => UNIT_READING[u] === label.trim()) ?? null;
+}
+
+/** ラベルの まえに 単位の 小さな絵 */
+function Labeled({ label, icons }: { label: string; icons?: boolean }) {
+  const u = icons ? unitOfLabel(label) : null;
+  return (
+    <span className={`lab ${u ? 'with-icon' : ''}`}>
+      {u && <span className="lab-icon" aria-hidden="true"><UnitIcon u={u} scale={u === 'm' ? 0.55 : u === 'L' ? 0.6 : 0.8} /></span>}
+      <span>{nb(label)}</span>
+    </span>
+  );
 }
 
 export function AnswerArea(p: Props<Question>) {
@@ -23,7 +44,7 @@ export function AnswerArea(p: Props<Question>) {
   }
 }
 
-function Choice({ q, disabled, reveal, onAnswer }: Props<ChoiceQ>) {
+function Choice({ q, disabled, reveal, onAnswer, icons }: Props<ChoiceQ>) {
   return (
     <div className={`choices ${q.choices.some((c) => c.visual) ? 'pictures' : ''}`}>
       {q.choices.map((c, i) => (
@@ -35,7 +56,7 @@ function Choice({ q, disabled, reveal, onAnswer }: Props<ChoiceQ>) {
           onClick={() => onAnswer({ kind: 'choice', index: i })}
           aria-label={c.label}
         >
-          {c.visual ? <VisualView v={c.visual} small /> : nb(c.label)}
+          {c.visual ? <VisualView v={c.visual} small /> : <Labeled label={c.label} icons={icons} />}
           {reveal && i === q.answer && <span className="mark" aria-hidden="true">◎</span>}
         </button>
       ))}
@@ -43,7 +64,7 @@ function Choice({ q, disabled, reveal, onAnswer }: Props<ChoiceQ>) {
   );
 }
 
-function Compare({ q, disabled, reveal, onAnswer }: Props<CompareQ>) {
+function Compare({ q, disabled, reveal, onAnswer, icons }: Props<CompareQ>) {
   const opts: { side: 'left' | 'same' | 'right'; label: string; cls: string }[] = [
     { side: 'left', label: q.left, cls: 'side' },
     { side: 'same', label: 'おなじ', cls: 'same' },
@@ -61,7 +82,7 @@ function Compare({ q, disabled, reveal, onAnswer }: Props<CompareQ>) {
           aria-label={o.side === 'same' ? 'おなじ' : `${o.side === 'left' ? 'ひだり' : 'みぎ'} ${o.label}`}
         >
           {o.side !== 'same' && <span className="cmp-dir" aria-hidden="true">{o.side === 'left' ? '◀ ひだり' : 'みぎ ▶'}</span>}
-          <span className="cmp-val">{nb(o.label)}</span>
+          <span className="cmp-val">{o.side === 'same' ? nb(o.label) : <Labeled label={o.label} icons={icons} />}</span>
           {reveal && q.answer === o.side && <span className="mark" aria-hidden="true">◎</span>}
         </button>
       ))}
@@ -69,7 +90,7 @@ function Compare({ q, disabled, reveal, onAnswer }: Props<CompareQ>) {
   );
 }
 
-function Order({ q, disabled, reveal, onAnswer }: Props<OrderQ>) {
+function Order({ q, disabled, reveal, onAnswer, icons }: Props<OrderQ>) {
   const [picked, setPicked] = useState<number[]>([]);
   const shown = reveal ? q.answer : picked;
   const tap = (i: number) => {
@@ -95,7 +116,7 @@ function Order({ q, disabled, reveal, onAnswer }: Props<OrderQ>) {
             <button key={i} type="button" className={`btn order-item ${n >= 0 ? 'picked' : ''}`} disabled={disabled} onClick={() => tap(i)}
               aria-label={`${it}${n >= 0 ? `（${n + 1}ばんめ）` : ''}`} aria-pressed={n >= 0}>
               <span className="badge" aria-hidden="true">{n >= 0 ? n + 1 : '・'}</span>
-              {nb(it)}
+              <Labeled label={it} icons={icons} />
             </button>
           );
         })}

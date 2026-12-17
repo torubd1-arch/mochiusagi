@@ -72,6 +72,7 @@ export function Home() {
       </nav>
 
       <nav className="submenu">
+        <button type="button" className="btn" onClick={() => go({ name: 'zukan' })}>📖 たんいずかん</button>
         <button type="button" className="btn" onClick={() => go({ name: 'records' })}>📈 きろく</button>
         <button type="button" className="btn" onClick={() => go({ name: 'collection' })}>🤖 コレクション</button>
         <button type="button" className="btn ghost" onClick={() => setGate('parent')}>おうちの かたへ</button>
