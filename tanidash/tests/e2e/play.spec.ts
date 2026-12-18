@@ -81,17 +81,17 @@ test('まちがえると 解説 → +3びょう → おなじ 問題に もう�
   const ex = page.getByRole('dialog', { name: 'かいせつ' });
   await expect(ex).toBeVisible();
   await expect(ex.locator('.ex-answer')).toContainText('答え');
-  await expect(ex).toContainText('+3秒');
+  await expect(ex).toContainText('+3びょう');
   await expect(page.locator('.is-answer').first()).toBeVisible();
   await expect(page.locator('.t-pen')).toContainText('+3');
-  await ex.getByRole('button', { name: /もう一度 答える/ }).click();
+  await ex.getByRole('button', { name: /もう一ど 答える/ }).click();
   // おなじ 問題に もういちど（せいかい するまで すすまない）
   await expect(page.locator('.q-no')).toHaveText('ゲート 1');
   await answer(page, true);
   for (let i = 1; i < 10; i++) await answer(page, true);
   await expect(page.getByRole('heading', { name: 'ゴール！' })).toBeVisible();
   await expect(page.locator('.r-first')).toContainText('9 / 10');
-  await expect(page.getByText(/ペナルティ 3秒/)).toBeVisible();
+  await expect(page.getByText(/ペナルティ 3びょう/)).toBeVisible();
   await expect(page.getByText('ノーミス！')).toHaveCount(0);
 });
 

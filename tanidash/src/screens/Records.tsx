@@ -76,8 +76,8 @@ export function Records() {
       </section>
       <section className="card-box">
         <h2>{WORLD_INFO[sel.split('-')[0] as 'water'].name} Lv{sel.split('-')[1]} {LEVEL_NAME[Number(sel.split('-')[1]) as 1]} の タイム</h2>
-        <LineChart yLabel="タイム（秒）" fmtY={(x) => `${Math.round(x)}`}
-          points={runs.map((r) => ({ x: r.date.slice(5).replace('-', '/'), y: r.timeMs / 1000, tip: `${r.date} ${fmtSec(r.timeMs)}秒（正かい ${r.firstCorrect}）` }))} />
+        <LineChart yLabel="タイム（びょう）" fmtY={(x) => `${Math.round(x)}`}
+          points={runs.map((r) => ({ x: r.date.slice(5).replace('-', '/'), y: r.timeMs / 1000, tip: `${r.date} ${fmtSec(r.timeMs)}びょう（正かい ${r.firstCorrect}）` }))} />
         {runs.length > 0 && (
           <details>
             <summary>ひょうで みる</summary>

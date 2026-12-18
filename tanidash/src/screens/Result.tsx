@@ -47,17 +47,17 @@ export function Result({ result, setup }: { result: FinishResult; setup: GameSet
         <Robot look={data.robot} size={120} mood="happy" />
         <div className="r-time">
           <span className="r-label">タイム</span>
-          <span className="r-sec" data-testid="result-time">{fmtSec(result.timeMs)}<small>秒</small></span>
-          {result.record.penalties > 0 && <span className="r-pen">（答えた 時間 {fmtSec(result.record.answerMs)} ＋ ペナルティ {result.record.penalties * CONFIG.PENALTY_SEC}秒）</span>}
+          <span className="r-sec" data-testid="result-time">{fmtSec(result.timeMs)}<small>びょう</small></span>
+          {result.record.penalties > 0 && <span className="r-pen">（答えた 時間 {fmtSec(result.record.answerMs)} ＋ ペナルティ {result.record.penalties * CONFIG.PENALTY_SEC}びょう）</span>}
         </div>
       </div>
       <ul className="r-badges">
         {result.noMiss && <li className="badge-good">✨ ノーミス！</li>}
         {result.newBest && <li className="badge-good" data-testid="new-best">🏆 ベストタイム こうしん！</li>}
         {result.newBestPerfect && <li className="badge-good">💯 ぜんもん 正かいの ベスト！</li>}
-        {diff != null && <li>前の 回 より {diff <= 0 ? `${fmtSec(-diff)}秒 はやい！` : `${fmtSec(diff)}秒 おそい`}</li>}
+        {diff != null && <li>前の 回 より {diff <= 0 ? `${fmtSec(-diff)}びょう はやい！` : `${fmtSec(diff)}びょう おそい`}</li>}
         {c && !result.bestEligible && result.official && <li>ベストタイムは {CONFIG.BEST_MIN_FIRST_CORRECT}もん いじょう 1回目で 正かい すると きろく されるよ</li>}
-        {c && best != null && !result.newBest && <li>ベスト {fmtSec(best)}秒</li>}
+        {c && best != null && !result.newBest && <li>ベスト {fmtSec(best)}びょう</li>}
         {!result.official && <li>とちゅうから つづけた ので、きろくには のこらないよ</li>}
       </ul>
       {result.rewards.length > 0 && (

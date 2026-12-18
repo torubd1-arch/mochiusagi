@@ -68,7 +68,7 @@ function rulerOffset(rng: Rng, level: number): Draft {
   const pool = [cmmm(endMm), cmmm((k + 1) * 10 + j), cmmm((k - 1) * 10 + j), cmmm(startMm)];
   const c = choice3(rng, correct, pool);
   return {
-    kind: 'choice', key: `roff:${s}:${k}:${j}`, prompt: `${item}の 長さは？（0から 始まって いないよ）`, visual: v, ...c,
+    kind: 'choice', key: `roff:${s}:${k}:${j}`, prompt: `${item}の 長さは？（0から はじまって いないよ）`, visual: v, ...c,
     explain: {
       lines: [`${s} cm から 数える。`],
       visual: v, answerText: correct,
