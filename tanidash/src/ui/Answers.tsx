@@ -67,7 +67,7 @@ function Choice({ q, disabled, reveal, onAnswer, icons }: Props<ChoiceQ>) {
 function Compare({ q, disabled, reveal, onAnswer, icons }: Props<CompareQ>) {
   const opts: { side: 'left' | 'same' | 'right'; label: string; cls: string }[] = [
     { side: 'left', label: q.left, cls: 'side' },
-    { side: 'same', label: 'おなじ', cls: 'same' },
+    { side: 'same', label: '同じ', cls: 'same' },
     { side: 'right', label: q.right, cls: 'side' },
   ];
   return (
@@ -79,9 +79,9 @@ function Compare({ q, disabled, reveal, onAnswer, icons }: Props<CompareQ>) {
           className={`btn cmp ${o.cls} ${reveal && q.answer === o.side ? 'is-answer' : ''}`}
           disabled={disabled}
           onClick={() => onAnswer({ kind: 'compare', side: o.side })}
-          aria-label={o.side === 'same' ? 'おなじ' : `${o.side === 'left' ? 'ひだり' : 'みぎ'} ${o.label}`}
+          aria-label={o.side === 'same' ? '同じ' : `${o.side === 'left' ? '左' : '右'} ${o.label}`}
         >
-          {o.side !== 'same' && <span className="cmp-dir" aria-hidden="true">{o.side === 'left' ? '◀ ひだり' : 'みぎ ▶'}</span>}
+          {o.side !== 'same' && <span className="cmp-dir" aria-hidden="true">{o.side === 'left' ? '◀ 左' : '右 ▶'}</span>}
           <span className="cmp-val">{o.side === 'same' ? nb(o.label) : <Labeled label={o.label} icons={icons} />}</span>
           {reveal && q.answer === o.side && <span className="mark" aria-hidden="true">◎</span>}
         </button>
@@ -121,7 +121,7 @@ function Order({ q, disabled, reveal, onAnswer, icons }: Props<OrderQ>) {
           );
         })}
       </div>
-      <p className="hint">{reveal ? nb(`こたえ：${q.answer.map((i) => q.items[i]).join(' → ')}`) : 'もういちど タップすると とりけせるよ'}</p>
+      <p className="hint">{reveal ? nb(`答え：${q.answer.map((i) => q.items[i]).join(' → ')}`) : 'もういちど タップすると とりけせるよ'}</p>
     </div>
   );
 }

@@ -90,6 +90,15 @@ export function Game({ setup }: { setup: GameSetup }) {
     if (s.phase === 'explain') sound.se('wrong');
   }, [s.phase, s.penalties]);
 
+  // はやすぎる まちがいの あとは、すこしの あいだ ボタンを おせない（よく みて もらう）
+  const [locked, setLocked] = useState(false);
+  useEffect(() => {
+    if (s.phase !== 'explain' || !s.hasty) return;
+    setLocked(true);
+    const t = window.setTimeout(() => setLocked(false), CONFIG.HASTY_LOCK_MS);
+    return () => { window.clearTimeout(t); setLocked(false); };
+  }, [s.phase, s.hasty, s.penalties]);
+
   // おわり
   useEffect(() => {
     if (s.phase !== 'finished' || doneRef.current) return;
@@ -140,13 +149,13 @@ export function Game({ setup }: { setup: GameSetup }) {
             </span>
           ))}
           <span className="track-robot" style={{ left: `calc(${(Math.min(progress, s.questions.length - 1) / (s.questions.length - 1)) * 100}% - 22px)` }}>
-            <Robot color={robot.color} acc={robot.acc} size={44} mood={s.phase === 'correct' ? 'happy' : 'run'} />
+            <Robot look={robot} size={44} mood={s.phase === 'correct' ? 'happy' : 'run'} />
           </span>
         </div>
         {timed && data.settings.showTimer ? (
           <div className="timer" aria-label="タイム">
-            <span className="t-main">{fmtSec(ms)}</span><span className="t-unit">びょう</span>
-            {penaltySec > 0 && <span className="t-pen">（+{penaltySec}びょう ふくむ）</span>}
+            <span className="t-main">{fmtSec(ms)}</span><span className="t-unit">秒</span>
+            {penaltySec > 0 && <span className="t-pen">（+{penaltySec}秒 ふくむ）</span>}
           </div>
         ) : <div className="timer" />}
       </header>
@@ -163,7 +172,7 @@ export function Game({ setup }: { setup: GameSetup }) {
           {qv.hintButton && !showHint && (
             <div className="q-hint">
               <button type="button" className="btn hint-btn" disabled={s.phase !== 'answer' || s.paused}
-                onClick={() => { sound.se('tap'); setShowHint(true); dispatch({ type: 'hint' }); }}>💡 ヒント（え を みる）</button>
+                onClick={() => { sound.se('tap'); setShowHint(true); dispatch({ type: 'hint' }); }}>💡 ヒント（絵を 見る）</button>
             </div>
           )}
           <AnswerArea key={q.id} q={q} icons={icons} disabled={s.phase !== 'answer' || s.paused} reveal={s.phase === 'explain'} onAnswer={onAnswer} />
@@ -179,8 +188,8 @@ export function Game({ setup }: { setup: GameSetup }) {
       {s.phase === 'correct' && (
         <div className="overlay correct-fx" role="status">
           <div className="fx-box">
-            <Robot color={robot.color} acc={robot.acc} size={110} mood="happy" />
-            <div className="fx-text">{q.tier === 'boss' ? 'ボスを たおした！' : 'せいかい！ ゲート とっぱ！'}</div>
+            <Robot look={robot} size={110} mood="happy" />
+            <div className="fx-text">{q.tier === 'boss' ? 'ボスを たおした！' : '正かい！ ゲート とっぱ！'}</div>
             {s.comboEvent && <div className="fx-combo">{s.comboEvent} コンボ！</div>}
           </div>
         </div>
@@ -189,9 +198,15 @@ export function Game({ setup }: { setup: GameSetup }) {
       {s.phase === 'explain' && (
         <div className="explain" role="dialog" aria-label="かいせつ">
           <div className="explain-box">
+            {s.hasty && (
+              <div className="hasty" role="status">
+                <Robot look={robot} size={56} mood="think" />
+                <p><b>早すぎたよ！</b> よく 見てから 答えよう。</p>
+              </div>
+            )}
             <div className="ex-head">
-              <h3>こうやって かんがえよう</h3>
-              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう（まつ ひつようは ないよ）</p>}
+              <h3>こう 考えよう</h3>
+              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}秒</p>}
             </div>
             <div className="ex-main">
               {(q.explain.visual || q.explain.extra) && (
@@ -202,11 +217,11 @@ export function Game({ setup }: { setup: GameSetup }) {
               )}
               <div className="ex-text">
                 <ul>{q.explain.lines.map((l, i) => <li key={i}>{nb(l)}</li>)}</ul>
-                <p className="ex-answer"><span>こたえ</span><b>{nb(q.explain.answerText)}</b></p>
+                <p className="ex-answer"><span>答え</span><b>{nb(q.explain.answerText)}</b></p>
               </div>
             </div>
-            <button type="button" className="btn primary big" onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
-              こたえを たしかめた！ つぎへ
+            <button type="button" className="btn primary big" disabled={locked} onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
+              {locked ? 'よく 見てね…' : 'わかった！ もう一度 答える'}
             </button>
           </div>
         </div>

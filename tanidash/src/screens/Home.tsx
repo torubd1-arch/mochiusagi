@@ -6,6 +6,7 @@ import { restore } from '../game/session';
 import { dailyCandidates, playedDailyToday } from '../store/progress';
 import { Robot } from '../ui/Robot';
 import { ParentGate } from '../ui/ParentGate';
+import { NextGoal } from './NextGoal';
 
 export function Home() {
   const { data, go, today, update } = useApp();
@@ -41,9 +42,10 @@ export function Home() {
       </header>
 
       <section className="hero">
-        <Robot color={data.robot.color} acc={data.robot.acc} size={130} mood="happy" />
-        <p className="hero-text">かさ・とけい・ながさの ゲートを かけぬけよう！</p>
+        <Robot look={data.robot} size={130} mood="happy" />
+        <p className="hero-text">かさ・時計・長さの ゲートを かけぬけよう！</p>
       </section>
+      <button type="button" className="btn ghost goal-btn" onClick={() => go({ name: 'collection' })}><NextGoal crystals={data.crystals} /></button>
 
       {ip && (
         <div className="resume-card">
@@ -57,7 +59,7 @@ export function Home() {
         <button type="button" className="btn menu-btn daily" onClick={startDaily}>
           <span className="m-icon" aria-hidden="true">🗺️</span>
           <span className="m-title">きょうの ぼうけん</span>
-          <span className="m-sub">{done ? 'きょうは たっせい！ もう1かいも OK' : 'にがてを ふくしゅう 10もん'}</span>
+          <span className="m-sub">{done ? 'きょうは たっせい！ もう1回も OK' : 'にがてを ふくしゅう 10もん'}</span>
         </button>
         <button type="button" className="btn menu-btn attack" onClick={() => go({ name: 'worlds' })}>
           <span className="m-icon" aria-hidden="true">⏱️</span>
@@ -74,7 +76,7 @@ export function Home() {
       <nav className="submenu">
         <button type="button" className="btn" onClick={() => go({ name: 'zukan' })}>📖 たんいずかん</button>
         <button type="button" className="btn" onClick={() => go({ name: 'records' })}>📈 きろく</button>
-        <button type="button" className="btn" onClick={() => go({ name: 'collection' })}>🤖 コレクション</button>
+        <button type="button" className="btn" onClick={() => go({ name: 'collection' })}>👕 きせかえ</button>
         <button type="button" className="btn ghost" onClick={() => setGate('parent')}>おうちの かたへ</button>
         <button type="button" className="btn ghost" onClick={() => setGate('settings')}>⚙️ せってい</button>
       </nav>

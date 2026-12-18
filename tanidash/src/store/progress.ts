@@ -4,6 +4,7 @@ import type { CourseWorld, Level } from '../core/question';
 import { courseId, LEVELS, parseCourseId, skillLevels, SKILL, WORLD_PLAN, WORLDS, type DailyCandidate } from '../gen';
 import { firstCorrectCount, isNoMiss, totalMs, type SessionState } from '../game/session';
 import { nextPic } from '../core/pics';
+import { cosmeticsOwned } from './cosmetics';
 import { emptyCourse, type SaveData, type SessionRecord, type SkillStat } from './data';
 
 // ---- 日付（端末の日付） ----
@@ -49,28 +50,6 @@ export function unlockedList(data: SaveData): string[] {
   for (const w of ['water', 'clock', 'length', 'mix'] as CourseWorld[]) for (const lv of LEVELS) if (isUnlocked(data, w, lv)) out.push(courseId(w, lv));
   return out;
 }
-
-// ---- ロボットの きせかえ（もらった クリスタルの合計で ふえる。ガチャなし・へらない） ----
-
-export const ROBOT_COLORS = [
-  { id: 'blue', name: 'あお', need: 0, body: '#3b82f6', dark: '#1d4ed8' },
-  { id: 'red', name: 'あか', need: 3, body: '#ef4444', dark: '#b91c1c' },
-  { id: 'green', name: 'みどり', need: 8, body: '#22c55e', dark: '#15803d' },
-  { id: 'yellow', name: 'きいろ', need: 15, body: '#facc15', dark: '#a16207' },
-  { id: 'purple', name: 'むらさき', need: 25, body: '#a855f7', dark: '#7e22ce' },
-  { id: 'silver', name: 'ぎんいろ', need: 40, body: '#cbd5e1', dark: '#64748b' },
-  { id: 'gold', name: 'きんいろ', need: 60, body: '#fbbf24', dark: '#b45309' },
-];
-
-export const ROBOT_ACCS = [
-  { id: 'none', name: 'なし', need: 0 },
-  { id: 'antenna', name: 'ほしの アンテナ', need: 5 },
-  { id: 'cap', name: 'ぼうし', need: 12 },
-  { id: 'scarf', name: 'マフラー', need: 20 },
-  { id: 'jet', name: 'ジェット', need: 35 },
-  { id: 'crown', name: 'おうかん', need: 50 },
-  { id: 'cape', name: 'マント', need: 80 },
-];
 
 // ---- 終了処理 ----
 
@@ -164,9 +143,12 @@ export function finishSession(data0: SaveData, s: SessionState, today: string, n
       result.rewards.push({ id: id ?? label, label, crystals });
       result.crystals += crystals;
     };
+    // ていねいに こたえた（1回目で 正かいの かずで ふえる。はやさより ただしさ）
+    const careful = Math.floor(fc / CONFIG.CAREFUL_PER);
+    if (careful > 0) give(null, `1回目で 正かい ${fc}もん`, careful);
     // ボスを たおした
     give(null, 'ボスを たおした', 1);
-    if (s.records[s.records.length - 1]?.firstCorrect) give(null, 'ボスに 1かいで せいかい', 1);
+    if (s.records[s.records.length - 1]?.firstCorrect) give(null, 'ボスに 1回で 正かい', 1);
     if (noMiss) give(null, 'ノーミス', 2);
 
     if (mode === 'attack' && parseCourseId(s.courseId)) {
@@ -197,9 +179,6 @@ export function finishSession(data0: SaveData, s: SessionState, today: string, n
   return { data, result };
 }
 
-export function cosmeticsOwned(crystals: number): string[] {
-  return [...ROBOT_COLORS.filter((c) => crystals >= c.need).map((c) => `color:${c.id}`), ...ROBOT_ACCS.filter((a) => crystals >= a.need).map((a) => `acc:${a.id}`)];
-}
 
 // ---- きょうのぼうけん ----
 

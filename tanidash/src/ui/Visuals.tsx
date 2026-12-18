@@ -199,7 +199,7 @@ function ClockSpan({ from, to, label }: { from: ClockTime; to: ClockTime; label:
         <line y2={-72} stroke="#2563eb" strokeWidth="4" strokeDasharray="6 5" opacity="0.6" transform={`rotate(${from.m * 6})`} />
       </ClockFace>
       <p className="span-cap">
-        <span className="span-sw" aria-hidden="true" /> ながい はりが {fmtClock12(from)} から {fmtClock12(to)} まで <b>{nb(label)}</b> すすんだ
+        <span className="span-sw" aria-hidden="true" /> 長い はりが {fmtClock12(from)} から {fmtClock12(to)} まで <b>{nb(label)}</b> すすんだ
       </p>
     </div>
   );
@@ -287,7 +287,7 @@ export function ClockFace({ time, label, size = 190, children, under, legend = f
       {legend && (
         <div className="clock-legend">
           <span><i className="hand short" aria-hidden="true" />みじかい はり（くろ）→「時」</span>
-          <span><i className="hand long" aria-hidden="true" />ながい はり（あお）→「分」</span>
+          <span><i className="hand long" aria-hidden="true" />長い はり（あお）→「分」</span>
         </div>
       )}
     </figure>

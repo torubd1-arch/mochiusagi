@@ -40,6 +40,10 @@ export interface SessionState {
   resumed: boolean;
   /** 直前の誤答（解説で使う） */
   lastWrong: Response | null;
+  /** いまの こたえ（やりなおしを ふくむ）を はじめた ときの records[index].ms */
+  attemptStart?: number;
+  /** 直前の誤答が はやすぎた（よく みないで おした） */
+  hasty?: boolean;
 }
 
 export const COMBO_STEPS = [3, 5, 10];
@@ -49,7 +53,7 @@ export function newSession(mode: Mode, courseId: string, questions: Question[]):
     mode, courseId, questions, index: 0, phase: 'countdown', answerMs: 0, runningSince: null, paused: false,
     penalties: 0, combo: 0, maxCombo: 0, comboEvent: null,
     records: questions.map((q) => ({ skill: q.skill, key: q.key, firstCorrect: null, wrong: 0, ms: 0 })),
-    resumed: false, lastWrong: null,
+    resumed: false, lastWrong: null, attemptStart: 0, hasty: false,
   };
 }
 
@@ -74,7 +78,7 @@ export function reduce(s: SessionState, a: Action): SessionState {
   switch (a.type) {
     case 'go':
       if (s.phase !== 'countdown') return s;
-      return { ...s, phase: 'answer', runningSince: s.paused ? null : a.now };
+      return { ...s, phase: 'answer', runningSince: s.paused ? null : a.now, attemptStart: 0, hasty: false };
     case 'answer': {
       // 連打・二重タップ・一時停止中は うけつけない
       if (s.phase !== 'answer' || s.paused || s.runningSince == null) return s;
@@ -91,14 +95,21 @@ export function reduce(s: SessionState, a: Action): SessionState {
           lastWrong: null,
         };
       }
+      const hasty = rec.ms - (s.attemptStart ?? 0) < CONFIG.HASTY_MS;
       return {
-        ...st, phase: 'explain', combo: 0, comboEvent: null, penalties: st.penalties + 1, lastWrong: a.response,
+        ...st, phase: 'explain', combo: 0, comboEvent: null, penalties: st.penalties + 1, lastWrong: a.response, hasty,
         records: st.records.map((r, i) => (i === s.index ? { ...r, firstCorrect: false, wrong: r.wrong + 1 } : r)),
       };
     }
-    case 'confirm':
+    case 'confirm': {
+      // 解説の あと、おなじ 問題に もういちど こたえる（ならびを かえて。せいかい するまで すすまない）
       if (s.phase !== 'explain') return s;
-      return advance(s, a.now);
+      const questions = s.questions.map((q, i) => (i === s.index ? reshuffle(q, s.records[i].wrong) : q));
+      return {
+        ...s, questions, phase: 'answer', runningSince: s.paused ? null : a.now, lastWrong: null, hasty: false,
+        attemptStart: s.records[s.index].ms,
+      };
+    }
     case 'next':
       if (s.phase !== 'correct') return s;
       return advance(s, a.now);
@@ -117,7 +128,19 @@ export function reduce(s: SessionState, a: Action): SessionState {
 function advance(s: SessionState, now: number): SessionState {
   const index = s.index + 1;
   if (index >= s.questions.length) return { ...s, index: s.questions.length - 1, phase: 'finished', runningSince: null, comboEvent: null };
-  return { ...s, index, phase: 'answer', runningSince: s.paused ? null : now, comboEvent: null, lastWrong: null };
+  return { ...s, index, phase: 'answer', runningSince: s.paused ? null : now, comboEvent: null, lastWrong: null, hasty: false, attemptStart: s.records[index].ms };
+}
+
+/** やりなおし用：せんたくし・ならべる ものの ならびを 1つ ずらす（おなじ いちを おすだけでは あたらない）。くらべる問題は ひだり・みぎ そのまま */
+export function reshuffle(q: Question, n: number): Question {
+  const id = `${q.id.split('~')[0]}~${n}`;
+  const rot = <T,>(xs: T[]) => xs.map((_, i) => xs[(i + 1) % xs.length]);
+  const back = (j: number, len: number) => (j - 1 + len) % len;
+  switch (q.kind) {
+    case 'choice': return { ...q, id, choices: rot(q.choices), answer: back(q.answer, q.choices.length) };
+    case 'order': return { ...q, id, items: rot(q.items), answer: q.answer.map((j) => back(j, q.items.length)) };
+    default: return { ...q, id };
+  }
 }
 
 /** いまの表示用の時間（ペナルティ込み・ミリ秒） */

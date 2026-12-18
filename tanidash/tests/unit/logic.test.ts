@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { newSession, reduce, totalMs, liveMs, fmtSec, restore, type SessionState } from '../../src/game/session';
+import { newSession, reduce, reshuffle, totalMs, liveMs, fmtSec, restore, type SessionState } from '../../src/game/session';
 import { correctResponse, type Question, type Response } from '../../src/core/question';
 import { buildCourse, buildDaily } from '../../src/gen';
 import { emptyData, validate, type SaveData } from '../../src/store/data';
@@ -10,6 +10,7 @@ import { handAngles, fmtClockAmPm, fmt, q2 } from '../../src/core/units';
 import { maskVisual, nextPic, questionVisual } from '../../src/core/pics';
 import { unitOfLabel } from '../../src/ui/Answers';
 import { ZUKAN, zukanStatus } from '../../src/gen/zukan';
+import { ALL_COSMETICS, cosmeticsOwned, nextCosmetic, SLOTS, slotItems, toLook } from '../../src/store/cosmetics';
 
 function wrongResponse(q: Question): Response {
   switch (q.kind) {
@@ -32,6 +33,11 @@ function play(courseId: string, qs: Question[], wrongAt: number[] = []): Session
       s = reduce(s, { type: 'answer', response: wrongResponse(qs[i]), now: t });
       t += 5000; // 解説を読む時間は はからない
       s = reduce(s, { type: 'confirm', now: t });
+      // おなじ 問題に もういちど こたえる（ならびが かわって いる）
+      t += 1000;
+      s = reduce(s, { type: 'answer', response: correctResponse(s.questions[i]), now: t });
+      t += 650;
+      s = reduce(s, { type: 'next', now: t });
       continue;
     }
     t += 1000;
@@ -47,10 +53,55 @@ describe('セッション', () => {
   it('こたえる時間だけ はかる・誤答は +3秒', () => {
     const s = play('water-1', qs, [2, 5]);
     expect(s.phase).toBe('finished');
-    expect(s.answerMs).toBe(10000);
+    expect(s.answerMs).toBe(12000); // まちがえた 問題は 2かい こたえる
     expect(s.penalties).toBe(2);
-    expect(totalMs(s)).toBe(10000 + 2 * CONFIG.PENALTY_SEC * 1000);
+    expect(totalMs(s)).toBe(12000 + 2 * CONFIG.PENALTY_SEC * 1000);
     expect(s.records.filter((r) => r.firstCorrect).length).toBe(8);
+  });
+  it('まちがえたら おなじ 問題を ならびを かえて もういちど・せいかい するまで すすまない', () => {
+    const i = qs.findIndex((q) => q.kind === 'choice');
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    for (let k = 0; k < i; k++) {
+      s = reduce(s, { type: 'answer', response: correctResponse(qs[k]), now: k * 10 + 5 });
+      s = reduce(s, { type: 'next', now: k * 10 + 9 });
+    }
+    const q0 = s.questions[i];
+    s = reduce(s, { type: 'answer', response: wrongResponse(q0), now: 5000 });
+    s = reduce(s, { type: 'confirm', now: 6000 });
+    expect(s.index).toBe(i);
+    expect(s.phase).toBe('answer');
+    const q1 = s.questions[i];
+    expect(q1.kind).toBe('choice');
+    if (q0.kind === 'choice' && q1.kind === 'choice') {
+      expect(q1.choices[q1.answer].label).toBe(q0.choices[q0.answer].label);
+      expect(q1.answer).not.toBe(q0.answer);
+      expect(q1.id).not.toBe(q0.id);
+    }
+    // もういちど まちがえると また +3秒
+    s = reduce(s, { type: 'answer', response: wrongResponse(q1), now: 9000 });
+    expect(s.penalties).toBe(2);
+    expect(s.records[i].firstCorrect).toBe(false);
+    s = reduce(s, { type: 'confirm', now: 9500 });
+    s = reduce(s, { type: 'answer', response: correctResponse(s.questions[i]), now: 12000 });
+    expect(s.phase).toBe('correct');
+    expect(s.records[i].firstCorrect).toBe(false);
+  });
+  it('ならべる問題の やりなおしも 正しく ずれる', () => {
+    const oq = buildCourse('water', 1, 1).find((q) => q.kind === 'order')!;
+    const r = reshuffle(oq, 1);
+    if (oq.kind === 'order' && r.kind === 'order') {
+      expect(r.answer.map((j) => r.items[j])).toEqual(oq.answer.map((j) => oq.items[j]));
+      expect(r.items).not.toEqual(oq.items);
+    }
+  });
+  it('はやすぎる まちがいは hasty（1びょう みまん）', () => {
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    s = reduce(s, { type: 'answer', response: wrongResponse(qs[0]), now: 400 });
+    expect(s.hasty).toBe(true);
+    s = reduce(s, { type: 'confirm', now: 3000 });
+    expect(s.hasty).toBe(false);
+    s = reduce(s, { type: 'answer', response: wrongResponse(s.questions[0]), now: 5500 });
+    expect(s.hasty).toBe(false); // 2.5びょう かんがえた
   });
   it('二重タップは うけつけない', () => {
     let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
@@ -92,6 +143,8 @@ describe('記録・解放・復習', () => {
     expect(result.rewards.map((r) => r.label)).toContain('はじめての クリア');
     expect(data.courses['water-1'].best['1']).toBe(10000);
     expect(data.crystals).toBe(result.crystals);
+    // ていねいボーナス：1かいめ せいかい 10もん → 3こ
+    expect(result.rewards.find((r) => r.label.startsWith('1回目で 正かい'))?.crystals).toBe(3);
   });
   it('初回正解 8問は ベストにならない', () => {
     const { data, result } = finishSession(emptyData(), play('water-1', buildCourse('water', 1, 1), [0, 1]), day1, 1);
@@ -247,6 +300,32 @@ describe('絵で おぼえる', () => {
     expect(zukanStatus(pics, order).done).toBe(false);
     expect(zukanStatus({ ...pics, 'volume.order.base': { stage: 1, streak: 0, best: 2 } }, order)).toEqual({ done: true, stage: 1 });
     expect(zukanStatus({}, order)).toEqual({ done: false, stage: null });
+  });
+});
+
+describe('きせかえ', () => {
+  it('ばしょごとに id が かさならない・はじめから 1つは つかえる', () => {
+    for (const sl of SLOTS) {
+      const ids = slotItems(sl).map((i) => i.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(slotItems(sl).some((i) => i.need === 0)).toBe(true);
+    }
+  });
+  it('クリスタルで ひらく・つぎの もくひょう', () => {
+    expect(cosmeticsOwned(0).length).toBe(SLOTS.length);
+    expect(cosmeticsOwned(9999).length).toBe(ALL_COSMETICS.length);
+    expect(nextCosmetic(0)?.need).toBe(1);
+    expect(nextCosmetic(9999)).toBeNull();
+    // はじめの うちは すぐ ふえる（10こまでに 8こ いじょう）
+    expect(ALL_COSMETICS.filter((c) => c.need > 0 && c.need <= 10).length).toBeGreaterThanOrEqual(8);
+  });
+  it('古い データ（color・acc）も よめる', () => {
+    expect(toLook({ color: 'red', acc: 'crown' })).toEqual({ color: 'red', head: 'crown', back: 'none', face: 'none', fx: 'none' });
+    expect(toLook({ color: 'gold', acc: 'jet' }).back).toBe('jet');
+    expect(toLook({ color: '???', head: 'cat', fx: 'nope' })).toEqual({ color: 'blue', head: 'cat', back: 'none', face: 'none', fx: 'none' });
+    const old = JSON.parse(exportJson(emptyData()));
+    old.robot = { color: 'green', acc: 'scarf' };
+    expect(validate(old).robot.face).toBe('scarf');
   });
 });
 

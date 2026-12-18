@@ -1,49 +1,60 @@
 // コレクション：ロボットの きせかえ・ごほうび（クリスタルは へらない。ガチャなし）
+import { useState } from 'react';
 import { useApp } from '../app/ctx';
+import { sound } from '../audio/sound';
 import { CONFIG } from '../config';
 import { courseId, COURSE_WORLDS, LEVELS } from '../gen';
-import { ROBOT_ACCS, ROBOT_COLORS } from '../store/progress';
+import { slotItems, SLOT_NAME, SLOTS, withItem, type Slot } from '../store/cosmetics';
 import { Robot } from '../ui/Robot';
 import { WORLD_INFO } from './Worlds';
+import { NextGoal } from './NextGoal';
 
 export function Collection() {
   const { data, update, go } = useApp();
-  const setRobot = (patch: Partial<typeof data.robot>) => update((d) => ({ ...d, robot: { ...d.robot, ...patch } }));
+  const [slot, setSlot] = useState<Slot>('color');
+  const [cheer, setCheer] = useState(0);
+  const look = data.robot;
+  const wear = (id: string) => {
+    sound.se('reward');
+    setCheer((n) => n + 1);
+    update((d) => ({ ...d, robot: withItem(d.robot, slot, id) }));
+  };
+  const items = slotItems(slot);
   return (
     <div className="page collection">
       <header className="page-top">
         <button type="button" className="btn small ghost" onClick={() => go({ name: 'home' })}>◀ もどる</button>
-        <h1>コレクション</h1>
+        <h1>きせかえ</h1>
         <span className="pill">💎 {data.crystals}</span>
       </header>
       <section className="card-box robot-dress">
-        <Robot color={data.robot.color} acc={data.robot.acc} size={150} mood="happy" />
-        <p className="hint">クリスタルを あつめると、きせかえが ふえるよ（へらないよ）</p>
+        <div key={cheer} className="dress-stage"><Robot look={look} size={240} mood="happy" /></div>
+        <NextGoal crystals={data.crystals} />
+        <p className="hint">クリスタルは へらないよ。あつめるほど きせかえが ふえる！</p>
       </section>
       <section className="card-box">
-        <h2>いろ</h2>
-        <div className="swatches">
-          {ROBOT_COLORS.map((c) => {
-            const ok = data.crystals >= c.need;
-            const on = data.robot.color === c.id;
+        <div className="tabs slot-tabs" role="tablist" aria-label="きせかえの ばしょ">
+          {SLOTS.map((sl) => {
+            const list = slotItems(sl);
+            const own = list.filter((it) => data.crystals >= it.need).length;
             return (
-              <button key={c.id} type="button" className={`btn swatch ${on ? 'on' : ''}`} disabled={!ok} aria-pressed={on} onClick={() => setRobot({ color: c.id })}>
-                <span className="dot" style={{ background: c.body, borderColor: c.dark }} aria-hidden="true" />
-                {c.name}{on && ' ✔'}{!ok && <small>💎{c.need}で ひらく</small>}
+              <button key={sl} type="button" role="tab" aria-selected={slot === sl} className={`btn tab ${slot === sl ? 'on' : ''}`} onClick={() => setSlot(sl)}>
+                {SLOT_NAME[sl]} <small>{own}/{list.length}</small>
               </button>
             );
           })}
         </div>
-      </section>
-      <section className="card-box">
-        <h2>アクセサリー</h2>
-        <div className="swatches">
-          {ROBOT_ACCS.map((a) => {
-            const ok = data.crystals >= a.need;
-            const on = data.robot.acc === a.id;
+        <div className="dress-grid">
+          {items.map((it) => {
+            const ok = data.crystals >= it.need;
+            const on = look[slot] === it.id;
             return (
-              <button key={a.id} type="button" className={`btn swatch ${on ? 'on' : ''}`} disabled={!ok} aria-pressed={on} onClick={() => setRobot({ acc: a.id })}>
-                {a.name}{on && ' ✔'}{!ok && <small>💎{a.need}で ひらく</small>}
+              <button key={it.id} type="button" className={`dress-tile ${on ? 'on' : ''} ${ok ? '' : 'locked'}`} disabled={!ok} aria-pressed={on}
+                aria-label={`${it.name}${ok ? '' : `（💎${it.need}で ひらく）`}`} onClick={() => wear(it.id)}>
+                <span className="dt-pic"><Robot look={withItem(look, slot, it.id)} size={118} mood="happy" label={it.name} /></span>
+                <span className="dt-name">{it.name}</span>
+                {on && <span className="dt-on" aria-hidden="true">✔</span>}
+                {!ok && <span className="dt-lock">🔒 💎{it.need}<small>あと {it.need - data.crystals}</small></span>}
               </button>
             );
           })}

@@ -21,8 +21,8 @@ function rulerCm(rng: Rng, level: number): Draft {
   const item = rng.pick(THINGS);
   const v = ruler(0, 150, 0, k * 10, item);
   return numberOrChoice(rng, level, {
-    kind: 'number', key: `rcm:${k}`, prompt: `${item}の ながさは なん cm？`, visual: v, before: '', after: 'cm', answer: k,
-    explain: { lines: ['0 の めもりから はかるよ。', `1 cm の めもりが ${k}こ → ${k} cm`], visual: v, extra: groupsOf('cm', k, 'mm'), answerText: `${k} cm` },
+    kind: 'number', key: `rcm:${k}`, prompt: `${item}の 長さは 何 cm？`, visual: v, before: '', after: 'cm', answer: k,
+    explain: { lines: [`1 cm が ${k}こ。`], visual: v, extra: groupsOf('cm', k, 'mm'), answerText: `${k} cm` },
   }, [k + 1, k - 1, k * 10, k + 2]);
 }
 
@@ -37,8 +37,8 @@ function rulerCmMm(rng: Rng): Draft {
   const pool = [`${k + 1} cm ${j} mm`, `${k} cm ${10 - j === j ? (j % 9) + 1 : 10 - j} mm`, `${j} cm ${k} mm`, `${k} cm`];
   const c = choice3(rng, correct, pool);
   return {
-    kind: 'choice', key: `rcmmm:${mm}`, prompt: `${item}の ながさは？`, visual: v, ...c,
-    explain: { lines: [`1 cm の めもりが ${k}こで ${k} cm。`, `のこりの ちいさい めもり（1 mm）が ${j}こ → ${correct}`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: correct },
+    kind: 'choice', key: `rcmmm:${mm}`, prompt: `${item}の 長さは？`, visual: v, ...c,
+    explain: { lines: [`1 cm が ${k}こ、1 mm が ${j}こ。`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: correct },
   };
 }
 
@@ -50,8 +50,8 @@ function rulerMm(rng: Rng, level: number): Draft {
   const item = rng.pick(THINGS);
   const v = ruler(0, 100, 0, mm, item);
   return numberOrChoice(rng, level, {
-    kind: 'number', key: `rmm:${mm}`, prompt: `${item}の ながさは なん mm？`, visual: v, before: '', after: 'mm', answer: mm,
-    explain: { lines: ['1 cm = 10 mm', `${k} cm ${j} mm = ${k * 10} mm + ${j} mm = ${mm} mm`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: `${mm} mm` },
+    kind: 'number', key: `rmm:${mm}`, prompt: `${item}の 長さは 何 mm？`, visual: v, before: '', after: 'mm', answer: mm,
+    explain: { lines: ['1 cm = 10 mm', `${k * 10} mm + ${j} mm`], visual: v, extra: groupsOf('cm', k, 'mm', { u: 'mm', n: j }), answerText: `${mm} mm` },
   }, [k + j, mm + 10, mm - 10, k * 100 + j]);
 }
 
@@ -68,9 +68,9 @@ function rulerOffset(rng: Rng, level: number): Draft {
   const pool = [cmmm(endMm), cmmm((k + 1) * 10 + j), cmmm((k - 1) * 10 + j), cmmm(startMm)];
   const c = choice3(rng, correct, pool);
   return {
-    kind: 'choice', key: `roff:${s}:${k}:${j}`, prompt: `${item}の ながさは？（0から はじまって いないよ）`, visual: v, ...c,
+    kind: 'choice', key: `roff:${s}:${k}:${j}`, prompt: `${item}の 長さは？（0から 始まって いないよ）`, visual: v, ...c,
     explain: {
-      lines: [`${item}は ${cmmm(startMm)} の めもりから ${cmmm(endMm)} の めもりまで。`, `${s} cm から 1 cm の めもりを かぞえると ${correct}。`],
+      lines: [`${s} cm から 数える。`],
       visual: v, answerText: correct,
     },
   };
@@ -114,17 +114,17 @@ function lengthCompareMixed(rng: Rng): Draft {
 }
 
 const LENGTH_ITEMS = [
-  { emoji: '✏️', what: 'えんぴつの ながさ', n: 15, u: 'cm' as Unit },
-  { emoji: '🐜', what: 'ありの ながさ', n: 5, u: 'mm' as Unit },
-  { emoji: '🏊', what: 'プールの ながさ', n: 25, u: 'm' as Unit },
+  { emoji: '✏️', what: 'えんぴつの 長さ', n: 15, u: 'cm' as Unit },
+  { emoji: '🐜', what: 'ありの 長さ', n: 5, u: 'mm' as Unit },
+  { emoji: '🏊', what: 'プールの 長さ', n: 25, u: 'm' as Unit },
   { emoji: '🪑', what: 'つくえの たかさ', n: 70, u: 'cm' as Unit },
   { emoji: '📓', what: 'ノートの あつさ', n: 5, u: 'mm' as Unit },
-  { emoji: '🏫', what: 'こくばんの よこの ながさ', n: 4, u: 'm' as Unit },
+  { emoji: '🏫', what: 'こくばんの よこの 長さ', n: 4, u: 'm' as Unit },
   { emoji: '🪙', what: '1円玉の さしわたし', n: 2, u: 'cm' as Unit },
 ];
 
 export const LENGTH_SKILLS: SkillDef[] = [
-  { id: 'length.unit.read', world: 'length', name: 'ながさの たんいの よみかた', gen: (r) => unitRead(r, 'length', LEN) },
+  { id: 'length.unit.read', world: 'length', name: '長さの たんいの 読み方', gen: (r) => unitRead(r, 'length', LEN) },
   { id: 'length.base.cm_mm', world: 'length', name: '1 cm = 10 mm', gen: (r) => baseRel(r, 'cm', 'mm', [100, 1000, 1], [10, 100]) },
   { id: 'length.base.m_cm', world: 'length', name: '1 m = 100 cm', gen: (r) => baseRel(r, 'm', 'cm', [10, 1000, 1], [10, 100]) },
   { id: 'length.base.m_mm', world: 'length', name: '1 m = 1000 mm', gen: (r) => baseRel(r, 'm', 'mm', [100, 10, 10000], [10, 100]) },
@@ -145,10 +145,10 @@ export const LENGTH_SKILLS: SkillDef[] = [
     },
   },
   { id: 'length.order.base', world: 'length', name: '1 mm・1 cm・1 m の じゅんばん', gen: (r) => orderDraft(r, [q(1, 'm'), q(1, 'cm'), q(1, 'mm')], 'lordb') },
-  { id: 'length.convert.choice', world: 'length', name: 'ながさの たんいの かきかえ（えらぶ）', gen: (r) => convChoice(r, 'length') },
-  { id: 'length.convert.input', world: 'length', name: 'ながさの たんいの かきかえ（かずを いれる）', gen: (r) => convInput(r, 'length') },
+  { id: 'length.convert.choice', world: 'length', name: '長さの たんいの かきかえ（えらぶ）', gen: (r) => convChoice(r, 'length') },
+  { id: 'length.convert.input', world: 'length', name: '長さの たんいの かきかえ（かずを いれる）', gen: (r) => convInput(r, 'length') },
   {
-    id: 'length.compare.same', world: 'length', name: 'おなじ たんいで くらべる（ながさ）',
+    id: 'length.compare.same', world: 'length', name: '同じ たんいで くらべる（長さ）',
     gen: (r) => {
       const u = r.pick(LEN);
       const a = r.int(2, 30);
@@ -156,11 +156,11 @@ export const LENGTH_SKILLS: SkillDef[] = [
       return compareDraft(q(a, u), q(b, u), `lcmps:${a}|${b}${u}`);
     },
   },
-  { id: 'length.order.mixed', world: 'length', name: 'ちがう たんいの ながさを ならべる', gen: (r, lv) => lengthOrderMixed(r, lv) },
-  { id: 'length.compare.mixed', world: 'length', name: 'ちがう たんいで くらべる（ながさ）', gen: (r) => lengthCompareMixed(r) },
+  { id: 'length.order.mixed', world: 'length', name: 'ちがう たんいの 長さを ならべる', gen: (r, lv) => lengthOrderMixed(r, lv) },
+  { id: 'length.compare.mixed', world: 'length', name: 'ちがう たんいで くらべる（長さ）', gen: (r) => lengthCompareMixed(r) },
   { id: 'length.compound.input', world: 'length', name: '1 m 20 cm の かきかえ（かずを いれる）', gen: (r) => compoundInput(r, 'length') },
   { id: 'length.compound.choice', world: 'length', name: '1 m 20 cm の かきかえ（えらぶ）', gen: (r) => compoundChoice(r, 'length') },
-  { id: 'length.unit.choose', world: 'length', name: 'あう たんいを えらぶ（ながさ）', gen: (r) => unitChoose(r, LENGTH_ITEMS, LEN) },
+  { id: 'length.unit.choose', world: 'length', name: '合う たんいを えらぶ（長さ）', gen: (r) => unitChoose(r, LENGTH_ITEMS, LEN) },
 ];
 
 export const LENGTH_PLAN: Plan = {
