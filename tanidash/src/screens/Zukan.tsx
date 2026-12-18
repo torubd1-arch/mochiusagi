@@ -15,7 +15,7 @@ export function Zukan() {
         <h1>たんいずかん</h1>
         <span className="pill" aria-label={`おぼえた ${done}こ`}>💮 {done} / {ZUKAN.length}</span>
       </header>
-      <p className="hint zukan-lead">ゲームで 絵を みながら こたえよう。絵が なくても こたえられたら ハンコが もらえるよ。</p>
+      <p className="hint zukan-lead">ゲームで 絵を 見ながら 答えよう。絵が なくても 答えられたら ハンコが もらえるよ。</p>
       {(['water', 'length', 'clock'] as const).map((w) => (
         <section key={w} className="card-box">
           <h2>{WORLD_INFO[w].emoji} {WORLD_INFO[w].name}</h2>

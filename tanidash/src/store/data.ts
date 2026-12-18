@@ -1,6 +1,7 @@
 // 保存データの形・初期値・検証。端末の中（localStorage）だけに保存する。個人情報は持たない。
 import type { SessionState } from '../game/session';
 import type { PicStage, PicStat } from '../core/pics';
+import { DEFAULT_LOOK, toLook, type Look } from './cosmetics';
 
 export const SCHEMA_VERSION = 1;
 export const APP_ID = 'tani-dash';
@@ -70,7 +71,8 @@ export interface SaveData {
   crystals: number;
   /** 受けとった固定報酬の id */
   rewards: string[];
-  robot: { color: string; acc: string };
+  /** ロボットの きせかえ（古い データの { color, acc } も よめる） */
+  robot: Look;
   settings: Settings;
   /** 絵で おぼえる だんかい（技能ごと） */
   pics: Record<string, PicStat>;
@@ -83,7 +85,7 @@ export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, redu
 export function emptyData(): SaveData {
   return {
     app: APP_ID, schema: SCHEMA_VERSION, sessions: [], skills: {}, courses: {}, playDays: [], crystals: 0, rewards: [],
-    robot: { color: 'blue', acc: 'none' }, settings: { ...DEFAULT_SETTINGS }, pics: {}, inProgress: null,
+    robot: { ...DEFAULT_LOOK }, settings: { ...DEFAULT_SETTINGS }, pics: {}, inProgress: null,
   };
 }
 
@@ -161,7 +163,7 @@ export function validate(raw: unknown): SaveData {
   d.crystals = Math.floor(raw.crystals);
   if (!Array.isArray(raw.rewards) || !raw.rewards.every(isStr)) fail('ごほうびの データが ちがいます');
   d.rewards = [...new Set(raw.rewards as string[])];
-  if (isObj(raw.robot) && isStr(raw.robot.color) && isStr(raw.robot.acc)) d.robot = { color: raw.robot.color, acc: raw.robot.acc };
+  if (isObj(raw.robot)) d.robot = toLook(raw.robot);
   if (isObj(raw.settings)) {
     const s = raw.settings;
     d.settings = {

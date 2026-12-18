@@ -64,7 +64,7 @@ export function Records() {
                     <td key={lv}>
                       <button type="button" className={`btn small cell ${sel === id ? 'on' : ''}`} aria-pressed={sel === id} onClick={() => setSel(id)}>
                         {c.best[v] != null ? `${fmtSec(c.best[v])}` : c.clears ? 'クリア' : '－'}
-                        {c.bestPerfect[v] != null && <span aria-label="ぜんもん せいかい"> 💯</span>}
+                        {c.bestPerfect[v] != null && <span aria-label="ぜんもん 正かい"> 💯</span>}
                       </button>
                     </td>
                   );
@@ -76,12 +76,12 @@ export function Records() {
       </section>
       <section className="card-box">
         <h2>{WORLD_INFO[sel.split('-')[0] as 'water'].name} Lv{sel.split('-')[1]} {LEVEL_NAME[Number(sel.split('-')[1]) as 1]} の タイム</h2>
-        <LineChart yLabel="タイム（びょう）" fmtY={(x) => `${Math.round(x)}`}
-          points={runs.map((r) => ({ x: r.date.slice(5).replace('-', '/'), y: r.timeMs / 1000, tip: `${r.date} ${fmtSec(r.timeMs)}びょう（せいかい ${r.firstCorrect}）` }))} />
+        <LineChart yLabel="タイム（秒）" fmtY={(x) => `${Math.round(x)}`}
+          points={runs.map((r) => ({ x: r.date.slice(5).replace('-', '/'), y: r.timeMs / 1000, tip: `${r.date} ${fmtSec(r.timeMs)}秒（正かい ${r.firstCorrect}）` }))} />
         {runs.length > 0 && (
           <details>
             <summary>ひょうで みる</summary>
-            <table className="data-table"><thead><tr><th>ひ</th><th>タイム</th><th>1かいめ せいかい</th></tr></thead>
+            <table className="data-table"><thead><tr><th>ひ</th><th>タイム</th><th>1回目 正かい</th></tr></thead>
               <tbody>{runs.map((r) => <tr key={r.id}><td>{r.date}</td><td>{fmtSec(r.timeMs)}</td><td>{r.firstCorrect}/{r.total}</td></tr>)}</tbody>
             </table>
           </details>

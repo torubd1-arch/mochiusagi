@@ -22,8 +22,8 @@ export function choice3Visual(rng: Rng, correct: ChoiceOption, wrong: ChoiceOpti
   return { choices: all, answer: all.indexOf(correct) };
 }
 
-const NOUN = { volume: 'おおい', length: 'ながい', time: 'ながい' } as const;
-const NOUN_SMALL = { volume: 'すくない', length: 'みじかい', time: 'みじかい' } as const;
+const NOUN = { volume: '多い', length: '長い', time: '長い' } as const;
+const NOUN_SMALL = { volume: '少ない', length: 'みじかい', time: 'みじかい' } as const;
 
 export function bigWord(x: Qty) {
   return NOUN[dimOf(x)];
@@ -74,7 +74,7 @@ function inUnit(x: Qty, u: Unit): string {
 
 const isSimple = (x: Qty, u: Unit) => x.parts.length === 1 && x.parts[0].u === u;
 
-/** 「左・同じ・右」の比較問題（大きい方を選ぶ。同じなら「おなじ」） */
+/** 「左・同じ・右」の比較問題（大きい方を選ぶ。同じなら「同じ」） */
 export function compareDraft(a: Qty, b: Qty, key: string): Draft {
   const A = toBase(a);
   const B = toBase(b);
@@ -83,21 +83,16 @@ export function compareDraft(a: Qty, b: Qty, key: string): Draft {
   const u = commonUnit(a, b);
   const lines: string[] = [];
   const conv = [a, b].filter((x) => !isSimple(x, u)).map((x) => `${fmt(x)} = ${inUnit(x, u)}`);
-  if (conv.length) lines.push(`${conv.join('、')}。`);
+  if (conv.length) lines.push(conv.join('、'));
   const la = inUnit(a, u);
   const lb = inUnit(b, u);
-  const diff = Math.abs(A - B) / UNIT_BASE[u];
   const word = bigWord(a);
-  if (answer === 'same') lines.push(`${la} と ${lb} は おなじ。`);
-  else {
-    const big = answer === 'left' ? fmt(a) : fmt(b);
-    const diffText = dimOf(a) === 'time' && u === '分' ? fmtDuration(diff * UNIT_BASE[u], 'm') : fmt(q(diff, u));
-    lines.push(`${la} と ${lb} → ${big} のほうが ${diffText} ${word}。`);
-  }
+  if (answer === 'same') lines.push(`${la} と ${lb} → 同じ。`);
+  else lines.push(`${la} と ${lb} → ${answer === 'left' ? fmt(a) : fmt(b)} が ${word}。`);
   return {
     kind: 'compare',
     key,
-    prompt: `${word}のは どっち？（おなじなら「おなじ」）`,
+    prompt: `${word}のは どっち？（同じなら「同じ」）`,
     left: fmt(a),
     right: fmt(b),
     answer,
@@ -105,7 +100,7 @@ export function compareDraft(a: Qty, b: Qty, key: string): Draft {
     explain: {
       lines,
       visual: qtyVisual([{ label: fmt(a), x: a }, { label: fmt(b), x: b }]),
-      answerText: answer === 'same' ? 'おなじ' : answer === 'left' ? `ひだり（${fmt(a)}）` : `みぎ（${fmt(b)}）`,
+      answerText: answer === 'same' ? '同じ' : answer === 'left' ? `左（${fmt(a)}）` : `右（${fmt(b)}）`,
     },
   };
 }
@@ -129,8 +124,7 @@ export function orderDraft(rng: Rng, xs: Qty[], key: string): Draft {
     hint: hintVisual(shown),
     explain: {
       lines: [
-        ...(conv.length ? [`${unitName(u)}に そろえると：${conv.join('、')}`] : []),
-        `${small} じゅん：${sorted.map((s) => fmt(s.x)).join(' → ')}`,
+        ...(conv.length ? conv : [`絵で ${small} じゅんに。`]),
       ],
       visual: qtyVisual(sorted.map((s) => ({ label: fmt(s.x), x: s.x }))),
       answerText: sorted.map((s) => fmt(s.x)).join(' → '),
@@ -138,9 +132,6 @@ export function orderDraft(rng: Rng, xs: Qty[], key: string): Draft {
   };
 }
 
-function unitName(u: Unit) {
-  return u === '分' ? '「分」' : u;
-}
 
 /** 単位のはしご */
 export const ladder = (dim: 'volume' | 'length' | 'time'): Visual => ({ type: 'ladder', dim });

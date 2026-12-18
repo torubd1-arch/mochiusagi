@@ -66,7 +66,7 @@ test('10問を ノーミスで クリア → ベスト・ノーミス・クリ�
   await expect(page.getByRole('heading', { name: 'ゴール！' })).toBeVisible();
   await expect(page.getByText('ノーミス！')).toBeVisible();
   await expect(page.getByTestId('new-best')).toBeVisible();
-  await expect(page.getByText('1かいめで せいかい').locator('..')).toContainText('10 / 10');
+  await expect(page.locator('.r-first')).toContainText('10 / 10');
   await expect(page.getByText(/クリスタル \+\d+/)).toBeVisible();
   await noHorizontalScroll(page);
   // 再読みこみしても 記録が のこる
@@ -75,20 +75,23 @@ test('10問を ノーミスで クリア → ベスト・ノーミス・クリ�
   await expect(page.locator('.best-table')).toContainText(/\d+\.\d/);
 });
 
-test('まちがえると 解説 → +3びょう → こたえを たしかめて つぎへ', async ({ page }) => {
+test('まちがえると 解説 → +3びょう → おなじ 問題に もういちど こたえる', async ({ page }) => {
   await startCourse(page, /長さの国 Lv1/);
   await answer(page, false);
   const ex = page.getByRole('dialog', { name: 'かいせつ' });
   await expect(ex).toBeVisible();
-  await expect(ex.locator('.ex-answer')).toContainText('こたえ');
-  await expect(ex).toContainText('+3びょう');
+  await expect(ex.locator('.ex-answer')).toContainText('答え');
+  await expect(ex).toContainText('+3秒');
   await expect(page.locator('.is-answer').first()).toBeVisible();
   await expect(page.locator('.t-pen')).toContainText('+3');
-  await ex.getByRole('button', { name: /つぎへ/ }).click();
+  await ex.getByRole('button', { name: /もう一度 答える/ }).click();
+  // おなじ 問題に もういちど（せいかい するまで すすまない）
+  await expect(page.locator('.q-no')).toHaveText('ゲート 1');
+  await answer(page, true);
   for (let i = 1; i < 10; i++) await answer(page, true);
   await expect(page.getByRole('heading', { name: 'ゴール！' })).toBeVisible();
-  await expect(page.getByText('1かいめで せいかい').locator('..')).toContainText('9 / 10');
-  await expect(page.getByText(/ペナルティ 3びょう/)).toBeVisible();
+  await expect(page.locator('.r-first')).toContainText('9 / 10');
+  await expect(page.getByText(/ペナルティ 3秒/)).toBeVisible();
   await expect(page.getByText('ノーミス！')).toHaveCount(0);
 });
 
