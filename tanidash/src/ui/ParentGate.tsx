@@ -1,3 +1,4 @@
+/** @jsxImportSource react */
 // おうちの方向けの画面に入る前の かんたんな確認（子どもが うっかり 設定を変えないように）
 import { useMemo, useState } from 'react';
 

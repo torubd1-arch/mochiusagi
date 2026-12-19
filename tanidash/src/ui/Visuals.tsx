@@ -1,4 +1,5 @@
 // 図：ビーカー・ます・棒・時計・ものさし・場面・単位のはしご。量の比が正しくなるように描く
+import { furiState } from '../furi/furi';
 import { useRef } from 'react';
 import type { UnitGroup, Visual } from '../core/question';
 import { fmtClock12, fmtPart, handAngles, toMin, UNIT_READING, type ClockTime, type Unit } from '../core/units';
@@ -159,8 +160,8 @@ function DayLine({ time, label }: { time: ClockTime; label?: string }) {
   const tx = x(toMin(time));
   return (
     <svg className="vis-dayline" viewBox={`0 0 ${W} 150`} width="100%" role="img" aria-label={`1日の なかの ${label ?? ''}`}>
-      <text x={x(360)} y="22" textAnchor="middle" fontSize="20" fontWeight="800" fill="#b45309">午前</text>
-      <text x={x(1080)} y="22" textAnchor="middle" fontSize="20" fontWeight="800" fill="#3730a3">午後</text>
+      <text x={x(360)} y="22" textAnchor="middle" fontSize="20" fontWeight="800" fill="#b45309">午前{furiState.on && <tspan fontSize="12" dx="3">ごぜん</tspan>}</text>
+      <text x={x(1080)} y="22" textAnchor="middle" fontSize="20" fontWeight="800" fill="#3730a3">午後{furiState.on && <tspan fontSize="12" dx="3">ごご</tspan>}</text>
       <rect x={x(0)} y="34" width={x(720) - x(0)} height="34" fill="#fef3c7" stroke="#b45309" strokeWidth="2" />
       <rect x={x(720)} y="34" width={x(1440) - x(720)} height="34" fill="#e0e7ff" stroke="#3730a3" strokeWidth="2" />
       <text x={x(0) + 14} y="58" fontSize="16" aria-hidden="true">🌙</text>

@@ -1,3 +1,4 @@
+/** @jsxImportSource react */
 // 設定（保護者向け）：音・演出・タイマー表示・レベル選択・バックアップ・削除
 import { useRef, useState } from 'react';
 import { useApp } from '../app/ctx';
@@ -56,6 +57,7 @@ export function Settings() {
       <section className="card-box form">
         <h2>画面</h2>
         <label className="check"><input type="checkbox" checked={st.reduced} onChange={(e) => set({ reduced: e.target.checked })} /> 演出・動きを減らす</label>
+        <label className="check"><input type="checkbox" checked={st.furigana} onChange={(e) => set({ furigana: e.target.checked })} /> 漢字に ふりがなを つける（おうちの人の画面には つけません）</label>
         <label className="check"><input type="checkbox" checked={st.showTimer} onChange={(e) => set({ showTimer: e.target.checked })} /> ゲーム中にタイマーを表示する（記録は表示しなくても取ります）</label>
       </section>
 

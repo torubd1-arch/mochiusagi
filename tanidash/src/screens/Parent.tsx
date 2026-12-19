@@ -1,3 +1,4 @@
+/** @jsxImportSource react */
 // 保護者向けの記録
 import { useState } from 'react';
 import { useApp } from '../app/ctx';

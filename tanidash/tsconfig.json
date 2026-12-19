@@ -5,6 +5,8 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "jsx": "react-jsx",
+    "jsxImportSource": "furi",
+    "paths": { "furi/*": ["./src/furi/*"] },
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,

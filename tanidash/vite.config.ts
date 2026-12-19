@@ -2,7 +2,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { join, relative } from 'node:path';
+import { join, relative, resolve } from 'node:path';
 
 /** ビルド後に Service Worker（オフライン用のプリキャッシュ一覧付き）を生成する */
 function serviceWorker(): Plugin {
@@ -37,7 +37,14 @@ function serviceWorker(): Plugin {
 
 export default defineConfig({
   base: './',
-  plugins: [react(), serviceWorker()],
+  // 漢字に ふりがなを つける JSX ランタイム（src/furi）。おうちの人の 画面は ファイルの先頭の @jsxImportSource react で はずす
+  plugins: [react({ jsxImportSource: 'furi' }), serviceWorker()],
+  resolve: {
+    alias: [
+      { find: /^furi\/jsx-runtime$/, replacement: resolve(__dirname, 'src/furi/jsx-runtime.ts') },
+      { find: /^furi\/jsx-dev-runtime$/, replacement: resolve(__dirname, 'src/furi/jsx-dev-runtime.ts') },
+    ],
+  },
   build: { outDir: 'app', emptyOutDir: true, chunkSizeWarningLimit: 800 },
   test: {
     include: ['tests/unit/**/*.test.ts'],
