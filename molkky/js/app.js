@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.2.3';
+const APP_VERSION = '1.3.0';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -626,7 +626,7 @@ function screenPlay() {
       pv ? previewContent(input, pv) : h('p', { class: 'muted' }, byPoints ? '点数を選ぶと確定後の累計が表示されます' : '番号を選ぶと今回の得点が表示されます'),
     ),
     // 6. 操作
-    h('section', { class: `actions ${byPoints ? 'actions-2' : ''}` },
+    h('section', { class: `actions ${byPoints ? 'actions-3' : ''}` },
       h('button', {
         class: 'btn btn-primary btn-lg decide', type: 'button', disabled: locked || !input, 'data-fk': 'decide',
         onclick: () => input && decide(input),
@@ -636,6 +636,14 @@ function screenPlay() {
         title: input ? '選択を解除してから押してください' : null,
         onclick: () => decide({ type: 'miss' }),
       }, 'ミス（0点）', ui.restoredType === 'miss' && h('span', { class: 'restored-tag' }, '取消前')),
+      h('button', {
+        class: `btn btn-foul ${cur.score >= L.FOOT_FAULT_LINE ? 'danger-line' : ''}`, type: 'button', disabled: locked || !!input, 'data-fk': 'foul',
+        title: input ? '選択を解除してから押してください' : '踏み越え・投げる順番の間違いなど。0点で、連続ミスにも数えます',
+        onclick: () => decide({ type: 'footFault' }),
+      },
+      'ファウル（0点）',
+      cur.score >= L.FOOT_FAULT_LINE && h('span', { class: 'foul-sub' }, `${cur.score}点→25点`),
+      ui.restoredType === 'footFault' && h('span', { class: 'restored-tag' }, '取消前')),
       !byPoints && h('button', {
         class: 'btn', type: 'button', disabled: locked, 'data-fk': 'invert',
         title: '選択中の番号と未選択の番号を入れ替えます',
@@ -646,7 +654,7 @@ function screenPlay() {
         onclick: () => { ui.selected.clear(); ui.points = null; render(); },
       }, '選択解除'),
     ),
-    input && h('p', { class: 'small muted center' }, 'ミスを記録するには選択を解除してください'),
+    input && h('p', { class: 'small muted center' }, 'ミス・ファウルを記録するには選択を解除してください'),
     // 7. 直近と取り消し
     h('section', { class: 'recent' },
       h('div', { class: 'recent-text' }, last ? `直近：${F.describeThrow(last, lookup)}` : 'まだ投擲はありません'),
@@ -824,6 +832,10 @@ function handleSaveResult(r) {
     if (t.eliminatedAfter) {
       msg += '失格。';
       showEliminationFx(lookup.team(t.teamId), teamColorIndex(ctl.session).get(t.teamId));
+    }
+    if (r.outcome.footFaultReset) {
+      msg += '37点以上のファウルで25点に戻りました。';
+      ui.notice = { kind: 'warn', text: `${lookup.team(t.teamId)}：37点以上でファウルのため、${t.scoreBefore}点 → 25点に戻りました（ミス${t.missesAfter}回目）。` };
     }
     if (r.outcome.finished) {
       announce(`${msg}ゲーム終了`);
@@ -1156,7 +1168,7 @@ function screenGameDetail() {
       `／投擲順：${game.teamOrder.map((id) => lookup.team(id)).join(' → ')}`,
     ),
     h('h3', null, 'スコアシート'),
-    h('p', { class: 'small muted' }, '「ー」はミス（0点）。投擲回はそのチームの何投目かを表します。'),
+    h('p', { class: 'small muted' }, '「ー」はミス・ファウル（0点）。投擲回はそのチームの何投目かを表します。'),
     h('div', { class: 'table-wrap' },
       h('table', { class: 'sheet' },
         h('thead', null,
@@ -1170,7 +1182,7 @@ function screenGameDetail() {
               if (!t) return [h('td', { class: 'first' }, ''), h('td', null, ''), h('td', null, '')];
               return [
                 h('td', { class: 'first' }, lookup.member(t.scheduledMemberId)),
-                h('td', null, F.sheetPoints(t), t.type === 'footFault' && h('span', { class: 'tag' }, '踏み越え'), t.type === 'miss' && h('span', { class: 'tag' }, 'ミス')),
+                h('td', null, F.sheetPoints(t), t.type === 'footFault' && h('span', { class: 'tag tag-foul' }, 'ファウル'), t.type === 'miss' && h('span', { class: 'tag' }, 'ミス')),
                 h('td', { class: 'cum' }, String(t.scoreAfter), t.eliminatedAfter && h('span', { class: 'tag tag-out' }, '失格'),
                   t.type === 'score' && t.scoreBefore + t.earnedPoints > L.TARGET_SCORE && h('span', { class: 'tag' }, '超過')),
               ];
@@ -1272,7 +1284,9 @@ function rulesSection() {
   const rows = [
     ['有効なスキットルが1本', 'その番号を加点'],
     ['有効なスキットルが2〜12本', '本数を加点'],
-    ['ミス（0点）', '連続ミス数を1増やす（他チームの投擲を挟んでも、チーム内で投げる人が変わってもリセットしない）'],
+    ['ミス（0点）', 'スキットルを1本も倒せなかった。連続ミス数を1増やす（他チームの投擲を挟んでも、チーム内で投げる人が変わってもリセットしない）'],
+    ['ファウル（0点）', '踏み越え・投げる順番の間違いなどの違反。その投擲は0点で、ミスとして連続ミス数を1増やす'],
+    ['37点以上のチームがファウル', '25点に戻す（ミスとしても数える）'],
     ['得点後の合計がちょうど50', 'その場で勝利・ゲーム終了'],
     ['得点後の合計が50超', '25点に戻して継続（ミスではないので連続ミスは0に戻る）'],
     ['3回連続で0点', '失格。そのゲームの記録点は0'],
@@ -1294,7 +1308,8 @@ function rulesSection() {
     ),
     h('p', { class: 'small' }, '1ターンは1投で、ミスでも次のチームへ移ります。各チームに手番が回るたびに、チーム内の次の選手が投げます。失格チームは以降とばします。'),
     h('p', { class: 'small' }, '倒れたピンのうち「得点として数えるピン」の判断は利用者が行ってください（完全に倒れていないピンは通常数えません）。'),
-    h('p', { class: 'small' }, '対象外：踏み越え（フォルト）、投擲順違い、時間超過、ファウル裁定、時間切れ、モルックアウト等の大会の特殊な裁定。大会ルールへの完全対応ではありません。'),
+    h('p', { class: 'small' }, 'ファウルかどうかの判断は利用者が行ってください。ファウルの投擲で倒れたスキットルの扱い（元に戻す・立て直す位置）は試合の進め方に従ってください。アプリは得点だけを記録します。'),
+    h('p', { class: 'small' }, '対象外：時間超過・時間切れ、モルックアウト等の大会の特殊な裁定、警告の回数の管理。大会ルールへの完全対応ではありません。'),
     h('p', { class: 'small' }, '対戦の集計は「勝利数」と「完了ゲームの記録点の合計」を併記する本アプリ独自の方式です。総合優勝の自動認定や同点決着は行いません。公式資料の「セット」は本アプリの「ゲーム」に当たります。'),
     h('h3', null, `参照資料（確認日：${RULES_CHECKED}）`),
     h('ul', { class: 'small' }, links.map(([t, u]) => h('li', null, h('a', { href: u, target: '_blank', rel: 'noopener' }, t)))),

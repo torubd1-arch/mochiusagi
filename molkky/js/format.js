@@ -1,7 +1,7 @@
 // 表示用の文言とCSV出力（純粋関数）
 import { TARGET_SCORE, FOOT_FAULT_LINE, memberThrowNumberOf } from './logic.js';
 
-export const TYPE_LABEL = { score: '得点', miss: 'ミス', footFault: '踏み越え' };
+export const TYPE_LABEL = { score: '得点', miss: 'ミス', footFault: 'ファウル' };
 export const END_REASON_LABEL = { reached50: '50点到達', lastSurvivor: '他チーム失格' };
 export const GAME_STATUS_LABEL = { ready: '開始前', inProgress: '進行中', completed: '終了', abandoned: '中断' };
 export const SESSION_STATUS_LABEL = { inProgress: '進行中', completed: '終了' };
@@ -38,7 +38,7 @@ export function throwNotes(t) {
     if (t.scoreBefore + t.earnedPoints > TARGET_SCORE) notes.push('50点超過');
     else if (t.scoreAfter === TARGET_SCORE) notes.push('50点・勝利');
   } else {
-    if (t.type === 'footFault' && t.scoreBefore >= FOOT_FAULT_LINE) notes.push('37点以上の踏み越え');
+    if (t.type === 'footFault' && t.scoreBefore >= FOOT_FAULT_LINE) notes.push('37点以上のファウル→25点');
     notes.push(`連続ミス${t.missesAfter}`);
   }
   return notes;
@@ -58,7 +58,7 @@ export function describeThrow(t, lookup) {
   return parts.join('／');
 }
 
-/** スコアシート形式の得点表記：0点（ミス・踏み越え）は「ー」 */
+/** スコアシート形式の得点表記：0点（ミス・ファウル）は「ー」 */
 export function sheetPoints(t) {
   return t.type === 'score' ? String(t.earnedPoints) : 'ー';
 }
