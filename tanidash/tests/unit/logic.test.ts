@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { newSession, reduce, reshuffle, totalMs, liveMs, fmtSec, restore, type SessionState } from '../../src/game/session';
+import { canRetry, newSession, reduce, reshuffle, totalMs, liveMs, fmtSec, restore, type SessionState } from '../../src/game/session';
 import { correctResponse, type Question, type Response } from '../../src/core/question';
-import { buildCourse, buildDaily } from '../../src/gen';
+import { buildCourse, buildDaily, COURSE_WORLDS, LEVELS } from '../../src/gen';
+import { answerSig, keyDistance, similarQuestion } from '../../src/gen/similar';
 import { emptyData, validate, type SaveData } from '../../src/store/data';
 import { addDays, availableSkills, dailyCandidates, finishSession, isUnlocked, parentStats } from '../../src/store/progress';
 import { exportJson, importJson } from '../../src/store/storage';
@@ -58,7 +59,7 @@ describe('セッション', () => {
     expect(totalMs(s)).toBe(12000 + 2 * CONFIG.PENALTY_SEC * 1000);
     expect(s.records.filter((r) => r.firstCorrect).length).toBe(8);
   });
-  it('まちがえたら おなじ 問題を ならびを かえて もういちど・せいかい するまで すすまない', () => {
+  it('まちがえたら 少しだけ 変えた にた問題（答えが ちがう）・せいかい するまで すすまない', () => {
     const i = qs.findIndex((q) => q.kind === 'choice');
     let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
     for (let k = 0; k < i; k++) {
@@ -72,11 +73,10 @@ describe('セッション', () => {
     expect(s.phase).toBe('answer');
     const q1 = s.questions[i];
     expect(q1.kind).toBe('choice');
-    if (q0.kind === 'choice' && q1.kind === 'choice') {
-      expect(q1.choices[q1.answer].label).toBe(q0.choices[q0.answer].label);
-      expect(q1.answer).not.toBe(q0.answer);
-      expect(q1.id).not.toBe(q0.id);
-    }
+    expect(q1.skill).toBe(q0.skill);
+    expect(q1.key).not.toBe(q0.key);
+    expect(answerSig(q1)).not.toBe(answerSig(q0));
+    expect(q1.id).not.toBe(q0.id);
     // もういちど まちがえると また +3秒
     s = reduce(s, { type: 'answer', response: wrongResponse(q1), now: 9000 });
     expect(s.penalties).toBe(2);
@@ -85,6 +85,37 @@ describe('セッション', () => {
     s = reduce(s, { type: 'answer', response: correctResponse(s.questions[i]), now: 12000 });
     expect(s.phase).toBe('correct');
     expect(s.records[i].firstCorrect).toBe(false);
+  });
+  it(`にた問題を ${CONFIG.RETRY_MAX}回 まちがえたら 答えを 見せて つぎへ`, () => {
+    let s = reduce(newSession('attack', 'water-1', qs), { type: 'go', now: 0 });
+    let t = 0;
+    for (let k = 0; k <= CONFIG.RETRY_MAX; k++) {
+      expect(s.index).toBe(0);
+      expect(canRetry(s)).toBe(true);
+      s = reduce(s, { type: 'answer', response: wrongResponse(s.questions[0]), now: (t += 2000) });
+      expect(s.phase).toBe('explain');
+      if (k < CONFIG.RETRY_MAX) expect(canRetry(s)).toBe(true);
+      s = reduce(s, { type: 'confirm', now: (t += 100) });
+    }
+    expect(s.index).toBe(1);
+    expect(s.phase).toBe('answer');
+    expect(s.penalties).toBe(CONFIG.RETRY_MAX + 1);
+    expect(s.records[0].firstCorrect).toBe(false);
+    expect(s.records[0].tried?.length).toBe(CONFIG.RETRY_MAX);
+  });
+  it('にた問題：どの 技能でも 同じ 技能・同じ 形で 答えが ちがう（作れない ときは null）', () => {
+    for (const w of COURSE_WORLDS) for (const lv of LEVELS) for (const seed of [1, 2, 3]) {
+      for (const q of buildCourse(w, lv, seed)) {
+        const c = similarQuestion(q, 1, [q.key]);
+        if (!c) continue;
+        expect(c.skill).toBe(q.skill);
+        expect(c.kind).toBe(q.kind);
+        expect(c.level).toBe(q.level);
+        expect(answerSig(c)).not.toBe(answerSig(q));
+      }
+    }
+    // 少しだけ 変える：時計の 読み 5時3分 → 分か 時が 少し ちがう
+    expect(keyDistance('a|read:5:3', 'a|read:5:4')).toBeLessThan(keyDistance('a|read:5:3', 'a|read:9:40'));
   });
   it('ならべる問題の やりなおしも 正しく ずれる', () => {
     const oq = buildCourse('water', 1, 1).find((q) => q.kind === 'order')!;

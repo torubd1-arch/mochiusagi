@@ -3,7 +3,7 @@ import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
 import { sound } from '../audio/sound';
 import { CONFIG } from '../config';
 import { useApp } from '../app/ctx';
-import { liveMs, fmtSec, newSession, reduce, type Action, type SessionState } from '../game/session';
+import { canRetry, liveMs, fmtSec, newSession, reduce, type Action, type SessionState } from '../game/session';
 import type { Response } from '../core/question';
 import { applyPics, finishSession } from '../store/progress';
 import { questionVisual } from '../core/pics';
@@ -221,7 +221,7 @@ export function Game({ setup }: { setup: GameSetup }) {
               </div>
             </div>
             <button type="button" className="btn primary big" disabled={locked} onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
-              {locked ? 'よく 見てね…' : 'わかった！ もう一ど 答える'}
+              {locked ? 'よく 見てね…' : canRetry(s) ? 'わかった！ にた もんだいに ちょうせん' : 'わかった！ つぎへ'}
             </button>
           </div>
         </div>

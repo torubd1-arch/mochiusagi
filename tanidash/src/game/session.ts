@@ -2,6 +2,7 @@
 // タイマーは「こたえている間」だけ進む。正解演出・解説・切りかえ・一時停止の間は止まる。
 import { CONFIG } from '../config';
 import { isCorrect, type Question, type Response } from '../core/question';
+import { similarQuestion } from '../gen/similar';
 
 export type Mode = 'daily' | 'attack' | 'check';
 export type Phase = 'countdown' | 'answer' | 'correct' | 'explain' | 'finished';
@@ -16,6 +17,8 @@ export interface QRecord {
   ms: number;
   /** 絵なしの だんかいで「ヒント」の 絵を みた */
   hint?: boolean;
+  /** やりなおしで だした にた問題の key */
+  tried?: string[];
 }
 
 export interface SessionState {
@@ -102,12 +105,18 @@ export function reduce(s: SessionState, a: Action): SessionState {
       };
     }
     case 'confirm': {
-      // 解説の あと、おなじ 問題に もういちど こたえる（ならびを かえて。せいかい するまで すすまない）
+      // 解説の あと、少しだけ 変えた にた問題（答えが ちがう）に こたえる。にた問題を RETRY_MAX 回 まちがえたら つぎへ
       if (s.phase !== 'explain') return s;
-      const questions = s.questions.map((q, i) => (i === s.index ? reshuffle(q, s.records[i].wrong) : q));
+      const rec = s.records[s.index];
+      if (!canRetry(s)) return advance({ ...s, lastWrong: null, hasty: false }, a.now);
+      const cur = s.questions[s.index];
+      const avoid = [...s.questions.map((q) => q.key), ...s.records.map((r) => r.key), ...(rec.tried ?? [])];
+      const sim = similarQuestion(cur, rec.wrong, avoid) ?? reshuffle(cur, rec.wrong);
+      const questions = s.questions.map((q, i) => (i === s.index ? sim : q));
+      const records = s.records.map((r, i) => (i === s.index ? { ...r, tried: [...(r.tried ?? []), sim.key] } : r));
       return {
-        ...s, questions, phase: 'answer', runningSince: s.paused ? null : a.now, lastWrong: null, hasty: false,
-        attemptStart: s.records[s.index].ms,
+        ...s, questions, records, phase: 'answer', runningSince: s.paused ? null : a.now, lastWrong: null, hasty: false,
+        attemptStart: rec.ms,
       };
     }
     case 'next':
@@ -124,6 +133,9 @@ export function reduce(s: SessionState, a: Action): SessionState {
       return { ...s, paused: false, runningSince: s.phase === 'answer' ? a.now : null };
   }
 }
+
+/** 解説の あと、にた問題で もういちど こたえられるか（できなければ つぎへ） */
+export const canRetry = (s: SessionState) => s.records[s.index].wrong <= CONFIG.RETRY_MAX;
 
 function advance(s: SessionState, now: number): SessionState {
   const index = s.index + 1;
