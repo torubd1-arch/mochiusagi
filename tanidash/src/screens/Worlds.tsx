@@ -51,7 +51,7 @@ export function Worlds() {
                       <span className="lv">Lv{lv}</span>
                       <span className="lv-name">{LEVEL_NAME[lv]}</span>
                       {open ? (
-                        <span className="lv-best">{best != null ? `ベスト ${fmtSec(best)}秒` : c.clears ? 'クリア ずみ' : 'はじめて'}</span>
+                        <span className="lv-best">{best != null ? `ベスト ${fmtSec(best)}びょう` : c.clears ? 'クリア ずみ' : 'はじめて'}</span>
                       ) : (
                         <span className="lv-lock">🔒 {prev && open1 ? `Lv${lv - 1}で ${CONFIG.UNLOCK_FIRST_CORRECT}もん いじょう 正かい を ${CONFIG.UNLOCK_DAYS}日（いま ${Math.min(qualifyCount(data, prev), CONFIG.UNLOCK_DAYS)}日）` : 'まだ'}</span>
                       )}

@@ -154,8 +154,8 @@ export function Game({ setup }: { setup: GameSetup }) {
         </div>
         {timed && data.settings.showTimer ? (
           <div className="timer" aria-label="タイム">
-            <span className="t-main">{fmtSec(ms)}</span><span className="t-unit">秒</span>
-            {penaltySec > 0 && <span className="t-pen">（+{penaltySec}秒 ふくむ）</span>}
+            <span className="t-main">{fmtSec(ms)}</span><span className="t-unit">びょう</span>
+            {penaltySec > 0 && <span className="t-pen">（+{penaltySec}びょう ふくむ）</span>}
           </div>
         ) : <div className="timer" />}
       </header>
@@ -206,7 +206,7 @@ export function Game({ setup }: { setup: GameSetup }) {
             )}
             <div className="ex-head">
               <h3>こう 考えよう</h3>
-              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}秒</p>}
+              {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう</p>}
             </div>
             <div className="ex-main">
               {(q.explain.visual || q.explain.extra) && (
@@ -221,7 +221,7 @@ export function Game({ setup }: { setup: GameSetup }) {
               </div>
             </div>
             <button type="button" className="btn primary big" disabled={locked} onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>
-              {locked ? 'よく 見てね…' : 'わかった！ もう一度 答える'}
+              {locked ? 'よく 見てね…' : 'わかった！ もう一ど 答える'}
             </button>
           </div>
         </div>
