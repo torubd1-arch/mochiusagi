@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as L from '../js/logic.js';
 import * as Setup from '../js/setup.js';
+import * as F from '../js/format.js';
 import { makeGame, play, S, MISS, FF } from './helpers.js';
 
 let seq = 0;
@@ -315,4 +316,33 @@ test('手番の「第何投」は選手ごとに数える', () => {
   }
   // A1・B1・A2・B1・A1・B1 の順。B1は1人チームなので毎回進む
   assert.deepEqual(seen, ['A1:1', 'B1:1', 'A2:1', 'B1:2', 'A1:2', 'B1:3']);
+});
+
+test('ミスとファウルを分けて記録：ミス＋ファウル＋ミスでも3回連続で失格', () => {
+  const g = makeGame({ A: ['A1'], B: ['B1'], C: ['C1'] });
+  const r = play(g, [MISS, S(1), S(1), FF, S(1), S(1), MISS]);
+  assert.deepEqual(r.records.filter((t) => t.teamId === 'A').map((t) => t.type), ['miss', 'footFault', 'miss']);
+  assert.equal(r.state.teams.A.eliminated, true);
+});
+
+test('ファウルの後に得点すれば連続ミスは0に戻る。36点以下のファウルは点数そのまま', () => {
+  const g = makeGame({ A: ['A1'], B: ['B1'] });
+  const r = play(g, [S(10), S(1), FF, S(1), S(5), S(1)]);
+  assert.equal(r.state.teams.A.score, 15);
+  assert.equal(r.state.teams.A.misses, 0);
+});
+
+test('37点以上のファウル → 25点・ミス1回、表示は「ファウル」', () => {
+  const g = makeGame({ A: ['A1'], B: ['B1'] });
+  const r = play(g, [S(12), S(1), S(12), S(1), S(12), S(1), S(2), S(1), FF]);
+  const t = r.records.at(-1);
+  assert.equal(t.scoreBefore, 38);
+  assert.equal(t.scoreAfter, 25);
+  assert.equal(t.missesAfter, 1);
+  assert.equal(r.outcome.footFaultReset, true);
+  assert.equal(F.TYPE_LABEL[t.type], 'ファウル');
+  assert.deepEqual(F.throwNotes(t), ['37点以上のファウル→25点', '連続ミス1']);
+  const m = play(g, [S(12), S(1), S(12), S(1), S(12), S(1), S(2), S(1), MISS]).records.at(-1);
+  assert.equal(m.scoreAfter, 38, 'ミスなら37点以上でも点数はそのまま');
+  assert.equal(F.TYPE_LABEL[m.type], 'ミス');
 });
