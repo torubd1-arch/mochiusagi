@@ -80,7 +80,8 @@ test('まちがえると 解説 → +3びょう → にた問題に こたえる
   await answer(page, false);
   const ex = page.getByRole('dialog', { name: 'かいせつ' });
   await expect(ex).toBeVisible();
-  await expect(ex.locator('.ex-answer')).toContainText('答え');
+  await expect(ex.locator('.ex-answer ruby').first()).toContainText('答');
+  await expect(ex.locator('.ex-answer rt').first()).toHaveText('こた'); // ふりがな
   await expect(ex).toContainText('+3びょう');
   await expect(page.locator('.is-answer').first()).toBeVisible();
   await expect(page.locator('.t-pen')).toContainText('+3');

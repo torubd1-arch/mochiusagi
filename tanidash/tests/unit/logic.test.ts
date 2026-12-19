@@ -7,6 +7,8 @@ import { emptyData, validate, type SaveData } from '../../src/store/data';
 import { addDays, availableSkills, dailyCandidates, finishSession, isUnlocked, parentStats } from '../../src/store/progress';
 import { exportJson, importJson } from '../../src/store/storage';
 import { CONFIG } from '../../src/config';
+import { readFileSync } from 'node:fs';
+import { furiPieces, unknownKanji } from '../../src/furi/furi';
 import { handAngles, fmtClockAmPm, fmt, q2 } from '../../src/core/units';
 import { maskVisual, nextPic, questionVisual } from '../../src/core/pics';
 import { unitOfLabel } from '../../src/ui/Answers';
@@ -373,5 +375,42 @@ describe('単位・時計', () => {
   it('表記', () => {
     expect(fmt(q2(1, '時間', 30, '分'))).toBe('1時間30分');
     expect(fmt(q2(1, 'L', 2, 'dL'))).toBe('1 L 2 dL');
+  });
+});
+
+describe('ふりがな', () => {
+  const yomi = (t: string) => furiPieces(t).map((p) => (typeof p === 'string' ? p : `${p.kanji}(${p.yomi})`)).join('');
+  it('ことば・数の あとの よみ', () => {
+    expect(yomi('時計は 何時何分？')).toBe('時計(とけい)は 何時(なんじ)何(なん)分(ぷん)？');
+    expect(yomi('1時間 = 60分')).toBe('1時間(じかん) = 60分(ぷん)');
+    expect(yomi('3時45分')).toBe('3時(じ)45分(ふん)');
+    expect(yomi('5分後 と 10分前')).toBe('5分(ふん)後(ご) と 10分(ぷん)前(まえ)');
+    expect(yomi('正午より 後')).toBe('正午(しょうご)より 後(あと)');
+    expect(yomi('正しい 答え・正かい')).toBe('正(ただ)しい 答(こた)え・正(せい)かい');
+    expect(yomi('数を 数える')).toBe('数(かず)を 数(かぞ)える');
+    expect(yomi('ぎゅうにゅう 1本・3本')).toBe('ぎゅうにゅう 1本(ぽん)・3本(ぼん)');
+    expect(yomi('1日は 24時間・お日さま')).toBe('1日(にち)は 24時間(じかん)・お日(ひ)さま');
+    expect(yomi('ABC')).toBe('ABC');
+    expect(furiPieces('日', '0')).toEqual([{ kanji: '日', yomi: 'にち' }]);
+    expect(furiPieces('分', '3')).toEqual([{ kanji: '分', yomi: 'ぷん' }]);
+  });
+  it('子どもが 見る 文字の 漢字には ぜんぶ よみが ある', () => {
+    const texts = new Set<string>();
+    const walk = (v: unknown) => { if (typeof v === 'string') texts.add(v); else if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === 'object') Object.values(v).forEach(walk); };
+    for (const w of COURSE_WORLDS) for (const lv of LEVELS) for (let s = 0; s < 30; s++) walk(buildCourse(w, lv, s));
+    walk(ZUKAN);
+    walk(ALL_COSMETICS);
+    const dir = 'src/screens/';
+    const files = ['Home', 'Worlds', 'Game', 'Result', 'Practice', 'Records', 'Collection', 'Zukan', 'NextGoal'].map((f) => `${dir}${f}.tsx`)
+      .concat(['src/ui/Answers.tsx', 'src/ui/Visuals.tsx', 'src/store/progress.ts']);
+    for (const f of files) {
+      for (const line of readFileSync(f, 'utf8').split('\n')) {
+        if (/^\s*(\/\/|\*|\/\*)/.test(line) || /throw new Error|console\./.test(line)) continue;
+        texts.add(line.replace(/\/\/.*$/, ''));
+      }
+    }
+    const missing = new Map<string, string>();
+    for (const t of texts) for (const k of unknownKanji(t)) if (!missing.has(k)) missing.set(k, t.trim().slice(0, 60));
+    expect(Object.fromEntries(missing)).toEqual({});
   });
 });

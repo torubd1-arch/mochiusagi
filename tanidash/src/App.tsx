@@ -15,10 +15,13 @@ import { Parent } from './screens/Parent';
 import { Settings } from './screens/Settings';
 import { Collection } from './screens/Collection';
 import { Zukan } from './screens/Zukan';
+import { furiState } from './furi/furi';
 
 export function App() {
   const [initial] = useState(load);
   const [data, setData] = useState<SaveData>(initial.data);
+  // ふりがなの せってい（子の 画面が 描かれる 前に きりかえる）
+  furiState.on = data.settings.furigana;
   const dataRef = useRef(data);
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
   const [notice, setNotice] = useState<string | null>(initial.error);

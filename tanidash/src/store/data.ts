@@ -58,6 +58,8 @@ export interface Settings {
   showTimer: boolean;
   /** 保護者がレベルを自由に選べるようにする */
   freeLevel: boolean;
+  /** 漢字に ふりがなを つける */
+  furigana: boolean;
 }
 
 export interface SaveData {
@@ -80,7 +82,7 @@ export interface SaveData {
   inProgress: { state: SessionState; savedAt: number } | null;
 }
 
-export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, reduced: false, showTimer: true, freeLevel: false };
+export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, reduced: false, showTimer: true, freeLevel: false, furigana: true };
 
 export function emptyData(): SaveData {
   return {
@@ -173,6 +175,7 @@ export function validate(raw: unknown): SaveData {
       reduced: isBool(s.reduced) ? s.reduced : DEFAULT_SETTINGS.reduced,
       showTimer: isBool(s.showTimer) ? s.showTimer : DEFAULT_SETTINGS.showTimer,
       freeLevel: isBool(s.freeLevel) ? s.freeLevel : DEFAULT_SETTINGS.freeLevel,
+      furigana: isBool(s.furigana) ? s.furigana : DEFAULT_SETTINGS.furigana,
     };
   }
   // 絵の だんかい（古い データには ない）

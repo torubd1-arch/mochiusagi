@@ -60,7 +60,8 @@ export function Robot({ look = DEFAULT_LOOK, size = 80, mood = 'run', label = '�
         {c.pattern === 'stars' && <rect x="28" y="18" width="64" height="48" rx="22" fill={`url(#p${uid})`} />}
         {c.pattern === 'shine' && <path d="M36 30 Q40 22 50 21" stroke="#fff" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.8" />}
         <rect x="36" y="28" width="48" height="30" rx="13" fill="#0f172a" />
-        <Face id={look.face} mood={mood} />
+        {/* 顔は どの 場面でも きせかえと 同じ（ポーズだけ かわる） */}
+        <Face id={look.face} mood="happy" />
         <Head id={look.head} dark={dark} fill={fill} />
       </g>
       <FxFront fx={look.fx} />
