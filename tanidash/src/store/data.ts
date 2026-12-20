@@ -60,6 +60,8 @@ export interface Settings {
   freeLevel: boolean;
   /** 漢字に ふりがなを つける */
   furigana: boolean;
+  /** まちがえた ときの 解説を 声で 読む（ずんだもん） */
+  voice: boolean;
 }
 
 export interface SaveData {
@@ -82,7 +84,7 @@ export interface SaveData {
   inProgress: { state: SessionState; savedAt: number } | null;
 }
 
-export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, reduced: false, showTimer: true, freeLevel: false, furigana: true };
+export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, reduced: false, showTimer: true, freeLevel: false, furigana: true, voice: true };
 
 export function emptyData(): SaveData {
   return {
@@ -176,6 +178,7 @@ export function validate(raw: unknown): SaveData {
       showTimer: isBool(s.showTimer) ? s.showTimer : DEFAULT_SETTINGS.showTimer,
       freeLevel: isBool(s.freeLevel) ? s.freeLevel : DEFAULT_SETTINGS.freeLevel,
       furigana: isBool(s.furigana) ? s.furigana : DEFAULT_SETTINGS.furigana,
+      voice: isBool(s.voice) ? s.voice : DEFAULT_SETTINGS.voice,
     };
   }
   // 絵の だんかい（古い データには ない）

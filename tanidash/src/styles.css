@@ -424,3 +424,7 @@ figcaption { font-weight: 800; font-size: 18px; }
 /* ふりがな（漢字の上の よみ） */
 ruby { ruby-position: over; ruby-align: center; }
 rt { font-size: 0.5em; font-weight: 600; line-height: 1; letter-spacing: 0; opacity: 0.85; user-select: none; }
+
+/* 解説の 読み上げ（ずんだもん） */
+.voice-btn { margin-left: auto; }
+.voice-credit { margin: 6px 0 0; font-size: 0.7rem; color: #8a8f99; text-align: right; }

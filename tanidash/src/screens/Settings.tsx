@@ -50,6 +50,7 @@ export function Settings() {
       <section className="card-box form">
         <h2>音</h2>
         <label className="check"><input type="checkbox" checked={st.mute} onChange={(e) => set({ mute: e.target.checked })} /> 音を消す（ミュート）</label>
+        <label className="check"><input type="checkbox" checked={st.voice} onChange={(e) => set({ voice: e.target.checked })} /> まちがえた ときの 解説を 声で 読む（ずんだもん）</label>
         <label>BGM の音量 <input type="range" min={0} max={100} value={Math.round(st.bgm * 100)} onChange={(e) => set({ bgm: Number(e.target.value) / 100 })} /> <span>{Math.round(st.bgm * 100)}</span></label>
         <label>効果音の音量 <input type="range" min={0} max={100} value={Math.round(st.se * 100)} onChange={(e) => set({ se: Number(e.target.value) / 100 })} onPointerUp={() => { sound.unlock(); sound.se('correct'); }} /> <span>{Math.round(st.se * 100)}</span></label>
       </section>

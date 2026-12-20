@@ -11,6 +11,7 @@ import { AnswerArea } from '../ui/Answers';
 import { Robot } from '../ui/Robot';
 import { VisualView } from '../ui/Visuals';
 import { nb } from '../ui/text';
+import { canSpeak, speak, stopSpeaking } from '../voice/player';
 import type { GameSetup } from '../app/ctx';
 
 const WORLD_EMOJI: Record<string, string> = { water: '💧', clock: '⏰', length: '📏' };
@@ -89,6 +90,24 @@ export function Game({ setup }: { setup: GameSetup }) {
   useEffect(() => {
     if (s.phase === 'explain') sound.se('wrong');
   }, [s.phase, s.penalties]);
+
+  // 解説の 読み上げ（ずんだもん）。解説を とじたら 止める
+  const voiceOn = data.settings.voice && !data.settings.mute;
+  const [voiceReady, setVoiceReady] = useState(false);
+  useEffect(() => {
+    if (s.phase !== 'explain') return;
+    let live = true;
+    setVoiceReady(false);
+    void canSpeak(q.explain).then((ok) => live && setVoiceReady(ok));
+    // 効果音の あとに 読む
+    const t = voiceOn ? window.setTimeout(() => void speak(q.explain), 350) : 0;
+    return () => {
+      live = false;
+      window.clearTimeout(t);
+      stopSpeaking();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [s.phase, s.penalties, voiceOn]);
 
   // はやすぎる まちがいの あとは、すこしの あいだ ボタンを おせない（よく みて もらう）
   const [locked, setLocked] = useState(false);
@@ -206,6 +225,9 @@ export function Game({ setup }: { setup: GameSetup }) {
             )}
             <div className="ex-head">
               <h3>こう 考えよう</h3>
+              {voiceReady && (
+                <button type="button" className="btn small ghost voice-btn" aria-label="かいせつを もういちど きく" onClick={() => { sound.unlock(); void speak(q.explain); }}>🔊 きく</button>
+              )}
               {timed && <p className="pen-note">+{CONFIG.PENALTY_SEC}びょう</p>}
             </div>
             <div className="ex-main">
@@ -218,6 +240,7 @@ export function Game({ setup }: { setup: GameSetup }) {
               <div className="ex-text">
                 <ul>{q.explain.lines.map((l, i) => <li key={i}>{nb(l)}</li>)}</ul>
                 <p className="ex-answer"><span>答え</span><b>{nb(q.explain.answerText)}</b></p>
+                {voiceReady && <p className="voice-credit">こえ：VOICEVOX:ずんだもん</p>}
               </div>
             </div>
             <button type="button" className="btn primary big" disabled={locked} onClick={() => { sound.se('tap'); dispatch({ type: 'confirm', now: performance.now() }); }}>

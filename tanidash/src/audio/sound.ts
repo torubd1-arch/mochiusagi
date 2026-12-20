@@ -1,10 +1,12 @@
-// 効果音と BGM。すべて WebAudio でその場で合成する（音声ファイル・外部素材なし・オリジナル）
+// 効果音と BGM。すべて WebAudio でその場で合成する（オリジナル）。解説の 読み上げ（voice/）も ここの 出口を 使う
 export type Se = 'tap' | 'correct' | 'wrong' | 'combo' | 'count' | 'go' | 'boss' | 'clear' | 'reward';
 
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private seGain: GainNode | null = null;
   private bgmGain: GainNode | null = null;
+  private voiceGain: GainNode | null = null;
+  private ducked = false;
   private bgmTimer: number | null = null;
   private bgmStep = 0;
   private nextTime = 0;
@@ -19,8 +21,10 @@ class SoundEngine {
       this.ctx = new AC();
       this.seGain = this.ctx.createGain();
       this.bgmGain = this.ctx.createGain();
+      this.voiceGain = this.ctx.createGain();
       this.seGain.connect(this.ctx.destination);
       this.bgmGain.connect(this.ctx.destination);
+      this.voiceGain.connect(this.ctx.destination);
       this.apply();
     }
     if (this.ctx.state === 'suspended') void this.ctx.resume();
@@ -33,10 +37,12 @@ class SoundEngine {
   }
 
   private apply() {
-    if (!this.ctx || !this.seGain || !this.bgmGain) return;
+    if (!this.ctx || !this.seGain || !this.bgmGain || !this.voiceGain) return;
     const t = this.ctx.currentTime;
     this.seGain.gain.setTargetAtTime(this.vol.mute ? 0 : this.vol.se * 0.5, t, 0.02);
-    this.bgmGain.gain.setTargetAtTime(this.vol.mute ? 0 : this.vol.bgm * 0.16, t, 0.05);
+    this.bgmGain.gain.setTargetAtTime(this.vol.mute ? 0 : this.vol.bgm * 0.16 * (this.ducked ? 0.3 : 1), t, 0.05);
+    // 声は 効果音の 音量に あわせる（小さすぎると 聞こえないので 下限あり）
+    this.voiceGain.gain.setTargetAtTime(this.vol.mute ? 0 : Math.max(0.35, this.vol.se), t, 0.02);
   }
 
   private tone(freq: number, start: number, dur: number, type: OscillatorType, gain: number, out: GainNode, slideTo?: number) {
@@ -108,6 +114,17 @@ class SoundEngine {
       this.nextTime += stepDur;
       this.bgmStep++;
     }
+  }
+
+  /** 読み上げ用の 出口（まだ 音が 使えなければ null） */
+  voiceOut(): { ctx: AudioContext; out: GainNode } | null {
+    return this.ctx && this.voiceGain && !this.vol.mute ? { ctx: this.ctx, out: this.voiceGain } : null;
+  }
+
+  /** 読み上げの あいだ BGM を 小さくする */
+  duck(on: boolean) {
+    this.ducked = on;
+    this.apply();
   }
 
   /** バックグラウンドに いったら止める */
