@@ -23,7 +23,8 @@ function serviceWorker(): Plugin {
         }
       };
       walk(outDir);
-      const list = files.filter((f) => f !== 'sw.js' && !f.endsWith('.txt') && !f.endsWith('.map'));
+      // 読み上げの 音声（voice/）は 数が 多いので 先に 全部は 入れず、使ったときに キャッシュする
+      const list = files.filter((f) => f !== 'sw.js' && !f.endsWith('.txt') && !f.endsWith('.map') && !f.startsWith('voice/'));
       const hash = createHash('sha256');
       for (const f of list.sort()) hash.update(f).update(readFileSync(join(outDir, f)));
       const version = hash.digest('hex').slice(0, 12);

@@ -96,6 +96,32 @@ test('まちがえると 解説 → +3びょう → にた問題に こたえる
   await expect(page.getByText('ノーミス！')).toHaveCount(0);
 });
 
+test('まちがえると 解説を ずんだもんの 声で 読む（もういちど きける）', async ({ page }) => {
+  // 鳴らした 音声の 数を 数える
+  await page.addInitScript(() => {
+    const w = window as unknown as { __voiceStarts: number };
+    w.__voiceStarts = 0;
+    const orig = AudioBufferSourceNode.prototype.start;
+    AudioBufferSourceNode.prototype.start = function (this: AudioBufferSourceNode, ...a: Parameters<AudioBufferSourceNode['start']>) {
+      w.__voiceStarts++;
+      return orig.apply(this, a);
+    };
+  });
+  await page.reload();
+  const voices: string[] = [];
+  page.on('response', (r) => { if (/\/voice\/[0-9a-z]+\.m4a$/.test(r.url()) && r.ok()) voices.push(r.url()); });
+  await startCourse(page, /水の国 Lv1/);
+  await answer(page, false);
+  const ex = page.getByRole('dialog', { name: 'かいせつ' });
+  await expect(ex.getByRole('button', { name: 'かいせつを もういちど きく' })).toBeVisible();
+  await expect(ex).toContainText('こえ：VOICEVOX:ずんだもん');
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __voiceStarts: number }).__voiceStarts)).toBeGreaterThanOrEqual(3);
+  expect(voices.length).toBeGreaterThanOrEqual(3);
+  const first = await page.evaluate(() => (window as unknown as { __voiceStarts: number }).__voiceStarts);
+  await ex.getByRole('button', { name: 'かいせつを もういちど きく' }).click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __voiceStarts: number }).__voiceStarts)).toBeGreaterThan(first);
+});
+
 test('とちゅうで 再読みこみ → つづきから（きろくには のこらない）', async ({ page }) => {
   await startCourse(page, /時計の国 Lv1/);
   for (let i = 0; i < 3; i++) await answer(page, true);
