@@ -25,7 +25,8 @@ export type Screen =
   | { name: 'parent' }
   | { name: 'settings' }
   | { name: 'collection' }
-  | { name: 'zukan' };
+  | { name: 'zukan' }
+  | { name: 'learn'; lesson?: string };
 
 export interface AppCtx {
   data: SaveData;

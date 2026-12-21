@@ -7,7 +7,7 @@ export type Piece = string | { kanji: string; yomi: string };
 const WORDS: [string, string][] = [
   ['何時間', 'なんじかん'], ['時計', 'とけい'], ['時間', 'じかん'], ['何時', 'なんじ'], ['何回', 'なんかい'],
   ['午前', 'ごぜん'], ['午後', 'ごご'], ['正午', 'しょうご'], ['王国', 'おうこく'], ['円玉', 'えんだま'], ['回目', 'かいめ'],
-  ['今日', 'きょう'],
+  ['今日', 'きょう'], ['半分', 'はんぶん'],
 ];
 WORDS.sort((a, b) => b[0].length - a[0].length);
 
@@ -121,6 +121,8 @@ function single(ch: string, num: string, before: string, after: string): string 
     case '友': return 'とも';
     case '体': return 'からだ';
     case '自': return 'じ';
+    case '学': return 'まな';
+    case '半': return 'はん';
     default: return null;
   }
 }

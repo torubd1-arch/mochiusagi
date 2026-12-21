@@ -1,0 +1,55 @@
+// まなぶ：レッスンの 形・声が そろっているか・保存データ
+import { describe, expect, it } from 'vitest';
+import { existsSync, readFileSync } from 'node:fs';
+import { capacity, countLine, haiText, lessonLines, LESSONS } from '../../src/learn/lessons';
+import { pieceId } from '../../src/voice/speech';
+import { emptyData, validate } from '../../src/store/data';
+import { pourReading } from '../../src/ui/LearnVisuals';
+
+describe('レッスン', () => {
+  it('id は かさならない・問題の 答えは えらべる', () => {
+    expect(new Set(LESSONS.map((l) => l.id)).size).toBe(LESSONS.length);
+    for (const l of LESSONS) {
+      expect(l.steps.length).toBeGreaterThanOrEqual(5);
+      const quiz = l.steps.filter((s) => s.t === 'quiz');
+      expect(quiz.length).toBeGreaterThanOrEqual(2);
+      for (const s of quiz) {
+        expect(s.choices).toContain(s.answer);
+        expect(new Set(s.choices).size).toBe(s.choices.length);
+      }
+      for (const s of l.steps) if (s.t === 'pour') expect(s.target).toBeLessThanOrEqual(capacity(s.into));
+    }
+  });
+  it('数え方（1ぱい・2はい・3ばい）と 入れた かさの 読み', () => {
+    expect([1, 2, 3, 6, 8, 10].map(haiText)).toEqual(['1ぱい', '2はい', '3ばい', '6ぱい', '8ぱい', '10ぱい']);
+    expect(countLine('10mL', 4).text).toBe('40 mL');
+    const s = LESSONS.flatMap((l) => l.steps).find((x) => x.t === 'pour' && x.free)!;
+    if (s.t !== 'pour') throw new Error('pour');
+    expect(pourReading(s, 0)).toBe('1 L');
+    expect(pourReading(s, 4)).toBe('1 L 4 dL');
+    expect(pourReading(s, 10)).toBe('2 L');
+  });
+  it('読み（read）は ひらがな・カタカナ・記号だけ（たんいの 記号を 入れない）', () => {
+    for (const l of lessonLines()) if (l.read) expect(l.read, l.text).not.toMatch(/[A-Za-z]/);
+  });
+});
+
+const MANIFEST = 'public/voice/manifest.json';
+describe.skipIf(!existsSync(MANIFEST))('まなぶの 声', () => {
+  it('どの 文も 読める', () => {
+    const ids = new Set<string>(JSON.parse(readFileSync(MANIFEST, 'utf8')).ids);
+    const missing = lessonLines().filter((l) => !ids.has(pieceId(l.text))).map((l) => l.text);
+    expect(missing).toEqual([]);
+  });
+});
+
+describe('保存データ', () => {
+  it('おわった レッスンを のこす・古い データも 読める', () => {
+    const d = { ...emptyData(), lessons: ['water-l', 'water-l', 'water-dl'] };
+    expect(validate(JSON.parse(JSON.stringify(d))).lessons).toEqual(['water-l', 'water-dl']);
+    const old = JSON.parse(JSON.stringify(emptyData()));
+    delete old.lessons;
+    expect(validate(old).lessons).toEqual([]);
+    expect(() => validate({ ...old, lessons: 'x' })).toThrow();
+  });
+});

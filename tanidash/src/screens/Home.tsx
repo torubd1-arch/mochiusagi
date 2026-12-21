@@ -7,6 +7,7 @@ import { dailyCandidates, playedDailyToday } from '../store/progress';
 import { Robot } from '../ui/Robot';
 import { ParentGate } from '../ui/ParentGate';
 import { NextGoal } from './NextGoal';
+import { LESSONS } from '../learn/lessons';
 
 export function Home() {
   const { data, go, today, update } = useApp();
@@ -56,6 +57,11 @@ export function Home() {
       )}
 
       <nav className="menu">
+        <button type="button" className="btn menu-btn learn" onClick={() => go({ name: 'learn' })}>
+          <span className="m-icon" aria-hidden="true">📘</span>
+          <span className="m-title">まなぶ</span>
+          <span className="m-sub">{`ずんだもんと 水の かさ（${data.lessons.length}/${LESSONS.length}）`}</span>
+        </button>
         <button type="button" className="btn menu-btn daily" onClick={startDaily}>
           <span className="m-icon" aria-hidden="true">🗺️</span>
           <span className="m-title">きょうの ぼうけん</span>

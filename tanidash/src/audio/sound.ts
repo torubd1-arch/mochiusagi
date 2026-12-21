@@ -1,5 +1,5 @@
 // 効果音と BGM。すべて WebAudio でその場で合成する（オリジナル）。解説の 読み上げ（voice/）も ここの 出口を 使う
-export type Se = 'tap' | 'correct' | 'wrong' | 'combo' | 'count' | 'go' | 'boss' | 'clear' | 'reward';
+export type Se = 'tap' | 'correct' | 'wrong' | 'combo' | 'count' | 'go' | 'boss' | 'clear' | 'reward' | 'pour';
 
 class SoundEngine {
   private ctx: AudioContext | null = null;
@@ -66,6 +66,7 @@ class SoundEngine {
     const out = this.seGain;
     const n = (m: number) => 440 * 2 ** ((m - 69) / 12);
     switch (name) {
+      case 'pour': this.tone(n(67), t, 0.28, 'sine', 0.28, out, n(79)); break; // こぽこぽ（上がる 音）
       case 'tap': this.tone(n(84), t, 0.05, 'square', 0.12, out); break;
       case 'count': this.tone(n(72), t, 0.12, 'square', 0.2, out); break;
       case 'go': this.tone(n(84), t, 0.25, 'square', 0.25, out); break;
