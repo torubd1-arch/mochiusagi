@@ -491,3 +491,13 @@ rt { font-size: 0.5em; font-weight: 600; line-height: 1; letter-spacing: 0; opac
 .lesson-reward { font-size: 32px; font-weight: 800; color: #0369a1; margin: 0; }
 .lesson-progress { list-style: none; padding: 0; margin: 6px 0 0; }
 @media (prefers-reduced-motion: reduce) { .pouring .pour-tool-pic, .pouring .pour-stream { animation-duration: 0.2s; } }
+.lesson-world h2 { font-size: 22px; margin: 14px 0 0; }
+.l-ruler { width: min(600px, 100%); }
+.tap-ruler { width: min(560px, 100%); }
+.tool-emoji { font-size: 44px; line-height: 1; display: block; }
+.tool-tape { display: block; width: 80px; height: 22px; margin: 12px 0; background: repeating-linear-gradient(90deg, #f97316 0 40px, #fbbf24 40px 80px); border: 2px solid #92400e; border-radius: 4px; }
+.pour-play.tap-tape, .pour-play.tap-clock { align-items: center; }
+.tap-tape .pour-tool-pic { transform-origin: center; }
+.pouring.tap-clock .pour-tool-pic, .pouring.tap-tape .pour-tool-pic { animation: tap-pop var(--pour-ms, 560ms) ease-out; }
+@keyframes tap-pop { 0% { transform: scale(1); } 30% { transform: scale(1.25); } 100% { transform: scale(1); } }
+.meter-tape .seg { transition: width 0.3s ease-out; }

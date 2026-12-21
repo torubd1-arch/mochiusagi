@@ -3,8 +3,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { useApp } from '../app/ctx';
 import { sound } from '../audio/sound';
 import {
-  capacity, countLine, FREE_LESS, FREE_MORE, LESSON_CRYSTALS, LESSON_END, LESSONS, PRAISE,
-  type Lesson, type Line, type QuizStep,
+  freeLines, LESSON_CRYSTALS, LESSON_END, LESSONS, PRAISE, tapLine, WORLD_INFO,
+  type Lesson, type Line, type QuizStep, type World,
 } from '../learn/lessons';
 import { LessonVisual, PourPlay } from '../ui/LearnVisuals';
 import { Robot } from '../ui/Robot';
@@ -22,22 +22,27 @@ export function Learn({ lesson }: { lesson?: string }) {
         <button type="button" className="btn small ghost" onClick={() => go({ name: 'home' })}>◀ もどる</button>
         <h1>まなぶ</h1>
       </header>
-      <p className="learn-lead">ずんだもんと いっしょに 水の かさを 学ぼう。 どれからでも いいよ。</p>
-      <div className="lesson-list">
-        {LESSONS.map((l, i) => {
-          const ok = done.includes(l.id);
-          return (
-            <button key={l.id} type="button" className={`btn lesson-card ${ok ? 'done' : ''}`} onClick={() => { sound.unlock(); go({ name: 'learn', lesson: l.id }); }}>
-              <span className="lc-no">{i + 1}</span>
-              <span className="lc-emoji" aria-hidden="true">{l.emoji}</span>
-              <span className="lc-title">{nb(l.title)}</span>
-              <span className="lc-sub">{nb(l.sub)}</span>
-              <span className="lc-mark">{ok ? '✅ できた' : `💎 ${LESSON_CRYSTALS}`}</span>
-            </button>
-          );
-        })}
-      </div>
-      <p className="hint">おわったら 「れんしゅう」の 「カップで くむ」でも たしかめてみよう</p>
+      <p className="learn-lead">ずんだもんと いっしょに たんいを 学ぼう。 どれからでも いいよ。</p>
+      {(['water', 'clock', 'length'] as World[]).map((w) => (
+        <section key={w} className="lesson-world">
+          <h2>{WORLD_INFO[w].emoji} {WORLD_INFO[w].name}</h2>
+          <div className="lesson-list">
+            {LESSONS.filter((l) => l.world === w).map((l, i) => {
+              const ok = done.includes(l.id);
+              return (
+                <button key={l.id} type="button" className={`btn lesson-card ${ok ? 'done' : ''}`} data-lesson={l.id} onClick={() => { sound.unlock(); go({ name: 'learn', lesson: l.id }); }}>
+                  <span className="lc-no">{i + 1}</span>
+                  <span className="lc-emoji" aria-hidden="true">{l.emoji}</span>
+                  <span className="lc-title">{nb(l.title)}</span>
+                  <span className="lc-sub">{nb(l.sub)}</span>
+                  <span className="lc-mark">{ok ? '✅ できた' : `💎 ${LESSON_CRYSTALS}`}</span>
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+      <p className="hint">おわったら 「れんしゅう」でも たしかめてみよう</p>
     </div>
   );
 }
@@ -138,7 +143,7 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
         <p className="learn-say">{nb(LESSON_END.text)}</p>
         {end.crystals > 0 && <p className="lesson-reward">💎 ＋{end.crystals}</p>}
         <div className="row">
-          <button type="button" className="btn primary" onClick={() => go({ name: 'practice', tab: 'cup' })}>🧪 れんしゅうで たしかめる</button>
+          <button type="button" className="btn primary" onClick={() => go({ name: 'practice', tab: WORLD_INFO[lesson.world].practice })}>🧪 れんしゅうで たしかめる</button>
           <button type="button" className="btn" onClick={() => go({ name: 'learn' })}>📘 まなぶに もどる</button>
         </div>
         {canVoice && <p className="voice-credit">こえ：VOICEVOX:ずんだもん</p>}
@@ -148,7 +153,8 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
 
   let canNext = true;
   if (step.t === 'quiz') canNext = ok;
-  if (step.t === 'pour') canNext = step.free ? ok : n >= step.target;
+  const tap = step.t === 'pour' || step.t === 'clock' || step.t === 'tape' ? step : null;
+  if (tap) canNext = tap.free ? ok : n >= tap.target;
 
   return (
     <div className="page learn lesson">
@@ -176,36 +182,37 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
       <section className="learn-body">
         {step.t === 'say' && step.vis && <LessonVisual v={step.vis} />}
 
-        {step.t === 'pour' && (
+        {tap && (
           <>
-            <PourPlay step={step} count={n} fx={fx} onPour={(m) => {
+            <PourPlay step={tap} count={n} fx={fx} onPour={(m) => {
               setN(m);
               setMsg(null);
-              if (!step.free && m === step.target) {
-                setMsg(step.done);
-                say(step.done);
+              if (!tap.free && m === tap.target) {
+                setMsg(tap.done);
+                say(tap.done);
                 sound.se('correct');
-              } else say(countLine(step.from, m));
+              } else say(tapLine(tap, m));
             }} />
-            {step.free && !ok && (
+            {tap.free && !ok && (
               <div className="row">
                 <button type="button" className="btn primary" onClick={() => {
-                  if (n === step.target) {
+                  if (n === tap.target) {
                     sound.se('correct');
                     setOk(true);
-                    setMsg(step.done);
-                    say(step.done);
+                    setMsg(tap.done);
+                    say(tap.done);
                   } else {
                     sound.se('wrong');
-                    const m = n < step.target ? FREE_LESS : FREE_MORE;
+                    const fl = freeLines(tap);
+                    const m = n < tap.target ? fl.less : fl.more;
                     setMsg(m);
                     say(m);
                   }
                 }}>できた！</button>
-                <button type="button" className="btn ghost" onClick={() => { sound.se('tap'); setN(0); setMsg(null); }} disabled={n === 0}>からに する</button>
+                <button type="button" className="btn ghost" onClick={() => { sound.se('tap'); setN(0); setMsg(null); }} disabled={n === 0}>{freeLines(tap).reset}</button>
               </div>
             )}
-            {!step.free && n < capacity(step.into) && n === 0 && <p className="hint">ますを タップしてね</p>}
+            {!tap.free && n === 0 && <p className="hint">タップしてね</p>}
           </>
         )}
 
@@ -214,7 +221,7 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
             {step.vis && <LessonVisual v={step.vis} />}
             <div className="learn-choices" role="group" aria-label="こたえを えらぶ">
               {choices.map((c) => (
-                <button key={c} type="button" disabled={wrong.includes(c)}
+                <button key={c} type="button" data-choice={c} disabled={wrong.includes(c)}
                   className={`btn choice ${ok && c === step.answer ? 'right' : ''} ${wrong.includes(c) ? 'miss' : ''}`}
                   onClick={() => pick(step, c)}>{nb(c)}</button>
               ))}
