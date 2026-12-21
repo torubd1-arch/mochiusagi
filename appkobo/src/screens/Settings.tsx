@@ -2,7 +2,7 @@
 import { useRef, useState } from 'react';
 import { BackupError, makeBackup, parseBackup, planImport, importRecs } from '../core/backup';
 import { localDate, nowIso, rec, restoreApp } from '../core/ops';
-import { checkPublicKey, clearConfig, saveConfig, SUPA, supabaseBuiltIn, supabaseConfigured } from '../data/supabase';
+import { checkPublicKey, clearConfig, normalizeProjectUrl, saveConfig, SUPA, supabaseBuiltIn, supabaseConfigured } from '../data/supabase';
 import { useSnap, useUi } from '../ui/ctx';
 import { href } from '../ui/router';
 import { AppIcon, AppStatusBadge, Empty, ago, download, fmtDate } from '../ui/parts';
@@ -153,8 +153,11 @@ function ConnectSettings() {
   const save = async () => {
     const err = saveConfig(url, key);
     if (err) return toast(err);
-    toast('保存しました。読みこみなおします');
-    setTimeout(() => location.reload(), 600);
+    const n = normalizeProjectUrl(url);
+    const fixed = 'url' in n && n.url !== url.trim().replace(/\/+$/, '') ? n.url : null;
+    if (fixed) setUrl(fixed);
+    toast(fixed ? `Project URL を ${fixed} に 直して 保存しました。読みこみなおします` : '保存しました。読みこみなおします');
+    setTimeout(() => location.reload(), fixed ? 1600 : 600);
   };
   const clear = async () => {
     const v = await confirm({ title: '接続先を消しますか？', body: <p>「この端末だけ」の保存に 戻ります（サーバーの データは 消えません）。</p>, buttons: [{ value: 'ok', label: '消す', danger: true }] });

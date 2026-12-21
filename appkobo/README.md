@@ -35,15 +35,18 @@ PC・iPhone・iPad のブラウザで使え、ホーム画面に追加すれば�
 
 1. [Supabase](https://supabase.com/) でプロジェクトを作る（無料プランで足ります。既存のプロジェクトに相乗りしてもかまいません。使うのは `kobo_records` テーブルと `kobo-images` バケットだけです）。
 2. ダッシュボードの **SQL Editor** で `supabase/migrations/20261220000000_appkobo.sql` の中身を全部貼りつけて実行する。テーブル・行レベルセキュリティ（RLS）・画像用の非公開バケットとそのポリシーが作られます。
-3. **Authentication → URL Configuration** の Site URL を公開先（上の URL）にする（確認メールのリンク先になります）。
+   - 実行後、`select id, public from storage.buckets where id = 'kobo-images';` で 1 行（`public` が false）出るか確かめる。本番で最初に実行したとき、バケットだけ作られなかったことがあります（その部分だけ実行しなおせば作られます）。ポリシーは `select policyname from pg_policies where policyname like 'kobo_%';` で 8 行。
+3. **Authentication → URL Configuration** の Site URL を公開先（上の URL）にし、Redirect URLs にも同じ URL を足す（確認メールのリンクを開いたあと、ここに戻ります。アプリは登録時に今のページを戻り先に指定します）。相乗りのプロジェクトでも、ほかのアプリがメールを使っていなければ Site URL を変えてかまいません。
 4. **Project Settings → API Keys** で、Project URL と **publishable key**（`sb_publishable_…`。古いプロジェクトは anon key）を控える。
 （メニューの名前は Supabase の画面の更新で変わることがあります。）
 
 5. 接続先を入れる方法は 2 つ。
-   - アプリの「⚙️ 設定 → 🔌 接続先」に入れる（ビルドしなおし不要。その端末に保存されるので、端末ごとに 1 回）。
+   - アプリの「⚙️ 設定 → 🔌 接続先」に入れる（ビルドしなおし不要。その端末に保存されるので、端末ごとに 1 回。iPhone はホーム画面のアイコンから開いた方と Safari とで保存場所が別）。Project URL は `https://xxxx.supabase.co` の形。ダッシュボードのアドレス（`supabase.com/dashboard/project/xxxx`）を入れたときは自動で直し、公開ページの URL などははじきます。
    - または `appkobo/.env.production` に書いてビルドする（全端末で入力不要）。書き方は `.env.example`。
 6. アプリのログイン画面の「はじめて使う」で自分のアカウントを作る（メール確認が有効なら、届いたメールのリンクを開く）。
-7. **自分のアカウントができたら、Authentication → Sign In / Providers で「Allow new users to sign up」をオフにする。** これで自分以外はアカウントを作れません。RLS により、たとえ他人がログインできても自分のデータは見えません。
+7. **自分以外がアカウントを作れないようにする。** 次のどちらか。RLS により、たとえ他人がログインできても自分のデータは見えません。
+   - マイアプリ工房だけのプロジェクトなら：Authentication → Sign In / Providers で「Allow new users to sign up」をオフにする。
+   - **匿名ログインを使うほかのアプリと相乗りしているなら（今の本番はこちら。worlddata と相乗り）**：「Allow new users to sign up」は**オンのまま**にする（オフにすると匿名ログインも止まる）。代わりに `supabase/hooks/kobo_before_user_created.sql` のメールアドレスを書きかえて実行し、Authentication → Hooks で **Before User Created** に `public.kobo_before_user_created` を設定する。本人のアドレスと匿名ログインだけが通り、ほかのアドレスは「このアドレスでは アカウントを作れません（本人専用）」になります。書きかえたファイルはコミットしないでください。
 
 > ⚠️ フロントエンドに置いてよいのは publishable key（または anon key）だけです。service_role key・`sb_secret_…`・データベースのパスワードは、`.env` にもアプリの設定画面にも入れないでください（設定画面は秘密鍵らしいものをはじきます）。`.env.local` などは `.gitignore` 済みです。
 
@@ -74,7 +77,7 @@ npm run preview      # ビルド結果を http://localhost:4190/ で確認
 
 | コマンド | 内容 |
 |---|---|
-| `npm test` | 単体テスト 25 件：名前だけで登録、制作済みにしてもアイデアが残る、アプリごとのアイデア、横断一覧の絞り込み・並べ替え、受信箱の振り分け（メモと登録日時の引き継ぎ）、共通アイデアの進み具合が独立、指示文に選んだアイデアだけが入る、開発実績の集計、バックアップと復元（上書きしない・確認）、2 端末の同期（画像も）、ほかのユーザーと分離、削除の伝わり方、オフライン、後勝ち |
+| `npm test` | 単体テスト 35 件：接続先の URL の補正（ダッシュボードの URL を直す・公開ページの URL をはじく）とログイン・登録のエラー文、名前だけで登録、制作済みにしてもアイデアが残る、アプリごとのアイデア、横断一覧の絞り込み・並べ替え、受信箱の振り分け（メモと登録日時の引き継ぎ）、共通アイデアの進み具合が独立、指示文に選んだアイデアだけが入る、開発実績の集計、バックアップと復元（上書きしない・確認）、2 端末の同期（画像も）、ほかのユーザーと分離、削除の伝わり方、オフライン、後勝ち |
 | `npm run test:db` | 本番と同じ SQL を入れた PostgreSQL で RLS とストレージのポリシーを確認する 11 件（本人は読み書きできる、ほかのユーザーは見えない・変えられない・消せない・乗っ取れない、未ログインは拒否、古い更新は無視、バケットは非公開） |
 | `npm run test:e2e` | 画面を通した確認 7 件 × PC（1280×860）と iPhone 13 サイズ = 14 件。ログイン、「この端末だけ」で登録したデータ（画像も）を、接続先を入れてログインしたあと「アカウントへ移す」で移し、別のブラウザでも見える、登録、指示文（選んだものだけ・クリップボードへのコピー・`.md` 保存）、受信箱の振り分け、共通アイデア、2 台のブラウザでの同期（画像も）、ほかのユーザーに見えない、バックアップ→削除→復元、開発実績、横はみ出しなし・ナビの出しわけ |
 
@@ -102,6 +105,7 @@ appkobo/
 │   ├── App.tsx / main.tsx / styles.css
 │   └── sw-template.js            Service Worker のひな形（ビルド時に sw.js を作る）
 ├── supabase/migrations/          本番用 SQL（テーブル・RLS・ストレージ）
+├── supabase/hooks/               相乗り用：本人のアドレスだけ登録できる Auth フック（メールアドレスを書きかえて使う）
 ├── scripts/devstack.mjs          テスト用の Supabase 相当サーバー
 ├── scripts/render-icons.mjs      アイコン PNG の生成
 ├── tests/unit・tests/db・tests/e2e
@@ -110,7 +114,9 @@ appkobo/
 
 ## 未確認の点・注意
 
-- **本物の Supabase ではまだ動かしていません。** 同じ SQL を入れた PostgreSQL と PostgREST、Supabase と同じ URL の形の認証・ストレージ（テスト用）で確認しています。本物の Auth（確認メール）と Storage は、上の手順で準備したあとに確認してください。
-- iPhone・iPad の実機では未確認です（iPhone 13 サイズの画面と、PC サイズの画面で自動テスト済み）。
+- **本番の Supabase は worlddata のプロジェクトに相乗りしています（2026-12-21 から）。** PC と iPhone でのログイン・同期、iPhone の「この端末だけ」のデータを「アカウントへ移す」、フックで他人のアドレスが登録できないこと、worlddata の匿名ログイン（ルーム作成）に影響がないことを確認済み。
+- 本番で**画像の同期はまだ確認していません**（Storage の非公開バケットとポリシーは作成済み）。
+- 確認メールのリンクから このアプリに戻る動き（`emailRedirectTo`）は、本番ではまだ確認していません。
+- iPad の実機では未確認です。
 - 編集画面で画像を追加したあと「やめる」を押すと、その画像は使われないまま保存領域に残ります（容量が少し増えるだけで、表示には出ません）。
 - 1 回の画像は 5MB まで（縮小後）。アプリ・アイデアの件数に上限はありません。
