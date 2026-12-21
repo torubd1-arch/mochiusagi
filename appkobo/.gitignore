@@ -6,3 +6,4 @@ playwright-report/
 .env.*.local
 .devstack/
 .e2e-dist/
+.e2e-local/
