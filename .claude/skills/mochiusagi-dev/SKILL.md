@@ -52,7 +52,8 @@ description: もちうさぎゲーム（このリポジトリ）でゲーム・�
 | ブラウザで遊ぶ HTML/JS のゲーム・PWA アプリ | choco, fishing, golf, molkky, jinsei, taskkun | `web-game-pwa` |
 | 3DS 自作ソフト（C + libctru + citro2d） | choco3ds, fishing3ds | `3ds-citro2d` |
 | 3DS 自作ソフト（LÖVE Potion 3.0.2 / Lua） | ryouri3ds, hoikuen3ds | `3ds-lovepotion` |
-| React + Vite ＋オンライン（Supabase） | worlddata | `worlddata/README.md` と下記 |
+| React + Vite ＋オンライン（Supabase） | worlddata, appkobo | 各フォルダの `README.md` と下記 |
+| React + Vite の子ども向け PWA | tanidash | `tanidash/README.md` と下記 |
 
 ### worlddata（React + Vite + Supabase）の要点
 
@@ -60,3 +61,24 @@ description: もちうさぎゲーム（このリポジトリ）でゲーム・�
 - Supabase CLI は WSL の `~/supabase`（Linux 版）で実行し、本番デプロイは利用者が操作する。`core.ts` を変えたら `npm run online:build` で `core.js` を作り直してから再デプロイ。
 - postgres.js で jsonb を渡すときは `$n::text::jsonb`（`$n::jsonb` だと二重エンコード）。
 - 公開してよい publishable key 以外の秘密情報（service role key など）はコミットしない。
+
+### appkobo（マイアプリ工房）の要点
+
+- 利用者 本人専用の「自作アプリとアイデアの管理」Web アプリ（大人向け。漢字ルールの対象外）。React 19 + Vite、ハッシュルーター、ビルド出力は `appkobo/app/`。トップページにカードあり。
+- データ：端末の IndexedDB（アカウントごと）＋送信待ち（outbox）→ Supabase の `kobo_records` 1テーブル（RLS で本人だけ）と非公開バケット `kobo-images`。SQL は `appkobo/supabase/migrations/`。
+- **Supabase なしの「この端末だけ」モード**で使える。接続先は ⚙️設定で Project URL と Publishable key を入れる（`localStorage` の `appkobo.supa`）。あとでログインすると「アカウントへ移す」で端末だけのデータ（画像も）を移せる（E2E あり）。
+- `sb_secret_` や service_role の鍵は `saveConfig` がはじく。フロントに入れてよいのは publishable / anon key だけ。秘密の鍵はコミットしない。
+- テスト：`npm test`（単体）、`npm run test:db`（RLS）、`npm run test:e2e`（PC と iPhone サイズ）。db と e2e は `scripts/devstack.mjs` が本物の PostgreSQL 16 ＋ PostgREST ＋テスト用の認証・ストレージを 127.0.0.1:54321 に立てる（Linux 前提。この PC では WSL で動かす）。
+- 本物の Supabase ではまだ動かしていない（利用者がプロジェクトを作ってから）。外部の生成 AI API は呼ばない（Claude Code 向け指示文はテンプレート）。
+
+### tanidash（たんいダッシュ！）の要点
+
+- 小2向けの単位（かさ・時計・長さ）ゲーム。小2までの漢字＋ふりがな（`src/furi/furi.ts`。画面の漢字に読みがあるかを単体テストが確かめる）。
+- まちがえたときの解説と「まなぶ」画面のレッスンを **VOICEVOX:ずんだもん** の声で読む。音声はアプリ内で合成せず、前もって作った `public/voice/<id>.m4a`。文を変えたら VOICEVOX ENGINE を起動して `npm run voice`（ffmpeg が必要）。声がそろっているかは単体テストが確かめる。
+- 「まなぶ」（`src/learn/lessons.ts`、`src/screens/Learn.tsx`）：水のかさのレッスン4つ。子どもは学校図書（学図）の教科書を使っている。教科書の流れとはまだ照らし合わせていない（ページの写真をもらえたら合わせる）。今後、時計・長さのレッスンも足せる形。
+- テスト：`npm test`、`npm run build && npm run test:e2e`（iPad 横・縦）。
+
+## いまの状況（2026-12-21 時点。クラウドの Claude Code から引き継ぎ）
+
+- マイアプリ工房：PR #71・#72 でマージ済み。Supabase の本番プロジェクトは未作成。
+- たんいダッシュ：PR #71（解説の声）・#73（まなぶ）でマージ済み。iPad 実機での確認（声・注ぐアニメーション）がまだ。教科書の写真待ち。
