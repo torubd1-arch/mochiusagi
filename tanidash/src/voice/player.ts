@@ -42,20 +42,37 @@ function loadBuffer(ctx: AudioContext, id: string): Promise<AudioBuffer | null> 
   return p;
 }
 
-/** この 解説を 読める（音声が そろっている）か */
-export async function canSpeak(ex: Explain): Promise<boolean> {
+async function canSpeakPieces(pieces: Piece[]): Promise<boolean> {
   const ids = await loadManifest();
   if (!ids) return false;
-  return explainPieces(ex).every((p) => p === null || ids.has(pieceId(p)));
+  return pieces.every((p) => p === null || ids.has(pieceId(p)));
 }
 
-/** 読み上げる。前の 読み上げは 止める。読みおえたら true */
-export async function speak(ex: Explain): Promise<boolean> {
+/** この 解説を 読める（音声が そろっている）か */
+export function canSpeak(ex: Explain): Promise<boolean> {
+  return canSpeakPieces(explainPieces(ex));
+}
+
+/** 解説を 読み上げる。前の 読み上げは 止める。読みおえたら true */
+export function speak(ex: Explain): Promise<boolean> {
+  return speakPieces(explainPieces(ex));
+}
+
+/** まなぶの 文（文 まるごとの 音声）を 読める か */
+export function canSpeakLine(text: string): Promise<boolean> {
+  return canSpeakPieces([text]);
+}
+
+/** まなぶの 文を 読み上げる（文 まるごとで 1つの 音声） */
+export function speakLine(text: string): Promise<boolean> {
+  return speakPieces([text]);
+}
+
+async function speakPieces(pieces: Piece[]): Promise<boolean> {
   stopSpeaking();
   const my = ++token;
   const io = sound.voiceOut();
-  if (!io || !(await canSpeak(ex))) return false;
-  const pieces: Piece[] = explainPieces(ex);
+  if (!io || !(await canSpeakPieces(pieces))) return false;
   const bufs = await Promise.all(pieces.map((p) => (p === null ? Promise.resolve(null) : loadBuffer(io.ctx, pieceId(p)))));
   if (my !== token) return false;
   if (pieces.some((p, i) => p !== null && !bufs[i])) return false;

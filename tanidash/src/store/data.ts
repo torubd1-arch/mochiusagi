@@ -82,6 +82,8 @@ export interface SaveData {
   pics: Record<string, PicStat>;
   /** 途中のプレイ（再読みこみ後に再開できる。公式記録にはしない） */
   inProgress: { state: SessionState; savedAt: number } | null;
+  /** まなぶ：おわった レッスンの id */
+  lessons: string[];
 }
 
 export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, reduced: false, showTimer: true, freeLevel: false, furigana: true, voice: true };
@@ -89,7 +91,7 @@ export const DEFAULT_SETTINGS: Settings = { bgm: 0.5, se: 0.8, mute: false, redu
 export function emptyData(): SaveData {
   return {
     app: APP_ID, schema: SCHEMA_VERSION, sessions: [], skills: {}, courses: {}, playDays: [], crystals: 0, rewards: [],
-    robot: { ...DEFAULT_LOOK }, settings: { ...DEFAULT_SETTINGS }, pics: {}, inProgress: null,
+    robot: { ...DEFAULT_LOOK }, settings: { ...DEFAULT_SETTINGS }, pics: {}, inProgress: null, lessons: [],
   };
 }
 
@@ -190,6 +192,11 @@ export function validate(raw: unknown): SaveData {
       const stage = st(v.stage);
       d.pics[k] = { stage, streak: Math.max(0, Math.floor(v.streak)), best: Math.max(stage, st(v.best)) as PicStage };
     }
+  }
+  // まなぶ（古い データには ない）
+  if (raw.lessons !== undefined) {
+    if (!Array.isArray(raw.lessons) || !raw.lessons.every(isStr)) fail('まなぶの データが ちがいます');
+    d.lessons = [...new Set(raw.lessons as string[])];
   }
   // 途中のプレイは バックアップの対象外（読みこみ時は すてる）
   d.inProgress = isObj(raw.inProgress) && isObj(raw.inProgress.state) && isNum(raw.inProgress.savedAt)

@@ -401,8 +401,8 @@ describe('ふりがな', () => {
     walk(ZUKAN);
     walk(ALL_COSMETICS);
     const dir = 'src/screens/';
-    const files = ['Home', 'Worlds', 'Game', 'Result', 'Practice', 'Records', 'Collection', 'Zukan', 'NextGoal'].map((f) => `${dir}${f}.tsx`)
-      .concat(['src/ui/Answers.tsx', 'src/ui/Visuals.tsx', 'src/store/progress.ts']);
+    const files = ['Home', 'Worlds', 'Game', 'Result', 'Practice', 'Records', 'Collection', 'Zukan', 'NextGoal', 'Learn'].map((f) => `${dir}${f}.tsx`)
+      .concat(['src/ui/Answers.tsx', 'src/ui/Visuals.tsx', 'src/ui/LearnVisuals.tsx', 'src/store/progress.ts', 'src/learn/lessons.ts']);
     for (const f of files) {
       for (const line of readFileSync(f, 'utf8').split('\n')) {
         if (/^\s*(\/\/|\*|\/\*)/.test(line) || /throw new Error|console\./.test(line)) continue;

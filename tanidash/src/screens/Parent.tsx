@@ -8,6 +8,7 @@ import { parentStats } from '../store/progress';
 import { LineChart } from '../ui/LineChart';
 import { ZUKAN, zukanStatus } from '../gen/zukan';
 import { LEVEL_NAME, WORLD_INFO } from './Worlds';
+import { LESSONS } from '../learn/lessons';
 
 const PERIODS = [
   { id: '7', label: '7日', days: 7 },
@@ -43,6 +44,12 @@ export function Parent() {
         <div className="tile"><span className="tile-v">{st.sessions.length}</span><span className="tile-l">プレイ回数</span></div>
         <div className="tile"><span className="tile-v">{pct(st.firstRate)}</span><span className="tile-l">初回正解率</span></div>
         <div className="tile"><span className="tile-v">{data.playDays.length}</span><span className="tile-l">累計の遊んだ日数</span></div>
+      </section>
+
+      <section className="card-box">
+        <h2>まなぶ（ずんだもんの声のレッスン）</h2>
+        <p className="hint">練習の前に、水のかさ（1 dL・1 L の大きさの感じ、L・dL・mL の関係）を声と絵で学ぶレッスンです。いつでも自由に見られます（ほかの画面の条件にはしていません）。途中に確認の問題があり、まちがえると説明をもう一度聞いてから選びなおします。</p>
+        <ul className="lesson-progress">{LESSONS.map((l) => <li key={l.id}>{data.lessons.includes(l.id) ? '✔' : '・'} {l.title}</li>)}</ul>
       </section>
 
       <section className="card-box">

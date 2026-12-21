@@ -15,6 +15,7 @@ import { Parent } from './screens/Parent';
 import { Settings } from './screens/Settings';
 import { Collection } from './screens/Collection';
 import { Zukan } from './screens/Zukan';
+import { Learn } from './screens/Learn';
 import { furiState } from './furi/furi';
 
 export function App() {
@@ -84,6 +85,7 @@ export function App() {
     case 'settings': body = <Settings />; break;
     case 'collection': body = <Collection />; break;
     case 'zukan': body = <Zukan />; break;
+    case 'learn': body = <Learn lesson={screen.lesson} />; break;
   }
 
   return (

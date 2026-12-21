@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { pieceId, splitLine, toReading } from '../src/voice/speech';
 import { collectSpeech } from './voice-lines';
+import { lessonLines } from '../src/learn/lessons';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const OUT = 'public/voice';
@@ -37,6 +38,13 @@ async function main() {
   // 部品を あつめる（問題を たくさん 作って 出てくる 文を すべて 分ける）
   const pieces = new Set<string>(['こたえは', 'なのだ']);
   for (const line of collectSpeech(Number(process.env.VOICE_TRIES ?? 20000))) for (const p of splitLine(line)) if (p) pieces.add(p);
+  // まなぶの 文は 文 まるごとで 1つ（読みを 指定できる）
+  // 読みの 空白は 間（ま）に なるので つめる（文の 区切りは 「、」「。」で）
+  const readings = new Map<string, string>();
+  for (const l of lessonLines()) {
+    pieces.add(l.text);
+    readings.set(l.text, (l.read ?? toReading(l.text)).replace(/[ \u3000]+/g, ''));
+  }
   console.log(`部品：${pieces.size} 個`);
 
   mkdirSync(OUT, { recursive: true });
@@ -50,7 +58,7 @@ async function main() {
     ids.add(pid);
     const file = join(OUT, `${pid}.m4a`);
     if (existsSync(file) && !force) continue;
-    writeFileSync(tmp, await synth(toReading(p), id));
+    writeFileSync(tmp, await synth(readings.get(p) ?? toReading(p), id));
     // AAC（iPhone・iPad でも 再生できる）・モノラル・小さめ
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp, '-ac', '1', '-ar', '24000', '-c:a', 'aac', '-b:a', '40k', file]);
     if (++made % 50 === 0) console.log(`  ${made} 個 作成`);
