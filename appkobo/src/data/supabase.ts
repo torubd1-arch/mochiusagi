@@ -41,12 +41,38 @@ export function checkPublicKey(key: string): string | null {
   return null;
 }
 
+/**
+ * 入れられた Project URL を 「https://xxxx.supabase.co」の形に そろえる。
+ * ・ダッシュボードの URL（supabase.com/dashboard/project/xxxx）は プロジェクトの URL に 直す
+ * ・後ろに付いた /rest/v1/ などは 取る
+ * ・明らかに ちがう URL（公開ページ・supabase.com の ほかのページ）は はじく
+ * ・それ以外の ホスト（自前の サーバー・テスト用の localhost）は そのまま 受けつける
+ */
+export function normalizeProjectUrl(input: string): { url: string } | { error: string } {
+  const NEED = 'Project URL（https://xxxx.supabase.co）を入れてください。';
+  let u: URL;
+  try {
+    u = new URL(input.trim());
+  } catch {
+    return { error: NEED };
+  }
+  if (u.protocol !== 'https:' && u.protocol !== 'http:') return { error: NEED };
+  const host = u.hostname.toLowerCase();
+  if (host === 'supabase.com' || host.endsWith('.supabase.com')) {
+    const m = /\/project\/([a-z0-9]{10,40})(?:\/|$)/i.exec(u.pathname);
+    if (m) return { url: `https://${m[1].toLowerCase()}.supabase.co` };
+    return { error: `これは Supabase の ページの URL です。${NEED}` };
+  }
+  if (host.endsWith('.github.io')) return { error: `これは 公開ページの URL です。${NEED}` };
+  return { url: u.origin };
+}
+
 export function saveConfig(url: string, key: string): string | null {
-  const u = url.trim().replace(/\/+$/, '');
-  if (!/^https?:\/\/[^\s]+$/.test(u)) return 'Project URL（https://xxxx.supabase.co）を入れてください。';
+  const n = normalizeProjectUrl(url);
+  if ('error' in n) return n.error;
   const bad = checkPublicKey(key);
   if (bad) return bad;
-  localStorage.setItem(LS_KEY, JSON.stringify({ url: u, key: key.trim() }));
+  localStorage.setItem(LS_KEY, JSON.stringify({ url: n.url, key: key.trim() }));
   return null;
 }
 export function clearConfig() {
@@ -103,10 +129,12 @@ export async function signIn(email: string, password: string): Promise<Session> 
   return data.session;
 }
 
-/** 最初の1回だけ使う（自分のアカウントを作る）。作ったあとは Supabase の設定で 新規登録を止める */
+/** 最初の1回だけ使う（自分のアカウントを作る）。そのあとは Supabase の設定（新規登録の停止、または README のフック）で 他人の登録を止める */
 export async function signUp(email: string, password: string): Promise<Session | null> {
-  const { data, error } = await supa().auth.signUp({ email: email.trim(), password });
-  if (error) throw new Error(authMessage(error.message));
+  // 確認メールの リンクから この アプリに 戻る（Supabase の Redirect URLs に 入っていないと Site URL に 戻る）
+  const emailRedirectTo = typeof location === 'undefined' ? undefined : location.href.split('#')[0];
+  const { data, error } = await supa().auth.signUp({ email: email.trim(), password, options: { emailRedirectTo } });
+  if (error) throw new Error(authMessage(error.message, 'signup'));
   return data.session;
 }
 
@@ -119,12 +147,16 @@ export function onAuthChange(fn: (s: Session | null) => void): () => void {
   return () => data.subscription.unsubscribe();
 }
 
-function authMessage(m?: string): string {
-  if (!m) return 'ログインできませんでした。';
+export function authMessage(m?: string, action: 'signin' | 'signup' = 'signin'): string {
+  const fail = action === 'signup' ? '登録できませんでした' : 'ログインできませんでした';
+  if (!m) return `${fail}。`;
+  // README の フック（Before User Created）が 本人以外の アドレスを はじいたとき
+  if (/このアドレスでは登録できません/.test(m)) return 'このアドレスでは アカウントを作れません（本人専用）。登録した アドレスで ログインしてください。';
   if (/Invalid login credentials/i.test(m)) return 'メールアドレスかパスワードが違います。';
   if (/Email not confirmed/i.test(m)) return 'メールアドレスの確認が終わっていません。届いたメールのリンクを開いてください。';
   if (/Signups not allowed|signup.*disabled/i.test(m)) return '新規登録は止めてあります（本人専用）。登録済みのアカウントでログインしてください。';
   if (/Password should be/i.test(m)) return 'パスワードは6文字以上にしてください。';
+  if (/rate limit/i.test(m)) return `${fail}。メールの 送信回数の 上限に なりました。しばらく（1時間ほど）待ってから ためしてください。`;
   if (/Failed to fetch|network/i.test(m)) return 'ネットワークにつながりません。';
-  return `ログインできませんでした（${m}）`;
+  return `${fail}（${m}）`;
 }

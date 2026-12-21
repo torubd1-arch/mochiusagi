@@ -69,7 +69,9 @@ description: もちうさぎゲーム（このリポジトリ）でゲーム・�
 - **Supabase なしの「この端末だけ」モード**で使える。接続先は ⚙️設定で Project URL と Publishable key を入れる（`localStorage` の `appkobo.supa`）。あとでログインすると「アカウントへ移す」で端末だけのデータ（画像も）を移せる（E2E あり）。
 - `sb_secret_` や service_role の鍵は `saveConfig` がはじく。フロントに入れてよいのは publishable / anon key だけ。秘密の鍵はコミットしない。
 - テスト：`npm test`（単体）、`npm run test:db`（RLS）、`npm run test:e2e`（PC と iPhone サイズ）。db と e2e は `scripts/devstack.mjs` が本物の PostgreSQL 16 ＋ PostgREST ＋テスト用の認証・ストレージを 127.0.0.1:54321 に立てる（Linux 前提。この PC では WSL で動かす）。
-- 本物の Supabase ではまだ動かしていない（利用者がプロジェクトを作ってから）。外部の生成 AI API は呼ばない（Claude Code 向け指示文はテンプレート）。
+- 本番の Supabase は **worlddata のプロジェクトに相乗り**（無料枠の節約）。worlddata は匿名ログインを使うので「Allow new users to sign up」は**オフにしない**（匿名ログインも止まる）。他人の登録は Auth フック `public.kobo_before_user_created`（`appkobo/supabase/hooks/`、本人のメール以外を 403）で防いでいる。Site URL は appkobo の公開 URL。認証の設定を変えるときは worlddata の対戦（ルーム作成）が動くかも確かめる。
+- 外部の生成 AI API は呼ばない（Claude Code 向け指示文はテンプレート）。
+- この Windows PC の WSL には node と PostgreSQL 16 が入っていないため、`test:db`・`test:e2e` は今のところクラウドの Claude Code でしか動かしていない。
 
 ### tanidash（たんいダッシュ！）の要点
 
@@ -80,5 +82,5 @@ description: もちうさぎゲーム（このリポジトリ）でゲーム・�
 
 ## いまの状況（2026-12-21 時点。クラウドの Claude Code から引き継ぎ）
 
-- マイアプリ工房：PR #71・#72 でマージ済み。Supabase の本番プロジェクトは未作成。
+- マイアプリ工房：PR #71・#72 でマージ済み。2026-12-21 に本番の Supabase（worlddata と相乗り）につないで、PC と iPhone の同期まで確認。画像の同期と iPad 実機はまだ。
 - たんいダッシュ：PR #71（解説の声）・#73（まなぶ）でマージ済み。iPad 実機での確認（声・注ぐアニメーション）がまだ。教科書の写真待ち。
