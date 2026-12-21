@@ -16,6 +16,13 @@ export default defineConfig({
       reuseExistingServer: false,
       timeout: 120000,
     },
+    // 接続先を 入れていない ビルド（「この端末だけ」から はじめて、あとで つなぐ 流れを 確かめる）
+    {
+      command: 'npx vite build --mode e2elocal --outDir .e2e-local --emptyOutDir && npx vite preview --outDir .e2e-local --port 4192 --strictPort',
+      url: 'http://localhost:4192/',
+      reuseExistingServer: false,
+      timeout: 120000,
+    },
   ],
   projects: [
     { name: 'pc', use: { browserName: 'chromium', viewport: { width: 1280, height: 860 } } },
