@@ -300,10 +300,10 @@ export const LESSONS: Lesson[] = [
     world: 'water',
     emoji: '🥄',
     title: 'mL って なに？',
-    sub: 'もっと 小さい かさ',
+    sub: '1 dL より 少ない かさ',
     book: '2年上 10 水の かさ',
     steps: [
-      { t: 'say', line: { text: 'もっと 小さい かさは mL。「ミリリットル」と 読むのだ。', read: 'もっと ちいさい かさは、ミリリットル。ミリリットルと よむのだ。' },
+      { t: 'say', line: { text: '1 dL より 少ない かさは mL で あらわすのだ。「ミリリットル」と 読むのだ。', read: 'いちデシリットルより すくない かさは、ミリリットルで あらわすのだ。ミリリットルと よむのだ。' },
         vis: { k: 'things', items: [{ thing: 'spoon', label: '10 mL の スプーン' }, { thing: 'masuDL', label: '1 dL ます' }] } },
       { t: 'pour', line: { text: '10 mL の スプーンで、1 dL ますに 入れてみるのだ。', read: 'じゅうミリリットルの スプーンで、いちデシリットル ますに いれてみるのだ。' },
         from: '10mL', into: 'dL', target: 10,
