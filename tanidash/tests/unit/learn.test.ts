@@ -17,17 +17,19 @@ describe('レッスン', () => {
         expect(s.choices).toContain(s.answer);
         expect(new Set(s.choices).size).toBe(s.choices.length);
       }
-      for (const s of l.steps) if (s.t === 'pour' || s.t === 'clock' || s.t === 'tape') expect(s.target).toBeLessThanOrEqual(tapCap(s));
+      // れんだで 上限まで いっても ちょうどに ならない（すぎることが できる）
+      for (const s of l.steps) if (s.t === 'pour' || s.t === 'clock' || s.t === 'tape') expect(s.target).toBeLessThan(tapCap(s));
     }
   });
   it('数え方（1ぱい・2はい・3ばい）と 入れた かさの 読み', () => {
     expect([1, 2, 3, 6, 8, 10].map(haiText)).toEqual(['1ぱい', '2はい', '3ばい', '6ぱい', '8ぱい', '10ぱい']);
     expect(countLine('10mL', 4).text).toBe('40 mL');
-    const s = LESSONS.flatMap((l) => l.steps).find((x) => x.t === 'pour' && x.free)!;
+    const s = LESSONS.flatMap((l) => l.steps).find((x) => x.t === 'pour' && x.base === 1)!;
     if (s.t !== 'pour') throw new Error('pour');
     expect(pourReading(s, 0)).toBe('1 L');
     expect(pourReading(s, 4)).toBe('1 L 4 dL');
     expect(pourReading(s, 10)).toBe('2 L');
+    expect(pourReading(s, 11)).toBe('あふれた！');
   });
   it('水・時計・長さの レッスンが ある', () => {
     for (const w of ['water', 'clock', 'length']) expect(LESSONS.filter((l) => l.world === w).length).toBeGreaterThanOrEqual(3);

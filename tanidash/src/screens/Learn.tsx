@@ -1,5 +1,5 @@
 // まなぶ：ずんだもんの 声で たんいを 学ぶ レッスン。とちゅうに たしかめ問題。じゆうに 見られる（ほかの 画面の じょうけんには しない）
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../app/ctx';
 import { sound } from '../audio/sound';
 import {
@@ -60,6 +60,11 @@ function shuffled<T>(xs: T[], seed: number): T[] {
   return a;
 }
 
+/** 話を 聞かずに とばさないよう、はじめて 見る だんでは 「つぎへ」を すこし まつ（声が おわるまで・さいてい 5びょう）。E2E では またない */
+const LISTEN_MS = 5000;
+const VOICE_MAX_MS = 25000;
+const noWait = () => typeof location !== 'undefined' && location.search.includes('e2e=1');
+
 function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const { data, update, go, fx } = useApp();
   const [i, setI] = useState(0);
@@ -72,6 +77,11 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const [canVoice, setCanVoice] = useState(false);
   const step = lesson.steps[i];
   const voiceOn = data.settings.voice && !data.settings.mute;
+  // 聞いた（時間が たった・声が おわった）。もう 見た だんは またない
+  const seen = useRef(0);
+  const [waited, setWaited] = useState(false);
+  const [voiced, setVoiced] = useState(false);
+  const heard = waited && voiced;
 
   const say = (l: Line) => {
     if (voiceOn) void speakLine(l.text);
@@ -80,11 +90,19 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   // だんが かわったら 読む
   useEffect(() => {
     let alive = true;
+    const skip = noWait() || i < seen.current;
+    seen.current = Math.max(seen.current, i + 1);
+    setWaited(skip);
+    setVoiced(skip || !voiceOn);
+    const w = skip ? 0 : window.setTimeout(() => alive && setWaited(true), LISTEN_MS);
+    const vmax = skip ? 0 : window.setTimeout(() => alive && setVoiced(true), VOICE_MAX_MS);
     void canSpeakLine(step.line.text).then((v) => alive && setCanVoice(v));
-    const t = voiceOn && !end ? window.setTimeout(() => void speakLine(step.line.text), 250) : 0;
+    const t = voiceOn && !end ? window.setTimeout(() => void speakLine(step.line.text).then(() => alive && setVoiced(true)), 250) : 0;
     return () => {
       alive = false;
       window.clearTimeout(t);
+      window.clearTimeout(w);
+      window.clearTimeout(vmax);
     };
   }, [i, voiceOn, end, step.line.text]);
   useEffect(() => () => stopSpeaking(), []);
@@ -155,7 +173,8 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   let canNext = true;
   if (step.t === 'quiz') canNext = ok;
   const tap = step.t === 'pour' || step.t === 'clock' || step.t === 'tape' ? step : null;
-  if (tap) canNext = tap.free ? ok : n >= tap.target;
+  if (tap) canNext = ok;
+  canNext = canNext && heard;
 
   return (
     <div className="page learn lesson">
@@ -185,16 +204,12 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
 
         {tap && (
           <>
-            <PourPlay step={tap} count={n} fx={fx} onPour={(m) => {
+            <PourPlay step={tap} count={n} fx={fx} locked={ok} onPour={(m) => {
               setN(m);
               setMsg(null);
-              if (!tap.free && m === tap.target) {
-                setMsg(tap.done);
-                say(tap.done);
-                sound.se('correct');
-              } else say(tapLine(tap, m));
+              say(tapLine(tap, m));
             }} />
-            {tap.free && !ok && (
+            {!ok && (
               <div className="row">
                 <button type="button" className="btn primary" onClick={() => {
                   if (n === tap.target) {
@@ -213,7 +228,7 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
                 <button type="button" className="btn ghost" onClick={() => { sound.se('tap'); setN(0); setMsg(null); }} disabled={n === 0}>{freeLines(tap).reset}</button>
               </div>
             )}
-            {!tap.free && n === 0 && <p className="hint">タップしてね</p>}
+            {!ok && n === 0 && <p className="hint">タップして、ちょうどに なったら 「できた！」を おしてね</p>}
           </>
         )}
 
@@ -239,6 +254,12 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
         {step.t === 'quiz' && ok && <p className="learn-msg good" role="status">⭕ {nb(PRAISE[(i + wrong.length) % PRAISE.length].text)}</p>}
       </section>
 
+      {!heard && (
+        <p className="listen-hint" role="status">
+          🔊 ずんだもんの 話を さいごまで きいてね
+          <span className="listen-bar" aria-hidden="true"><span key={i} style={{ animationDuration: `${LISTEN_MS}ms` }} /></span>
+        </p>
+      )}
       <footer className="learn-nav">
         <button type="button" className="btn ghost" onClick={back} disabled={i === 0}>◀ まえ</button>
         <button type="button" className="btn primary big" onClick={next} disabled={!canNext}>

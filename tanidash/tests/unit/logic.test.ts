@@ -351,11 +351,15 @@ describe('きせかえ', () => {
     expect(nextCosmetic(9999)).toBeNull();
     // はじめの うちは すぐ ふえる（10こまでに 8こ いじょう）
     expect(ALL_COSMETICS.filter((c) => c.need > 0 && c.need <= 10).length).toBeGreaterThanOrEqual(8);
+    // 100こ いじょう。100こ こえても 300まで あたらしい ものが ひらく
+    expect(ALL_COSMETICS.length).toBeGreaterThanOrEqual(100);
+    expect(ALL_COSMETICS.filter((c) => c.need > 100).length).toBeGreaterThanOrEqual(25);
+    expect(toLook({ hand: 'ruler' }).hand).toBe('ruler');
   });
   it('古い データ（color・acc）も よめる', () => {
-    expect(toLook({ color: 'red', acc: 'crown' })).toEqual({ color: 'red', head: 'crown', back: 'none', face: 'none', fx: 'none' });
+    expect(toLook({ color: 'red', acc: 'crown' })).toEqual({ color: 'red', head: 'crown', back: 'none', face: 'none', fx: 'none', hand: 'none' });
     expect(toLook({ color: 'gold', acc: 'jet' }).back).toBe('jet');
-    expect(toLook({ color: '???', head: 'cat', fx: 'nope' })).toEqual({ color: 'blue', head: 'cat', back: 'none', face: 'none', fx: 'none' });
+    expect(toLook({ color: '???', head: 'cat', fx: 'nope' })).toEqual({ color: 'blue', head: 'cat', back: 'none', face: 'none', fx: 'none', hand: 'none' });
     const old = JSON.parse(exportJson(emptyData()));
     old.robot = { color: 'green', acc: 'scarf' };
     expect(validate(old).robot.face).toBe('scarf');

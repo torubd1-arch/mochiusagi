@@ -72,6 +72,7 @@ function single(ch: string, num: string, before: string, after: string): string 
     case '目': return 'め';
     case '線': return 'せん';
     case '出': return 'で';
+    case '話': return 'はなし';
     case '中': return 'なか';
     case '上': return 'うえ';
     case '下': return 'した';
