@@ -1,7 +1,7 @@
 // まなぶ：レッスンの 形・声が そろっているか・保存データ
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
-import { capacity, countLine, haiText, lessonLines, LESSONS } from '../../src/learn/lessons';
+import { clockAt, countLine, haiText, lessonLines, LESSONS, tapCap, tapLine, tapReading, type ClockStep, type TapStep } from '../../src/learn/lessons';
 import { pieceId } from '../../src/voice/speech';
 import { emptyData, validate } from '../../src/store/data';
 import { pourReading } from '../../src/ui/LearnVisuals';
@@ -17,7 +17,7 @@ describe('レッスン', () => {
         expect(s.choices).toContain(s.answer);
         expect(new Set(s.choices).size).toBe(s.choices.length);
       }
-      for (const s of l.steps) if (s.t === 'pour') expect(s.target).toBeLessThanOrEqual(capacity(s.into));
+      for (const s of l.steps) if (s.t === 'pour' || s.t === 'clock' || s.t === 'tape') expect(s.target).toBeLessThanOrEqual(tapCap(s));
     }
   });
   it('数え方（1ぱい・2はい・3ばい）と 入れた かさの 読み', () => {
@@ -28,6 +28,27 @@ describe('レッスン', () => {
     expect(pourReading(s, 0)).toBe('1 L');
     expect(pourReading(s, 4)).toBe('1 L 4 dL');
     expect(pourReading(s, 10)).toBe('2 L');
+  });
+  it('水・時計・長さの レッスンが ある', () => {
+    for (const w of ['water', 'clock', 'length']) expect(LESSONS.filter((l) => l.world === w).length).toBeGreaterThanOrEqual(3);
+  });
+  it('時計：5分ずつ すすむ・ひと回りで 1時間', () => {
+    const steps = LESSONS.flatMap((l) => l.steps).filter((x): x is TapStep => x.t === 'clock');
+    const round = steps.find((x) => x.target === 12) as ClockStep;
+    expect(tapReading(round, 0)).toBe('3時');
+    expect(tapReading(round, 4)).toBe('3時20分');
+    expect(tapReading(round, 12)).toBe('4時');
+    expect(tapLine(round, 12).text).toBe('60分');
+    expect(clockAt(round, 6)).toEqual({ h: 3, m: 30 });
+  });
+  it('長さ：1 mm ずつ・10 cm ずつ のばす', () => {
+    const tapes = LESSONS.flatMap((l) => l.steps).filter((x): x is TapStep => x.t === 'tape');
+    const mm = tapes.find((x) => x.t === 'tape' && x.unit === 'mm' && !x.base)!;
+    const cmmm = tapes.find((x) => x.t === 'tape' && x.base === 30)!;
+    const m = tapes.find((x) => x.t === 'tape' && x.unit === 'cm10')!;
+    expect([1, 9, 10].map((n) => tapReading(mm, n))).toEqual(['1 mm', '9 mm', '1 cm']);
+    expect([0, 7, 10].map((n) => tapReading(cmmm, n))).toEqual(['3 cm', '3 cm 7 mm', '4 cm']);
+    expect([3, 10].map((n) => tapReading(m, n))).toEqual(['30 cm', '1 m']);
   });
   it('読み（read）は ひらがな・カタカナ・記号だけ（たんいの 記号を 入れない）', () => {
     for (const l of lessonLines()) if (l.read) expect(l.read, l.text).not.toMatch(/[A-Za-z]/);

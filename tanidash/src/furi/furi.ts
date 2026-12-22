@@ -7,7 +7,7 @@ export type Piece = string | { kanji: string; yomi: string };
 const WORDS: [string, string][] = [
   ['何時間', 'なんじかん'], ['時計', 'とけい'], ['時間', 'じかん'], ['何時', 'なんじ'], ['何回', 'なんかい'],
   ['午前', 'ごぜん'], ['午後', 'ごご'], ['正午', 'しょうご'], ['王国', 'おうこく'], ['円玉', 'えんだま'], ['回目', 'かいめ'],
-  ['今日', 'きょう'], ['半分', 'はんぶん'],
+  ['今日', 'きょう'], ['半分', 'はんぶん'], ['数字', 'すうじ'], ['小学校', 'しょうがっこう'], ['学校', 'がっこう'],
 ];
 WORDS.sort((a, b) => b[0].length - a[0].length);
 
@@ -36,7 +36,7 @@ function single(ch: string, num: string, before: string, after: string): string 
     case '本': return num ? hon(num) : 'ほん';
     case '時': return 'じ';
     case '日': return num ? 'にち' : 'ひ';
-    case '回': return 'かい';
+    case '回': return 'るりっ'.includes(after) && !num ? 'まわ' : 'かい';
     case '何': return 'なん';
     case '前': return 'まえ';
     case '後': return before === '分' ? 'ご' : 'あと';
@@ -122,6 +122,8 @@ function single(ch: string, num: string, before: string, after: string): string 
     case '体': return 'からだ';
     case '自': return 'じ';
     case '学': return 'まな';
+    case '字': return 'じ';
+    case '食': return 'た';
     case '半': return 'はん';
     default: return null;
   }

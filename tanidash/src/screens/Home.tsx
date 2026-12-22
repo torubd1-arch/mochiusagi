@@ -60,7 +60,7 @@ export function Home() {
         <button type="button" className="btn menu-btn learn" onClick={() => go({ name: 'learn' })}>
           <span className="m-icon" aria-hidden="true">📘</span>
           <span className="m-title">まなぶ</span>
-          <span className="m-sub">{`ずんだもんと 水の かさ（${data.lessons.length}/${LESSONS.length}）`}</span>
+          <span className="m-sub">{`ずんだもんと たんいを 学ぶ（${data.lessons.filter((id) => LESSONS.some((l) => l.id === id)).length}/${LESSONS.length}）`}</span>
         </button>
         <button type="button" className="btn menu-btn daily" onClick={startDaily}>
           <span className="m-icon" aria-hidden="true">🗺️</span>

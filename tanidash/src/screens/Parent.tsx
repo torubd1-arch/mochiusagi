@@ -48,7 +48,7 @@ export function Parent() {
 
       <section className="card-box">
         <h2>まなぶ（ずんだもんの声のレッスン）</h2>
-        <p className="hint">練習の前に、水のかさ（1 dL・1 L の大きさの感じ、L・dL・mL の関係）を声と絵で学ぶレッスンです。いつでも自由に見られます（ほかの画面の条件にはしていません）。途中に確認の問題があり、まちがえると説明をもう一度聞いてから選びなおします。</p>
+        <p className="hint">練習の前に、水のかさ・時計・長さを声と絵で学ぶレッスンです（大きさの感じと、L・dL・mL、1時間＝60分、cm・mm・m などの関係）。いつでも自由に見られます（ほかの画面の条件にはしていません）。途中に確認の問題があり、まちがえると説明をもう一度聞いてから選びなおします。</p>
         <ul className="lesson-progress">{LESSONS.map((l) => <li key={l.id}>{data.lessons.includes(l.id) ? '✔' : '・'} {l.title}</li>)}</ul>
       </section>
 

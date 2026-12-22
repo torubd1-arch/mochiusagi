@@ -1,7 +1,9 @@
-// まなぶ：れんしゅうの 前に、ずんだもんの 声で たんいを 学ぶ みじかい レッスン（水の かさ）。
-// ねらい：b 大きさの 感じ（1 dL・1 L が どのくらいか）と c たんいどうしの 関係（1 L = 10 dL など）。
-// 順番は 学習指導要領（小2「かさの 単位 L・dL・mL」）に そって、オリジナルの 文で 書いている。
+// まなぶ：れんしゅうの 前に、ずんだもんの 声で たんいを 学ぶ みじかい レッスン（水の かさ・時計・長さ）。
+// ねらい：b 大きさの 感じ（1 dL・1 cm・1 m が どのくらいか）と c たんいどうしの 関係（1 L = 10 dL、1時間 = 60分、1 cm = 10 mm など）。
+// 順番は 学習指導要領（小2「長さ・かさの 単位」「時こくと 時間」）に そって、オリジナルの 文で 書いている。
 // 文は 小2までの 漢字。声は 文ごとに 前もって 作った 音声（scripts/make-voice.ts）を 鳴らす。
+
+import { fromMin, toMin, type ClockTime } from '../core/units';
 
 /** 画面に 出す 文と、音声合成に わたす 読み（read が なければ 文から 作る） */
 export interface Line {
@@ -10,7 +12,7 @@ export interface Line {
 }
 
 /** ますや ものの 絵 */
-export type Thing = 'milk' | 'pack1L' | 'bottle' | 'cupHalf' | 'bath' | 'masuL' | 'masuDL' | 'spoon';
+export type Thing = 'milk' | 'pack1L' | 'bottle' | 'cupHalf' | 'bath' | 'masuL' | 'masuDL' | 'spoon' | 'coin';
 
 export type LessonVis =
   /** ますを ならべる。fill は 10分の いくつ 入っているか */
@@ -19,8 +21,16 @@ export type LessonVis =
   | { k: 'things'; items: { thing: Thing; label: string }[] }
   /** 1 dL ますが count こ → 大きい ます（1 L）に まとめる */
   | { k: 'cups'; count: number; small: string; big: string }
-  /** 1 L = 10 dL = 1000 mL の はしご */
-  | { k: 'ladder' };
+  /** 1 L = 10 dL = 1000 mL などの はしご */
+  | { k: 'ladder'; dim?: 'volume' | 'length' | 'time' }
+  /** 時計（legend：はりの 見方の 説明つき） */
+  | { k: 'clock'; time: ClockTime; label?: string; legend?: boolean }
+  /** 1日の 帯（午前・正午・午後） */
+  | { k: 'day'; time: ClockTime; label?: string }
+  /** ものさし（mm） */
+  | { k: 'ruler'; from: number; to: number; start: number; end: number; item?: string }
+  /** 10 cm ごとに 色を かえた テープ（cm） */
+  | { k: 'meter'; cm: number };
 
 /** 小さい ますや スプーンで くり返し 入れる */
 export interface PourStep {
@@ -57,10 +67,38 @@ export interface SayStep {
   vis?: LessonVis;
 }
 
-export type Step = SayStep | PourStep | QuizStep;
+/** 時計の ながい はりを タップで 5分ずつ すすめる */
+export interface ClockStep {
+  t: 'clock';
+  line: Line;
+  start: ClockTime;
+  target: number;
+  free?: boolean;
+  done: Line;
+}
+
+/** テープを タップで のばす（1 mm ずつ、または 10 cm ずつ） */
+export interface TapeStep {
+  t: 'tape';
+  line: Line;
+  unit: 'mm' | 'cm10';
+  /** はじめの 長さ（mm） */
+  base?: number;
+  target: number;
+  free?: boolean;
+  done: Line;
+}
+
+/** タップして くり返す だん */
+export type TapStep = PourStep | ClockStep | TapeStep;
+
+export type Step = SayStep | QuizStep | TapStep;
+
+export type World = 'water' | 'clock' | 'length';
 
 export interface Lesson {
   id: string;
+  world: World;
   emoji: string;
   title: string;
   sub: string;
@@ -70,6 +108,50 @@ export interface Lesson {
 /** 入れ物に 入る 回数 */
 export function capacity(into: PourStep['into']): number {
   return into === 'milk' ? 2 : 10;
+}
+
+/** タップできる 回数の 上限 */
+export function tapCap(s: TapStep): number {
+  if (s.t === 'pour') return capacity(s.into);
+  if (s.t === 'clock') return 12;
+  return 10;
+}
+
+const clockText = (t: ClockTime) => `${t.h}時${t.m ? `${t.m}分` : ''}`;
+
+/** mm を「3 cm 5 mm」「1 m 20 cm」の ように */
+function mmText(mm: number, big: boolean): string {
+  if (big) {
+    const cm = Math.round(mm / 10);
+    const m = Math.floor(cm / 100), r = cm % 100;
+    return m ? (r ? `${m} m ${r} cm` : `${m} m`) : `${cm} cm`;
+  }
+  const cm = Math.floor(mm / 10), r = mm % 10;
+  return cm ? (r ? `${cm} cm ${r} mm` : `${cm} cm`) : `${r} mm`;
+}
+
+/** n 回 タップした あとの 時こく */
+export function clockAt(s: ClockStep, n: number): ClockTime {
+  const t = fromMin(toMin(s.start) + n * 5);
+  return { h: t.h === 0 ? 12 : t.h, m: t.m };
+}
+
+/** n 回 タップした あとの テープの 長さ（mm） */
+export function tapeMm(s: TapeStep, n: number): number {
+  return (s.base ?? 0) + n * (s.unit === 'mm' ? 1 : 100);
+}
+
+/** n 回 タップした あとの 読み（画面に 出す） */
+export function tapReading(s: TapStep, n: number): string {
+  if (s.t === 'clock') return clockText(clockAt(s, n));
+  if (s.t === 'tape') return mmText(tapeMm(s, n), s.unit === 'cm10');
+  if (s.from === '10mL') return `${n * 10} mL`;
+  if (s.into === 'L') {
+    const base = s.base ?? 0;
+    if (n === 10) return `${base + 1} L`;
+    return base ? `${base} L ${n ? `${n} dL` : ''}`.trim() : `${n} dL`;
+  }
+  return `${n} dL`;
 }
 
 const HAI = ['', 'いっぱい', 'にはい', 'さんばい', 'よんはい', 'ごはい', 'ろっぱい', 'ななはい', 'はっぱい', 'きゅうはい', 'じゅっぱい'];
@@ -86,6 +168,13 @@ export function countLine(from: PourStep['from'], n: number): Line {
   return { text: haiText(n), read: HAI[n] };
 }
 
+/** タップの たびに 言う ことば（時計は すすんだ 分、テープは 長さ） */
+export function tapLine(s: TapStep, n: number): Line {
+  if (s.t === 'pour') return countLine(s.from, n);
+  if (s.t === 'clock') return { text: `${n * 5}分` };
+  return { text: tapReading(s, n) };
+}
+
 /** ほめる ひとこと（せいかいの とき） */
 export const PRAISE: Line[] = [
   { text: 'せいかいなのだ！' },
@@ -96,6 +185,13 @@ export const PRAISE: Line[] = [
 /** 自分で とめる ますの ひとこと */
 export const FREE_LESS: Line = { text: 'まだ 少ないのだ。もう少し 入れてね。', read: 'まだ すくないのだ。もうすこし いれてね。' };
 export const FREE_MORE: Line = { text: '入れすぎたのだ。からに して もう1回 やってみてね。', read: 'いれすぎたのだ。からに して もういっかい やってみてね。' };
+/** 自分で とめる 時計・テープの ひとこと */
+export const FREE_LESS_GO: Line = { text: 'まだ たりないのだ。もう少し すすめてね。', read: 'まだ たりないのだ。もうすこし すすめてね。' };
+export const FREE_MORE_GO: Line = { text: 'すぎたのだ。はじめに もどして もう1回 やってみてね。', read: 'すぎたのだ。はじめに もどして もういっかい やってみてね。' };
+
+export function freeLines(s: TapStep): { less: Line; more: Line; reset: string } {
+  return s.t === 'pour' ? { less: FREE_LESS, more: FREE_MORE, reset: 'からに する' } : { less: FREE_LESS_GO, more: FREE_MORE_GO, reset: 'はじめに もどす' };
+}
 
 /** おわりの ひとこと */
 export const LESSON_END: Line = { text: 'よく できたのだ！ れんしゅうでも たしかめてみるのだ。' };
@@ -103,6 +199,7 @@ export const LESSON_END: Line = { text: 'よく できたのだ！ れんしゅ�
 export const LESSONS: Lesson[] = [
   {
     id: 'water-dl',
+    world: 'water',
     emoji: '🥛',
     title: '1 dL って どのくらい？',
     sub: 'ちいさい ますで はかろう',
@@ -130,6 +227,7 @@ export const LESSONS: Lesson[] = [
   },
   {
     id: 'water-l',
+    world: 'water',
     emoji: '🧃',
     title: '1 L は 1 dL ますで 何ばい？',
     sub: '大きい ますに 入れてみよう',
@@ -161,6 +259,7 @@ export const LESSONS: Lesson[] = [
   },
   {
     id: 'water-ldl',
+    world: 'water',
     emoji: '🫙',
     title: '1 L 3 dL って どういうこと？',
     sub: 'L と dL を あわせて はかろう',
@@ -189,6 +288,7 @@ export const LESSONS: Lesson[] = [
   },
   {
     id: 'water-ml',
+    world: 'water',
     emoji: '🥄',
     title: 'mL って なに？',
     sub: 'もっと 小さい かさ',
@@ -217,23 +317,201 @@ export const LESSONS: Lesson[] = [
         againVis: { k: 'masu', items: [1, 2, 3, 4, 5].map(() => ({ kind: 'dL' as const, fill: 10, label: '100 mL' })) } },
     ],
   },
+  {
+    id: 'clock-min',
+    world: 'clock',
+    emoji: '⏰',
+    title: 'ながい はりの 読み方',
+    sub: '5分ずつ 数えよう',
+    steps: [
+      { t: 'say', line: { text: '時計には、みじかい はりと ながい はりが あるのだ。みじかい はりは「時」、ながい はりは「分」を あらわすのだ。', read: 'とけいには、みじかい はりと ながい はりが あるのだ。みじかい はりは、ジ。ながい はりは ふんを あらわすのだ。' },
+        vis: { k: 'clock', time: { h: 3, m: 0 }, legend: true } },
+      { t: 'say', line: { text: 'ながい はりが 小さい めもり 1つ ぶん すすむと、1分 なのだ。' },
+        vis: { k: 'clock', time: { h: 3, m: 1 }, label: '3時1分' } },
+      { t: 'say', line: { text: '数字の 1 の ところで 5分、2 の ところで 10分。5、10、15 と 5ずつ 数えるのだ。', read: 'すうじの いちの ところで ごふん、にの ところで じゅっぷん。ご、じゅう、じゅうご と ごずつ かぞえるのだ。' },
+        vis: { k: 'clock', time: { h: 3, m: 10 }, label: '3時10分' } },
+      { t: 'clock', line: { text: 'ながい はりを 5分ずつ すすめるのだ。6 の ところまで タップしてね。', read: 'ながい はりを ごふんずつ すすめるのだ。ろくの ところまで タップしてね。' },
+        start: { h: 3, m: 0 }, target: 6,
+        done: { text: '6 の ところで 30分。3時30分 なのだ！', read: 'ろくの ところで さんじゅっぷん。さんじ さんじゅっぷん なのだ！' } },
+      { t: 'quiz', line: { text: 'ながい はりが 4 を さして いるのだ。何分？', read: 'ながい はりが よんを さして いるのだ。なんぷん？' },
+        vis: { k: 'clock', time: { h: 2, m: 20 } },
+        choices: ['20分', '4分', '40分'], answer: '20分',
+        again: { text: '5、10、15、20。4 の ところは 20分 なのだ。', read: 'ご、じゅう、じゅうご、にじゅう。よんの ところは にじゅっぷん なのだ。' },
+        againVis: { k: 'clock', time: { h: 2, m: 20 }, label: '20分' } },
+      { t: 'quiz', line: { text: 'この 時計は 何時何分？', read: 'この とけいは なんじ なんぷん？' },
+        vis: { k: 'clock', time: { h: 8, m: 35 } },
+        choices: ['8時35分', '7時35分', '8時7分'], answer: '8時35分',
+        again: { text: 'みじかい はりは 8 と 9 の あいだ だから 8時。ながい はりは 7 で 35分 なのだ。', read: 'みじかい はりは ハチと くの あいだ だから ハチじ。ながい はりは ななで さんじゅうごふん なのだ。' },
+        againVis: { k: 'clock', time: { h: 8, m: 35 }, legend: true } },
+      { t: 'clock', line: { text: '3時20分に なるように すすめて、「できた」を おしてね。', read: 'さんじ にじゅっぷんに なるように すすめて、できたを おしてね。' },
+        start: { h: 3, m: 0 }, target: 4, free: true,
+        done: { text: 'ぴったり 3時20分 なのだ！', read: 'ぴったり、さんじ にじゅっぷん なのだ！' } },
+    ],
+  },
+  {
+    id: 'clock-hour',
+    world: 'clock',
+    emoji: '🕓',
+    title: '1時間は 何分？',
+    sub: 'ながい はりを ひと回り',
+    steps: [
+      { t: 'say', line: { text: 'ながい はりが ひと回り すると、1時間 たつのだ。', read: 'ながい はりが ひとまわり すると、いちじかん たつのだ。' },
+        vis: { k: 'clock', time: { h: 4, m: 0 } } },
+      { t: 'clock', line: { text: '3時から、ながい はりを ひと回り させてみるのだ。タップしてね。', read: 'さんじから、ながい はりを ひとまわり させてみるのだ。タップしてね。' },
+        start: { h: 3, m: 0 }, target: 12,
+        done: { text: 'ひと回りで 60分。みじかい はりも 3 から 4 に すすんだのだ。1時間は 60分 なのだ。', read: 'ひとまわりで ろくじゅっぷん。みじかい はりも さんから よんに すすんだのだ。いちじかんは ろくじゅっぷん なのだ。' } },
+      { t: 'say', line: { text: '1時間は 60分。だから 1時間20分は、60分と 20分で 80分 なのだ。', read: 'いちじかんは ろくじゅっぷん。だから いちじかん にじゅっぷんは、ろくじゅっぷんと にじゅっぷんで ハチじゅっぷん なのだ。' },
+        vis: { k: 'ladder', dim: 'time' } },
+      { t: 'quiz', line: { text: '1時間は 何分？', read: 'いちじかんは なんぷん？' },
+        choices: ['60分', '100分', '10分'], answer: '60分',
+        again: { text: 'ながい はりが ひと回り すると 60分。それが 1時間 なのだ。', read: 'ながい はりが ひとまわり すると ろくじゅっぷん。それが いちじかん なのだ。' },
+        againVis: { k: 'clock', time: { h: 4, m: 0 }, label: '60分で ひと回り' } },
+      { t: 'quiz', line: { text: '90分は 何時間何分？', read: 'きゅうじゅっぷんは なんじかん なんぷん？' },
+        choices: ['1時間30分', '9時間', '1時間90分'], answer: '1時間30分',
+        again: { text: '60分で 1時間。のこりの 30分で、1時間30分 なのだ。', read: 'ろくじゅっぷんで いちじかん。のこりの さんじゅっぷんで、いちじかん さんじゅっぷん なのだ。' },
+        againVis: { k: 'ladder', dim: 'time' } },
+      { t: 'quiz', line: { text: '小学校の じゅぎょう 1回は どのくらい？', read: 'しょうがっこうの じゅぎょう いっかいは どのくらい？' },
+        choices: ['45分', '45時間'], answer: '45分',
+        again: { text: '45時間だと、1日より ずっと 長いのだ。じゅぎょうは 45分 なのだ。', read: 'よんじゅうごじかん だと、いちにちより ずっと ながいのだ。じゅぎょうは よんじゅうごふん なのだ。' } },
+    ],
+  },
+  {
+    id: 'clock-day',
+    world: 'clock',
+    emoji: '🌞',
+    title: '午前と 午後',
+    sub: '1日は 24時間',
+    steps: [
+      { t: 'say', line: { text: 'おひるの 12時を「正午」と 言うのだ。正午より 前が 午前、後が 午後 なのだ。', read: 'おひるの じゅうにじを しょうごと いうのだ。しょうごより まえが ごぜん、あとが ごご なのだ。' },
+        vis: { k: 'day', time: { h: 12, m: 0 }, label: '正午' } },
+      { t: 'say', line: { text: 'みじかい はりは、午前に ひと回り、午後に ひと回り。1日に 2回 回るのだ。', read: 'みじかい はりは、ごぜんに ひとまわり、ごごに ひとまわり。いちにちに にかい まわるのだ。' },
+        vis: { k: 'clock', time: { h: 12, m: 0 } } },
+      { t: 'say', line: { text: '午前が 12時間、午後が 12時間。あわせて 1日は 24時間 なのだ。', read: 'ごぜんが じゅうにじかん、ごごが じゅうにじかん。あわせて いちにちは にじゅうよじかん なのだ。' },
+        vis: { k: 'ladder', dim: 'time' } },
+      { t: 'quiz', line: { text: 'あさごはんを 食べる 7時は どっち？', read: 'あさごはんを たべる しちじは どっち？' },
+        vis: { k: 'clock', time: { h: 7, m: 0 } },
+        choices: ['午前7時', '午後7時'], answer: '午前7時',
+        again: { text: 'あさは 正午より 前。だから 午前 なのだ。', read: 'あさは しょうごより まえ。だから ごぜん なのだ。' },
+        againVis: { k: 'day', time: { h: 7, m: 0 }, label: 'あさの 7時' } },
+      { t: 'quiz', line: { text: '1日は 何時間？', read: 'いちにちは なんじかん？' },
+        choices: ['24時間', '12時間', '60時間'], answer: '24時間',
+        again: { text: '午前の 12時間と、午後の 12時間で 24時間 なのだ。', read: 'ごぜんの じゅうにじかんと、ごごの じゅうにじかんで、にじゅうよじかん なのだ。' },
+        againVis: { k: 'ladder', dim: 'time' } },
+      { t: 'quiz', line: { text: '午前10時から 2時間 たつと？', read: 'ごぜん じゅうじから にじかん たつと？' },
+        choices: ['正午', '午後2時', '午前8時'], answer: '正午',
+        again: { text: '10時から 1時間で 11時、2時間で 12時。おひるの 12時は 正午 なのだ。', read: 'じゅうじから いちじかんで じゅういちじ、にじかんで じゅうにじ。おひるの じゅうにじは しょうご なのだ。' },
+        againVis: { k: 'day', time: { h: 12, m: 0 }, label: '正午' } },
+    ],
+  },
+  {
+    id: 'length-mm',
+    world: 'length',
+    emoji: '📏',
+    title: '1 cm と 1 mm',
+    sub: 'ものさしの めもり',
+    steps: [
+      { t: 'say', line: { text: 'ものさしの 数字と 数字の あいだが 1 cm。「センチメートル」と 読むのだ。', read: 'ものさしの すうじと すうじの あいだが いちセンチメートル。センチメートルと よむのだ。' },
+        vis: { k: 'ruler', from: 0, to: 50, start: 10, end: 20, item: '1 cm' } },
+      { t: 'say', line: { text: '1 円玉の はばは、ちょうど 2 cm なのだ。', read: 'いちえんだまの はばは、ちょうど にセンチメートル なのだ。' },
+        vis: { k: 'things', items: [{ thing: 'coin', label: '1 円玉（2 cm）' }] } },
+      { t: 'say', line: { text: '1 cm を 同じ 長さで 10こに わけた 1つが 1 mm。「ミリメートル」と 読むのだ。', read: 'いちセンチメートルを おなじ ながさで じゅっこに わけた ひとつが いちミリメートル。ミリメートルと よむのだ。' },
+        vis: { k: 'ruler', from: 0, to: 20, start: 10, end: 11, item: '' } },
+      { t: 'tape', line: { text: 'テープを 1 mm ずつ のばすのだ。1 cm に なるまで タップしてね。', read: 'テープを いちミリメートルずつ のばすのだ。いちセンチメートルに なるまで タップしてね。' },
+        unit: 'mm', target: 10,
+        done: { text: '1 mm が 10こで 1 cm。1 cm は 10 mm なのだ。', read: 'いちミリメートルが じゅっこで いちセンチメートル。いちセンチメートルは じゅうミリメートル なのだ。' } },
+      { t: 'quiz', line: { text: '1 cm は 何 mm？', read: 'いちセンチメートルは なんミリメートル？' },
+        choices: ['10 mm', '100 mm', '1 mm'], answer: '10 mm',
+        again: { text: 'さっき 1 mm ずつ 10かい のばしたら、1 cm に なったのだ。', read: 'さっき いちミリメートルずつ じゅっかい のばしたら、いちセンチメートルに なったのだ。' },
+        againVis: { k: 'ruler', from: 0, to: 20, start: 0, end: 10, item: '10 mm' } },
+      { t: 'quiz', line: { text: 'けしゴムの 長さは どのくらい？', read: 'けしゴムの ながさは どのくらい？' },
+        vis: { k: 'ruler', from: 0, to: 60, start: 0, end: 40, item: 'けしゴム' },
+        choices: ['4 cm くらい', '4 m くらい', '4 mm くらい'], answer: '4 cm くらい',
+        again: { text: 'ものさしの 数字が 4 まで。1 円玉 2つ ぶんで、4 cm くらい なのだ。', read: 'ものさしの すうじが よんまで。いちえんだま ふたつぶんで、よんセンチメートル くらい なのだ。' } },
+    ],
+  },
+  {
+    id: 'length-cmmm',
+    world: 'length',
+    emoji: '✏️',
+    title: '3 cm 5 mm って どういうこと？',
+    sub: 'cm と mm を あわせて はかろう',
+    steps: [
+      { t: 'say', line: { text: '3 cm と、あと 5 mm。あわせて「3 cm 5 mm」と 言うのだ。', read: 'さんセンチメートルと、あと ごミリメートル。あわせて、さんセンチメートル ごミリメートルと いうのだ。' },
+        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: 'テープ' } },
+      { t: 'tape', line: { text: '3 cm 7 mm に なるように のばして、「できた」を おしてね。', read: 'さんセンチメートル ななミリメートルに なるように のばして、できたを おしてね。' },
+        unit: 'mm', base: 30, target: 7, free: true,
+        done: { text: 'ぴったり 3 cm 7 mm なのだ！', read: 'ぴったり、さんセンチメートル ななミリメートル なのだ！' } },
+      { t: 'say', line: { text: '1 cm は 10 mm。だから 3 cm 5 mm は、30 mm と 5 mm で 35 mm なのだ。', read: 'いちセンチメートルは じゅうミリメートル。だから さんセンチメートル ごミリメートルは、さんじゅうミリメートルと ごミリメートルで、さんじゅうごミリメートル なのだ。' },
+        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: '35 mm' } },
+      { t: 'quiz', line: { text: '4 cm 2 mm は 何 mm？', read: 'よんセンチメートル にミリメートルは なんミリメートル？' },
+        choices: ['42 mm', '6 mm', '402 mm'], answer: '42 mm',
+        again: { text: '4 cm は 40 mm。40 mm と 2 mm で 42 mm なのだ。', read: 'よんセンチメートルは よんじゅうミリメートル。よんじゅうミリメートルと にミリメートルで、よんじゅうにミリメートル なのだ。' },
+        againVis: { k: 'ruler', from: 0, to: 50, start: 0, end: 42, item: '4 cm 2 mm' } },
+      { t: 'quiz', line: { text: '27 mm は 何 cm 何 mm？', read: 'にじゅうななミリメートルは なんセンチメートル なんミリメートル？' },
+        choices: ['2 cm 7 mm', '27 cm', '20 cm 7 mm'], answer: '2 cm 7 mm',
+        again: { text: '20 mm で 2 cm。のこりの 7 mm で、2 cm 7 mm なのだ。', read: 'にじゅうミリメートルで にセンチメートル。のこりの ななミリメートルで、にセンチメートル ななミリメートル なのだ。' },
+        againVis: { k: 'ruler', from: 0, to: 40, start: 0, end: 27, item: '27 mm' } },
+      { t: 'quiz', line: { text: '長いのは どっち？', read: 'ながいのは どっち？' },
+        choices: ['5 cm 1 mm', '48 mm'], answer: '5 cm 1 mm',
+        again: { text: '5 cm 1 mm は 51 mm。48 mm より 長いのだ。', read: 'ごセンチメートル いちミリメートルは、ごじゅういちミリメートル。よんじゅうハチミリメートルより ながいのだ。' },
+        againVis: { k: 'ruler', from: 0, to: 60, start: 0, end: 51, item: '51 mm' } },
+    ],
+  },
+  {
+    id: 'length-m',
+    world: 'length',
+    emoji: '📐',
+    title: '1 m は 何 cm？',
+    sub: 'テープを つないで みよう',
+    steps: [
+      { t: 'say', line: { text: '長い ものは m で はかるのだ。「メートル」と 読むのだ。', read: 'ながい ものは メートルで はかるのだ。メートルと よむのだ。' },
+        vis: { k: 'meter', cm: 100 } },
+      { t: 'tape', line: { text: '10 cm の テープを つないで いくのだ。1 m に なるまで タップしてね。', read: 'じゅっセンチメートルの テープを つないで いくのだ。いちメートルに なるまで タップしてね。' },
+        unit: 'cm10', target: 10,
+        done: { text: '10 cm が 10本で 100 cm。1 m は 100 cm なのだ。', read: 'じゅっセンチメートルが じゅっぽんで、ひゃくセンチメートル。いちメートルは ひゃくセンチメートル なのだ。' } },
+      { t: 'say', line: { text: '1 m 20 cm は、100 cm と 20 cm で 120 cm なのだ。', read: 'いちメートル にじゅっセンチメートルは、ひゃくセンチメートルと にじゅっセンチメートルで、ひゃくにじゅっセンチメートル なのだ。' },
+        vis: { k: 'meter', cm: 120 } },
+      { t: 'quiz', line: { text: '1 m は 何 cm？', read: 'いちメートルは なんセンチメートル？' },
+        choices: ['100 cm', '10 cm', '1000 cm'], answer: '100 cm',
+        again: { text: '10 cm の テープ 10本で 1 m に なったのだ。だから 100 cm なのだ。', read: 'じゅっセンチメートルの テープ じゅっぽんで いちメートルに なったのだ。だから ひゃくセンチメートル なのだ。' },
+        againVis: { k: 'meter', cm: 100 } },
+      { t: 'quiz', line: { text: '1 m 30 cm は 何 cm？', read: 'いちメートル さんじゅっセンチメートルは なんセンチメートル？' },
+        choices: ['130 cm', '31 cm', '103 cm'], answer: '130 cm',
+        again: { text: '1 m は 100 cm。100 cm と 30 cm で 130 cm なのだ。', read: 'いちメートルは ひゃくセンチメートル。ひゃくセンチメートルと さんじゅっセンチメートルで、ひゃくさんじゅっセンチメートル なのだ。' },
+        againVis: { k: 'meter', cm: 130 } },
+      { t: 'quiz', line: { text: 'えんぴつの 長さは どのくらい？', read: 'えんぴつの ながさは どのくらい？' },
+        choices: ['17 cm くらい', '17 m くらい', '17 mm くらい'], answer: '17 cm くらい',
+        again: { text: 'えんぴつは、30 cm の ものさしで はかれる 長さ。17 cm くらい なのだ。', read: 'えんぴつは、さんじゅっセンチメートルの ものさしで、ハカレル ながさ。じゅうななセンチメートル くらい なのだ。' } },
+      { t: 'quiz', line: { text: '学校の プールの 長さは どれ？', read: 'がっこうの プールの ながさは どれ？' },
+        choices: ['25 m', '25 cm'], answer: '25 m',
+        again: { text: '25 cm だと、30 cm の ものさしより みじかいのだ。プールは 25 m なのだ。', read: 'にじゅうごセンチメートル だと、さんじゅっセンチメートルの ものさしより みじかいのだ。プールは にじゅうごメートル なのだ。' } },
+    ],
+  },
 ];
 
 /** 読み上げる 文 ぜんぶ（音声を 作る・そろっているか 調べる） */
 export function lessonLines(): Line[] {
-  const out: Line[] = [...PRAISE, FREE_LESS, FREE_MORE, LESSON_END];
-  for (let n = 1; n <= 10; n++) {
-    out.push(countLine('dL', n), countLine('10mL', n));
-  }
+  const out: Line[] = [...PRAISE, FREE_LESS, FREE_MORE, FREE_LESS_GO, FREE_MORE_GO, LESSON_END];
   for (const l of LESSONS) {
     for (const s of l.steps) {
       out.push(s.line);
-      if (s.t === 'pour') out.push(s.done);
       if (s.t === 'quiz') out.push(s.again);
+      else if (s.t !== 'say') {
+        out.push(s.done);
+        for (let n = 1; n <= tapCap(s); n++) out.push(tapLine(s, n));
+      }
     }
   }
-  return out;
+  const seen = new Set<string>();
+  return out.filter((l) => !seen.has(l.text) && seen.add(l.text));
 }
+
+/** せかいの 名前・アイコン・れんしゅうの タブ */
+export const WORLD_INFO: Record<World, { name: string; emoji: string; practice: string }> = {
+  water: { name: '水の かさ', emoji: '💧', practice: 'cup' },
+  clock: { name: '時計', emoji: '⏰', practice: 'clock' },
+  length: { name: '長さ', emoji: '📏', practice: 'ruler' },
+};
 
 /** おわった レッスンで もらえる クリスタル（はじめての ときだけ） */
 export const LESSON_CRYSTALS = 3;
