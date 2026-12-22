@@ -206,7 +206,7 @@ function toolOf(step: TapStep): { pic: React.ReactNode; name: string; aria: stri
     const name = step.from === 'dL' ? '1 dL ます' : '10 mL の スプーン';
     return { pic: step.from === 'dL' ? <MasuDL fill={10} size={1.2} /> : <Spoon />, name, aria: `${name}で 入れる` };
   }
-  if (step.t === 'clock') return { pic: <span className="tool-emoji" aria-hidden="true">⏩</span>, name: '5分 すすめる', aria: 'ながい はりを 5分 すすめる' };
+  if (step.t === 'clock') return { pic: <span className="tool-emoji" aria-hidden="true">⏩</span>, name: '5分 すすめる', aria: '長い はりを 5分 すすめる' };
   if (step.unit === 'mm') return { pic: <span className="tool-emoji" aria-hidden="true">➕</span>, name: '1 mm のばす', aria: 'テープを 1 mm のばす' };
   return { pic: <span className="tool-tape" aria-hidden="true" />, name: '10 cm つなぐ', aria: '10 cm の テープを つなぐ' };
 }

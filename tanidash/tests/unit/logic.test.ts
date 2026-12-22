@@ -391,6 +391,8 @@ describe('ふりがな', () => {
     expect(yomi('ぎゅうにゅう 1本・3本')).toBe('ぎゅうにゅう 1本(ぽん)・3本(ぼん)');
     expect(yomi('1日は 24時間・お日さま')).toBe('1日(にち)は 24時間(じかん)・お日(ひ)さま');
     expect(yomi('ABC')).toBe('ABC');
+    expect(yomi('1分間・その 間・2時間後')).toBe('1分(ぷん)間(かん)・その 間(あいだ)・2時間(じかん)後(ご)');
+    expect(yomi('10こに 分けた・2年上・2通り・何ばい分・いくつ分')).toBe('10こに 分(わ)けた・2年上(ねんじょう)・2通り(とおり)・何(なん)ばい分(ぶん)・いくつ分(ぶん)');
     expect(furiPieces('日', '0')).toEqual([{ kanji: '日', yomi: 'にち' }]);
     expect(furiPieces('分', '3')).toEqual([{ kanji: '分', yomi: 'ぷん' }]);
   });
