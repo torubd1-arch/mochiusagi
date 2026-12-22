@@ -1,7 +1,7 @@
 // まなぶの 絵：ます・ものの 絵・タップして 入れる あそび（オリジナルの SVG）
 import { useEffect, useRef, useState } from 'react';
 import { sound } from '../audio/sound';
-import { clockAt, haiText, tapCap, tapeMm, tapReading, type LessonVis, type TapStep, type Thing } from '../learn/lessons';
+import { clockAt, haiText, overflow, tapCap, tapeMm, tapReading, type LessonVis, type TapStep, type Thing } from '../learn/lessons';
 import { nb } from './text';
 import { ClockFace, Ruler, VisualView } from './Visuals';
 
@@ -212,7 +212,7 @@ function toolOf(step: TapStep): { pic: React.ReactNode; name: string; aria: stri
 }
 
 function countText(step: TapStep, n: number): string {
-  if (step.t === 'pour') return n ? haiText(n) : '0';
+  if (step.t === 'pour') return overflow(step, n) ? 'あふれた！' : n ? haiText(n) : '0';
   if (step.t === 'clock') return `${n * 5}分 すすんだ`;
   return `${n}かい`;
 }
@@ -221,13 +221,14 @@ function countText(step: TapStep, n: number): string {
  * タップして くり返す あそび（ますで 入れる・時計の はりを すすめる・テープを のばす）。
  * onPour：タップした 回数（ふえた あと）を つたえる
  */
-export function PourPlay({ step, count, onPour, fx }: { step: TapStep; count: number; onPour: (n: number) => void; fx: (ms: number) => number }) {
+export function PourPlay({ step, count, onPour, fx, locked = false }: { step: TapStep; count: number; onPour: (n: number) => void; fx: (ms: number) => number; locked?: boolean }) {
   const cap = tapCap(step);
   // タップするたびに すぐ 1回 ふやす（はやく タップしても 数は へらない）。うごく 絵は その たびに やりなおす
   const [anim, setAnim] = useState(0);
   const timer = useRef(0);
   useEffect(() => () => window.clearTimeout(timer.current), []);
-  const full = count >= cap;
+  const full = count >= cap || locked;
+  const spill = overflow(step, count);
   const pour = () => {
     if (full) return;
     sound.unlock();
@@ -241,8 +242,9 @@ export function PourPlay({ step, count, onPour, fx }: { step: TapStep; count: nu
   let target: React.ReactNode = null;
   if (step.t === 'pour') {
     target = (
-      <div className="pour-target">
+      <div className={`pour-target ${spill ? 'spill' : ''}`}>
         <span key={anim} className="pour-stream" aria-hidden="true" />
+        {spill && <span className="spill-drops" aria-hidden="true">💦</span>}
         <div className="l-row tight">
           {Array.from({ length: step.base ?? 0 }, (_, i) => <MasuL key={i} fill={10} size={1.4} />)}
           {step.into === 'L' && <MasuL fill={count} size={1.4} />}
@@ -264,7 +266,7 @@ export function PourPlay({ step, count, onPour, fx }: { step: TapStep; count: nu
       <button type="button" className="btn pour-tool" onClick={pour} disabled={full} aria-label={tool.aria}>
         <span key={anim} className="pour-tool-pic">{tool.pic}</span>
         <span className="pour-tool-label">{nb(tool.name)}</span>
-        <span className="pour-tap">{full ? (step.t === 'pour' ? 'いっぱい！' : 'おしまい') : 'タップ'}</span>
+        <span className="pour-tap">{spill ? 'あふれた！' : full && !locked ? 'これ いじょうは むり' : 'タップ'}</span>
       </button>
       {target}
       <p className="pour-read" aria-live="polite">

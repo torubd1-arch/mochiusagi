@@ -40,12 +40,10 @@ export interface PourStep {
   from: 'dL' | '10mL';
   /** 入れる 先：1 L ます、1 dL ます、きゅうしょくの ぎゅうにゅうパック（2 dL） */
   into: 'L' | 'dL' | 'milk';
-  /** この 回数で ちょうど（free の ときは 自分で「できた」を おす） */
+  /** この 回数で ちょうど（自分で 「できた」を おす。入れすぎも できる） */
   target: number;
   /** 先に いっぱいに なっている 1 L ますの かず */
   base?: number;
-  /** 自分で とめる（入れすぎも できる） */
-  free?: boolean;
   /** できた ときの ひとこと */
   done: Line;
 }
@@ -61,10 +59,19 @@ export interface QuizStep {
   againVis?: LessonVis;
 }
 
+/** ききとり：話の あとに「いま 何て 言った？」（はじめて 見る ときだけ） */
+export interface ListenCheck {
+  /** 話の とおりの もの */
+  answer: string;
+  /** にているけど ちがう もの */
+  wrong: string;
+}
+
 export interface SayStep {
   t: 'say';
   line: Line;
   vis?: LessonVis;
+  check?: ListenCheck;
 }
 
 /** 時計の 長い はりを タップで 5分ずつ すすめる */
@@ -73,7 +80,6 @@ export interface ClockStep {
   line: Line;
   start: ClockTime;
   target: number;
-  free?: boolean;
   done: Line;
 }
 
@@ -85,7 +91,6 @@ export interface TapeStep {
   /** はじめの 長さ（mm） */
   base?: number;
   target: number;
-  free?: boolean;
   done: Line;
 }
 
@@ -112,12 +117,22 @@ export function capacity(into: PourStep['into']): number {
   return into === 'milk' ? 2 : 10;
 }
 
+/** 入れすぎ・すすめすぎの ゆとり（れんだで 正かいに ならない） */
+export const TAP_EXTRA = 3;
+
 /** タップできる 回数の 上限 */
 export function tapCap(s: TapStep): number {
-  if (s.t === 'pour') return capacity(s.into);
-  if (s.t === 'clock') return 12;
-  return 10;
+  if (s.t === 'pour') return capacity(s.into) + TAP_EXTRA;
+  return Math.max(s.t === 'clock' ? 12 : 10, s.target + TAP_EXTRA);
 }
+
+/** 入れものから あふれている */
+export function overflow(s: TapStep, n: number): boolean {
+  return s.t === 'pour' && n > capacity(s.into);
+}
+
+/** あふれた ときの ひとこと */
+export const OVERFLOW: Line = { text: 'あふれたのだ！', read: 'あふれたのだ！' };
 
 const clockText = (t: ClockTime) => `${t.h}時${t.m ? `${t.m}分` : ''}`;
 
@@ -147,6 +162,7 @@ export function tapeMm(s: TapeStep, n: number): number {
 export function tapReading(s: TapStep, n: number): string {
   if (s.t === 'clock') return clockText(clockAt(s, n));
   if (s.t === 'tape') return mmText(tapeMm(s, n), s.unit === 'cm10');
+  if (overflow(s, n)) return 'あふれた！';
   if (s.from === '10mL') return `${n * 10} mL`;
   if (s.into === 'L') {
     const base = s.base ?? 0;
@@ -172,6 +188,7 @@ export function countLine(from: PourStep['from'], n: number): Line {
 
 /** タップの たびに 言う ことば（時計は すすんだ 分、テープは 長さ） */
 export function tapLine(s: TapStep, n: number): Line {
+  if (overflow(s, n)) return OVERFLOW;
   if (s.t === 'pour') return countLine(s.from, n);
   if (s.t === 'clock') return { text: `${n * 5}分` };
   return { text: tapReading(s, n) };
@@ -195,6 +212,26 @@ export function freeLines(s: TapStep): { less: Line; more: Line; reset: string }
   return s.t === 'pour' ? { less: FREE_LESS, more: FREE_MORE, reset: 'からに する' } : { less: FREE_LESS_GO, more: FREE_MORE_GO, reset: 'はじめに もどす' };
 }
 
+/** ききとりの 問い・まちがえた とき */
+export const CHECK_Q: Line = { text: 'いま ずんだもんは 何て 言った？', read: 'いま ずんだもんは なんて いった？' };
+export const CHECK_AGAIN: Line = { text: 'もう1回 よく きいてみるのだ。', read: 'もういっかい よく きいてみるのだ。' };
+
+/** 声に あわせて 文字を 色づける ための 区切り。w は 読む 長さの めやす */
+export function karaokeParts(text: string): { word: string; w: number }[] {
+  // ふつうの 空白だけで 区切る（nb で つないだ「1 L」などは わけない）
+  return text.split(/( +)/).filter((x) => x !== '').map((word) => {
+    if (/^ +$/.test(word)) return { word, w: 0 };
+    const kana = word
+      .replace(/(\d)/g, '$1$1')
+      .replace(/dL/g, 'デシリットル').replace(/mL/g, 'ミリリ').replace(/L/g, 'リットル')
+      .replace(/cm/g, 'センチ').replace(/mm/g, 'ミリ').replace(/m/g, 'メートル')
+      .replace(/[\u4E00-\u9FFF]/g, 'ああ')
+      .replace(/[「」『』？！?!]/g, '');
+    const pause = (word.match(/[、。？！]/g) ?? []).length * 2;
+    return { word, w: kana.replace(/[、。]/g, '').length + pause };
+  });
+}
+
 /** おわりの ひとこと */
 export const LESSON_END: Line = { text: 'よく できたのだ！ れんしゅうでも たしかめてみるのだ。' };
 
@@ -210,9 +247,11 @@ export const LESSONS: Lesson[] = [
       { t: 'say', line: { text: '水の かさは、同じ ますの 何ばい分 あるかで くらべられるのだ。', read: 'みずの かさは、おなじ ますの なんばいぶん あるかで くらべられるのだ。' },
         vis: { k: 'things', items: [{ thing: 'masuL', label: 'ます' }] } },
       { t: 'say', line: { text: 'かさの たんいに L が あるのだ。この ますに いっぱい 入る かさが 1 L。「1 リットル」と 読むのだ。', read: 'かさの たんいに リットルが あるのだ。この ますに いっぱい ハイル かさが いちリットル。いちリットルと よむのだ。' },
-        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }] } },
+        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }] },
+        check: { answer: '1 L ます いっぱいが 1 L', wrong: '1 L ます いっぱいが 1 dL' } },
       { t: 'say', line: { text: '大きい ぎゅうにゅうパック 1本が、1 L なのだ。', read: 'おおきい ぎゅうにゅうパック いっぽんが、いちリットル なのだ。' },
-        vis: { k: 'things', items: [{ thing: 'pack1L', label: '1 L' }, { thing: 'masuL', label: '1 L ます' }] } },
+        vis: { k: 'things', items: [{ thing: 'pack1L', label: '1 L' }, { thing: 'masuL', label: '1 L ます' }] },
+        check: { answer: '大きい パック 1本が 1 L', wrong: '大きい パック 1本が 10 L' } },
       { t: 'quiz', line: { text: '1 L ますで 3ばい 入った 水の かさは？', read: 'いちリットル ますで さんばい ハイッタ みずの かさは？' },
         vis: { k: 'masu', items: [1, 2, 3].map(() => ({ kind: 'L' as const, fill: 10 })) },
         choices: ['3 L', '1 L', '3 dL'], answer: '3 L',
@@ -241,15 +280,17 @@ export const LESSONS: Lesson[] = [
       { t: 'say', line: { text: '1 L ますで はかって、はしたが 出たら どうする？ 1 L より 少ない かさは dL で あらわすのだ。', read: 'いちリットル ますで はかって、はしたが でたら どうする？ いちリットルより すくない かさは、デシリットルで あらわすのだ。' },
         vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 4, label: '？' }] } },
       { t: 'say', line: { text: '1 L を 同じように 10こに 分けた 1こ ぶんが 1 dL。「1 デシリットル」と 読むのだ。', read: 'いちリットルを おなじように じゅっこに わけた いっこ ぶんが、いちデシリットル。いちデシリットルと よむのだ。' },
-        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'dL', fill: 10, label: '1 dL' }] } },
-      { t: 'pour', line: { text: '1 dL ますで、1 L ますに 入れてみるのだ。いっぱいに なるまで タップしてね。', read: 'いちデシリットル ますで、いちリットル ますに いれてみるのだ。いっぱいに なるまで タップしてね。' },
+        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'dL', fill: 10, label: '1 dL' }] },
+        check: { answer: '1 L を 10こに 分けた 1こ ぶんが 1 dL', wrong: '1 L を 2こに 分けた 1こ ぶんが 1 dL' } },
+      { t: 'pour', line: { text: '1 dL ますで、1 L ますに 入れてみるのだ。いっぱいに なったら「できた」を おしてね。', read: 'いちデシリットル ますで、いちリットル ますに いれてみるのだ。いっぱいに なったら、できたを おしてね。' },
         from: 'dL', into: 'L', target: 10,
         done: { text: '10ぱいで いっぱい！ 1 L は 10 dL なのだ。', read: 'じゅっぱいで いっぱい！ いちリットルは、じゅうデシリットル なのだ。' } },
       { t: 'say', line: { text: '1 dL ます 10ぱい ぶんが 1 L。1 L は 10 dL なのだ。', read: 'いちデシリットル ます じゅっぱい ぶんが いちリットル。いちリットルは、じゅうデシリットル なのだ。' },
         vis: { k: 'cups', count: 10, small: '1 dL', big: '1 L' } },
       { t: 'say', line: { text: '1 dL は、コップ 半分 くらいなのだ。', read: 'いちデシリットルは、コップ はんぶん くらいなのだ。' },
-        vis: { k: 'things', items: [{ thing: 'masuDL', label: '1 dL' }, { thing: 'cupHalf', label: 'コップ 半分' }] } },
-      { t: 'pour', line: { text: 'きゅうしょくの ぎゅうにゅうは、1 dL ますで 何ばい 入るかな？ ますを タップして 入れてみるのだ。', read: 'きゅうしょくの ぎゅうにゅうは、いちデシリットル ますで なんばい ハイルかな？ ますを タップして いれてみるのだ。' },
+        vis: { k: 'things', items: [{ thing: 'masuDL', label: '1 dL' }, { thing: 'cupHalf', label: 'コップ 半分' }] },
+        check: { answer: '1 dL は コップ 半分 くらい', wrong: '1 dL は バケツ 1ぱい くらい' } },
+      { t: 'pour', line: { text: 'きゅうしょくの ぎゅうにゅうは、1 dL ますで 何ばい 入るかな？ いっぱいに なったら「できた」を おしてね。', read: 'きゅうしょくの ぎゅうにゅうは、いちデシリットル ますで なんばい ハイルかな？ いっぱいに なったら、できたを おしてね。' },
         from: 'dL', into: 'milk', target: 2,
         done: { text: '2はいで いっぱい！ きゅうしょくの ぎゅうにゅうは 2 dL なのだ。', read: 'ニハイで いっぱい！ きゅうしょくの ぎゅうにゅうは、にデシリットル なのだ。' } },
       { t: 'quiz', line: { text: '1 L は 何 dL？', read: 'いちリットルは、なんデシリットル？' },
@@ -272,14 +313,16 @@ export const LESSONS: Lesson[] = [
     book: '2年上 10 水の かさ',
     steps: [
       { t: 'say', line: { text: '1 L ます いっぱいと、1 dL ます 3ばい。あわせて「1 L 3 dL」と 言うのだ。', read: 'いちリットル ます いっぱいと、いちデシリットル ます さんばい。あわせて、いちリットル さんデシリットルと いうのだ。' },
-        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 3, label: '3 dL' }] } },
+        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 3, label: '3 dL' }] },
+        check: { answer: 'あわせて 1 L 3 dL', wrong: 'あわせて 13 L' } },
       { t: 'pour', line: { text: '1 L 4 dL に なるように 入れて、「できた」を おしてね。', read: 'いちリットル よんデシリットルに なるように いれて、できたを おしてね。' },
-        from: 'dL', into: 'L', target: 4, base: 1, free: true,
+        from: 'dL', into: 'L', target: 4, base: 1,
         done: { text: 'ぴったり 1 L 4 dL なのだ！', read: 'ぴったり、いちリットル よんデシリットル なのだ！' } },
       { t: 'say', line: { text: '1 L は 10 dL。だから 1 L 3 dL は、10 dL と 3 dL で 13 dL なのだ。', read: 'いちリットルは じゅうデシリットル。だから いちリットル さんデシリットルは、じゅうデシリットルと さんデシリットルで、じゅうさんデシリットル なのだ。' },
         vis: { k: 'cups', count: 13, small: '1 dL', big: '1 L 3 dL' } },
       { t: 'say', line: { text: '1 L 3 dL と 13 dL は、同じ かさの 2通りの あらわし方 なのだ。長さの 3 cm 5 mm と 35 mm と にているのだ。', read: 'いちリットル さんデシリットルと じゅうさんデシリットルは、おなじ かさの ふたとおりの あらわしかた なのだ。ながさの さんセンチメートル ごミリメートルと、さんじゅうごミリメートルと にているのだ。' },
-        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 3, label: '3 dL' }] } },
+        vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 3, label: '3 dL' }] },
+        check: { answer: '1 L 3 dL と 13 dL は 同じ かさ', wrong: '1 L 3 dL と 13 dL は ちがう かさ' } },
       { t: 'quiz', line: { text: '1 L 5 dL は 何 dL？', read: 'いちリットル ごデシリットルは、なんデシリットル？' },
         vis: { k: 'masu', items: [{ kind: 'L', fill: 10, label: '1 L' }, { kind: 'L', fill: 5, label: '5 dL' }] },
         choices: ['15 dL', '6 dL', '105 dL'], answer: '15 dL',
@@ -304,14 +347,16 @@ export const LESSONS: Lesson[] = [
     book: '2年上 10 水の かさ',
     steps: [
       { t: 'say', line: { text: '1 dL より 少ない かさは mL で あらわすのだ。「ミリリットル」と 読むのだ。', read: 'いちデシリットルより すくない かさは、ミリリットルで あらわすのだ。ミリリットルと よむのだ。' },
-        vis: { k: 'things', items: [{ thing: 'spoon', label: '10 mL の スプーン' }, { thing: 'masuDL', label: '1 dL ます' }] } },
-      { t: 'pour', line: { text: '10 mL の スプーンで、1 dL ますに 入れてみるのだ。', read: 'じゅうミリリットルの スプーンで、いちデシリットル ますに いれてみるのだ。' },
+        vis: { k: 'things', items: [{ thing: 'spoon', label: '10 mL の スプーン' }, { thing: 'masuDL', label: '1 dL ます' }] },
+        check: { answer: '1 dL より 少ない かさは mL', wrong: '1 L より 多い かさは mL' } },
+      { t: 'pour', line: { text: '10 mL の スプーンで、1 dL ますに 入れてみるのだ。いっぱいに なったら「できた」を おしてね。', read: 'じゅうミリリットルの スプーンで、いちデシリットル ますに いれてみるのだ。いっぱいに なったら、できたを おしてね。' },
         from: '10mL', into: 'dL', target: 10,
         done: { text: '100 mL で いっぱい！ 1 dL は 100 mL なのだ。', read: 'ひゃくミリリットルで いっぱい！ いちデシリットルは、ひゃくミリリットル なのだ。' } },
       { t: 'say', line: { text: '1 dL は 100 mL。1 L は 10 dL だから、1000 mL なのだ。', read: 'いちデシリットルは ひゃくミリリットル。いちリットルは じゅうデシリットル だから、せんミリリットル なのだ。' },
         vis: { k: 'ladder' } },
       { t: 'say', line: { text: 'きゅうしょくの ぎゅうにゅうパックには「200 mL」と 書いて あるのだ。2 dL と 同じなのだ。', read: 'きゅうしょくの ぎゅうにゅうパックには、にひゃくミリリットルと かいて あるのだ。にデシリットルと おなじなのだ。' },
-        vis: { k: 'things', items: [{ thing: 'milk', label: '200 mL = 2 dL' }] } },
+        vis: { k: 'things', items: [{ thing: 'milk', label: '200 mL = 2 dL' }] },
+        check: { answer: '200 mL は 2 dL と 同じ', wrong: '200 mL は 20 dL と 同じ' } },
       { t: 'quiz', line: { text: '1 dL は 何 mL？', read: 'いちデシリットルは、なんミリリットル？' },
         choices: ['100 mL', '10 mL', '1000 mL'], answer: '100 mL',
         again: { text: '10 mL の スプーンで 10ぱい 入れたら いっぱいに なったのだ。だから 100 mL なのだ。', read: 'じゅうミリリットルの スプーンで じゅっぱい いれたら いっぱいに なったのだ。だから ひゃくミリリットル なのだ。' },
@@ -336,16 +381,18 @@ export const LESSONS: Lesson[] = [
     book: '2年上 2 時こくと 時間（1）',
     steps: [
       { t: 'say', line: { text: '時計には、みじかい はりと 長い はりが あるのだ。みじかい はりは「時」、長い はりは「分」を あらわすのだ。', read: 'とけいには、みじかい はりと ながい はりが あるのだ。みじかい はりは、ジ。ながい はりは ふんを あらわすのだ。' },
-        vis: { k: 'clock', time: { h: 3, m: 0 }, legend: true } },
+        vis: { k: 'clock', time: { h: 3, m: 0 }, legend: true },
+        check: { answer: 'みじかい はりは「時」を あらわす', wrong: 'みじかい はりは「分」を あらわす' } },
       { t: 'say', line: { text: '長い はりが 1目もり すすむ 時間を、1分間と 言うのだ。', read: 'ながい はりが ひとめもり すすむ じかんを、いっぷんかんと いうのだ。' },
         vis: { k: 'clock', time: { h: 3, m: 1 }, label: '1分間' } },
       { t: 'say', line: { text: '数字の 1 の ところで 5分、2 の ところで 10分。5、10、15 と 5ずつ 数えるのだ。', read: 'すうじの いちの ところで ごふん、にの ところで じゅっぷん。ご、じゅう、じゅうご と ごずつ かぞえるのだ。' },
         vis: { k: 'clock', time: { h: 3, m: 10 }, label: '3時10分' } },
-      { t: 'clock', line: { text: '長い はりを 5分ずつ すすめるのだ。6 の ところまで タップしてね。', read: 'ながい はりを ごふんずつ すすめるのだ。ろくの ところまで タップしてね。' },
+      { t: 'clock', line: { text: '長い はりを 5分ずつ すすめるのだ。6 の ところに きたら「できた」を おしてね。', read: 'ながい はりを ごふんずつ すすめるのだ。ろくの ところに きたら、できたを おしてね。' },
         start: { h: 3, m: 0 }, target: 6,
         done: { text: '6 の ところで 30分。3時30分 なのだ！', read: 'ろくの ところで さんじゅっぷん。さんじ さんじゅっぷん なのだ！' } },
       { t: 'say', line: { text: '3時や 3時30分のような ときを「時こく」、その 間を「時間」と 言うのだ。', read: 'さんじや、さんじ さんじゅっぷんの ような ときを、じこく。その あいだを、じかんと いうのだ。' },
-        vis: { k: 'clock', time: { h: 3, m: 30 }, label: '3時から 3時30分まで' } },
+        vis: { k: 'clock', time: { h: 3, m: 30 }, label: '3時から 3時30分まで' },
+        check: { answer: 'その 間を「時間」と 言う', wrong: 'その 間を「時こく」と 言う' } },
       { t: 'quiz', line: { text: '3時から 3時30分までの 時間は？', read: 'さんじから、さんじ さんじゅっぷんまでの じかんは？' },
         choices: ['30分間', '3時30分', '3分間'], answer: '30分間',
         again: { text: '長い はりが 30目もり すすんだのだ。だから 30分間。3時30分は 時こく なのだ。', read: 'ながい はりが さんじゅうめもり すすんだのだ。だから さんじゅっぷんかん。さんじ さんじゅっぷんは じこく なのだ。' },
@@ -361,7 +408,7 @@ export const LESSONS: Lesson[] = [
         again: { text: 'みじかい はりは 8 と 9 の 間 だから 8時。長い はりは 7 で 35分 なのだ。', read: 'みじかい はりは ハチと くの あいだ だから ハチじ。ながい はりは ななで さんじゅうごふん なのだ。' },
         againVis: { k: 'clock', time: { h: 8, m: 35 }, legend: true } },
       { t: 'clock', line: { text: '3時20分に なるように すすめて、「できた」を おしてね。', read: 'さんじ にじゅっぷんに なるように すすめて、できたを おしてね。' },
-        start: { h: 3, m: 0 }, target: 4, free: true,
+        start: { h: 3, m: 0 }, target: 4,
         done: { text: 'ぴったり 3時20分 なのだ！', read: 'ぴったり、さんじ にじゅっぷん なのだ！' } },
     ],
   },
@@ -374,12 +421,14 @@ export const LESSONS: Lesson[] = [
     book: '2年上 2 時こくと 時間（1）',
     steps: [
       { t: 'say', line: { text: '長い はりが ひと回り する 時間が、1時間 なのだ。', read: 'ながい はりが ひとまわり する じかんが、いちじかん なのだ。' },
-        vis: { k: 'clock', time: { h: 4, m: 0 } } },
-      { t: 'clock', line: { text: '3時から、長い はりを ひと回り させてみるのだ。タップしてね。', read: 'さんじから、ながい はりを ひとまわり させてみるのだ。タップしてね。' },
+        vis: { k: 'clock', time: { h: 4, m: 0 } },
+        check: { answer: 'ひと回り する 時間が 1時間', wrong: 'ひと回り する 時間が 1分' } },
+      { t: 'clock', line: { text: '3時から、長い はりを ひと回り させて、「できた」を おしてね。', read: 'さんじから、ながい はりを ひとまわり させて、できたを おしてね。' },
         start: { h: 3, m: 0 }, target: 12,
         done: { text: 'ひと回りで 60分間。みじかい はりも 3 から 4 に すすんだのだ。1時間は 60分間 なのだ。', read: 'ひとまわりで ろくじゅっぷんかん。みじかい はりも さんから よんに すすんだのだ。いちじかんは ろくじゅっぷんかん なのだ。' } },
       { t: 'say', line: { text: '1時間は 60分。だから 1時間20分は、60分と 20分で 80分 なのだ。', read: 'いちじかんは ろくじゅっぷん。だから いちじかん にじゅっぷんは、ろくじゅっぷんと にじゅっぷんで ハチじゅっぷん なのだ。' },
-        vis: { k: 'ladder', dim: 'time' } },
+        vis: { k: 'ladder', dim: 'time' },
+        check: { answer: '1時間20分は 80分', wrong: '1時間20分は 120分' } },
       { t: 'quiz', line: { text: '1時間は 何分？', read: 'いちじかんは なんぷん？' },
         choices: ['60分', '100分', '10分'], answer: '60分',
         again: { text: '長い はりが ひと回り すると 60分。それが 1時間 なのだ。', read: 'ながい はりが ひとまわり すると ろくじゅっぷん。それが いちじかん なのだ。' },
@@ -402,13 +451,15 @@ export const LESSONS: Lesson[] = [
     book: '2年上 2 時こくと 時間（1）',
     steps: [
       { t: 'say', line: { text: 'おひるの 12時を「正午」と 言うのだ。正午より 前が 午前、後が 午後 なのだ。', read: 'おひるの じゅうにじを しょうごと いうのだ。しょうごより まえが ごぜん、あとが ごご なのだ。' },
-        vis: { k: 'day', time: { h: 12, m: 0 }, label: '正午' } },
+        vis: { k: 'day', time: { h: 12, m: 0 }, label: '正午' },
+        check: { answer: 'おひるの 12時が 正午', wrong: 'よるの 12時が 正午' } },
       { t: 'say', line: { text: 'みじかい はりは、午前に ひと回り、午後に ひと回り。1日に 2回 回るのだ。', read: 'みじかい はりは、ごぜんに ひとまわり、ごごに ひとまわり。いちにちに にかい まわるのだ。' },
         vis: { k: 'clock', time: { h: 12, m: 0 } } },
       { t: 'say', line: { text: '午前が 12時間、午後が 12時間。あわせて 1日は 24時間 なのだ。', read: 'ごぜんが じゅうにじかん、ごごが じゅうにじかん。あわせて いちにちは にじゅうよじかん なのだ。' },
         vis: { k: 'ladder', dim: 'time' } },
       { t: 'say', line: { text: '1日の はじまりは 午前0時。おひるの 12時は「午後0時」とも 言うのだ。', read: 'いちにちの はじまりは ごぜん れいじ。おひるの じゅうにじは、ごご れいじとも いうのだ。' },
-        vis: { k: 'day', time: { h: 12, m: 0 }, label: '正午 ＝ 午後0時' } },
+        vis: { k: 'day', time: { h: 12, m: 0 }, label: '正午 ＝ 午後0時' },
+        check: { answer: '1日の はじまりは 午前0時', wrong: '1日の はじまりは 午前6時' } },
       { t: 'quiz', line: { text: 'あさごはんを 食べる 7時は どっち？', read: 'あさごはんを たべる しちじは どっち？' },
         vis: { k: 'clock', time: { h: 7, m: 0 } },
         choices: ['午前7時', '午後7時'], answer: '午前7時',
@@ -437,8 +488,9 @@ export const LESSONS: Lesson[] = [
     book: '2年下 16 時こくと 時間（2）',
     steps: [
       { t: 'say', line: { text: '「○分後の 時こく」は、時計の 長い はりを すすめると わかるのだ。', read: 'なんぷんごの じこくは、とけいの ながい はりを すすめると わかるのだ。' },
-        vis: { k: 'clock', time: { h: 10, m: 20 }, label: '午前10時20分' } },
-      { t: 'clock', line: { text: '午前10時20分から 30分後の 時こくは？ 長い はりを 30分 すすめてね。', read: 'ごぜん じゅうじ にじゅっぷんから、さんじゅっぷんごの じこくは？ ながい はりを さんじゅっぷん すすめてね。' },
+        vis: { k: 'clock', time: { h: 10, m: 20 }, label: '午前10時20分' },
+        check: { answer: '長い はりを すすめると わかる', wrong: 'みじかい はりを もどすと わかる' } },
+      { t: 'clock', line: { text: '午前10時20分から 30分後の 時こくは？ 長い はりを 30分 すすめて、「できた」を おしてね。', read: 'ごぜん じゅうじ にじゅっぷんから、さんじゅっぷんごの じこくは？ ながい はりを さんじゅっぷん すすめて、できたを おしてね。' },
         start: { h: 10, m: 20 }, target: 6,
         done: { text: '30分 すすめて 10時50分。午前10時50分 なのだ！', read: 'さんじゅっぷん すすめて じゅうじ ごじゅっぷん。ごぜん じゅうじ ごじゅっぷん なのだ！' } },
       { t: 'quiz', line: { text: '午前9時40分から 20分後の 時こくは？', read: 'ごぜん くじ よんじゅっぷんから、にじゅっぷんごの じこくは？' },
@@ -452,7 +504,8 @@ export const LESSONS: Lesson[] = [
         again: { text: '前の 時こくは、長い はりを もどすのだ。30分から 10分 もどして 8時20分 なのだ。', read: 'まえの じこくは、ながい はりを もどすのだ。さんじゅっぷんから じゅっぷん もどして、ハチじ にじゅっぷん なのだ。' },
         againVis: { k: 'clock', time: { h: 8, m: 20 }, label: '午前8時20分' } },
       { t: 'say', line: { text: '何時間後や 何時間前は、みじかい はりで 数えるのだ。1時間で 数字 1つ ぶん すすむのだ。', read: 'なんじかんごや なんじかんまえは、みじかい はりで かぞえるのだ。いちじかんで すうじ ひとつ ぶん すすむのだ。' },
-        vis: { k: 'day', time: { h: 9, m: 0 }, label: '午前9時' } },
+        vis: { k: 'day', time: { h: 9, m: 0 }, label: '午前9時' },
+        check: { answer: '何時間後は みじかい はりで 数える', wrong: '何時間後は 長い はりで 数える' } },
       { t: 'quiz', line: { text: '午後4時の 2時間前の 時こくは？', read: 'ごご よじの、にじかんまえの じこくは？' },
         choices: ['午後2時', '午後6時', '午前2時'], answer: '午後2時',
         again: { text: '4時から 1時間 もどると 3時、2時間 もどると 2時。午後2時 なのだ。', read: 'よじから いちじかん もどると さんじ、にじかん もどると にじ。ごご にじ なのだ。' },
@@ -478,12 +531,14 @@ export const LESSONS: Lesson[] = [
       { t: 'say', line: { text: '長さを はかる たんいに cm が あるのだ。ものさしの 数字と 数字の 間が 1 cm。「1 センチメートル」と 読むのだ。', read: 'ながさを はかる たんいに センチメートルが あるのだ。ものさしの すうじと すうじの あいだが いちセンチメートル。いちセンチメートルと よむのだ。' },
         vis: { k: 'ruler', from: 0, to: 50, start: 10, end: 20, item: '1 cm' } },
       { t: 'say', line: { text: '1 円玉の はばは、ちょうど 2 cm なのだ。', read: 'いちえんだまの はばは、ちょうど にセンチメートル なのだ。' },
-        vis: { k: 'things', items: [{ thing: 'coin', label: '1 円玉（2 cm）' }] } },
+        vis: { k: 'things', items: [{ thing: 'coin', label: '1 円玉（2 cm）' }] },
+        check: { answer: '1 円玉の はばは 2 cm', wrong: '1 円玉の はばは 2 mm' } },
       { t: 'say', line: { text: '長さは、1 cm の いくつ ぶんかで あらわせるのだ。1 cm が 4こ ぶんで 4 cm なのだ。', read: 'ながさは、いちセンチメートルの いくつ ぶんかで あらわせるのだ。いちセンチメートルが よんこ ぶんで、よんセンチメートル なのだ。' },
         vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 40, item: '4 cm' } },
       { t: 'say', line: { text: '1 cm を 同じ 長さで 10こに わけた 1つが 1 mm。「ミリメートル」と 読むのだ。', read: 'いちセンチメートルを おなじ ながさで じゅっこに わけた ひとつが いちミリメートル。ミリメートルと よむのだ。' },
-        vis: { k: 'ruler', from: 0, to: 20, start: 10, end: 11, item: '' } },
-      { t: 'tape', line: { text: 'テープを 1 mm ずつ のばすのだ。1 cm に なるまで タップしてね。', read: 'テープを いちミリメートルずつ のばすのだ。いちセンチメートルに なるまで タップしてね。' },
+        vis: { k: 'ruler', from: 0, to: 20, start: 10, end: 11, item: '' },
+        check: { answer: '1 cm を 10こに わけた 1つが 1 mm', wrong: '1 m を 10こに わけた 1つが 1 mm' } },
+      { t: 'tape', line: { text: 'テープを 1 mm ずつ のばすのだ。1 cm に なったら「できた」を おしてね。', read: 'テープを いちミリメートルずつ のばすのだ。いちセンチメートルに なったら、できたを おしてね。' },
         unit: 'mm', target: 10,
         done: { text: '1 mm が 10こで 1 cm。1 cm は 10 mm なのだ。', read: 'いちミリメートルが じゅっこで いちセンチメートル。いちセンチメートルは じゅうミリメートル なのだ。' } },
       { t: 'quiz', line: { text: '1 cm は 何 mm？', read: 'いちセンチメートルは なんミリメートル？' },
@@ -505,12 +560,14 @@ export const LESSONS: Lesson[] = [
     book: '2年上 6 長さ（1）',
     steps: [
       { t: 'say', line: { text: '3 cm と、あと 5 mm。あわせて「3 cm 5 mm」と 言うのだ。', read: 'さんセンチメートルと、あと ごミリメートル。あわせて、さんセンチメートル ごミリメートルと いうのだ。' },
-        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: 'テープ' } },
+        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: 'テープ' },
+        check: { answer: 'あわせて 3 cm 5 mm', wrong: 'あわせて 8 cm' } },
       { t: 'tape', line: { text: '3 cm 7 mm に なるように のばして、「できた」を おしてね。', read: 'さんセンチメートル ななミリメートルに なるように のばして、できたを おしてね。' },
-        unit: 'mm', base: 30, target: 7, free: true,
+        unit: 'mm', base: 30, target: 7,
         done: { text: 'ぴったり 3 cm 7 mm なのだ！', read: 'ぴったり、さんセンチメートル ななミリメートル なのだ！' } },
       { t: 'say', line: { text: '1 cm は 10 mm。だから 3 cm 5 mm は、30 mm と 5 mm で 35 mm なのだ。', read: 'いちセンチメートルは じゅうミリメートル。だから さんセンチメートル ごミリメートルは、さんじゅうミリメートルと ごミリメートルで、さんじゅうごミリメートル なのだ。' },
-        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: '35 mm' } },
+        vis: { k: 'ruler', from: 0, to: 50, start: 0, end: 35, item: '35 mm' },
+        check: { answer: '3 cm 5 mm は 35 mm', wrong: '3 cm 5 mm は 305 mm' } },
       { t: 'quiz', line: { text: '4 cm 2 mm は 何 mm？', read: 'よんセンチメートル にミリメートルは なんミリメートル？' },
         choices: ['42 mm', '6 mm', '402 mm'], answer: '42 mm',
         again: { text: '4 cm は 40 mm。40 mm と 2 mm で 42 mm なのだ。', read: 'よんセンチメートルは よんじゅうミリメートル。よんじゅうミリメートルと にミリメートルで、よんじゅうにミリメートル なのだ。' },
@@ -534,12 +591,14 @@ export const LESSONS: Lesson[] = [
     book: '2年下 18 長さ（2）',
     steps: [
       { t: 'say', line: { text: '100 cm を 1 m と 書いて、「1 メートル」と 読むのだ。m も 長さの たんい なのだ。', read: 'ひゃくセンチメートルを いちメートルと かいて、いちメートルと よむのだ。メートルも ながさの たんい なのだ。' },
-        vis: { k: 'meter', cm: 100 } },
-      { t: 'tape', line: { text: '10 cm の テープを つないで いくのだ。1 m に なるまで タップしてね。', read: 'じゅっセンチメートルの テープを つないで いくのだ。いちメートルに なるまで タップしてね。' },
+        vis: { k: 'meter', cm: 100 },
+        check: { answer: '100 cm を 1 m と 書く', wrong: '10 cm を 1 m と 書く' } },
+      { t: 'tape', line: { text: '10 cm の テープを つないで いくのだ。1 m に なったら「できた」を おしてね。', read: 'じゅっセンチメートルの テープを つないで いくのだ。いちメートルに なったら、できたを おしてね。' },
         unit: 'cm10', target: 10,
         done: { text: '10 cm が 10本で 100 cm。1 m は 100 cm なのだ。', read: 'じゅっセンチメートルが じゅっぽんで、ひゃくセンチメートル。いちメートルは ひゃくセンチメートル なのだ。' } },
       { t: 'say', line: { text: '1 m 20 cm は、100 cm と 20 cm で 120 cm なのだ。', read: 'いちメートル にじゅっセンチメートルは、ひゃくセンチメートルと にじゅっセンチメートルで、ひゃくにじゅっセンチメートル なのだ。' },
-        vis: { k: 'meter', cm: 120 } },
+        vis: { k: 'meter', cm: 120 },
+        check: { answer: '1 m 20 cm は 120 cm', wrong: '1 m 20 cm は 21 cm' } },
       { t: 'quiz', line: { text: '1 m は 何 cm？', read: 'いちメートルは なんセンチメートル？' },
         choices: ['100 cm', '10 cm', '1000 cm'], answer: '100 cm',
         again: { text: '10 cm の テープ 10本で 1 m に なったのだ。だから 100 cm なのだ。', read: 'じゅっセンチメートルの テープ じゅっぽんで いちメートルに なったのだ。だから ひゃくセンチメートル なのだ。' },
@@ -565,9 +624,11 @@ export const LESSONS: Lesson[] = [
     book: '2年下 18 長さ（2）',
     steps: [
       { t: 'say', line: { text: '長さは、同じ たんいの 数どうしを たしたり ひいたり できるのだ。', read: 'ながさは、おなじ たんいの かずどうしを たしたり ひいたり できるのだ。' },
-        vis: { k: 'meter', cm: 120 } },
+        vis: { k: 'meter', cm: 120 },
+        check: { answer: '同じ たんいの 数どうしを たす', wrong: 'ちがう たんいの 数どうしを たす' } },
       { t: 'say', line: { text: '1 m 20 cm と 50 cm を あわせると、cm どうしで 20 + 50 = 70。1 m 70 cm なのだ。', read: 'いちメートル にじゅっセンチメートルと、ごじゅっセンチメートルを あわせると、センチメートルどうしで、にじゅう たす ごじゅうは ななじゅう。いちメートル ななじゅっセンチメートル なのだ。' },
-        vis: { k: 'meter', cm: 170 } },
+        vis: { k: 'meter', cm: 170 },
+        check: { answer: 'あわせると 1 m 70 cm', wrong: 'あわせると 6 m 20 cm' } },
       { t: 'quiz', line: { text: '2 m 30 cm + 40 cm は？', read: 'にメートル さんじゅっセンチメートル たす よんじゅっセンチメートルは？' },
         choices: ['2 m 70 cm', '6 m 30 cm', '2 m 34 cm'], answer: '2 m 70 cm',
         again: { text: 'cm どうしで 30 + 40 = 70。m は そのままで 2 m 70 cm なのだ。', read: 'センチメートルどうしで、さんじゅう たす よんじゅうは ななじゅう。メートルは そのままで、にメートル ななじゅっセンチメートル なのだ。' } },
@@ -587,7 +648,7 @@ export const LESSONS: Lesson[] = [
 
 /** 読み上げる 文 ぜんぶ（音声を 作る・そろっているか 調べる） */
 export function lessonLines(): Line[] {
-  const out: Line[] = [...PRAISE, FREE_LESS, FREE_MORE, FREE_LESS_GO, FREE_MORE_GO, LESSON_END];
+  const out: Line[] = [...PRAISE, OVERFLOW, CHECK_Q, CHECK_AGAIN, FREE_LESS, FREE_MORE, FREE_LESS_GO, FREE_MORE_GO, LESSON_END];
   for (const l of LESSONS) {
     for (const s of l.steps) {
       out.push(s.line);

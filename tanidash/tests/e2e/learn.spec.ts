@@ -37,6 +37,8 @@ test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると
   await plain(page, '[data-lesson="water-l"] .lc-book').toContain('2年上 10 水の かさ');
   await page.locator('[data-lesson="water-dl"]').click();
   await expect(page.locator('.learn-say')).toContainText('dL');
+  // 声に あわせて ことばが 色づく
+  await expect(page.locator('.learn-say .karaoke .kw').first()).toBeVisible();
   // 声が 鳴る
   await page.waitForFunction(() => (window as unknown as { __voiceStarts: number }).__voiceStarts > 0);
   await expect(page.getByText('こえ：VOICEVOX:ずんだもん')).toBeVisible();
@@ -44,22 +46,33 @@ test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると
   await next(page).click();
   await next(page).click();
 
-  // タップして 入れる：いっぱいに なるまで「つぎへ」は おせない
+  // タップして 入れる：いっぱいに なっても 自分で 「できた！」を おすまで「つぎへ」は おせない
   await expect(next(page)).toBeDisabled();
   const tool = page.getByRole('button', { name: /ますで 入れる/ });
+  const done = page.getByRole('button', { name: 'できた！' });
   for (let k = 1; k <= 10; k++) {
     await tool.click();
     await expect(page.locator('.pour-amount')).toHaveText(k === 10 ? '1 L' : `${k} dL`.replace(' ', '\u00a0'));
   }
+  await expect(next(page)).toBeDisabled();
+  await done.click();
   await expect(tool).toBeDisabled();
   await expect(page.locator('.learn-msg')).toContainText('10 dL');
   await noHorizontalScroll(page);
   await next(page).click();
   await next(page).click();
   await next(page).click();
-  // ぎゅうにゅうパックは 2はいで いっぱい
+  // ぎゅうにゅうパック：れんだすると あふれて やりなおし。2はいで 「できた！」
+  for (let k = 0; k < 5; k++) await tool.click();
+  await expect(page.locator('.pour-amount')).toHaveText('あふれた！');
+  await expect(tool).toBeDisabled();
+  await done.click();
+  await expect(page.locator('.learn-msg')).toContainText('すぎたのだ');
+  await expect(next(page)).toBeDisabled();
+  await page.getByRole('button', { name: 'からに する' }).click();
   await tool.click();
   await tool.click();
+  await done.click();
   await expect(page.locator('.learn-msg')).toContainText('2 dL');
   await next(page).click();
 
@@ -143,6 +156,7 @@ test('時計：5分ずつ すすめて ひと回り → 1時間 = 60分 → 自�
     await plain(page, '.pour-count').toBe(`${k * 5}分 すすんだ`);
   }
   await plain(page, '.pour-amount').toBe('4時');
+  await page.getByRole('button', { name: 'できた！' }).click();
   await plain(page, '.learn-msg').toContain('60分');
   await expect(go5).toBeDisabled();
   await noHorizontalScroll(page);
@@ -153,6 +167,7 @@ test('時計：5分ずつ すすめて ひと回り → 1時間 = 60分 → 自�
   for (let k = 0; k < 3; k++) await next(page).click();
   for (let k = 0; k < 6; k++) await go5.click();
   await plain(page, '.pour-amount').toBe('3時30分');
+  await page.getByRole('button', { name: 'できた！' }).click();
   await next(page).click();
   // 時こくと 時間の ちがい
   await next(page).click();
@@ -188,6 +203,7 @@ test('長さ：1 mm ずつ のばして 1 cm、10 cm ずつ つないで 1 m', a
     await mm.click();
     await expect(page.locator('.pour-amount')).toHaveText(k === 10 ? '1\u00a0cm' : `${k}\u00a0mm`);
   }
+  await page.getByRole('button', { name: 'できた！' }).click();
   await expect(page.locator('.learn-msg')).toContainText('10 mm');
   await next(page).click();
   await choice(page, '1 mm').click();
@@ -210,6 +226,7 @@ test('長さ：1 mm ずつ のばして 1 cm、10 cm ずつ つないで 1 m', a
     await cm10.click();
     await expect(page.locator('.pour-amount')).toHaveText(k === 10 ? '1\u00a0m' : `${k * 10}\u00a0cm`);
   }
+  await page.getByRole('button', { name: 'できた！' }).click();
   await expect(page.locator('.meter-tape .seg')).toHaveCount(10);
   await expect(page.locator('.learn-msg')).toContainText('100 cm');
   await noHorizontalScroll(page);
@@ -232,5 +249,45 @@ test('長さ：自分で とめる（3 cm 7 mm）', async ({ page }) => {
   await expect(page.locator('.pour-amount')).toHaveText('3\u00a0cm 7\u00a0mm');
   await done.click();
   await expect(page.locator('.learn-msg')).toContainText('ぴったり');
+  await expect(next(page)).toBeEnabled();
+});
+
+test('話を 聞かずに とばせない：はじめて 見る だんは 5びょう（声が おわるまで）まつ・もどった だんは またない', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: /まなぶ/ }).click();
+  await page.locator('[data-lesson="water-l"]').click();
+  await expect(page.locator('.listen-hint')).toBeVisible();
+  await expect(next(page)).toBeDisabled();
+  await page.waitForTimeout(3000);
+  await expect(next(page)).toBeDisabled();
+  await expect(next(page)).toBeEnabled({ timeout: 30000 });
+  await expect(page.locator('.listen-hint')).toHaveCount(0);
+  await next(page).click();
+  await expect(next(page)).toBeDisabled();
+  await page.getByRole('button', { name: '◀ まえ' }).click();
+  await expect(next(page)).toBeEnabled();
+});
+
+test('ききとり：話の あとに「何て 言った？」。まちがえると もう1回 きく・正かいで つぎへ', async ({ page }) => {
+  await page.goto('./?e2e=1&check=1');
+  await page.getByRole('button', { name: /まなぶ/ }).click();
+  await page.locator('[data-lesson="water-l"]').click();
+  await next(page).click();
+  // 2つ目の 話に ききとりが ある
+  await plain(page, '.learn-say').toContain('何て 言った');
+  await expect(page.locator('.listen-check')).toBeVisible();
+  await expect(next(page)).toBeDisabled();
+  await page.locator('[data-check="1 L ます いっぱいが 1 dL"]').click();
+  await expect(page.locator('.listen-check .learn-msg.again')).toBeVisible();
+  await expect(page.locator('[data-check="1 L ます いっぱいが 1 dL"]')).toBeDisabled();
+  await expect(next(page)).toBeDisabled();
+  await page.locator('[data-check="1 L ます いっぱいが 1 L"]').click();
+  await expect(page.locator('.listen-check .learn-msg.good')).toBeVisible();
+  await expect(next(page)).toBeEnabled();
+  await noHorizontalScroll(page);
+  // もどってきた ときは 出さない
+  await next(page).click();
+  await page.getByRole('button', { name: '◀ まえ' }).click();
+  await expect(page.locator('.listen-check')).toHaveCount(0);
   await expect(next(page)).toBeEnabled();
 });

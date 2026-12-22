@@ -17,6 +17,20 @@ const buffers = new Map<string, Promise<AudioBuffer | null>>();
 let playing: AudioBufferSourceNode[] = [];
 let token = 0;
 
+/** 読み上げが はじまる ときの しらせ（まなぶの 文字を 声に あわせて 色づける） */
+export interface SpeakInfo {
+  text: string;
+  /** 声が 出はじめるまでの ミリびょう */
+  delayMs: number;
+  /** 声の 長さ（ミリびょう） */
+  durMs: number;
+}
+const listeners = new Set<(i: SpeakInfo) => void>();
+export function onSpeak(cb: (i: SpeakInfo) => void): () => void {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
+}
+
 function loadManifest(): Promise<Set<string> | null> {
   if (!manifest) {
     manifest = fetch('./voice/manifest.json')
@@ -77,7 +91,8 @@ async function speakPieces(pieces: Piece[]): Promise<boolean> {
   if (my !== token) return false;
   if (pieces.some((p, i) => p !== null && !bufs[i])) return false;
   if (io.ctx.state === 'suspended') await io.ctx.resume().catch(() => undefined);
-  let t = io.ctx.currentTime + 0.15;
+  const t0 = io.ctx.currentTime + 0.15;
+  let t = t0;
   sound.duck(true);
   for (let i = 0; i < pieces.length; i++) {
     const b = bufs[i];
@@ -93,6 +108,10 @@ async function speakPieces(pieces: Piece[]): Promise<boolean> {
     t += b.duration + GAP;
   }
   const end = playing[playing.length - 1];
+  if (end) {
+    const info: SpeakInfo = { text: pieces.filter((p): p is string => typeof p === 'string').join(''), delayMs: (t0 - io.ctx.currentTime) * 1000, durMs: Math.max(0, t - t0 - GAP) * 1000 };
+    for (const l of listeners) l(info);
+  }
   return new Promise((done) => {
     if (!end) {
       sound.duck(false);

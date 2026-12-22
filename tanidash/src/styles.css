@@ -387,6 +387,15 @@ figcaption { font-weight: 800; font-size: 18px; }
 .robot .flicker { animation: flicker 0.9s ease-in-out infinite alternate; transform-origin: 60px 100px; }
 .robot .eyes-pop { animation: twinkle 1.4s ease-in-out infinite; transform-origin: 60px 42px; }
 .robot-happy .rbody { animation: hop 0.9s ease-in-out infinite; }
+.robot .fall { animation: fall 3.6s linear infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
+.robot .whirl { animation: whirl 0.45s linear infinite; transform-origin: 60px -6px; }
+.robot .scan { animation: scan 1.6s ease-in-out infinite alternate; }
+.robot .glow { animation: glow 0.9s ease-in-out infinite alternate; }
+.robot .wave { animation: sway 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: left center; }
+@keyframes fall { 0% { transform: translateY(0) rotate(0deg); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateY(118px) rotate(220deg); opacity: 0; } }
+@keyframes whirl { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.15); } }
+@keyframes scan { from { transform: translateX(0); } to { transform: translateX(38px); } }
+@keyframes glow { from { opacity: 0.7; } to { opacity: 1; } }
 @keyframes twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.75); opacity: 0.6; } }
 @keyframes flap { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.08, 0.94); } }
 @keyframes sway { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(-6deg); } }
@@ -502,3 +511,25 @@ rt { font-size: 0.5em; font-weight: 600; line-height: 1; letter-spacing: 0; opac
 .pouring.tap-clock .pour-tool-pic, .pouring.tap-tape .pour-tool-pic { animation: tap-pop var(--pour-ms, 560ms) ease-out; }
 @keyframes tap-pop { 0% { transform: scale(1); } 30% { transform: scale(1.25); } 100% { transform: scale(1); } }
 .meter-tape .seg { transition: width 0.3s ease-out; }
+
+/* まなぶ：話を 聞くまで 「つぎへ」を まつ */
+.listen-hint { margin: 4px auto 0; text-align: center; font-size: 15px; font-weight: 700; color: #0f766e; display: grid; gap: 6px; justify-items: center; }
+.listen-bar { display: block; width: min(320px, 80%); height: 8px; border-radius: 4px; background: #ccfbf1; overflow: hidden; }
+.listen-bar > span { display: block; height: 100%; background: #14b8a6; transform-origin: left; animation: listen-fill linear forwards; }
+@keyframes listen-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+/* 入れすぎて あふれた */
+.pour-target.spill .masu { filter: drop-shadow(0 0 6px #38bdf8); }
+.spill-drops { position: absolute; bottom: -6px; right: 12%; font-size: 34px; animation: spill-shake 0.6s ease-in-out infinite alternate; }
+@keyframes spill-shake { from { transform: translateY(0) rotate(-8deg); } to { transform: translateY(4px) rotate(8deg); } }
+@media (prefers-reduced-motion: reduce) { .spill-drops { animation: none; } }
+/* うごきを へらす ときは、おちる・のぼる つぶを とめて 見えるように する */
+.reduced .robot .fall, .reduced .robot .rise { animation: none !important; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .robot .fall, .robot .rise { animation: none !important; opacity: 1; } }
+
+/* まなぶ：声に あわせて ことばを 色づける */
+.karaoke .kw { color: #94a3b8; animation: kw-on 0.35s ease-out forwards; }
+@keyframes kw-on { 0% { color: #94a3b8; background: transparent; } 40% { color: var(--ink, #0f172a); background: #fef08a; } 100% { color: var(--ink, #0f172a); background: transparent; } }
+/* ききとり */
+.learn-say.check-q { color: #0f766e; }
+.listen-check { display: grid; gap: 8px; justify-items: center; padding: 12px; border: 3px dashed #5eead4; border-radius: 18px; background: #f0fdfa; }
+.listen-check .lc-q { margin: 0; font-size: 18px; font-weight: 800; color: #0f766e; }
