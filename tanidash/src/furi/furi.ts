@@ -8,6 +8,7 @@ const WORDS: [string, string][] = [
   ['何時間', 'なんじかん'], ['時計', 'とけい'], ['時間', 'じかん'], ['何時', 'なんじ'], ['何回', 'なんかい'],
   ['午前', 'ごぜん'], ['午後', 'ごご'], ['正午', 'しょうご'], ['王国', 'おうこく'], ['円玉', 'えんだま'], ['回目', 'かいめ'],
   ['今日', 'きょう'], ['半分', 'はんぶん'], ['数字', 'すうじ'], ['小学校', 'しょうがっこう'], ['学校', 'がっこう'],
+  ['年上', 'ねんじょう'], ['年下', 'ねんげ'], ['計算', 'けいさん'], ['通り', 'とおり'],
 ];
 WORDS.sort((a, b) => b[0].length - a[0].length);
 
@@ -32,15 +33,15 @@ function hon(num: string): string {
 /** 1文字の よみ。num は 直前の数、before・after は 前後の文字 */
 function single(ch: string, num: string, before: string, after: string): string | null {
   switch (ch) {
-    case '分': return num ? fun(num) : 'ふん';
+    case '分': return num ? fun(num) : after === 'け' ? 'わ' : before === 'い' || before === 'つ' ? 'ぶん' : 'ふん';
     case '本': return num ? hon(num) : 'ほん';
     case '時': return 'じ';
     case '日': return num ? 'にち' : 'ひ';
     case '回': return 'るりっ'.includes(after) && !num ? 'まわ' : 'かい';
     case '何': return 'なん';
     case '前': return 'まえ';
-    case '後': return before === '分' ? 'ご' : 'あと';
-    case '間': return 'かん';
+    case '後': return before === '分' || before === '間' ? 'ご' : 'あと';
+    case '間': return before === '分' || before === '時' || num ? 'かん' : 'あいだ';
     case '数': return after === 'え' ? 'かぞ' : 'かず';
     case '正': return after === 'し' ? 'ただ' : 'せい';
     case '長': return 'なが';
@@ -69,6 +70,8 @@ function single(ch: string, num: string, before: string, after: string): string 
     case '右': return 'みぎ';
     case '昼': return 'ひる';
     case '目': return 'め';
+    case '線': return 'せん';
+    case '出': return 'で';
     case '中': return 'なか';
     case '上': return 'うえ';
     case '下': return 'した';

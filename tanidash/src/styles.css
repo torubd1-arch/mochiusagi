@@ -433,11 +433,12 @@ rt { font-size: 0.5em; font-weight: 600; line-height: 1; letter-spacing: 0; opac
 .menu-btn.learn { border-color: #0d9488; background: #f0fdfa; }
 .learn-lead { font-size: 19px; font-weight: 700; text-align: center; }
 .lesson-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 12px 0; }
-.lesson-card { display: grid; grid-template-columns: auto auto 1fr; grid-template-rows: auto auto auto; column-gap: 10px; text-align: left; align-items: center; padding: 14px; border-color: #0d9488; background: #f0fdfa; }
-.lesson-card .lc-no { grid-row: span 3; font-size: 22px; font-weight: 800; color: #0d9488; width: 36px; height: 36px; border-radius: 50%; background: #ccfbf1; display: grid; place-items: center; }
-.lesson-card .lc-emoji { grid-row: span 3; font-size: 40px; }
+.lesson-card { display: grid; grid-template-columns: auto auto 1fr; grid-template-rows: auto auto auto auto; column-gap: 10px; text-align: left; align-items: center; padding: 14px; border-color: #0d9488; background: #f0fdfa; }
+.lesson-card .lc-no { grid-row: span 4; font-size: 22px; font-weight: 800; color: #0d9488; width: 36px; height: 36px; border-radius: 50%; background: #ccfbf1; display: grid; place-items: center; }
+.lesson-card .lc-emoji { grid-row: span 4; font-size: 40px; }
 .lesson-card .lc-title { font-size: 20px; }
 .lesson-card .lc-sub { font-size: 14px; color: var(--ink-2); font-weight: 600; }
+.lesson-card .lc-book { font-size: 13px; color: #475569; font-weight: 600; }
 .lesson-card .lc-mark { font-size: 14px; font-weight: 700; color: #0f766e; }
 .lesson-card.done { background: #ecfdf5; border-color: #16a34a; }
 .lesson .page-top { margin-bottom: 8px; }

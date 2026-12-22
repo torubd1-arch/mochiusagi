@@ -35,6 +35,7 @@ export function Learn({ lesson }: { lesson?: string }) {
                   <span className="lc-emoji" aria-hidden="true">{l.emoji}</span>
                   <span className="lc-title">{nb(l.title)}</span>
                   <span className="lc-sub">{nb(l.sub)}</span>
+                  <span className="lc-book">📖 きょうかしょ {nb(l.book)}</span>
                   <span className="lc-mark">{ok ? '✅ できた' : `💎 ${LESSON_CRYSTALS}`}</span>
                 </button>
               );

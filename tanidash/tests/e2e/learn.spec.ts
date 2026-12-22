@@ -30,11 +30,13 @@ async function noHorizontalScroll(page: Page) {
   expect(over).toBeLessThanOrEqual(1);
 }
 
-test('1 L の レッスン：10ぱい 入れる → 問題（まちがえると 言いなおし）→ できた・クリスタル', async ({ page }) => {
+test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると 言いなおし）→ できた・クリスタル', async ({ page }) => {
   await page.getByRole('button', { name: /まなぶ/ }).click();
-  await expect(page.locator('.lesson-card')).toHaveCount(10);
-  await page.locator('[data-lesson="water-l"]').click();
-  await expect(page.locator('.learn-say')).toContainText('リットル');
+  await expect(page.locator('.lesson-card')).toHaveCount(12);
+  // きょうかしょの 単元の しるし
+  await plain(page, '[data-lesson="water-l"] .lc-book').toContain('2年上 10 水の かさ');
+  await page.locator('[data-lesson="water-dl"]').click();
+  await expect(page.locator('.learn-say')).toContainText('dL');
   // 声が 鳴る
   await page.waitForFunction(() => (window as unknown as { __voiceStarts: number }).__voiceStarts > 0);
   await expect(page.getByText('こえ：VOICEVOX:ずんだもん')).toBeVisible();
@@ -54,6 +56,12 @@ test('1 L の レッスン：10ぱい 入れる → 問題（まちがえると 
   await noHorizontalScroll(page);
   await next(page).click();
   await next(page).click();
+  await next(page).click();
+  // ぎゅうにゅうパックは 2はいで いっぱい
+  await tool.click();
+  await tool.click();
+  await expect(page.locator('.learn-msg')).toContainText('2 dL');
+  await next(page).click();
 
   // 問題：まちがえると 言いなおしと 絵。その こたえは もう えらべない
   await expect(next(page)).toBeDisabled();
@@ -64,22 +72,20 @@ test('1 L の レッスン：10ぱい 入れる → 問題（まちがえると 
   await choice(page, '10 dL').click();
   await expect(page.locator('.learn-msg.good')).toBeVisible();
   await next(page).click();
-  await choice(page, '1 L').click();
-  await next(page).click();
-  await choice(page, '200 L くらい').click();
+  await choice(page, '2 dL').click();
   await page.getByRole('button', { name: /おわり/ }).click();
 
   await expect(page.getByRole('heading', { name: 'できた！' })).toBeVisible();
   await expect(page.locator('.lesson-reward')).toHaveText('💎 ＋3');
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('tanidash.v1')!));
-  expect(saved.lessons).toEqual(['water-l']);
+  expect(saved.lessons).toEqual(['water-dl']);
   expect(saved.crystals).toBe(3);
 
   // 一覧に できた。2回目は クリスタルなし
   await page.getByRole('button', { name: /まなぶに もどる/ }).click();
   await expect(page.locator('.lesson-card.done')).toHaveCount(1);
   await page.getByRole('button', { name: '◀ もどる' }).click();
-  await expect(page.getByRole('button', { name: /まなぶ/ })).toContainText('1/10');
+  await expect(page.getByRole('button', { name: /まなぶ/ })).toContainText('1/12');
 });
 
 test('1 L 3 dL の レッスン：自分で とめる（少ない・入れすぎ → からに する → ぴったり）', async ({ page }) => {
@@ -131,7 +137,7 @@ test('時計：5分ずつ すすめて ひと回り → 1時間 = 60分 → 自�
   await page.getByRole('button', { name: /まなぶ/ }).click();
   await page.locator('[data-lesson="clock-hour"]').click();
   await next(page).click();
-  const go5 = page.getByRole('button', { name: 'ながい はりを 5分 すすめる' });
+  const go5 = page.getByRole('button', { name: '長い はりを 5分 すすめる' });
   for (let k = 1; k <= 12; k++) {
     await go5.click();
     await plain(page, '.pour-count').toBe(`${k * 5}分 すすんだ`);
@@ -147,6 +153,12 @@ test('時計：5分ずつ すすめて ひと回り → 1時間 = 60分 → 自�
   for (let k = 0; k < 3; k++) await next(page).click();
   for (let k = 0; k < 6; k++) await go5.click();
   await plain(page, '.pour-amount').toBe('3時30分');
+  await next(page).click();
+  // 時こくと 時間の ちがい
+  await next(page).click();
+  await choice(page, '3時30分').click();
+  await plain(page, '.learn-msg.again').toContain('時こく');
+  await choice(page, '30分間').click();
   await next(page).click();
   await choice(page, '4分').click();
   await plain(page, '.learn-msg.again').toContain('20分');
@@ -170,7 +182,7 @@ test('時計：5分ずつ すすめて ひと回り → 1時間 = 60分 → 自�
 test('長さ：1 mm ずつ のばして 1 cm、10 cm ずつ つないで 1 m', async ({ page }) => {
   await page.getByRole('button', { name: /まなぶ/ }).click();
   await page.locator('[data-lesson="length-mm"]').click();
-  for (let k = 0; k < 3; k++) await next(page).click();
+  for (let k = 0; k < 4; k++) await next(page).click();
   const mm = page.getByRole('button', { name: 'テープを 1 mm のばす' });
   for (let k = 1; k <= 10; k++) {
     await mm.click();
