@@ -525,3 +525,11 @@ rt { font-size: 0.5em; font-weight: 600; line-height: 1; letter-spacing: 0; opac
 /* うごきを へらす ときは、おちる・のぼる つぶを とめて 見えるように する */
 .reduced .robot .fall, .reduced .robot .rise { animation: none !important; opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .robot .fall, .robot .rise { animation: none !important; opacity: 1; } }
+
+/* まなぶ：声に あわせて ことばを 色づける */
+.karaoke .kw { color: #94a3b8; animation: kw-on 0.35s ease-out forwards; }
+@keyframes kw-on { 0% { color: #94a3b8; background: transparent; } 40% { color: var(--ink, #0f172a); background: #fef08a; } 100% { color: var(--ink, #0f172a); background: transparent; } }
+/* ききとり */
+.learn-say.check-q { color: #0f766e; }
+.listen-check { display: grid; gap: 8px; justify-items: center; padding: 12px; border: 3px dashed #5eead4; border-radius: 18px; background: #f0fdfa; }
+.listen-check .lc-q { margin: 0; font-size: 18px; font-weight: 800; color: #0f766e; }

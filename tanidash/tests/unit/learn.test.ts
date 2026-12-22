@@ -1,7 +1,7 @@
 // まなぶ：レッスンの 形・声が そろっているか・保存データ
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
-import { clockAt, countLine, haiText, lessonLines, LESSONS, tapCap, tapLine, tapReading, type ClockStep, type TapStep } from '../../src/learn/lessons';
+import { clockAt, countLine, haiText, karaokeParts, lessonLines, LESSONS, tapCap, tapLine, tapReading, type ClockStep, type TapStep } from '../../src/learn/lessons';
 import { pieceId } from '../../src/voice/speech';
 import { emptyData, validate } from '../../src/store/data';
 import { pourReading } from '../../src/ui/LearnVisuals';
@@ -51,6 +51,19 @@ describe('レッスン', () => {
     expect([1, 9, 10].map((n) => tapReading(mm, n))).toEqual(['1 mm', '9 mm', '1 cm']);
     expect([0, 7, 10].map((n) => tapReading(cmmm, n))).toEqual(['3 cm', '3 cm 7 mm', '4 cm']);
     expect([3, 10].map((n) => tapReading(m, n))).toEqual(['30 cm', '1 m']);
+  });
+  it('ききとり：答えと ちがう 方が ある・1つの レッスンに 1つ いじょう', () => {
+    for (const l of LESSONS) {
+      const checks = l.steps.flatMap((x) => (x.t === 'say' && x.check ? [x.check] : []));
+      expect(checks.length, l.id).toBeGreaterThanOrEqual(1);
+      for (const c of checks) expect(c.answer).not.toBe(c.wrong);
+    }
+  });
+  it('カラオケの 区切り：「1 L」は わけない・読む 長さで わりふる', () => {
+    const parts = karaokeParts('こんどは 1\u00a0L ます。');
+    expect(parts.map((p) => p.word)).toEqual(['こんどは', ' ', '1\u00a0L', ' ', 'ます。']);
+    expect(parts[1].w).toBe(0);
+    expect(parts[2].w).toBeGreaterThan(parts[4].w - 1);
   });
   it('読み（read）は ひらがな・カタカナ・記号だけ（たんいの 記号を 入れない）', () => {
     for (const l of lessonLines()) if (l.read) expect(l.read, l.text).not.toMatch(/[A-Za-z]/);

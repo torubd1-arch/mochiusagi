@@ -37,6 +37,8 @@ test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると
   await plain(page, '[data-lesson="water-l"] .lc-book').toContain('2年上 10 水の かさ');
   await page.locator('[data-lesson="water-dl"]').click();
   await expect(page.locator('.learn-say')).toContainText('dL');
+  // 声に あわせて ことばが 色づく
+  await expect(page.locator('.learn-say .karaoke .kw').first()).toBeVisible();
   // 声が 鳴る
   await page.waitForFunction(() => (window as unknown as { __voiceStarts: number }).__voiceStarts > 0);
   await expect(page.getByText('こえ：VOICEVOX:ずんだもん')).toBeVisible();
@@ -263,5 +265,29 @@ test('話を 聞かずに とばせない：はじめて 見る だんは 5び�
   await next(page).click();
   await expect(next(page)).toBeDisabled();
   await page.getByRole('button', { name: '◀ まえ' }).click();
+  await expect(next(page)).toBeEnabled();
+});
+
+test('ききとり：話の あとに「何て 言った？」。まちがえると もう1回 きく・正かいで つぎへ', async ({ page }) => {
+  await page.goto('./?e2e=1&check=1');
+  await page.getByRole('button', { name: /まなぶ/ }).click();
+  await page.locator('[data-lesson="water-l"]').click();
+  await next(page).click();
+  // 2つ目の 話に ききとりが ある
+  await plain(page, '.learn-say').toContain('何て 言った');
+  await expect(page.locator('.listen-check')).toBeVisible();
+  await expect(next(page)).toBeDisabled();
+  await page.locator('[data-check="1 L ます いっぱいが 1 dL"]').click();
+  await expect(page.locator('.listen-check .learn-msg.again')).toBeVisible();
+  await expect(page.locator('[data-check="1 L ます いっぱいが 1 dL"]')).toBeDisabled();
+  await expect(next(page)).toBeDisabled();
+  await page.locator('[data-check="1 L ます いっぱいが 1 L"]').click();
+  await expect(page.locator('.listen-check .learn-msg.good')).toBeVisible();
+  await expect(next(page)).toBeEnabled();
+  await noHorizontalScroll(page);
+  // もどってきた ときは 出さない
+  await next(page).click();
+  await page.getByRole('button', { name: '◀ まえ' }).click();
+  await expect(page.locator('.listen-check')).toHaveCount(0);
   await expect(next(page)).toBeEnabled();
 });

@@ -3,13 +3,13 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../app/ctx';
 import { sound } from '../audio/sound';
 import {
-  freeLines, LESSON_CRYSTALS, LESSON_END, LESSONS, PRAISE, tapLine, WORLD_INFO,
+  CHECK_AGAIN, CHECK_Q, freeLines, karaokeParts, LESSON_CRYSTALS, LESSON_END, LESSONS, PRAISE, tapLine, WORLD_INFO,
   type Lesson, type Line, type QuizStep, type World,
 } from '../learn/lessons';
 import { LessonVisual, PourPlay } from '../ui/LearnVisuals';
 import { Robot } from '../ui/Robot';
 import { nb } from '../ui/text';
-import { canSpeakLine, speakLine, stopSpeaking } from '../voice/player';
+import { canSpeakLine, onSpeak, speakLine, stopSpeaking } from '../voice/player';
 
 export function Learn({ lesson }: { lesson?: string }) {
   const { data, go } = useApp();
@@ -48,6 +48,43 @@ export function Learn({ lesson }: { lesson?: string }) {
   );
 }
 
+/** 声に あわせて ことばを じゅんに 色づける（カラオケ）。声が ないときは ふつうに 出す */
+function SayText({ text, play }: { text: string; play: { n: number; delayMs: number; durMs: number } | null }) {
+  const t = nb(text);
+  if (!play) return <>{t}</>;
+  const parts = karaokeParts(t);
+  const total = parts.reduce((a, p) => a + p.w, 0) || 1;
+  let acc = 0;
+  return (
+    <span key={play.n} className="karaoke">
+      {parts.map((p, k) => {
+        if (!p.w) return p.word;
+        const at = play.delayMs + (acc / total) * play.durMs;
+        acc += p.w;
+        return <span key={k} className="kw" style={{ animationDelay: `${Math.round(at)}ms` }}>{p.word}</span>;
+      })}
+    </span>
+  );
+}
+
+/** ききとり：「いま 何て 言った？」の 2たく */
+function ListenCheckView({ check, seed, ok, miss, praise, onPick }: { check: { answer: string; wrong: string }; seed: number; ok: boolean; miss: string[]; praise: string; onPick: (c: string) => void }) {
+  const choices = seed % 2 ? [check.answer, check.wrong] : [check.wrong, check.answer];
+  return (
+    <div className="listen-check">
+      <p className="lc-q">👂 ききとり</p>
+      <div className="learn-choices" role="group" aria-label="ききとり">
+        {choices.map((c) => (
+          <button key={c} type="button" data-check={c} disabled={miss.includes(c) || ok}
+            className={`btn choice ${ok && c === check.answer ? 'right' : ''} ${miss.includes(c) ? 'miss' : ''}`} onClick={() => onPick(c)}>{nb(c)}</button>
+        ))}
+      </div>
+      {ok && <p className="learn-msg good" role="status">⭕ {nb(praise)}</p>}
+      {!ok && miss.length > 0 && <p className="learn-msg again" role="status">{nb(CHECK_AGAIN.text)} 🔊</p>}
+    </div>
+  );
+}
+
 /** 0〜n-1 を まぜる（同じ 問題では 同じ ならび） */
 function shuffled<T>(xs: T[], seed: number): T[] {
   const a = [...xs];
@@ -63,7 +100,11 @@ function shuffled<T>(xs: T[], seed: number): T[] {
 /** 話を 聞かずに とばさないよう、はじめて 見る だんでは 「つぎへ」を すこし まつ（声が おわるまで・さいてい 5びょう）。E2E では またない */
 const LISTEN_MS = 5000;
 const VOICE_MAX_MS = 25000;
-const noWait = () => typeof location !== 'undefined' && location.search.includes('e2e=1');
+const testMode = () => typeof location !== 'undefined' && location.search.includes('e2e=1');
+/** テストでは またない（listen=1 の ときは ほんとうの うごきを ためす） */
+const noWait = () => testMode() && !location.search.includes('listen=1');
+/** テストでは ききとりを 出さない（check=1 / listen=1 の ときは 出す） */
+const noCheck = () => testMode() && !/(check|listen)=1/.test(location.search);
 
 function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const { data, update, go, fx } = useApp();
@@ -82,6 +123,13 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const [waited, setWaited] = useState(false);
   const [voiced, setVoiced] = useState(false);
   const heard = waited && voiced;
+  // カラオケ：いま 読んでいる 文と その 長さ
+  const [play, setPlay] = useState<{ text: string; n: number; delayMs: number; durMs: number } | null>(null);
+  useEffect(() => onSpeak((s) => setPlay((p) => ({ text: s.text, n: (p?.n ?? 0) + 1, delayMs: s.delayMs, durMs: s.durMs }))), []);
+  // ききとり：はじめて 見る だんで、話を 聞いた あとに 出す
+  const [checkFirst, setCheckFirst] = useState(false);
+  const [checkOk, setCheckOk] = useState(false);
+  const [checkMiss, setCheckMiss] = useState<string[]>([]);
 
   const say = (l: Line) => {
     if (voiceOn) void speakLine(l.text);
@@ -90,10 +138,14 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   // だんが かわったら 読む
   useEffect(() => {
     let alive = true;
-    const skip = noWait() || i < seen.current;
+    const revisit = i < seen.current;
+    const skip = noWait() || revisit;
     seen.current = Math.max(seen.current, i + 1);
     setWaited(skip);
     setVoiced(skip || !voiceOn);
+    setCheckFirst(!revisit && !noCheck());
+    setCheckOk(false);
+    setCheckMiss([]);
     const w = skip ? 0 : window.setTimeout(() => alive && setWaited(true), LISTEN_MS);
     const vmax = skip ? 0 : window.setTimeout(() => alive && setVoiced(true), VOICE_MAX_MS);
     void canSpeakLine(step.line.text).then((v) => alive && setCanVoice(v));
@@ -106,6 +158,11 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
     };
   }, [i, voiceOn, end, step.line.text]);
   useEffect(() => () => stopSpeaking(), []);
+
+  const askNow = step.t === 'say' && checkFirst && !!step.check && heard && !checkOk && checkMiss.length === 0;
+  useEffect(() => {
+    if (askNow && voiceOn) void speakLine(CHECK_Q.text);
+  }, [askNow, voiceOn]);
 
   const choices = useMemo(() => (step.t === 'quiz' ? shuffled(step.choices, seed + i * 7) : []), [step, seed, i]);
 
@@ -174,7 +231,9 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
   if (step.t === 'quiz') canNext = ok;
   const tap = step.t === 'pour' || step.t === 'clock' || step.t === 'tape' ? step : null;
   if (tap) canNext = ok;
-  canNext = canNext && heard;
+  const check = step.t === 'say' && checkFirst ? step.check : undefined;
+  const checking = !!check && heard && !checkOk;
+  canNext = canNext && heard && !(check && !checkOk);
 
   return (
     <div className="page learn lesson">
@@ -192,7 +251,11 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
           <circle cx="20" cy="34" r="7" fill="#4ade80" /><circle cx="32" cy="27" r="7" fill="#4ade80" /><circle cx="44" cy="20" r="6" fill="#4ade80" />
         </svg>
         <div className="bubble">
-          <p className="learn-say">{nb(step.line.text)}</p>
+          {checking ? (
+            <p className="learn-say check-q">{nb(CHECK_Q.text)}</p>
+          ) : (
+            <p className="learn-say"><SayText text={step.line.text} play={play && play.text === step.line.text ? play : null} /></p>
+          )}
           {canVoice && voiceOn && (
             <button type="button" className="btn small ghost voice-btn" aria-label="もういちど きく" onClick={() => { sound.unlock(); say(step.line); }}>🔊 きく</button>
           )}
@@ -200,7 +263,22 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
       </section>
 
       <section className="learn-body">
-        {step.t === 'say' && step.vis && <LessonVisual v={step.vis} />}
+        {step.t === 'say' && step.vis && !checking && <LessonVisual v={step.vis} />}
+        {check && heard && (
+          <ListenCheckView key={i} check={check} seed={seed + i} ok={checkOk} miss={checkMiss} praise={PRAISE[i % PRAISE.length].text} onPick={(c) => {
+            if (checkOk || checkMiss.includes(c)) return;
+            if (c === check.answer) {
+              sound.se('correct');
+              setCheckOk(true);
+              say(PRAISE[i % PRAISE.length]);
+            } else {
+              sound.se('wrong');
+              setCheckMiss([...checkMiss, c]);
+              stopSpeaking();
+              if (voiceOn) void speakLine(CHECK_AGAIN.text).then((done) => done && speakLine(step.line.text));
+            }
+          }} />
+        )}
 
         {tap && (
           <>
