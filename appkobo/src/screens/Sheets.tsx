@@ -431,6 +431,16 @@ function TriageSheet({ itemId, onClose }: { itemId: string; onClose: () => void 
   const [category, setCategory] = useState<IdeaCategory | null>(null);
   if (!item) return <Sheet title="振り分け" onClose={onClose}><p>このメモは もう 振り分け済みです。</p></Sheet>;
   const cur = updateInboxSafe(item, title, memo);
+  const changed = title !== item.title || memo !== item.memo;
+
+  // 振り分けずに、直した内容だけを 保存する
+  const save = () => {
+    if (!cur) return toast('タイトルを入れてください');
+    if (commit(() => rec('inbox', updateInbox(item, { title: cur.title, memo: cur.memo })))) {
+      toast('メモを保存しました');
+      onClose();
+    }
+  };
 
   const run = async () => {
     if (!cur) return toast('タイトルを入れてください');
@@ -465,7 +475,7 @@ function TriageSheet({ itemId, onClose }: { itemId: string; onClose: () => void 
     <Sheet
       title="振り分ける"
       onClose={onClose}
-      footer={<><button className="btn danger ghost" onClick={() => void remove()}>🗑️ 削除</button><span className="spacer" /><button className="btn" onClick={onClose}>あとで</button><button className="btn primary" disabled={!mode} onClick={() => void run()}>振り分ける</button></>}
+      footer={<><button className="btn danger ghost" onClick={() => void remove()}>🗑️ 削除</button><span className="spacer" /><button className="btn" onClick={onClose}>あとで</button><button className={`btn ${mode ? '' : 'primary'}`} disabled={!changed} onClick={save}>保存</button><button className="btn primary" disabled={!mode} onClick={() => void run()}>振り分ける</button></>}
     >
       <div className="form">
         <Field label="タイトル" htmlFor="tri-title"><input id="tri-title" value={title} onChange={(e) => setTitle(e.target.value)} /></Field>

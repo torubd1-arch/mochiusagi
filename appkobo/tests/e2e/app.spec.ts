@@ -173,6 +173,34 @@ test('受信箱 → 既存アプリのアイデア／新規構想／共通アイ
   await expect(page.locator('.common-row', { hasText: memoC })).toContainText('1 / 2 アプリ 完了');
 });
 
+test('受信箱のメモは 振り分けずに 直して 保存できる（読みこみ直しても 残る）', async ({ page }) => {
+  await login(page);
+  const before = uniq('直す前');
+  const after = uniq('直した後');
+  await page.goto('./#/inbox');
+  await page.getByLabel('ひらめいたこと').fill(before);
+  await page.getByRole('button', { name: '入れる' }).click();
+  await page.locator('.inbox-row', { hasText: before }).getByRole('button', { name: '振り分ける' }).click();
+  const save = page.locator('.sheet-foot').getByRole('button', { name: '保存' });
+  await expect(save).toBeDisabled();
+  await page.getByLabel('タイトル', { exact: true }).fill(after);
+  await page.getByLabel('メモ（そのまま引き継ぎます）').fill('あとから足した補足');
+  await save.click();
+  await expect(page.getByText('メモを保存しました')).toBeVisible();
+  await expect(page.locator('.sheet')).toHaveCount(0);
+  await synced(page);
+  await page.goto('./#/inbox');
+  await page.reload();
+  const row = page.locator('.inbox-row', { hasText: after });
+  await expect(row).toContainText('あとから足した補足');
+  await expect(page.locator('.inbox-row', { hasText: before })).toHaveCount(0);
+  // 後かたづけ
+  await row.getByRole('button', { name: '振り分ける' }).click();
+  await page.locator('.sheet-foot').getByRole('button', { name: /削除/ }).click();
+  await page.getByRole('button', { name: '削除する' }).click();
+  await expect(row).toHaveCount(0);
+});
+
 test('2台の端末で 同じデータ（画像も）／ほかのユーザーには 見えない', async ({ browser, page }) => {
   const app = uniq('同期アプリ');
   // 端末A：登録して 画像も つける
