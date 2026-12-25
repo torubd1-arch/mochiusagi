@@ -398,7 +398,9 @@ div.tile { cursor: default; }
 .sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 12px 4px 20px; }
 .sheet-head h2 { margin: 0; }
 .sheet-body { padding: 8px 20px 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
-.sheet-foot { display: flex; gap: 8px; padding: 10px 16px 12px; border-top: 1px solid var(--line); }
+.sheet-foot { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 16px 12px; border-top: 1px solid var(--line); }
+.sheet-foot .btn.primary:last-child { margin-left: auto; }
+@media (max-width: 430px) { .sheet-foot { gap: 6px; } .sheet-foot .btn { padding-inline: 12px; } }
 .form { display: flex; flex-direction: column; gap: 14px; }
 .field { display: flex; flex-direction: column; gap: 4px; }
 .field > label, .field > span { font-weight: 700; font-size: 0.88rem; }
