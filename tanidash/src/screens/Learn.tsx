@@ -6,6 +6,7 @@ import {
   CHECK_AGAIN, CHECK_Q, freeLines, karaokeParts, LESSON_CRYSTALS, LESSON_END, LESSONS, PRAISE, tapLine, WORLD_INFO,
   type Lesson, type Line, type QuizStep, type World,
 } from '../learn/lessons';
+import { LessonArt } from '../ui/LessonArt';
 import { LessonVisual, PourPlay } from '../ui/LearnVisuals';
 import { Robot } from '../ui/Robot';
 import { nb } from '../ui/text';
@@ -22,7 +23,6 @@ export function Learn({ lesson }: { lesson?: string }) {
         <button type="button" className="btn small ghost" onClick={() => go({ name: 'home' })}>◀ もどる</button>
         <h1>まなぶ</h1>
       </header>
-      <p className="learn-lead">ずんだもんと いっしょに たんいを 学ぼう。 どれからでも いいよ。</p>
       {(['water', 'clock', 'length'] as World[]).map((w) => (
         <section key={w} className="lesson-world">
           <h2>{WORLD_INFO[w].emoji} {WORLD_INFO[w].name}</h2>
@@ -30,20 +30,20 @@ export function Learn({ lesson }: { lesson?: string }) {
             {LESSONS.filter((l) => l.world === w).map((l, i) => {
               const ok = done.includes(l.id);
               return (
-                <button key={l.id} type="button" className={`btn lesson-card ${ok ? 'done' : ''}`} data-lesson={l.id} onClick={() => { sound.unlock(); go({ name: 'learn', lesson: l.id }); }}>
-                  <span className="lc-no">{i + 1}</span>
-                  <span className="lc-emoji" aria-hidden="true">{l.emoji}</span>
-                  <span className="lc-title">{nb(l.title)}</span>
-                  <span className="lc-sub">{nb(l.sub)}</span>
-                  <span className="lc-book">📖 きょうかしょ {nb(l.book)}</span>
-                  <span className="lc-mark">{ok ? '✅ できた' : `💎 ${LESSON_CRYSTALS}`}</span>
+                <button key={l.id} type="button" className={`btn lesson-card ${ok ? 'done' : ''}`} data-lesson={l.id} aria-label={`${l.title}${ok ? '（できた）' : ''}`} onClick={() => { sound.unlock(); go({ name: 'learn', lesson: l.id }); }}>
+                  <span className="lc-pic">
+                    <LessonArt id={l.id} world={w} />
+                    <span className="lc-buddy" aria-hidden="true"><Robot look={data.robot} size={104} mood="happy" /></span>
+                    <span className="lc-no">{i + 1}</span>
+                    <span className="lc-mark">{ok ? '✅ できた' : `💎 ${LESSON_CRYSTALS}`}</span>
+                  </span>
+                  <span className="lc-title">{nb(l.short)}</span>
                 </button>
               );
             })}
           </div>
         </section>
       ))}
-      <p className="hint">おわったら 「れんしゅう」でも たしかめてみよう</p>
     </div>
   );
 }
@@ -217,6 +217,7 @@ function LessonPlayer({ lesson }: { lesson: Lesson }) {
         <Robot look={data.robot} size={140} mood="happy" />
         <h1>できた！</h1>
         <p className="learn-say">{nb(LESSON_END.text)}</p>
+        <p className="hint lc-book">📖 きょうかしょ {nb(lesson.book)}</p>
         {end.crystals > 0 && <p className="lesson-reward">💎 ＋{end.crystals}</p>}
         <div className="row">
           <button type="button" className="btn primary" onClick={() => go({ name: 'practice', tab: WORLD_INFO[lesson.world].practice })}>🧪 れんしゅうで たしかめる</button>

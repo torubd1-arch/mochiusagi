@@ -33,8 +33,9 @@ async function noHorizontalScroll(page: Page) {
 test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると 言いなおし）→ できた・クリスタル', async ({ page }) => {
   await page.getByRole('button', { name: /まなぶ/ }).click();
   await expect(page.locator('.lesson-card')).toHaveCount(12);
-  // きょうかしょの 単元の しるし
-  await plain(page, '[data-lesson="water-l"] .lc-book').toContain('2年上 10 水の かさ');
+  // えらぶ 画面は 絵と みじかい 名前だけ
+  await expect(page.locator('[data-lesson="water-l"] .lc-art')).toBeVisible();
+  await plain(page, '[data-lesson="water-l"] .lc-title').toContain('1');
   await page.locator('[data-lesson="water-dl"]').click();
   await expect(page.locator('.learn-say')).toContainText('dL');
   // 声に あわせて ことばが 色づく
@@ -90,6 +91,7 @@ test('1 dL の レッスン：10ぱい 入れる → 問題（まちがえると
 
   await expect(page.getByRole('heading', { name: 'できた！' })).toBeVisible();
   await expect(page.locator('.lesson-reward')).toHaveText('💎 ＋3');
+  await plain(page, '.lesson-end .lc-book').toContain('きょうかしょ');
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('tanidash.v1')!));
   expect(saved.lessons).toEqual(['water-dl']);
   expect(saved.crystals).toBe(3);

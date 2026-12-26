@@ -106,6 +106,8 @@ export interface Lesson {
   world: World;
   emoji: string;
   title: string;
+  /** えらぶ 画面の みじかい 名前（文字を へらす） */
+  short: string;
   sub: string;
   /** 学校の きょうかしょ（学校図書 2年）の 単元 */
   book: string;
@@ -241,6 +243,7 @@ export const LESSONS: Lesson[] = [
     world: 'water',
     emoji: '🧃',
     title: '1 L って どのくらい？',
+    short: '1 L',
     sub: 'ますの 何ばい分かで はかろう',
     book: '2年上 10 水の かさ',
     steps: [
@@ -274,6 +277,7 @@ export const LESSONS: Lesson[] = [
     world: 'water',
     emoji: '🥛',
     title: '1 dL って どのくらい？',
+    short: '1 dL',
     sub: '1 L より 少ない かさ',
     book: '2年上 10 水の かさ',
     steps: [
@@ -309,6 +313,7 @@ export const LESSONS: Lesson[] = [
     world: 'water',
     emoji: '🫙',
     title: '1 L 3 dL って どういうこと？',
+    short: '1 L 3 dL',
     sub: 'L と dL を あわせて はかろう',
     book: '2年上 10 水の かさ',
     steps: [
@@ -343,6 +348,7 @@ export const LESSONS: Lesson[] = [
     world: 'water',
     emoji: '🥄',
     title: 'mL って なに？',
+    short: 'mL',
     sub: '1 dL より 少ない かさ',
     book: '2年上 10 水の かさ',
     steps: [
@@ -377,6 +383,7 @@ export const LESSONS: Lesson[] = [
     world: 'clock',
     emoji: '⏰',
     title: '長い はりと 1分間',
+    short: '1分',
     sub: '時こくと 時間の ちがい',
     book: '2年上 2 時こくと 時間（1）',
     steps: [
@@ -417,6 +424,7 @@ export const LESSONS: Lesson[] = [
     world: 'clock',
     emoji: '🕓',
     title: '1時間は 何分？',
+    short: '1時間',
     sub: '長い はりを ひと回り',
     book: '2年上 2 時こくと 時間（1）',
     steps: [
@@ -447,6 +455,7 @@ export const LESSONS: Lesson[] = [
     world: 'clock',
     emoji: '🌞',
     title: '午前と 午後',
+    short: '午前・午後',
     sub: '1日は 24時間',
     book: '2年上 2 時こくと 時間（1）',
     steps: [
@@ -484,6 +493,7 @@ export const LESSONS: Lesson[] = [
     world: 'clock',
     emoji: '⏱️',
     title: '何分後の 時こく？',
+    short: '何分後？',
     sub: '時計や 数の線で もとめよう',
     book: '2年下 16 時こくと 時間（2）',
     steps: [
@@ -525,6 +535,7 @@ export const LESSONS: Lesson[] = [
     world: 'length',
     emoji: '📏',
     title: '1 cm と 1 mm',
+    short: '1 mm',
     sub: 'ものさしの めもり',
     book: '2年上 6 長さ（1）',
     steps: [
@@ -556,6 +567,7 @@ export const LESSONS: Lesson[] = [
     world: 'length',
     emoji: '✏️',
     title: '3 cm 5 mm って どういうこと？',
+    short: '3 cm 5 mm',
     sub: 'cm と mm を あわせて はかろう',
     book: '2年上 6 長さ（1）',
     steps: [
@@ -587,6 +599,7 @@ export const LESSONS: Lesson[] = [
     world: 'length',
     emoji: '📐',
     title: '1 m は 何 cm？',
+    short: '1 m',
     sub: 'テープを つないで みよう',
     book: '2年下 18 長さ（2）',
     steps: [
@@ -620,6 +633,7 @@ export const LESSONS: Lesson[] = [
     world: 'length',
     emoji: '➕',
     title: '長さの 計算',
+    short: '長さの 計算',
     sub: '同じ たんいどうしで',
     book: '2年下 18 長さ（2）',
     steps: [
