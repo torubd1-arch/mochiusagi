@@ -563,12 +563,22 @@ function FxFront({ fx }: { fx: string }) {
         ))}
       </g>;
     }
-    case 'snow':
-      return <g fill="#fff" stroke="#bae6fd" strokeWidth="0.8">
-        {[[8, -8, 3, 0], [110, -12, 2.5, 0.9], [36, -16, 2, 1.8], [86, -6, 3, 2.7], [60, -14, 2.2, 3.4], [20, -20, 2, 1.2]].map(([x, y, r, d], k) => (
-          <circle key={k} className="fall" style={{ animationDelay: `${d}s` }} cx={x} cy={y} r={r} />
-        ))}
+    case 'snow': {
+      // 雪の けっしょう：6本の えだに 小さな えだ（白い ふちで 色の こい ロボットの 上でも 見える）
+      const arms = [0, 60, 120, 180, 240, 300].map((deg) => <path key={deg} transform={`rotate(${deg})`} d="M0 0 V-10 M0 -5.5 L-3.2 -8.5 M0 -5.5 L3.2 -8.5" />);
+      const flake = (x: number, y: number, r: number, d: number, move: 'fall' | 'twinkle') => (
+        <g key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${r / 10})`}>
+          <g className={move} style={{ animationDelay: `${d}s` }} fill="none" strokeLinecap="round" strokeLinejoin="round">
+            <g stroke="#fff" strokeWidth="4.6">{arms}</g>
+            <g stroke="#0ea5e9" strokeWidth="2.2">{arms}</g>
+          </g>
+        </g>
+      );
+      return <g>
+        {[[6, -8, 9, 0], [112, -10, 8, 1.2], [40, -12, 6, 2.4], [86, -8, 7, 3]].map(([x, y, r, d]) => flake(x, y, r, d, 'fall'))}
+        {[[5, 42, 10, 0], [115, 58, 9, 0.6], [110, 18, 7, 1.1], [10, 88, 7, 1.6]].map(([x, y, r, d]) => flake(x, y, r, d, 'twinkle'))}
       </g>;
+    }
     case 'thunder': {
       const b = (x: number, y: number, d: number) => (
         <g key={x} transform={`translate(${x} ${y})`}><path className="twinkle" style={{ animationDelay: `${d}s` }} d="M4 0 L-4 12 L1 12 L-3 24 L8 8 L2 8 L6 0 Z" fill="#facc15" stroke="#a16207" strokeWidth="1" strokeLinejoin="round" /></g>

@@ -1,7 +1,7 @@
 // たんいダッシュ！ Service Worker（ビルド時に生成。バージョンとプリキャッシュ一覧はビルドで埋め込む）
-const VERSION = '825e0ab64a8d';
+const VERSION = '6875fc8417fc';
 const CACHE = `tanidash-${VERSION}`;
-const FILES = ["./","assets/index-7-DLl9na.js","assets/index-BmztM4o4.css","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
+const FILES = ["./","assets/index-B2DWO7Q9.js","assets/index-BmztM4o4.css","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
