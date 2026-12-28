@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.6';
+const APP_VERSION = '1.6.1';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -1051,29 +1051,29 @@ function screenStats() {
   );
 }
 
-/** 「25%（2/8）」。対象の投がなければ「—」 */
+/** 「25% 2/8」（後ろは小さく）。対象の投がなければ「—」 */
 function rate(n, total) {
-  return total ? `${Math.round((n / total) * 100)}%（${n}/${total}）` : '—';
+  return total ? [`${Math.round((n / total) * 100)}%`, h('small', null, ` ${n}/${total}`)] : ['—'];
 }
 
 function statsList(rows) {
-  const item = (label, value) => h('div', null, h('dt', null, label), h('dd', null, value));
+  const item = (label, value) => h('div', null, h('dt', null, label), h('dd', null, ...[value].flat()));
   return h(
     'div',
-    { class: 'stack' },
+    { class: 'stack stat-list' },
     rows.length === 0 && h('p', { class: 'muted' }, 'まだ集計できる記録はありません。選手かチームの名前を入力して、ゲームを最後まで遊ぶと表示されます。'),
     rows.map((s) => h('section', { class: 'card stat-card' },
       h('div', { class: 'row' }, h('strong', { class: 'grow stat-name' }, s.name), h('span', { class: 'small muted' }, `${s.games}ゲーム・${s.throws}投`)),
       h('dl', { class: 'stat-grid' },
-        item('ブレイクの平均点', s.breaks ? `${(s.breakPoints / s.breaks).toFixed(1)}点（${s.breaks}回）` : '—'),
-        item('序盤の平均点', s.openingThrows ? `${(s.openingPoints / s.openingThrows).toFixed(1)}点` : '—'),
+        item('ブレイク平均', s.breaks ? [`${(s.breakPoints / s.breaks).toFixed(1)}点`, h('small', null, ` ${s.breaks}回`)] : '—'),
+        item('序盤平均', s.openingThrows ? `${(s.openingPoints / s.openingThrows).toFixed(1)}点` : '—'),
         item('上がり率', rate(s.finishes, s.finishThrows)),
         item('オーバー率', rate(s.overs, s.finishThrows)),
         item('ミス率', rate(s.misses, s.throws)),
         item('ファウル', `${s.fouls}回`),
       ),
     )),
-    h('p', { class: 'small muted' }, `ブレイクは各ゲームの最初の1投（最初に投げる人の1投目）です。ミスとファウルは0点で数えます。序盤は${L.FINISH_LINE - 1}点以下、終盤は${L.FINISH_LINE}点以上（残り12点以下）で投げた投です。上がり率は1投で50点にした割合、オーバー率は50点を超えた割合です。完了したゲームだけを数え、同じ名前は同じ人として合算します。選手名が空欄ならチーム名で数えます（どちらも空欄の投は含みません）。`),
+    h('p', { class: 'small muted' }, `ブレイク平均は、各ゲームの最初の1投（最初に投げる人の1投目）の平均点です。ミスとファウルは0点で数えます。序盤は${L.FINISH_LINE - 1}点以下、終盤は${L.FINISH_LINE}点以上（残り12点以下）で投げた投です。上がり率は1投で50点にした割合、オーバー率は50点を超えた割合です。完了したゲームだけを数え、同じ名前は同じ人として合算します。選手名が空欄ならチーム名で数えます（どちらも空欄の投は含みません）。`),
   );
 }
 
