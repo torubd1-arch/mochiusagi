@@ -1,6 +1,6 @@
 {
   "name": "molkky-score",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "private": true,
   "description": "モルとも（モルック計算ツール）",
   "type": "module",

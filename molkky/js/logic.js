@@ -270,7 +270,7 @@ function statsName(team, member) {
 
 /**
  * 個人ごとのスタッツ（完了ゲームのみ）。同じ名前は同じ人として合算し、投数の多い順に返す。
- * opening*: 投げる前が37点以下の投／finish*: 38点以上の投
+ * break*: ゲームの最初の1投（最初のチームの1人目）／opening*: 投げる前が37点以下の投／finish*: 38点以上の投
  */
 export function playerStats(games, throwsByGame) {
   const byName = new Map();
@@ -282,7 +282,7 @@ export function playerStats(games, throwsByGame) {
       if (!name) continue;
       let s = byName.get(name);
       if (!s) {
-        s = { name, gameIds: new Set(), throws: 0, misses: 0, fouls: 0, openingThrows: 0, openingPoints: 0, finishThrows: 0, finishes: 0, overs: 0 };
+        s = { name, gameIds: new Set(), throws: 0, misses: 0, fouls: 0, breaks: 0, breakPoints: 0, openingThrows: 0, openingPoints: 0, finishThrows: 0, finishes: 0, overs: 0 };
         byName.set(name, s);
       }
       s.gameIds.add(g.id);
@@ -290,6 +290,10 @@ export function playerStats(games, throwsByGame) {
       if (t.type === 'miss') s.misses += 1;
       if (t.type === 'footFault') s.fouls += 1;
       const points = t.type === 'score' ? t.earnedPoints : 0;
+      if (t.sequence === 1) {
+        s.breaks += 1;
+        s.breakPoints += points;
+      }
       if (t.scoreBefore < FINISH_LINE) {
         s.openingThrows += 1;
         s.openingPoints += points;
