@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-tonda",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "富田",
+  "kana": "とんだ",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "高槻市",
+  "lat": 34.83516,
+  "lng": 135.59271,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "寺内町で、14代将軍が誕生した"
+}

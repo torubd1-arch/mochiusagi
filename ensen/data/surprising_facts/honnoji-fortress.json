@@ -1,0 +1,17 @@
+{
+  "id": "honnoji-fortress",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "本能寺は、堀と石垣のある寺だった",
+  "body": "2007年の発掘調査で、本能寺の周りと内部に堀がめぐり、一部に石垣が積まれていたことが分かりました。火を受けて赤くなった瓦も見つかっています。",
+  "refs": [
+    "spot:honnoji-ato",
+    "battle:honnoji-no-hen"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hankyu-takatsuki-shi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-takatsuki-shi",
+  "catchcopy": "キリシタン大名・高山右近の城下",
+  "body": [
+    {
+      "h": "平地の城へ",
+      "p": "高槻市駅の南約800mに{{castle:takatsuki}}がありました。永禄12年（1569）、{{warlord:wada-koremasa}}が芥川山城から移って居城としました。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "h": "高山右近とキリシタンの城下",
+      "p": "天正元年（1573）からまもなく{{warlord:takayama-ukon}}が城主となり、城下に教会を建てました。三の丸跡からは、木棺やロザリオを納めたキリシタン墓地が見つかっています。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "h": "信長の攻撃と、消えた石垣",
+      "p": "天正6年（1578）、荒木村重の謀反で信長が高槻城を攻め、右近は降伏して城主を続けました。明治になると、石垣は鉄道を造る資材に使われました。",
+      "sources": [
+        {
+          "source": "takatsuki-castle-history"
+        },
+        {
+          "source": "takatsuki-joseki"
+        }
+      ]
+    }
+  ]
+}

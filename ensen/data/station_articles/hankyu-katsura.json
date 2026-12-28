@@ -1,0 +1,36 @@
+{
+  "id": "hankyu-katsura",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-katsura",
+  "catchcopy": "光秀に味方して勢力を失った革嶋氏の館",
+  "body": [
+    {
+      "h": "革嶋氏の館",
+      "p": "駅の南約400mの川島玉頭町に、国人の革嶋氏の{{castle:kawashima}}がありました。鎌倉時代に近衛家の代官としてこの地の荘園を管理し、室町時代に領主へ成長した一族です。発掘調査で、屋敷を四角く囲む堀や井戸が見つかりました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza253"
+        }
+      ]
+    },
+    {
+      "h": "光秀に味方した一族",
+      "p": "天正10年（1582）の{{battle:yamazaki}}で、革嶋氏は{{warlord:akechi-mitsuhide}}に味方して敗れ、一時勢力を失いました。江戸時代にはこの地に戻り、鎌倉時代からの古文書「革嶋家文書」を伝えました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza253"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の猶子が築いた離宮",
+      "p": "桂川のほとりの桂離宮は、はじめ{{warlord:toyotomi-hideyoshi}}の猶子になった八条宮智仁親王が基礎を築いたものです。",
+      "sources": [
+        {
+          "source": "wp-katsura-rikyu"
+        }
+      ]
+    }
+  ]
+}

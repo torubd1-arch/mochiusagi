@@ -1,0 +1,40 @@
+{
+  "id": "hankyu-ibaraki-shi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-ibaraki-shi",
+  "catchcopy": "中川清秀が整えた茨木城の城下町",
+  "body": [
+    {
+      "h": "駅の近くにあった茨木城",
+      "p": "茨木市駅の北西約600m、茨木小学校のあたりが{{castle:ibaraki}}の中心でした。元亀2年（1571）の白井河原の合戦で茨木氏が滅び、のちに{{warlord:nakagawa-kiyohide}}が城主となって、城下町も整えました。",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei"
+        },
+        {
+          "source": "ibaraki-koho-2210"
+        }
+      ]
+    },
+    {
+      "h": "城はなくなり、町が残った",
+      "p": "清秀のあとは{{warlord:katagiri-katsumoto}}らが城主となりました。江戸幕府の一国一城令で城は取り壊されましたが、町は在郷町として続きました。",
+      "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei"
+        }
+      ]
+    },
+    {
+      "h": "城の面影",
+      "p": "茨木小学校の正門は、茨木城の櫓門を復元したものです。茨木神社の東門は、城の搦手門を移したものと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ibaraki-koho-2210"
+        }
+      ]
+    }
+  ]
+}

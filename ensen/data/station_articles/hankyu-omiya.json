@@ -1,0 +1,45 @@
+{
+  "id": "hankyu-omiya",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-omiya",
+  "catchcopy": "本能寺は、変の前にも一度焼けていた",
+  "body": [
+    {
+      "h": "一つ前の本能寺",
+      "p": "駅の北約400m、六角大宮のあたりには、永享5年（1433）から{{spot:honnoji-ato-rokkaku|本能寺}}がありました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-ishibumi-honnoji2"
+        }
+      ]
+    },
+    {
+      "h": "応仁の乱より広く焼けた京都",
+      "p": "天文5年（1536）、京都で力を伸ばした法華宗を、延暦寺と近江の六角氏の軍勢が攻めました（天文法華の乱）。法華宗の寺は次々に焼かれ、下京のほぼ全域と上京の3分の1ほどが焼けたとされます。本能寺も焼け、堺へ逃れました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "wp-hokke-ikki"
+        }
+      ]
+    },
+    {
+      "h": "そして本能寺の変の地へ",
+      "p": "本能寺は天文14年（1545）ごろ京都に戻り、少し東の{{spot:honnoji-ato|油小路蛸薬師}}に再建されました。37年後、ここで{{battle:honnoji-no-hen}}が起こります。駅の北東約500mで、石碑が立っています。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-ishibumi-honnoji2"
+        }
+      ]
+    }
+  ]
+}

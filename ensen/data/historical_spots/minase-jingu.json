@@ -1,0 +1,40 @@
+{
+  "id": "minase-jingu",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "水無瀬神宮",
+  "kana": "みなせじんぐう",
+  "kind": "神社",
+  "address": "大阪府三島郡島本町広瀬3丁目10-24",
+  "lat": 34.884889,
+  "lng": 135.673083,
+  "background": [
+    {
+      "p": "後鳥羽上皇の水無瀬離宮の跡に、上皇に仕えた水無瀬信成・親成親子が仁治元年（1240）に御影堂を建てたのが始まりとされる。",
+      "sources": [
+        {
+          "source": "osaka-info-minase"
+        }
+      ]
+    },
+    {
+      "p": "境内で最も古い建物の客殿（重要文化財）は、豊臣秀吉が福島正則に命じて造営させたと伝えられる桃山建築。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-minase"
+        }
+      ]
+    }
+  ],
+  "visible_now": "客殿（桃山時代・重要文化財、内部は特別公開のときだけ）、茶室「燈心席」（重要文化財）",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "osaka-info-minase"
+    },
+    {
+      "source": "wp-minase-jingu"
+    }
+  ]
+}

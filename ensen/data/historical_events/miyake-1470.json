@@ -1,0 +1,19 @@
+{
+  "id": "miyake-1470",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1470,
+  "date_text": "文明2年（1470）",
+  "title": "三宅城が東軍に攻められる",
+  "description": "応仁・文明の乱で西軍方の{{castle:miyake}}が東軍に攻められた。大内政弘が城を守った家臣に感状を出している。",
+  "certainty": "fact",
+  "refs": [
+    "castle:miyake"
+  ],
+  "sources": [
+    {
+      "source": "ibaraki-miyake-kimura",
+      "locator": "p.28"
+    }
+  ]
+}

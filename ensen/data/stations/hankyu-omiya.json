@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-omiya",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "大宮",
+  "kana": "おおみや",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市中京区",
+  "lat": 35.003653,
+  "lng": 135.749515,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "本能寺は、変の前にも一度焼けていた"
+}

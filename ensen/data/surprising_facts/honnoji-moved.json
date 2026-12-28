@@ -1,0 +1,21 @@
+{
+  "id": "honnoji-moved",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "本能寺の変が起きたのは、今の本能寺ではない",
+  "body": "信長が討たれた本能寺は、今より1km以上西の油小路蛸薬師のあたりにありました（{{spot:honnoji-ato}}）。今の寺町の{{spot:honnoji}}は、9年後に秀吉の命令で移ったものです。",
+  "refs": [
+    "spot:honnoji-ato",
+    "spot:honnoji",
+    "station:hankyu-karasuma"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    },
+    {
+      "source": "kyoto-ishibumi-honnoji"
+    }
+  ]
+}

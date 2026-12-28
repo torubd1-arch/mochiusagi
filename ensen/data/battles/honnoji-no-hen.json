@@ -1,0 +1,73 @@
+{
+  "id": "honnoji-no-hen",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "本能寺の変",
+  "kana": "ほんのうじのへん",
+  "start": "天正10年（1582）6月2日",
+  "place": "山城国 京都 本能寺（京都市中京区）",
+  "sides": [
+    {
+      "name": "明智光秀",
+      "commanders": [
+        "warlord:akechi-mitsuhide"
+      ]
+    },
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "織田信忠"
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "6月2日の早朝、明智光秀が本能寺に滞在していた織田信長を急襲した。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        }
+      ]
+    },
+    {
+      "p": "当時の本能寺は周囲を堀で囲まれ、内部も堀で区切られ、一部には石垣が積まれていたことが発掘調査で分かっている。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "信長は自刃に追い込まれた。寺も焼け、跡地から赤く変色した瓦や焼けた壁土が出土している。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "光秀は勝龍寺城を拠点に、引き返してきた羽柴秀吉を迎え撃ち、山崎の戦いで敗れた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    },
+    {
+      "source": "kyoto-ishibumi-honnoji"
+    },
+    {
+      "source": "nagaokakyo-shoryuji"
+    }
+  ]
+}

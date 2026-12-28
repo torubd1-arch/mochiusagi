@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-karasuma",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "烏丸",
+  "kana": "からすま",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市下京区",
+  "lat": 35.0037,
+  "lng": 135.760375,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "本能寺の変の現場と、信長が許した教会"
+}

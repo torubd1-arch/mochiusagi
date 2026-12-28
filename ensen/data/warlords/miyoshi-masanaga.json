@@ -1,0 +1,54 @@
+{
+  "id": "miyoshi-masanaga",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "三好政長",
+  "kana": "みよしまさなが",
+  "aliases": [
+    "三好宗三"
+  ],
+  "born": "永正5年（1508）",
+  "died": "天文18年（1549）6月24日",
+  "career": [
+    {
+      "p": "細川晴元の側近として力をふるった三好氏の一族。同族の三好長慶と対立し、天文18年（1549）5月に三宅城へ入り、6月に江口城へ出陣した。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        },
+        {
+          "source": "wp-miyoshi-masanaga"
+        }
+      ]
+    },
+    {
+      "p": "天文18年（1549）6月24日、江口の戦いで討ち死にした。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    },
+    {
+      "p": "茶人としても知られる。政長が持っていた刀は「宗三左文字」と呼ばれ、のちに今川義元や織田信長の手に渡ったとされる。",
+      "sources": [
+        {
+          "source": "wp-miyoshi-masanaga"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "wp-miyoshi-masanaga"
+    }
+  ]
+}

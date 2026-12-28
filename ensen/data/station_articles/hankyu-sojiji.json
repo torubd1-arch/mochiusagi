@@ -1,0 +1,43 @@
+{
+  "id": "hankyu-sojiji",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-sojiji",
+  "catchcopy": "戦火で焼け、豊臣秀頼が建て直した寺の駅",
+  "body": [
+    {
+      "h": "砦になった札所",
+      "p": "駅の北西約400mに、駅名のもとになった{{spot:sojiji-ibaraki}}があります。西国三十三所第22番の札所です。戦国時代には織田信長の砦となり、茨木での合戦の兵火で焼けたとされます。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    },
+    {
+      "h": "豊臣秀頼の再建",
+      "p": "慶長8年（1603）、{{warlord:toyotomi-hideyori}}の命令で{{warlord:katagiri-katsumoto}}が奉行となり、伽藍が再建されました。このときの本堂が今も残っています。",
+      "sources": [
+        {
+          "source": "saikoku-sojiji"
+        },
+        {
+          "source": "japanheritage-sojiji"
+        }
+      ]
+    },
+    {
+      "h": "江口の戦いの前哨戦",
+      "p": "天文18年（1549）の{{battle:eguchi}}の前には、総持寺の近くの西河原で、三宅城から出た細川晴元方の香西氏と、三好長慶方の三好長逸らが戦い、香西方が敗れました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        }
+      ]
+    }
+  ]
+}

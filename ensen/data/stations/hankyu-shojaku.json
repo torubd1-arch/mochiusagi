@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-shojaku",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "正雀",
+  "kana": "しょうじゃく",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "摂津市",
+  "lat": 34.775497,
+  "lng": 135.545663,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "miyake-kunimura",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "三宅国村",
+  "kana": "みやけくにむら",
+  "residences": [
+    "castle:miyake"
+  ],
+  "career": [
+    {
+      "p": "三宅城を本拠とした摂津の国人。天文2年（1533）以降の活動が史料で確かめられ、翌年に本願寺の門徒となった。本願寺と細川晴元の講和を取り持っている。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.31-33"
+        }
+      ]
+    },
+    {
+      "p": "天文15年（1546）に細川氏綱に味方し、翌年、晴元方の軍勢に三宅城を攻められて城を明け渡した。天文17年（1548）には氏綱を立てた三好長慶に味方した。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.34"
+        }
+      ]
+    },
+    {
+      "p": "永禄5年（1562）、三宅出羽守が畠山方に味方したが敗れ、城を明け渡して浪人になったと軍記物は伝える。この出羽守が国村かどうかは確かめられていない。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35-36"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "wp-miyake-kunimura"
+    }
+  ]
+}

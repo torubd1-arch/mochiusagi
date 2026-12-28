@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-settsu-shi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "摂津市",
+  "kana": "せっつし",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "摂津市",
+  "lat": 34.786369,
+  "lng": 135.553684,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "三好長慶の弟たちが、敵の連絡を断った川辺"
+}

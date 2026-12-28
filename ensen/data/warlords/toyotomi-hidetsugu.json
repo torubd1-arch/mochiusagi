@@ -1,0 +1,38 @@
+{
+  "id": "toyotomi-hidetsugu",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "豊臣秀次",
+  "kana": "とよとみひでつぐ",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "born": "永禄11年（1568）",
+  "died": "文禄4年（1595）7月15日",
+  "career": [
+    {
+      "p": "豊臣秀吉の姉の長男で、関白になった。",
+      "sources": [
+        {
+          "source": "wp-toyotomi-hidetsugu"
+        }
+      ]
+    },
+    {
+      "p": "文禄4年（1595）7月、謀反を疑われて高野山に追放され、切腹した。首は京都の三条河原でさらされ、8月2日に妻子ら39人が処刑された。",
+      "sources": [
+        {
+          "source": "wp-zuisenji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-toyotomi-hidetsugu"
+    },
+    {
+      "source": "wp-zuisenji"
+    }
+  ]
+}

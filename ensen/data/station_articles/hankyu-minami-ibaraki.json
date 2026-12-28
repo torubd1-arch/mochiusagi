@@ -1,0 +1,53 @@
+{
+  "id": "hankyu-minami-ibaraki",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-minami-ibaraki",
+  "catchcopy": "何度も攻められた国人・三宅氏の城",
+  "body": [
+    {
+      "h": "三宅氏の本拠",
+      "p": "南茨木駅の南西約1.2km、蔵垣内のあたりに{{castle:miyake}}があったと推定されています。城主の三宅氏は摂津を代表する国人で、城は茨木城と並ぶ重要な拠点だったと考えられています。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.36"
+        }
+      ]
+    },
+    {
+      "h": "応仁の乱から続く攻防",
+      "p": "応仁・文明の乱では西軍方となり、東軍に攻められました。文明14年（1482）には細川政元らの軍に攻め落とされています。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.28"
+        }
+      ]
+    },
+    {
+      "h": "三宅国村と本願寺",
+      "p": "天文年間の城主{{warlord:miyake-kunimura}}は、本願寺の門徒となり、本願寺と細川晴元の講和を取り持ちました。のちに晴元と敵対し、天文16年（1547）に城を囲まれます。本願寺は攻め手と守り手の両方に贈り物をしました。国村は3月に城を明け渡しました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.31-34"
+        }
+      ]
+    },
+    {
+      "h": "消えた城",
+      "p": "永禄5年（1562）、三宅出羽守が三好氏と戦う畠山方につき、敗れて城を明け渡したと軍記物は伝えます。城がいつ廃されたかは、はっきりしません。今は蔵垣内公園などに石碑があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35-36"
+        },
+        {
+          "source": "wp-miyake-jo"
+        }
+      ]
+    }
+  ]
+}

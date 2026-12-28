@@ -1,0 +1,38 @@
+{
+  "id": "kaiden",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "開田城",
+  "kana": "かいでんじょう",
+  "address": "京都府長岡京市天神1丁目",
+  "lat": 34.923393,
+  "lng": 135.690247,
+  "castle_type": "館",
+  "builder": "中小路氏（伝）",
+  "role": [
+    {
+      "p": "西岡の国人だった中小路氏が築いたといわれる室町時代の城館。応仁の乱では西軍（畠山方）に味方して戦った記録が残る。",
+      "sources": [
+        {
+          "source": "nagaokakyo-tenjin-course"
+        }
+      ]
+    },
+    {
+      "p": "一辺およそ70m四方で、周囲に土塁と堀があった。さらに東へ延びていたとみられ、一帯は「城ノ内」と呼ばれた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-tenjin-course"
+        }
+      ]
+    }
+  ],
+  "current_state": "長岡京市の散策コース「天神コース」で紹介されている。",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索（天神一丁目）による代表点。土塁公園があるとの情報は検索結果だけで、ページを開いて確認していない。",
+  "sources": [
+    {
+      "source": "nagaokakyo-tenjin-course"
+    }
+  ]
+}

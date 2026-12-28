@@ -1,0 +1,27 @@
+{
+  "id": "katsuragawara-senshoji",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "桂川原の古戦場（川勝寺付近）",
+  "kana": "かつらがわらのこせんじょう",
+  "kind": "古戦場",
+  "address": "京都府京都市右京区西京極（川勝寺付近）",
+  "lat": 34.988726,
+  "lng": 135.718907,
+  "background": [
+    {
+      "p": "大永7年（1527）の桂川原の戦いで、細川高国方の武田元光が陣を置いた川勝寺のあたり。桂川を渡った三好勢がここを襲い、勝敗を決めた。",
+      "sources": [
+        {
+          "source": "wp-katsuragawara"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia「桂川原の戦い」が示す川勝寺周辺の地図の位置。戦場全体は鳥羽から鷺の森あたりまでの川沿いで、ここはその一部。",
+  "sources": [
+    {
+      "source": "wp-katsuragawara"
+    }
+  ]
+}

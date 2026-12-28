@@ -1,0 +1,66 @@
+{
+  "id": "miyake",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "三宅城",
+  "kana": "みやけじょう",
+  "address": "大阪府茨木市蔵垣内3丁目付近（推定地）",
+  "lat": 34.793173,
+  "lng": 135.557068,
+  "castle_type": "平城",
+  "builder": "三宅氏",
+  "abandoned": "不明（永禄5年・1562年ごろとする説がある）",
+  "lords": [
+    {
+      "warlord": "warlord:miyake-kunimura",
+      "period": "天文年間（1532〜1555）",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "摂津の有力な国人だった三宅氏の本拠。文明2年（1470）の書状に「三宅城」が見え、応仁・文明の乱では西軍方の城として東軍に攻められた。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.28"
+        }
+      ]
+    },
+    {
+      "p": "天文16年（1547）、細川晴元方に攻められて「外城」が落ち、のちに「本城」も明け渡した。このことから、内と外の二重の構えだった可能性がある。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.34"
+        }
+      ]
+    },
+    {
+      "p": "天文18年（1549）の江口の戦いでは、細川晴元がこの城に入った。三好政長が江口で敗れると、晴元は城を出て近江へ逃れた。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        }
+      ]
+    }
+  ],
+  "current_state": "地上に遺構はなく、推定地の蔵垣内公園と阪急京都線沿いに石碑がある。",
+  "remains": "なし（石碑のみ）",
+  "remains_exist": "なし",
+  "notes": "座標は Wikipedia の記事による推定地。発掘での確認はまだない。",
+  "sources": [
+    {
+      "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "wp-miyake-jo"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hankyu-settsu-shi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-settsu-shi",
+  "catchcopy": "三好長慶の弟たちが、敵の連絡を断った川辺",
+  "body": [
+    {
+      "h": "三宅城を足場にした細川晴元",
+      "p": "駅の北約800mのあたりに、国人の三宅氏の本拠{{castle:miyake}}があったと推定されています。天文18年（1549）の{{battle:eguchi}}では、細川晴元と{{warlord:miyoshi-masanaga}}がこの城を足場にしました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
+          "source": "wp-miyake-jo"
+        }
+      ]
+    },
+    {
+      "h": "川辺の陣が、勝敗を決めた",
+      "p": "政長が南の江口城へ出陣すると、{{warlord:miyoshi-nagayoshi}}の弟の十河一存と安宅冬康が、今の摂津市の別府付近に陣を張り、三宅城と江口の連絡を断ちました。孤立した政長は6月24日に討ち死にし、晴元は三宅城から近江へ逃れました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    }
+  ]
+}

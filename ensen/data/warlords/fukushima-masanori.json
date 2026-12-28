@@ -1,0 +1,31 @@
+{
+  "id": "fukushima-masanori",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "福島正則",
+  "kana": "ふくしままさのり",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "born": "永禄4年（1561）",
+  "died": "寛永元年（1624）7月13日",
+  "career": [
+    {
+      "p": "豊臣秀吉に命じられ、水無瀬神宮（島本町）の客殿を造営したと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-info-minase"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osaka-info-minase"
+    },
+    {
+      "source": "wp-fukushima-masanori"
+    }
+  ]
+}

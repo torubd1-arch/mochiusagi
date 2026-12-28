@@ -1,0 +1,18 @@
+{
+  "id": "mozume-refusal",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "挨拶に行かなかったら、殺された城主",
+  "body": "{{castle:mozume}}の物集女宗入は、新しい支配者の{{warlord:hosokawa-fujitaka}}に「先祖代々の領地だから、挨拶に行くいわれはない」と断り、勝龍寺城下で誘殺されたと伝えられます。",
+  "refs": [
+    "castle:mozume",
+    "warlord:hosokawa-fujitaka",
+    "station:hankyu-rakusaiguchi"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "muko-mozume"
+    }
+  ]
+}
