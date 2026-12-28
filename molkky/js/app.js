@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.4.0';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -953,6 +953,7 @@ function screenGameEnd() {
     h('section', { class: 'winner', role: 'status' },
       h('div', { class: 'big' }, `🏆 ${lookup.team(winner)} の勝利`),
       h('div', null, `終了理由：${F.END_REASON_LABEL[game.endReason]}`),
+      decidedLabel(game, ui.endBundle?.throwsByGame[game.id]) && h('div', null, `${decidedLabel(game, ui.endBundle.throwsByGame[game.id])}で決着`),
     ),
     game.endReason === 'lastSurvivor' &&
       h('p', { class: 'small' }, `他のチームがすべて失格したため、${lookup.team(winner)}の記録点を50点としました（投擲は追加していません）。`),
@@ -979,6 +980,12 @@ function screenGameEnd() {
     ),
     h('button', { class: 'btn btn-sm btn-ghost btn-block', type: 'button', onclick: goHome }, 'ホームへ（対戦は進行中のまま保存）'),
   );
+}
+
+/** 「8投目」。決着していないゲームは空文字 */
+function decidedLabel(game, throws) {
+  const n = L.decidedTurn(game, throws);
+  return n ? `${n}投目` : '';
 }
 
 function summaryTable(rows) {
@@ -1090,13 +1097,14 @@ function screenSessionDetail() {
       ? h('p', { class: 'muted' }, 'ゲームはありません。')
       : h('div', { class: 'table-wrap' },
         h('table', null,
-          h('thead', null, h('tr', null, h('th', null, 'ゲーム'), session.teams.map((t) => h('th', { class: 'name' }, t.name)), h('th', null, '状態'))),
+          h('thead', null, h('tr', null, h('th', null, 'ゲーム'), h('th', null, '決着'), session.teams.map((t) => h('th', { class: 'name' }, t.name)), h('th', null, '状態'))),
           h('tbody', null, games.map((g) => h('tr', {
             class: 'row-link', tabindex: '0', role: 'link', 'aria-label': `第${g.gameNumber}ゲームの詳細`,
             onclick: () => openGameDetail(session.id, g.id, 'sessionDetail'),
             onkeydown: (e) => { if (e.key === 'Enter') openGameDetail(session.id, g.id, 'sessionDetail'); },
           },
           h('td', null, `第${g.gameNumber}`),
+          h('td', null, decidedLabel(g, bundle.throwsByGame[g.id]) || '—'),
           session.teams.map((t) => {
             const r = (g.results || []).find((x) => x.teamId === t.id);
             return h('td', null, r ? `${r.finalRecordedScore}${r.isWinner ? ' 🏆' : ''}${r.eliminated ? '（失格）' : ''}` : '—');
