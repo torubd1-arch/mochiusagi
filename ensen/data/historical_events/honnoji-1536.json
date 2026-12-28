@@ -1,0 +1,21 @@
+{
+  "id": "honnoji-1536",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1536,
+  "date_text": "天文5年（1536）",
+  "title": "天文法華の乱で本能寺が焼ける",
+  "description": "延暦寺と六角氏の軍勢が京都の法華宗寺院を攻め、六角大宮にあった本能寺も焼けた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:honnoji-ato-rokkaku"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    },
+    {
+      "source": "wp-hokke-ikki"
+    }
+  ]
+}

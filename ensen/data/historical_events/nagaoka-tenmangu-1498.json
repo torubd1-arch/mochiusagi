@@ -1,0 +1,18 @@
+{
+  "id": "nagaoka-tenmangu-1498",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1498,
+  "date_text": "明応7年（1498）",
+  "title": "長岡天満宮の社殿が再建される",
+  "description": "応仁の乱で壊れた{{spot:nagaoka-tenmangu}}の社殿が建て直された。",
+  "certainty": "fact",
+  "refs": [
+    "spot:nagaoka-tenmangu"
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-tenjin-course"
+    }
+  ]
+}

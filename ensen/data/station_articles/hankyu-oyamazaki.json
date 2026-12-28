@@ -1,0 +1,42 @@
+{
+  "id": "hankyu-oyamazaki",
+  "status": "published",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-oyamazaki",
+  "catchcopy": "光秀と秀吉がぶつかった、天王山のふもと",
+  "body": [
+    {
+      "h": "山崎の戦い",
+      "p": "駅の一帯は、天正10年（1582）の{{battle:yamazaki}}の舞台です。{{warlord:akechi-mitsuhide}}と{{warlord:toyotomi-hideyoshi}}の軍勢が、円明寺川（今の小泉川）を挟んで戦ったとされます。",
+      "sources": [
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "h": "秀吉ゆかりの宝積寺",
+      "p": "駅の北西約500mの{{spot:hoshakuji}}には、秀吉が建てたとされる三重塔（重要文化財）と、秀吉が腰かけたという「出世石」があります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "oyamazaki-bunkazai"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "h": "天王山の城",
+      "p": "勝った秀吉は、駅の北約1.2kmの天王山の頂に{{castle:yamazaki}}を築きました。天守台跡や井戸跡が残っています。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
+}

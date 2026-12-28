@@ -1,0 +1,19 @@
+{
+  "id": "katsuragawara-1527",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1527,
+  "date_text": "大永7年（1527）2月",
+  "title": "桂川原の戦い",
+  "description": "{{warlord:hosokawa-takakuni}}が敗れ、将軍足利義晴とともに近江へ逃れた（{{battle:katsuragawara}}）。",
+  "certainty": "fact",
+  "refs": [
+    "battle:katsuragawara",
+    "spot:katsuragawara-senshoji"
+  ],
+  "sources": [
+    {
+      "source": "wp-katsuragawara"
+    }
+  ]
+}

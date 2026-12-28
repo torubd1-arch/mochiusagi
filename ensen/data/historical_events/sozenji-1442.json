@@ -1,0 +1,21 @@
+{
+  "id": "sozenji-1442",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1442,
+  "date_text": "嘉吉2年（1442）",
+  "title": "崇禅寺が将軍義教の菩提寺として再興される",
+  "description": "嘉吉の乱で討たれた将軍足利義教をとむらうため、細川持賢が{{spot:sozenji}}を再興した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:sozenji"
+  ],
+  "sources": [
+    {
+      "source": "wp-sozenji"
+    },
+    {
+      "source": "higashiyodogawa-map"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-ibaraki-shi",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "茨木市",
+  "kana": "いばらきし",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "茨木市",
+  "lat": 34.8165,
+  "lng": 135.57568,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "中川清秀が整えた茨木城の城下町"
+}

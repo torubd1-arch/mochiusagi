@@ -1,0 +1,29 @@
+{
+  "id": "hankyu-nishi-kyogoku",
+  "status": "published",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-nishi-kyogoku",
+  "catchcopy": "将軍が都を追われた、桂川原の戦い",
+  "body": [
+    {
+      "h": "桂川原の戦い",
+      "p": "大永7年（1527）2月、駅の西を流れる桂川の河原で、管領{{warlord:hosokawa-takakuni}}と、丹波の柳本賢治・阿波の三好勢が戦いました（{{battle:katsuragawara}}）。高国は川沿いに長く陣を敷き、12代将軍足利義晴も出陣しています。",
+      "sources": [
+        {
+          "source": "wp-katsuragawara"
+        }
+      ]
+    },
+    {
+      "h": "裏をかいた渡河",
+      "p": "三好勢は正面の主力を避けて川を渡り、川勝寺にいた武田元光の軍を襲いました（{{spot:katsuragawara-senshoji}}）。助けに向かった高国も敗れ、将軍とともに近江へ逃れます。幕府の役人たちまで都を離れました。",
+      "sources": [
+        {
+          "source": "wp-katsuragawara"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
+}

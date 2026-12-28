@@ -1,0 +1,45 @@
+{
+  "id": "honnoji-ato",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "本能寺跡（本能寺の変の地）",
+  "kana": "ほんのうじあと",
+  "kind": "寺院",
+  "address": "京都府京都市中京区油小路通蛸薬師下る",
+  "lat": 35.005944,
+  "lng": 135.753667,
+  "background": [
+    {
+      "p": "天文14年（1545）ごろから天正10年（1582）まで本能寺があった場所。六角・西洞院・蛸薬師・油小路の各通りに囲まれた寺域だった。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-ishibumi-honnoji"
+        }
+      ]
+    },
+    {
+      "p": "平成19年（2007）の発掘調査で、寺を囲む堀や石垣、火を受けて赤く変色した瓦、焼けた壁土が見つかった。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑（油小路通蛸薬師下る東側、蛸薬師通小川西南角）",
+  "notes": "座標は京都のいしぶみデータベース NA149（秒の値から計算）。",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    },
+    {
+      "source": "kyoto-ishibumi-honnoji"
+    },
+    {
+      "source": "kyoto-ishibumi-honnoji2"
+    }
+  ]
+}

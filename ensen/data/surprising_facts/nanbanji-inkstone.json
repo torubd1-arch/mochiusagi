@@ -1,0 +1,20 @@
+{
+  "id": "nanbanji-inkstone",
+  "status": "published",
+  "updated": "2026-12-28",
+  "title": "京都の街なかに、3階建ての教会があった",
+  "body": "{{spot:nanbanji-ato}}には、信長の時代に和風3階建ての教会がありました。跡地からは、キリスト教の儀式を刻んだ硯が出ています。",
+  "refs": [
+    "spot:nanbanji-ato",
+    "station:hankyu-karasuma"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-ishibumi-nanbanji"
+    },
+    {
+      "source": "kyoto-arc-leaflet42"
+    }
+  ]
+}

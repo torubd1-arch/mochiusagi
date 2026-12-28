@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-nagaoka-tenjin",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "長岡天神",
+  "kana": "ながおかてんじん",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "長岡京市",
+  "lat": 34.92488,
+  "lng": 135.69246,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "応仁の乱を戦った国人の館と、焼けた天神さん"
+}

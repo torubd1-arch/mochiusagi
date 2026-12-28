@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-takatsuki-shi",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "高槻市",
+  "kana": "たかつきし",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "高槻市",
+  "lat": 34.849825,
+  "lng": 135.623145,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "キリシタン大名・高山右近の城下"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hankyu-nishiyama-tennozan",
+  "status": "published",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-nishiyama-tennozan",
+  "catchcopy": "光秀の本陣だったかもしれない古墳",
+  "body": [
+    {
+      "h": "光秀の本陣はどこか",
+      "p": "駅の東約850mに、5世紀の大きな前方後円墳{{spot:igenoyama}}があります。天正10年（1582）の{{battle:yamazaki}}で、{{warlord:akechi-mitsuhide}}の本陣が置かれた可能性があるとされる場所です。一方、大山崎町は本陣の「御坊塚」を別の古墳（境野1号墳）と推定しています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-igenoyama"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "h": "光秀が退いた勝龍寺城",
+      "p": "駅の北東約1.3kmには{{castle:shoryuji}}跡があります。戦いに敗れた光秀が最期の夜を過ごした城です。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
+}

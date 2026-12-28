@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-nishi-muko",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "西向日",
+  "kana": "にしむこう",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "向日市",
+  "lat": 34.93994,
+  "lng": 135.70272,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

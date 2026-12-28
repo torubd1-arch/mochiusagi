@@ -1,0 +1,41 @@
+{
+  "id": "hankyu-kyoto-kawaramachi",
+  "status": "published",
+  "updated": "2026-12-28",
+  "station": "station:hankyu-kyoto-kawaramachi",
+  "catchcopy": "秀吉が移した本能寺と、秀次一族の悲劇",
+  "body": [
+    {
+      "h": "秀吉が移した本能寺",
+      "p": "駅の北約700mの{{spot:honnoji}}は、本能寺の変で焼けたあと、天正19年（1591）に{{warlord:toyotomi-hideyoshi}}の命令で移ってきた寺です。変の現場はここではなく、1km以上西にあります。境内には{{warlord:oda-nobunaga}}の供養塔があります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    },
+    {
+      "h": "寺町をつくった都市改造",
+      "p": "寺町に寺が集まっているのは、秀吉の都市改造で各地の寺が移されたためです。誓願寺も同じ天正19年に今の場所へ移りました。",
+      "sources": [
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    },
+    {
+      "h": "秀次一族の悲劇",
+      "p": "駅の北東約600m、木屋町の{{spot:zuisenji-kyoto}}は、{{warlord:toyotomi-hidetsugu}}と一族をとむらう寺です。文禄4年（1595）、秀次は謀反を疑われて切腹し、妻子ら39人が三条河原で処刑されました。のちに高瀬川を開いた角倉了以が、流されていた塚の石櫃を見つけて寺を建てました。",
+      "sources": [
+        {
+          "source": "wp-zuisenji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
+}

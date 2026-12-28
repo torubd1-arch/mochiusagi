@@ -1,0 +1,45 @@
+{
+  "id": "kunijima",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "柴島城",
+  "kana": "くにじまじょう",
+  "address": "大阪府大阪市東淀川区柴島",
+  "lat": 34.729419,
+  "lng": 135.513898,
+  "castle_type": "平城",
+  "role": [
+    {
+      "p": "神崎川と中津川に囲まれた中州「中島」にあった城。天文18年（1549）3月、三好長慶の軍が、三好政長方の細川晴賢がいたこの城を攻め落とした。続く江口の戦いの前哨戦にあたる。",
+      "sources": [
+        {
+          "source": "wp-kunijima-jo"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    },
+    {
+      "p": "長慶の弟の十河一存が築いたのではないかとも考えられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kunijima-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構は残らない。昭和3年（1928）に建てられた大阪市の石碑がある。周辺には「本丸」「城道」などの字名が残っていた。",
+  "remains": "なし（石碑のみ）",
+  "remains_exist": "なし",
+  "notes": "座標は Wikipedia の記事による石碑付近。城跡の中心はやや南との指摘がある。",
+  "sources": [
+    {
+      "source": "wp-kunijima-jo"
+    },
+    {
+      "source": "wp-eguchi-battle"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-katsura",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "桂",
+  "kana": "かつら",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市西京区",
+  "lat": 34.978703,
+  "lng": 135.703237,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "光秀に味方して勢力を失った革嶋氏の館"
+}

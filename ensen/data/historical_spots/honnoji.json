@@ -1,0 +1,34 @@
+{
+  "id": "honnoji",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "本能寺",
+  "kana": "ほんのうじ",
+  "kind": "寺院",
+  "address": "京都府京都市中京区下本能寺前町522",
+  "lat": 35.010278,
+  "lng": 135.768306,
+  "background": [
+    {
+      "p": "本能寺の変で焼けたあと、天正19年（1591）に豊臣秀吉の命令で今の場所に移った。境内には織田信長の供養塔がある。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    }
+  ],
+  "visible_now": "織田信長の供養塔",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza204"
+    },
+    {
+      "source": "kyoto-sanjo-map"
+    }
+  ]
+}

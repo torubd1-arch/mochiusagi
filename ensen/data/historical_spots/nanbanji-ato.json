@@ -1,0 +1,46 @@
+{
+  "id": "nanbanji-ato",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "南蛮寺跡",
+  "kana": "なんばんじあと",
+  "kind": "その他",
+  "address": "京都府京都市中京区蛸薬師通室町西入北側（姥柳町）",
+  "lat": 35.006056,
+  "lng": 135.757444,
+  "background": [
+    {
+      "p": "織田信長の許可を受け、天正4年（1576）ごろに建てられたキリスト教の教会の跡。裏にキリスト教の儀式を線で刻んだ石の硯が出土した。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet42"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉の伴天連追放令のあとに壊された。年は天正16年（1588）とする資料と、1587年の追放令後とする資料がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nanbanji"
+        },
+        {
+          "source": "wp-nanbanji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑",
+  "notes": "座標は京都のいしぶみデータベース NA053。同データベースは建立を永禄12年（西暦の表記は1543年で食い違う）とする。",
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet42"
+    },
+    {
+      "source": "kyoto-ishibumi-nanbanji"
+    },
+    {
+      "source": "wp-nanbanji"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "zuisenji-1595",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1595,
+  "date_text": "文禄4年（1595）8月2日",
+  "title": "秀次の妻子が三条河原で処刑される",
+  "description": "{{warlord:toyotomi-hidetsugu}}の妻子ら39人が処刑された。のちにこの地に{{spot:zuisenji-kyoto}}が建つ。",
+  "certainty": "fact",
+  "refs": [
+    "spot:zuisenji-kyoto",
+    "warlord:toyotomi-hidetsugu"
+  ],
+  "sources": [
+    {
+      "source": "wp-zuisenji"
+    }
+  ]
+}

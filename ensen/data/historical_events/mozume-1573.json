@@ -1,0 +1,19 @@
+{
+  "id": "mozume-1573",
+  "status": "published",
+  "updated": "2026-12-28",
+  "year": 1573,
+  "date_text": "天正元年（1573）",
+  "title": "物集女宗入が誘殺される",
+  "description": "{{warlord:hosokawa-fujitaka}}への挨拶を拒んだ物集女宗入が、勝龍寺城下で殺されたと伝えられる。",
+  "certainty": "tradition",
+  "refs": [
+    "castle:mozume",
+    "warlord:hosokawa-fujitaka"
+  ],
+  "sources": [
+    {
+      "source": "muko-mozume"
+    }
+  ]
+}

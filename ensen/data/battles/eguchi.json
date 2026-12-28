@@ -1,0 +1,92 @@
+{
+  "id": "eguchi",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "江口の戦い",
+  "kana": "えぐちのたたかい",
+  "aliases": [
+    "江口合戦"
+  ],
+  "start": "天文18年（1549）6月12日",
+  "end": "天文18年（1549）6月24日",
+  "place": "摂津国 江口城（大阪市東淀川区）とその周辺",
+  "sides": [
+    {
+      "name": "三好長慶方",
+      "commanders": [
+        "warlord:miyoshi-nagayoshi",
+        "十河一存",
+        "安宅冬康"
+      ]
+    },
+    {
+      "name": "細川晴元・三好政長方",
+      "commanders": [
+        "warlord:miyoshi-masanaga",
+        "細川晴元"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "細川晴元の家臣だった三好長慶は、晴元の側近で同族の三好政長と対立し、細川氏綱の側についた。天文18年（1549）3月には柴島城を落とし、榎並城を囲んだ。",
+      "sources": [
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "政長は5月に三宅城へ入り、6月に江口城へ出陣した。晴元は三宅城に残った。長慶の弟の十河一存と安宅冬康は、三宅城と江口の連絡を断つため別府川に陣を張った。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    },
+    {
+      "p": "江口城は三方を川に囲まれた要害だったが、水路をふさがれると逃げ場がなかった。長慶は近江の六角氏の援軍が着く直前の6月24日に総攻撃をかけた。",
+      "sources": [
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "政長らが討ち死にし、晴元は三宅城から近江へ逃れた。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura",
+          "locator": "p.35"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "晴元の政権は崩れ、長慶が摂津を平定した。",
+      "sources": [
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    }
+  ],
+  "notes": "政長の江口出陣の日は、茨木市の論文の表で「足利季世記」が6月11日、「細川両家記」が6月17日と分かれるため、月だけを書いた。",
+  "sources": [
+    {
+      "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "wp-eguchi-battle"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hosokawa-gracia",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "細川ガラシャ",
+  "kana": "ほそかわがらしゃ",
+  "aliases": [
+    "明智たま"
+  ],
+  "born": "永禄6年（1563）",
+  "died": "慶長5年（1600）7月17日",
+  "career": [
+    {
+      "p": "明智光秀の娘。名は「たま」。天正6年（1578）に細川忠興に嫁ぎ、婚礼は勝龍寺城で挙げられた。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）、関ヶ原の戦いの前に石田三成の人質になることを拒み、大坂の屋敷で亡くなった。大阪市東淀川区の崇禅寺に墓がある。",
+      "sources": [
+        {
+          "source": "wp-sozenji"
+        },
+        {
+          "source": "higashiyodogawa-map"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagaokakyo-shoryuji"
+    },
+    {
+      "source": "wp-sozenji"
+    },
+    {
+      "source": "higashiyodogawa-map"
+    },
+    {
+      "source": "wp-hosokawa-gracia"
+    }
+  ]
+}

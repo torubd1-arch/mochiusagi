@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-higashi-muko",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "東向日",
+  "kana": "ひがしむこう",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "向日市",
+  "lat": 34.953915,
+  "lng": 135.70466,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-minase",
+  "status": "published",
+  "updated": "2026-12-28",
+  "name": "水無瀬",
+  "kana": "みなせ",
+  "lines": [
+    "line:hankyu-kyoto"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "三島郡島本町",
+  "lat": 34.877807,
+  "lng": 135.66777,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "秀吉が福島正則に建てさせたと伝わる客殿"
+}
