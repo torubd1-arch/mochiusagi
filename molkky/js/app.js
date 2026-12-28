@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.4.0';
+const APP_VERSION = '1.5.0';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -228,6 +228,7 @@ function screenHome() {
       ),
     h('button', { class: `btn btn-lg btn-block ${s ? '' : 'btn-primary'}`, type: 'button', onclick: startNewSession }, '新しい対戦'),
     h('button', { class: 'btn btn-block', type: 'button', onclick: openHistory }, '過去の記録'),
+    h('button', { class: 'btn btn-block', type: 'button', onclick: openStats }, 'スタッツ'),
     h('button', { class: 'btn btn-block', type: 'button', onclick: () => go('settings') }, '設定・バックアップ・ルール'),
     h('p', { class: 'small muted center' }, '記録はこの端末のブラウザ内に保存されます。', h('br'), `Ver.${APP_VERSION}`),
   );
@@ -1030,6 +1031,51 @@ async function finishSession() {
   await openSessionDetail(s.id, 'home');
 }
 
+// ───────────── スタッツ ─────────────
+
+async function openStats() {
+  ui.statsData = await ui.store.getAll();
+  go('stats');
+}
+
+function screenStats() {
+  const { games, throws } = ui.statsData;
+  const byGame = {};
+  for (const t of throws) (byGame[t.gameId] ||= []).push(t);
+  return h(
+    'main',
+    { class: 'stack' },
+    topbar('スタッツ（通算）', backButton('ホーム', goHome)),
+    updateBanner(),
+    statsList(L.playerStats(games, byGame)),
+  );
+}
+
+/** 「25%（2/8）」。対象の投がなければ「—」 */
+function rate(n, total) {
+  return total ? `${Math.round((n / total) * 100)}%（${n}/${total}）` : '—';
+}
+
+function statsList(rows) {
+  const item = (label, value) => h('div', null, h('dt', null, label), h('dd', null, value));
+  return h(
+    'div',
+    { class: 'stack' },
+    rows.length === 0 && h('p', { class: 'muted' }, 'まだ集計できる記録はありません。選手の名前を入力して、ゲームを最後まで遊ぶと表示されます。'),
+    rows.map((s) => h('section', { class: 'card stat-card' },
+      h('div', { class: 'row' }, h('strong', { class: 'grow stat-name' }, s.name), h('span', { class: 'small muted' }, `${s.games}ゲーム・${s.throws}投`)),
+      h('dl', { class: 'stat-grid' },
+        item('序盤の平均点', s.openingThrows ? `${(s.openingPoints / s.openingThrows).toFixed(1)}点` : '—'),
+        item('上がり率', rate(s.finishes, s.finishThrows)),
+        item('オーバー率', rate(s.overs, s.finishThrows)),
+        item('ミス率', rate(s.misses, s.throws)),
+      ),
+      h('p', { class: 'small muted' }, `ファウル：${s.fouls}回`),
+    )),
+    h('p', { class: 'small muted' }, `序盤は${L.FINISH_LINE - 1}点以下、終盤は${L.FINISH_LINE}点以上（残り12点以下）で投げた投です。上がり率は1投で50点にした割合、オーバー率は50点を超えた割合です。完了したゲームだけを数え、同じ名前は同じ人として合算します。「選手1」などの自動の名前は含みません。`),
+  );
+}
+
 // ───────────── 履歴 ─────────────
 
 async function openHistory() {
@@ -1113,6 +1159,8 @@ function screenSessionDetail() {
           ))),
         ),
       ),
+    h('h3', null, '個人スタッツ（この対戦）'),
+    statsList(L.playerStats(games, bundle.throwsByGame)),
     h('button', { class: 'btn btn-block', type: 'button', onclick: () => exportCsv(bundle) }, 'CSVで書き出す'),
     fromPlay
       ? h('button', { class: 'btn btn-primary btn-lg btn-block', type: 'button', onclick: back }, '入力に戻る')
@@ -1334,7 +1382,7 @@ function checkWaitingWorker() {
   ui.swWaiting = reg.waiting;
   if (ui.screen === 'home' && !document.querySelector('.overlay')) {
     applyUpdate();
-  } else if (['gameEnd', 'history', 'settings'].includes(ui.screen)) {
+  } else if (['gameEnd', 'history', 'stats', 'settings'].includes(ui.screen)) {
     // ゲーム中は描画し直さず、終了画面などで知らせる
     render();
   }
@@ -1414,6 +1462,7 @@ const SCREENS = {
   play: screenPlay,
   gameEnd: screenGameEnd,
   history: screenHistory,
+  stats: screenStats,
   sessionDetail: screenSessionDetail,
   gameDetail: screenGameDetail,
   settings: screenSettings,

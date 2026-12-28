@@ -255,6 +255,49 @@ export function summarizeSession(session, games) {
   });
 }
 
+/** 終盤に入る点数（残り12点以下。1本で上がれる） */
+export const FINISH_LINE = TARGET_SCORE - 12;
+
+/** 名前を空欄にしたときの自動の名前（個人スタッツの対象外） */
+const AUTO_MEMBER_NAME = /^選手\d+$/;
+
+/**
+ * 個人ごとのスタッツ（完了ゲームのみ）。同じ名前は同じ人として合算し、投数の多い順に返す。
+ * opening*: 投げる前が37点以下の投／finish*: 38点以上の投
+ */
+export function playerStats(games, throwsByGame) {
+  const byName = new Map();
+  for (const g of games) {
+    if (g.status !== 'completed') continue;
+    const names = new Map(g.rosterSnapshot.flatMap((t) => t.members.map((m) => [`${t.id}/${m.id}`, m.name])));
+    for (const t of throwsByGame[g.id] ?? []) {
+      const name = names.get(`${t.teamId}/${t.scheduledMemberId}`);
+      if (!name || AUTO_MEMBER_NAME.test(name)) continue;
+      let s = byName.get(name);
+      if (!s) {
+        s = { name, gameIds: new Set(), throws: 0, misses: 0, fouls: 0, openingThrows: 0, openingPoints: 0, finishThrows: 0, finishes: 0, overs: 0 };
+        byName.set(name, s);
+      }
+      s.gameIds.add(g.id);
+      s.throws += 1;
+      if (t.type === 'miss') s.misses += 1;
+      if (t.type === 'footFault') s.fouls += 1;
+      const points = t.type === 'score' ? t.earnedPoints : 0;
+      if (t.scoreBefore < FINISH_LINE) {
+        s.openingThrows += 1;
+        s.openingPoints += points;
+      } else {
+        s.finishThrows += 1;
+        if (t.scoreBefore + points === TARGET_SCORE) s.finishes += 1;
+        if (t.scoreBefore + points > TARGET_SCORE) s.overs += 1;
+      }
+    }
+  }
+  return [...byName.values()]
+    .map(({ gameIds, ...s }) => ({ ...s, games: gameIds.size }))
+    .sort((a, b) => b.throws - a.throws || a.name.localeCompare(b.name, 'ja'));
+}
+
 /** 前後空白を除去し最大20文字 */
 export function normalizeName(raw) {
   const s = String(raw ?? '').trim();
