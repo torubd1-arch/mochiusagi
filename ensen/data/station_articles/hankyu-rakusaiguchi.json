@@ -1,6 +1,6 @@
 {
   "id": "hankyu-rakusaiguchi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-rakusaiguchi",
   "catchcopy": "細川藤孝への挨拶を拒んだ、物集女氏の城",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

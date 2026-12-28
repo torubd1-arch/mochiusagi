@@ -1,6 +1,6 @@
 {
   "id": "hankyu-nishi-kyogoku",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-nishi-kyogoku",
   "catchcopy": "将軍が都を追われた、桂川原の戦い",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

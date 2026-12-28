@@ -1,6 +1,6 @@
 {
   "id": "hankyu-kyoto-kawaramachi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-kyoto-kawaramachi",
   "catchcopy": "秀吉が移した本能寺と、秀次一族の悲劇",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

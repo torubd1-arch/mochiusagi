@@ -1,6 +1,6 @@
 {
   "id": "hankyu-sozenji",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-sozenji",
   "catchcopy": "将軍の首塚とガラシャの墓、三好長慶が落とした城",
@@ -50,5 +50,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

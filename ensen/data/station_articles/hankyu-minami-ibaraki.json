@@ -1,6 +1,6 @@
 {
   "id": "hankyu-minami-ibaraki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-minami-ibaraki",
   "catchcopy": "何度も攻められた国人・三宅氏の城",
@@ -49,5 +49,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

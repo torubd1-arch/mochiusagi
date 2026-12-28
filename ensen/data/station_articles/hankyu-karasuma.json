@@ -1,6 +1,6 @@
 {
   "id": "hankyu-karasuma",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-karasuma",
   "catchcopy": "本能寺の変の現場と、信長が許した教会",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

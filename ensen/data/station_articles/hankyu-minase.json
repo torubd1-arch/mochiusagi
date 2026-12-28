@@ -1,6 +1,6 @@
 {
   "id": "hankyu-minase",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-minase",
   "catchcopy": "秀吉が福島正則に建てさせたと伝わる客殿",
@@ -24,5 +24,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }

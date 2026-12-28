@@ -1,6 +1,6 @@
 {
   "id": "hankyu-ibaraki-shi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-28",
   "station": "station:hankyu-ibaraki-shi",
   "catchcopy": "中川清秀が整えた茨木城の城下町",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-28"
 }
