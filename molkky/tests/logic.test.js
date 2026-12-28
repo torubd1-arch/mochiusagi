@@ -197,6 +197,21 @@ test('決着した投目は、最後の1投がそのチームの何投目か', (
   assert.equal(L.decidedTurn(g, []), null);
 });
 
+test('個人スタッツ：序盤と終盤を分け、同じ名前は合算し、自動の名前と未完了は除く', () => {
+  const g = { ...makeGame({ A: ['たろう'], B: ['選手1'] }), status: 'completed' };
+  // たろう：12,12,12,4（序盤で40）→12でオーバー(25)→12,1（序盤で38）→ミス→12で50。相手は毎回1点
+  const mine = [S(12), S(12), S(12), S(1, 2, 3, 4), S(12), S(12), S(1), MISS, S(12)];
+  const r = play(g, mine.flatMap((x, i) => (i < mine.length - 1 ? [x, S(1)] : [x])));
+  assert.equal(r.state.finished, true);
+  const rows = L.playerStats([g], { g1: r.records });
+  assert.equal(rows.length, 1);
+  assert.deepEqual(rows[0], { name: 'たろう', throws: 9, misses: 1, fouls: 0, openingThrows: 6, openingPoints: 53, finishThrows: 3, finishes: 1, overs: 1, games: 1 });
+  const twice = L.playerStats([g, { ...g, id: 'g2' }], { g1: r.records, g2: r.records });
+  assert.equal(twice[0].throws, 18);
+  assert.equal(twice[0].games, 2);
+  assert.deepEqual(L.playerStats([{ ...g, status: 'inProgress' }], { g1: r.records }), []);
+});
+
 test('No.21 A2人・B1人・C3人の手番循環', () => {
   const g = makeGame({ A: ['A1', 'A2'], B: ['B1'], C: ['C1', 'C2', 'C3'] });
   const r = play(g, Array(9).fill(S(1)));
