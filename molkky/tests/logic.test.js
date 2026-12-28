@@ -205,11 +205,23 @@ test('個人スタッツ：序盤と終盤を分け、同じ名前は合算し�
   assert.equal(r.state.finished, true);
   const rows = L.playerStats([g], { g1: r.records });
   assert.equal(rows.length, 1);
-  assert.deepEqual(rows[0], { name: 'たろう', throws: 9, misses: 1, fouls: 0, openingThrows: 6, openingPoints: 53, finishThrows: 3, finishes: 1, overs: 1, games: 1 });
+  assert.deepEqual(rows[0], { name: 'たろう', throws: 9, misses: 1, fouls: 0, breaks: 1, breakPoints: 12, openingThrows: 6, openingPoints: 53, finishThrows: 3, finishes: 1, overs: 1, games: 1 });
   const twice = L.playerStats([g, { ...g, id: 'g2' }], { g1: r.records, g2: r.records });
   assert.equal(twice[0].throws, 18);
   assert.equal(twice[0].games, 2);
   assert.deepEqual(L.playerStats([{ ...g, status: 'inProgress' }], { g1: r.records }), []);
+});
+
+test('個人スタッツ：ブレイクは各ゲームの最初の1投だけ。ミス・ファウルは0点で数える', () => {
+  const g = { ...makeGame({ A: ['たろう', 'じろう'], B: ['はなこ'] }), status: 'completed' };
+  const first = [S(10), MISS, FF].map((x) => play(g, [x, S(7), S(5), S(3), S(8)]).records);
+  const games = first.map((_, i) => ({ ...g, id: `g${i}` }));
+  const byGame = Object.fromEntries(first.map((r, i) => [`g${i}`, [...r].reverse()]));
+  const rows = L.playerStats(games, byGame);
+  const of = (name) => { const s = rows.find((x) => x.name === name); return [s.breaks, s.breakPoints]; };
+  assert.deepEqual(of('たろう'), [3, 10]);
+  assert.deepEqual(of('じろう'), [0, 0]);
+  assert.deepEqual(of('はなこ'), [0, 0]);
 });
 
 test('個人スタッツ：選手名が空欄ならチーム名で数え、両方空欄なら含めない', () => {
