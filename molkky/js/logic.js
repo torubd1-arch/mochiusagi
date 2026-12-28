@@ -258,8 +258,15 @@ export function summarizeSession(session, games) {
 /** 終盤に入る点数（残り12点以下。1本で上がれる） */
 export const FINISH_LINE = TARGET_SCORE - 12;
 
-/** 名前を空欄にしたときの自動の名前（個人スタッツの対象外） */
+/** 名前を空欄にしたときの自動の名前 */
 const AUTO_MEMBER_NAME = /^選手\d+$/;
+const AUTO_TEAM_NAME = /^チーム[A-D]$/;
+
+/** 集計で使う名前。選手名が空欄ならチーム名、チーム名も空欄ならnull（対象外） */
+function statsName(team, member) {
+  if (!AUTO_MEMBER_NAME.test(member.name)) return member.name;
+  return AUTO_TEAM_NAME.test(team.name) ? null : team.name;
+}
 
 /**
  * 個人ごとのスタッツ（完了ゲームのみ）。同じ名前は同じ人として合算し、投数の多い順に返す。
@@ -269,10 +276,10 @@ export function playerStats(games, throwsByGame) {
   const byName = new Map();
   for (const g of games) {
     if (g.status !== 'completed') continue;
-    const names = new Map(g.rosterSnapshot.flatMap((t) => t.members.map((m) => [`${t.id}/${m.id}`, m.name])));
+    const names = new Map(g.rosterSnapshot.flatMap((t) => t.members.map((m) => [`${t.id}/${m.id}`, statsName(t, m)])));
     for (const t of throwsByGame[g.id] ?? []) {
       const name = names.get(`${t.teamId}/${t.scheduledMemberId}`);
-      if (!name || AUTO_MEMBER_NAME.test(name)) continue;
+      if (!name) continue;
       let s = byName.get(name);
       if (!s) {
         s = { name, gameIds: new Set(), throws: 0, misses: 0, fouls: 0, openingThrows: 0, openingPoints: 0, finishThrows: 0, finishes: 0, overs: 0 };

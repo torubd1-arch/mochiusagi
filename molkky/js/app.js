@@ -6,7 +6,7 @@ import * as B from './backup.js';
 import * as F from './format.js';
 import { IdbStore, MemoryStore, describeStorageError } from './store.js';
 
-const APP_VERSION = '1.5.0';
+const APP_VERSION = '1.5.1';
 const RULES_CHECKED = '2026-10-19';
 
 // 投擲者から見た初期配置（画面上が奥）。x はボタン中心の横位置（単位間隔）
@@ -1061,7 +1061,7 @@ function statsList(rows) {
   return h(
     'div',
     { class: 'stack' },
-    rows.length === 0 && h('p', { class: 'muted' }, 'まだ集計できる記録はありません。選手の名前を入力して、ゲームを最後まで遊ぶと表示されます。'),
+    rows.length === 0 && h('p', { class: 'muted' }, 'まだ集計できる記録はありません。選手かチームの名前を入力して、ゲームを最後まで遊ぶと表示されます。'),
     rows.map((s) => h('section', { class: 'card stat-card' },
       h('div', { class: 'row' }, h('strong', { class: 'grow stat-name' }, s.name), h('span', { class: 'small muted' }, `${s.games}ゲーム・${s.throws}投`)),
       h('dl', { class: 'stat-grid' },
@@ -1072,7 +1072,7 @@ function statsList(rows) {
       ),
       h('p', { class: 'small muted' }, `ファウル：${s.fouls}回`),
     )),
-    h('p', { class: 'small muted' }, `序盤は${L.FINISH_LINE - 1}点以下、終盤は${L.FINISH_LINE}点以上（残り12点以下）で投げた投です。上がり率は1投で50点にした割合、オーバー率は50点を超えた割合です。完了したゲームだけを数え、同じ名前は同じ人として合算します。「選手1」などの自動の名前は含みません。`),
+    h('p', { class: 'small muted' }, `序盤は${L.FINISH_LINE - 1}点以下、終盤は${L.FINISH_LINE}点以上（残り12点以下）で投げた投です。上がり率は1投で50点にした割合、オーバー率は50点を超えた割合です。完了したゲームだけを数え、同じ名前は同じ人として合算します。選手名が空欄ならチーム名で数えます（どちらも空欄の投は含みません）。`),
   );
 }
 

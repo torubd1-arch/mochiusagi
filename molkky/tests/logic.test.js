@@ -212,6 +212,15 @@ test('個人スタッツ：序盤と終盤を分け、同じ名前は合算し�
   assert.deepEqual(L.playerStats([{ ...g, status: 'inProgress' }], { g1: r.records }), []);
 });
 
+test('個人スタッツ：選手名が空欄ならチーム名で数え、両方空欄なら含めない', () => {
+  const base = { ...makeGame({ A: ['選手1', '選手2'], B: ['選手1'] }), status: 'completed' };
+  const rosterSnapshot = base.rosterSnapshot.map((t) => (t.id === 'A' ? { ...t, name: 'もちうさぎ' } : { ...t, name: 'チームB' }));
+  const g = { ...base, rosterSnapshot };
+  const r = play(g, [S(12), S(1), S(12), S(1)]);
+  const rows = L.playerStats([g], { g1: r.records });
+  assert.deepEqual(rows.map((x) => [x.name, x.throws]), [['もちうさぎ', 2]]);
+});
+
 test('No.21 A2人・B1人・C3人の手番循環', () => {
   const g = makeGame({ A: ['A1', 'A2'], B: ['B1'], C: ['C1', 'C2', 'C3'] });
   const r = play(g, Array(9).fill(S(1)));
