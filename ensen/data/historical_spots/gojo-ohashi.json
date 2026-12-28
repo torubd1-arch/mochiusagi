@@ -1,0 +1,27 @@
+{
+  "id": "gojo-ohashi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "五条大橋",
+  "kana": "ごじょうおおはし",
+  "kind": "旧街道",
+  "address": "京都府京都市東山区・下京区",
+  "lat": 34.995731,
+  "lng": 135.767886,
+  "background": [
+    {
+      "p": "天正18年（1590）、豊臣秀吉が増田長盛に命じて石柱の橋に造り替えた。このとき大仏への参詣の便をはかり、今の松原橋の位置から南へ移した。",
+      "sources": [
+        {
+          "source": "wp-gojo-ohashi"
+        }
+      ]
+    }
+  ],
+  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "sources": [
+    {
+      "source": "wp-gojo-ohashi"
+    }
+  ]
+}

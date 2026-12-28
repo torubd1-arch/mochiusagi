@@ -1,0 +1,27 @@
+{
+  "id": "keihan-makino",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:keihan-makino",
+  "catchcopy": "大坂城の鬼門を守った神社",
+  "body": [
+    {
+      "h": "大坂城の鬼門を守る",
+      "p": "駅の南東約300mに{{spot:katano-jinja}}があります。三好三人衆と{{warlord:matsunaga-hisahide}}の戦いに巻き込まれて荒れましたが、{{warlord:toyotomi-hideyoshi}}が大坂城を築くときに、城の鬼門を守る社として復興したとされます。",
+      "sources": [
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    },
+    {
+      "h": "秀頼が建て直した本殿",
+      "p": "慶長7年（1602）、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}を奉行として本殿や南門を建て直しました。このときの本殿は重要文化財です。",
+      "sources": [
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    }
+  ]
+}

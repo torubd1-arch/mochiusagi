@@ -1,0 +1,19 @@
+{
+  "id": "inari-1468",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1468,
+  "date_text": "応仁2年（1468）3月",
+  "title": "骨皮道賢が稲荷山のあたりで討たれる",
+  "description": "応仁の乱で、足軽の大将{{warlord:honekawa-doken}}が伏見稲荷の一帯を拠点に戦い、討たれた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:honekawa-doken",
+    "spot:fushimi-inari"
+  ],
+  "sources": [
+    {
+      "source": "wp-honekawa-doken"
+    }
+  ]
+}

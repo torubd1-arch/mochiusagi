@@ -1,0 +1,28 @@
+{
+  "id": "hirakata-ochaya-goten",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "御茶屋御殿跡",
+  "kana": "おちゃやごてんあと",
+  "kind": "その他",
+  "address": "大阪府枚方市三矢町周辺の丘の上",
+  "lat": 34.81255,
+  "lng": 135.64177,
+  "background": [
+    {
+      "p": "豊臣秀吉が建てた休憩所の跡。大坂と伏見のほぼ中間にあり、秀吉自身も使ったとみられる。",
+      "sources": [
+        {
+          "source": "hirakata-koho-2507"
+        }
+      ]
+    }
+  ],
+  "visible_now": "御茶屋御殿跡展望広場",
+  "notes": "座標は国土地理院の住所検索（枚方元町）による代表点で、展望広場の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "hirakata-koho-2507"
+    }
+  ]
+}

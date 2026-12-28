@@ -1,0 +1,23 @@
+{
+  "id": "fushimi-1596",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1596,
+  "date_text": "慶長元年（1596）",
+  "title": "大地震で指月城と大仏が壊れる",
+  "description": "{{castle:shigetsu}}が倒れ、{{castle:fushimi}}が木幡山に築かれた。{{spot:hokoji}}の大仏も大きく壊れた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:shigetsu",
+    "castle:fushimi",
+    "spot:hokoji"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    },
+    {
+      "source": "bunka-hokoji"
+    }
+  ]
+}

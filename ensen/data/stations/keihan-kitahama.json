@@ -1,0 +1,16 @@
+{
+  "id": "keihan-kitahama",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "北浜",
+  "kana": "きたはま",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市中央区",
+  "lat": 34.691505,
+  "lng": 135.50759,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

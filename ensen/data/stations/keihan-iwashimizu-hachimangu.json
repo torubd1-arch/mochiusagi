@@ -1,0 +1,17 @@
+{
+  "id": "keihan-iwashimizu-hachimangu",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "石清水八幡宮",
+  "kana": "いわしみずはちまんぐう",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "八幡市",
+  "lat": 34.884718,
+  "lng": 135.699818,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "信長が黄金の雨樋を贈った神社"
+}

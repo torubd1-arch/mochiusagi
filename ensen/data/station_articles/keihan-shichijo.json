@@ -1,0 +1,45 @@
+{
+  "id": "keihan-shichijo",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:keihan-shichijo",
+  "catchcopy": "豊臣家の栄えと滅びを見た大仏",
+  "body": [
+    {
+      "h": "秀吉の大仏",
+      "p": "駅の北東約500mに{{spot:hokoji}}があります。{{warlord:toyotomi-hideyoshi}}が天正14年（1586）に計画した巨大な大仏の寺です。慶長元年（1596）の大地震で大仏が壊れ、秀吉は再建しないまま亡くなりました。",
+      "sources": [
+        {
+          "source": "bunka-hokoji"
+        }
+      ]
+    },
+    {
+      "h": "大坂の陣を招いた鐘",
+      "p": "子の{{warlord:toyotomi-hideyori}}が造り直しましたが、慶長19年（1614）、鐘に刻まれた「国家安康 君臣豊楽」の文字が問題にされ、{{battle:osaka-fuyu}}につながりました。鐘は今も残っています。",
+      "sources": [
+        {
+          "source": "bunka-hokoji"
+        },
+        {
+          "source": "wp-hokoji"
+        }
+      ]
+    },
+    {
+      "h": "耳塚と豊国神社",
+      "p": "門前の{{spot:mimizuka}}には、秀吉の朝鮮出兵で討たれた朝鮮・明の人びとの、そぎ取られた鼻や耳が埋められています。となりの{{spot:toyokuni-jinja}}は秀吉をまつる神社で、豊臣家が滅びると{{warlord:tokugawa-ieyasu}}が破却を命じ、明治になって再興されました。",
+      "sources": [
+        {
+          "source": "wp-mimizuka"
+        },
+        {
+          "source": "bunka-hokoji"
+        },
+        {
+          "source": "wp-toyokuni-jinja"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hirakata-castle-doubt",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "枚方城は、なかったかもしれない",
+  "body": "豊臣家に仕えた本多氏の「枚方城」の話が伝わりますが、城の跡は見つかっていません。後の時代に作られた話だとする研究があります。",
+  "refs": [
+    "station:keihan-hirakata-shi"
+  ],
+  "certainty": "theory",
+  "sources": [
+    {
+      "source": "wp-hirakata-jo"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hokoji-1614",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1614,
+  "date_text": "慶長19年（1614）",
+  "title": "方広寺の鐘の銘文が問題になる",
+  "description": "「国家安康 君臣豊楽」の文字が問題にされ、大仏の開眼供養が延期された。",
+  "certainty": "fact",
+  "refs": [
+    "spot:hokoji",
+    "battle:osaka-fuyu",
+    "warlord:toyotomi-hideyori"
+  ],
+  "sources": [
+    {
+      "source": "bunka-hokoji"
+    }
+  ]
+}

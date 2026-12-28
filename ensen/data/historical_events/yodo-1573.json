@@ -1,0 +1,23 @@
+{
+  "id": "yodo-1573",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1573,
+  "date_text": "天正元年（1573）8月2日",
+  "title": "石成友通が淀で討ち死にする",
+  "description": "{{castle:yodo-ko}}に立てこもった{{warlord:ishinari-tomomichi}}が、織田方の{{warlord:hosokawa-fujitaka}}らに討たれた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yodo-ko",
+    "warlord:ishinari-tomomichi",
+    "warlord:hosokawa-fujitaka"
+  ],
+  "sources": [
+    {
+      "source": "wp-yodo-kojo"
+    },
+    {
+      "source": "wp-ishinari-tomomichi"
+    }
+  ]
+}

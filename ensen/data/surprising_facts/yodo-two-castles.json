@@ -1,0 +1,22 @@
+{
+  "id": "yodo-two-castles",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "駅のそばの淀城は、淀殿の城ではない",
+  "body": "淀駅のすぐ近くに石垣が残る{{castle:yodo}}は、江戸幕府が築いた城です。{{warlord:yodo-dono}}が鶴松を産んだ{{castle:yodo-ko}}は、500mほど北の納所にありました。",
+  "refs": [
+    "castle:yodo",
+    "castle:yodo-ko",
+    "warlord:yodo-dono",
+    "station:keihan-yodo"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza247"
+    },
+    {
+      "source": "wp-yodo-jo"
+    }
+  ]
+}

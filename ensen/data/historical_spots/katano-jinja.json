@@ -1,0 +1,36 @@
+{
+  "id": "katano-jinja",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "片埜神社",
+  "kana": "かたのじんじゃ",
+  "kind": "神社",
+  "address": "大阪府枚方市牧野阪2丁目21-15",
+  "lat": 34.841806,
+  "lng": 135.667639,
+  "background": [
+    {
+      "p": "三好三人衆と松永久秀の戦いで荒れたが、豊臣秀吉が大坂城を築くとき、城の鬼門を守る社として復興したとされる。",
+      "sources": [
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）、豊臣秀頼が片桐且元を奉行として、本殿・拝殿・南門などを再建した。",
+      "sources": [
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（慶長7年、重要文化財）、南門（大阪府指定）",
+  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "sources": [
+    {
+      "source": "wp-katano-jinja"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "keihan-ryukokudai-mae-fukakusa",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "龍谷大前深草",
+  "kana": "りゅうこくだいまえふかくさ",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "lat": 34.964015,
+  "lng": 135.77014,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

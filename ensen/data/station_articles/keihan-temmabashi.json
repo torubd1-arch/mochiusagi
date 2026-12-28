@@ -1,0 +1,38 @@
+{
+  "id": "keihan-temmabashi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:keihan-temmabashi",
+  "catchcopy": "秀吉の大坂城と、川向こうの天満本願寺",
+  "body": [
+    {
+      "h": "本願寺から大坂城へ",
+      "p": "駅の東約900mに{{castle:osaka}}があります。もとは大坂本願寺があった場所です。{{warlord:kennyo}}の本願寺が織田信長と長く争ったあと、天正11年（1583）に{{warlord:toyotomi-hideyoshi}}が築城を始めました。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.17-18"
+        }
+      ]
+    },
+    {
+      "h": "川向こうの天満本願寺",
+      "p": "川の向こう岸、今の造幣局のあたりには{{spot:tenma-honganji}}がありました。天正13年（1585）、秀吉が土地を寄進して顕如を呼び戻し、本願寺を建てさせたものです。6年後、本願寺は京都へ移りました。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "h": "豊臣家の終わり",
+      "p": "大坂城は慶長20年（1615）の{{battle:osaka-natsu}}で落ち、豊臣氏は滅びました。今の城の跡は、その後に徳川幕府が建て直したものです。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2",
+          "locator": "p.18"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fushimi-1600",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1600,
+  "date_text": "慶長5年（1600）8月1日",
+  "title": "伏見城が落ちる",
+  "description": "{{warlord:torii-mototada}}が討ち死にし、城は焼けた（{{battle:fushimi-castle}}）。",
+  "certainty": "fact",
+  "refs": [
+    "battle:fushimi-castle",
+    "castle:fushimi",
+    "warlord:torii-mototada"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    },
+    {
+      "source": "wp-fushimi-battle"
+    }
+  ]
+}

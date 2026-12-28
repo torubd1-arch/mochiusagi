@@ -1,0 +1,18 @@
+{
+  "id": "gojo-moved",
+  "status": "review",
+  "updated": "2026-12-28",
+  "title": "五条大橋は、秀吉が引っ越しさせた橋",
+  "body": "もとの五条の橋は、今の松原橋の場所にありました。{{warlord:toyotomi-hideyoshi}}が大仏へお参りしやすいように、南へ移したとされます。",
+  "refs": [
+    "spot:gojo-ohashi",
+    "spot:hokoji",
+    "station:keihan-kiyomizu-gojo"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-gojo-ohashi"
+    }
+  ]
+}

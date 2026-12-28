@@ -1,0 +1,37 @@
+{
+  "id": "keihan-hirakata-koen",
+  "status": "review",
+  "updated": "2026-12-28",
+  "station": "station:keihan-hirakata-koen",
+  "catchcopy": "信長との戦いで焼けた、商人の寺内町",
+  "body": [
+    {
+      "h": "日記に残る商人の町",
+      "p": "駅の東の丘に、戦国時代の{{spot:hirakata-jinaimachi}}がありました。順興寺という寺を中心に商人が集まった町です。永禄2年（1559）に住職となった蓮如の子・実従は、油屋や味噌屋の様子を日記に書き残しました。",
+      "sources": [
+        {
+          "source": "hirakata-koho-2207"
+        }
+      ]
+    },
+    {
+      "h": "信長との戦いで焼けた",
+      "p": "町は大坂の石山本願寺の出城でもありました。元亀元年（1570）に始まる{{battle:ishiyama-kassen}}で、{{warlord:oda-nobunaga}}の軍と戦い、その初めに焼け落ちたといわれます。発掘調査では、油屋のものとみられる大きな甕の跡が24個並んで見つかりました。",
+      "sources": [
+        {
+          "source": "hirakata-koho-2207"
+        }
+      ]
+    },
+    {
+      "h": "信長が建てさせた寺",
+      "p": "油屋の跡地には、信長の後ろ盾で法華宗の大隆寺が建ちました。町の経済力を取り込むねらいがあったのではないか、と枚方市の担当者は推測しています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "hirakata-koho-2207"
+        }
+      ]
+    }
+  ]
+}

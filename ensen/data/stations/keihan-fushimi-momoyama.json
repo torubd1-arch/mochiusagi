@@ -1,0 +1,17 @@
+{
+  "id": "keihan-fushimi-momoyama",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "伏見桃山",
+  "kana": "ふしみももやま",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "lat": 34.932505,
+  "lng": 135.76436,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "地震で倒れた、秀吉の最初の伏見城"
+}

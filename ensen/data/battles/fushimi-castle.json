@@ -1,0 +1,82 @@
+{
+  "id": "fushimi-castle",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "伏見城の戦い",
+  "kana": "ふしみじょうのたたかい",
+  "start": "慶長5年（1600）7月18日",
+  "end": "慶長5年（1600）8月1日",
+  "place": "山城国 伏見城（京都市伏見区）",
+  "sides": [
+    {
+      "name": "徳川方",
+      "commanders": [
+        "warlord:torii-mototada",
+        "松平家忠",
+        "内藤家長"
+      ]
+    },
+    {
+      "name": "西軍",
+      "commanders": [
+        "小早川秀秋",
+        "島津義弘"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "徳川家康は会津の上杉景勝を討つために出陣し、伏見城を鳥居元忠に預けた。その留守に石田三成らが挙兵した。",
+      "sources": [
+        {
+          "source": "wp-torii-mototada"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "元忠らは約1,800人で立てこもり、西軍の大軍を相手に13日ほど戦い続けた。",
+      "sources": [
+        {
+          "source": "wp-torii-mototada"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "8月1日に城は焼け落ち、元忠は討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-fushimi-battle"
+        },
+        {
+          "source": "wp-torii-mototada"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "関ヶ原の戦いの前哨戦となり、この攻城に日数を使ったことで西軍の動きが遅れたとする説がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-fushimi-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    },
+    {
+      "source": "wp-fushimi-battle"
+    },
+    {
+      "source": "wp-torii-mototada"
+    }
+  ]
+}

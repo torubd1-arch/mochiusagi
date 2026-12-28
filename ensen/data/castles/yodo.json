@@ -1,0 +1,49 @@
+{
+  "id": "yodo",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "淀城",
+  "kana": "よどじょう",
+  "address": "京都府京都市伏見区淀本町",
+  "lat": 34.905047,
+  "lng": 135.717703,
+  "castle_type": "平城",
+  "built": "元和9年（1623）築城開始",
+  "abandoned": "明治の廃藩まで",
+  "role": [
+    {
+      "p": "伏見城が廃城になったあと、京都を守るために江戸幕府が築かせた城。淀殿の淀古城とは別の場所にある。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        },
+        {
+          "source": "wp-yodo-jo"
+        }
+      ]
+    },
+    {
+      "p": "川の中の島に築かれ、大きな水車で城内に水をくみ上げた。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        }
+      ]
+    }
+  ],
+  "current_state": "淀城跡公園として本丸の石垣や天守台、堀の一部が残る。",
+  "remains": "石垣・天守台・堀",
+  "remains_exist": "一部あり",
+  "notes": "座標は Wikipedia の記事による。戦国時代の城ではないが、淀古城とまちがえやすいので登録した。",
+  "sources": [
+    {
+      "source": "kyoto-arc-kouza247"
+    },
+    {
+      "source": "kyoto-yodo-map"
+    },
+    {
+      "source": "wp-yodo-jo"
+    }
+  ]
+}

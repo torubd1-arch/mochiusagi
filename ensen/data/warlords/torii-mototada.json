@@ -1,0 +1,41 @@
+{
+  "id": "torii-mototada",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "鳥居元忠",
+  "kana": "とりいもとただ",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "born": "天文8年（1539）",
+  "died": "慶長5年（1600）8月1日",
+  "career": [
+    {
+      "p": "徳川家康が今川氏の人質だったころから仕えた家臣。",
+      "sources": [
+        {
+          "source": "wp-torii-mototada"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）、会津へ向かう家康から伏見城を預かった。西軍の大軍に囲まれて13日ほど持ちこたえたが、8月1日に討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-torii-mototada"
+        },
+        {
+          "source": "wp-fushimi-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-torii-mototada"
+    },
+    {
+      "source": "wp-fushimi-battle"
+    }
+  ]
+}

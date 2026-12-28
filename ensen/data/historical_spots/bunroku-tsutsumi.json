@@ -1,0 +1,28 @@
+{
+  "id": "bunroku-tsutsumi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "文禄堤",
+  "kana": "ぶんろくつつみ",
+  "kind": "旧街道",
+  "address": "大阪府守口市本町2丁目周辺",
+  "lat": 34.7374,
+  "lng": 135.56531,
+  "background": [
+    {
+      "p": "文禄5年（1596）、豊臣秀吉が毛利輝元・小早川隆景・吉川広家に命じて、淀川の左岸に築かせた堤防。長さは約27kmとされる。上の道は京都と大坂を結ぶ最短の陸路「京街道」になった。",
+      "sources": [
+        {
+          "source": "moriguchi-bunkazai-guide"
+        }
+      ]
+    }
+  ],
+  "visible_now": "守口市駅の近くに堤の面影が残る",
+  "notes": "座標は国土地理院の住所検索（本町二丁目）による代表点。",
+  "sources": [
+    {
+      "source": "moriguchi-bunkazai-guide"
+    }
+  ]
+}

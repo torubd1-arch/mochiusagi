@@ -1,0 +1,39 @@
+{
+  "id": "mimizuka",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "耳塚（鼻塚）",
+  "kana": "みみづか",
+  "kind": "墓所",
+  "address": "京都府京都市東山区茶屋町",
+  "lat": 34.991431,
+  "lng": 135.770317,
+  "background": [
+    {
+      "p": "慶長2年（1597）、豊臣秀吉の朝鮮出兵で討たれた朝鮮・明の人びとの、そぎ取られた鼻や耳を埋めた塚。大仏の門前に築かれた。",
+      "sources": [
+        {
+          "source": "wp-mimizuka"
+        }
+      ]
+    },
+    {
+      "p": "高さ約6mの塚の上に大きな五輪塔が立ち、国の史跡になっている。",
+      "sources": [
+        {
+          "source": "bunka-hokoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "塚と五輪塔",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "bunka-hokoji"
+    },
+    {
+      "source": "wp-mimizuka"
+    }
+  ]
+}

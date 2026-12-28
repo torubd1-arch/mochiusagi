@@ -1,0 +1,19 @@
+{
+  "id": "shigetsu-1592",
+  "status": "review",
+  "updated": "2026-12-28",
+  "year": 1592,
+  "date_text": "文禄元年（1592）",
+  "title": "秀吉が指月に隠居所を築く",
+  "description": "翌年には{{castle:shigetsu}}へ造り替えられた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:shigetsu",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    }
+  ]
+}

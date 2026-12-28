@@ -1,0 +1,92 @@
+{
+  "id": "fushimi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "伏見城",
+  "kana": "ふしみじょう",
+  "aliases": [
+    "木幡山伏見城"
+  ],
+  "address": "京都府京都市伏見区桃山町古城山",
+  "lat": 34.93787,
+  "lng": 135.78111,
+  "castle_type": "平山城",
+  "built": "慶長元年（1596）",
+  "builder": "豊臣秀吉",
+  "abandoned": "元和9年（1623）",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "from": 1596,
+      "to": 1598,
+      "period": "慶長元年〜3年（1596〜1598）",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:tokugawa-ieyasu",
+      "from": 1601,
+      "period": "関ヶ原の戦いのあと再建",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長元年（1596）の地震で指月城が倒れたあと、豊臣秀吉が木幡山に築いた。秀吉は慶長3年（1598）にこの城で亡くなった。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    },
+    {
+      "p": "秀吉の死後は徳川家康が入って政務をとった。慶長5年（1600）、関ヶ原の戦いの前に西軍に攻められて焼け落ち、家康が建て直した。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    },
+    {
+      "p": "元和9年（1623）に廃城となった。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        }
+      ]
+    }
+  ],
+  "current_state": "本丸などの跡は桃山陵墓地になっている。",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索（桃山町古城山）による代表点。陵墓地のため中心部には入れない。",
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    },
+    {
+      "source": "kyoto-arc-kouza247"
+    },
+    {
+      "source": "wp-fushimi-jo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "keihan-jingu-marutamachi",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "神宮丸太町",
+  "kana": "じんぐうまるたまち",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市左京区",
+  "lat": 35.018495,
+  "lng": 135.772243,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "秀吉が京都を囲んだ土塁の跡"
+}

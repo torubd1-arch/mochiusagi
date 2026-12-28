@@ -1,0 +1,17 @@
+{
+  "id": "keihan-makino",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "牧野",
+  "kana": "まきの",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "枚方市",
+  "lat": 34.843773,
+  "lng": 135.665503,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "大坂城の鬼門を守った神社"
+}

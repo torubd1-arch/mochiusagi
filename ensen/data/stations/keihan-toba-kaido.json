@@ -1,0 +1,16 @@
+{
+  "id": "keihan-toba-kaido",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "鳥羽街道",
+  "kana": "とばかいどう",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市東山区",
+  "lat": 34.973707,
+  "lng": 135.770007,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

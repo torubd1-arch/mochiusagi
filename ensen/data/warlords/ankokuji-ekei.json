@@ -1,0 +1,48 @@
+{
+  "id": "ankokuji-ekei",
+  "status": "review",
+  "updated": "2026-12-28",
+  "name": "安国寺恵瓊",
+  "kana": "あんこくじえけい",
+  "died": "慶長5年（1600）10月1日",
+  "career": [
+    {
+      "p": "毛利氏と結びついた禅僧。若いころ東福寺に入り、のちに東福寺の住持にもなった。",
+      "sources": [
+        {
+          "source": "wp-ankokuji-ekei"
+        }
+      ]
+    },
+    {
+      "p": "慶長4年（1599）、東福寺の退耕庵を再興し、安芸の安国寺から方丈を移して建仁寺の復興も始めた。",
+      "sources": [
+        {
+          "source": "wp-tofukuji"
+        },
+        {
+          "source": "wp-kenninji"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）の関ヶ原の戦いで西軍の首脳の一人として敗れ、10月1日に六条河原で処刑された。",
+      "sources": [
+        {
+          "source": "wp-ankokuji-ekei"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-ankokuji-ekei"
+    },
+    {
+      "source": "wp-tofukuji"
+    },
+    {
+      "source": "wp-kenninji"
+    }
+  ]
+}

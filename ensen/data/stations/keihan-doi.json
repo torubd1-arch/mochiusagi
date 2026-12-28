@@ -1,0 +1,16 @@
+{
+  "id": "keihan-doi",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "土居",
+  "kana": "どい",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "守口市",
+  "lat": 34.730635,
+  "lng": 135.559785,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}
