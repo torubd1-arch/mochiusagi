@@ -10,7 +10,7 @@ export function History({ data, go, change }: Ctx) {
       {list.map((t) => (
         <section key={t.id} className="card history">
           <h2>{fmtDate(t.at)}・{t.coachName}</h2>
-          <p>{THEME_LABEL[t.questionnaire.theme]}／{t.questionnaire.club}・{t.questionnaire.misses.join('、') || t.questionnaire.detail.slice(0, 30)}</p>
+          <p>{THEME_LABEL[t.questionnaire.theme]}／{t.questionnaire.club}・{[...t.questionnaire.lies, ...t.questionnaire.misses].join('、') || t.questionnaire.detail.slice(0, 30)}</p>
           <p className="muted">{t.practiced ? '実践した' : '未実践'}・{RESULT_LABEL[t.result]}{t.memo && `・${t.memo}`}</p>
           <div className="row">
             <button type="button" className="btn" onClick={() => go({ name: 'result', consultationId: t.id })}>結果を見る</button>

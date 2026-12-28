@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { rulesEngine } from '../core/engine';
 import { newId, nowIso, saveConsultation } from '../core/ops';
-import { CLUBS, CURVES, FREQUENCIES, LEVELS, MISSES, SCORES, START_DIRS, THEMES, THEME_LABEL } from '../core/options';
+import { CLUBS, CURVES, FREQUENCIES, LEVELS, LIES, MISSES, SCORES, START_DIRS, THEMES, THEME_LABEL } from '../core/options';
 import type { Questionnaire } from '../core/types';
 import { Checks, Field, Page, Pick, type Ctx } from './common';
 
@@ -9,7 +9,7 @@ import { Checks, Field, Page, Pick, type Ctx } from './common';
 function initial(last: Questionnaire | null): Questionnaire {
   return {
     handed: last?.handed ?? 'right', level: last?.level ?? '', score: last?.score ?? '', club: last?.club ?? 'ドライバー', theme: last?.theme ?? 'shot',
-    misses: [], startDir: '不明', curve: '不明', frequency: '不明', distance: '', carryRun: '', conditions: '', thought: '', tried: '', change: '', detail: '', pain: false,
+    misses: [], lies: [], startDir: '不明', curve: '不明', frequency: '不明', distance: '', carryRun: '', conditions: '', thought: '', tried: '', change: '', detail: '', pain: false,
   };
 }
 
@@ -22,7 +22,7 @@ export function Ask({ data, go, change, toast, coachId, prefill }: Ctx & { coach
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!q.misses.length && !q.detail.trim()) return toast('困りごとを選ぶか、くわしく書いてください');
+    if (!q.misses.length && !q.lies.length && !q.detail.trim()) return toast('困りごとを選ぶか、くわしく書いてください');
     const id = newId('talk');
     const ok = await change((d) => {
       const advice = rulesEngine.advise(d, coachId, q);
@@ -33,7 +33,7 @@ export function Ask({ data, go, change, toast, coachId, prefill }: Ctx & { coach
   };
 
   const setTheme = (theme: Questionnaire['theme']) =>
-    setQ((x) => ({ ...x, theme, misses: x.misses.filter((m) => MISSES[theme].includes(m)), club: theme === 'putting' ? 'パター' : x.club === 'パター' ? 'ドライバー' : x.club }));
+    setQ((x) => ({ ...x, theme, misses: x.misses.filter((m) => MISSES[theme].includes(m)), lies: theme === 'putting' ? [] : x.lies, club: theme === 'putting' ? 'パター' : x.club === 'パター' ? 'ドライバー' : x.club }));
 
   return (
     <Page title="相談する" back={() => go({ name: 'home' })}>
@@ -42,6 +42,7 @@ export function Ask({ data, go, change, toast, coachId, prefill }: Ctx & { coach
         <Pick label="テーマ（必須）" options={THEMES} names={THEME_LABEL} value={q.theme} onChange={setTheme} />
         <Pick label="使うクラブ（必須）" options={CLUBS} value={q.club} onChange={(v) => set('club', v)} />
         <Checks label="困っていること（必須）" options={MISSES[q.theme]} value={q.misses} onChange={(v) => set('misses', v)} />
+        {q.theme !== 'putting' && <Checks label="ボールのある場所（平らなら選ばない）" options={LIES} value={q.lies as (typeof LIES)[number][]} onChange={(v) => set('lies', v)} />}
         {shot && (
           <>
             <Pick label="打ったボールが最初に出る向き" options={START_DIRS} value={q.startDir} onChange={(v) => set('startDir', v)} />

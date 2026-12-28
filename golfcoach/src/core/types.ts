@@ -33,6 +33,8 @@ export const Questionnaire = z.object({
   level: z.enum(['', ...LEVELS]), score: z.string().max(20),
   club: z.enum(CLUBS), theme: z.enum(THEMES),
   misses: z.array(z.string().max(20)),
+  /** ボールのある場所。前の版のデータには無い */
+  lies: z.array(z.string().max(20)).default([]),
   startDir: z.enum(START_DIRS), curve: z.enum(CURVES), frequency: z.enum(FREQUENCIES),
   distance: z.string().max(50), carryRun: z.string().max(100), conditions: text,
   thought: text, tried: text, change: text, detail: text, pain: z.boolean(),
@@ -64,7 +66,7 @@ export const Focus = z.object({ text: z.string(), coachName: z.string(), at: z.s
 export const AppData = z.object({
   app: z.literal('my-golf-coach'), schema: z.literal(1),
   coaches: z.array(Coach), sources: z.array(Source), cards: z.array(Card), consultations: z.array(Consultation),
-  settings: z.object({ last: Questionnaire.nullable(), focus: Focus.nullable() }),
+  settings: z.object({ last: Questionnaire.nullable(), focus: Focus.nullable(), library: z.number().int().min(0).default(0) }),
 });
 
 export type Coach = z.infer<typeof Coach>;

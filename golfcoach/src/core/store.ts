@@ -1,5 +1,6 @@
 // 保存先：この端末のブラウザの IndexedDB（データベース my-golf-coach）。外部には送らない
 import { AppData } from './types';
+import { addLibrary } from './library';
 import { seedData } from './seed';
 
 const DB = 'my-golf-coach';
@@ -31,7 +32,9 @@ export async function loadData(): Promise<AppData> {
   // 壊れていたら上書きせずに知らせる
   const parsed = AppData.safeParse(raw);
   if (!parsed.success) throw new Error('保存されたデータを読めません');
-  return parsed.data;
+  const d = addLibrary(parsed.data);
+  if (d !== parsed.data) await saveData(d);
+  return d;
 }
 
 export async function saveData(d: AppData): Promise<void> {

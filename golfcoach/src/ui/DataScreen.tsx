@@ -1,3 +1,4 @@
+import { addLibrary } from '../core/library';
 import { emptyData, importJson } from '../core/ops';
 import { Page, type Ctx } from './common';
 
@@ -26,6 +27,11 @@ export function DataScreen({ data, go, change, toast }: Ctx) {
           if (!f || !window.confirm('このファイルを取り込みますか？')) return;
           void f.text().then((t) => change((d) => importJson(d, t))).then((ok) => { input.value = ''; if (ok) toast('取り込みました'); });
         }} />
+      </section>
+      <section className="card">
+        <h2>標準の資料</h2>
+        <p className="muted">最初から入っている3人のコーチの資料のうち、消したものを戻します。直したカードはそのまま残ります。</p>
+        <button type="button" className="btn" onClick={() => void change((d) => addLibrary(d, true)).then((ok) => ok && toast('標準の資料を戻しました'))}>標準の資料を戻す</button>
       </section>
       <section className="card">
         <h2>全部消す</h2>

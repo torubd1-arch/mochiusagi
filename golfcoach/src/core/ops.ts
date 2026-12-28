@@ -1,12 +1,12 @@
 // データの操作（画面に依存しない。テストの対象）
-import { SOURCE_TYPES } from './options';
+import { LIBRARY_VERSION, SOURCE_TYPES } from './options';
 import { AppData, Card, Coach, Source, type Consultation } from './types';
 
 export const newId = (p: string) => `${p}-${crypto.randomUUID()}`;
 export const nowIso = () => new Date().toISOString();
 
 export function emptyData(): AppData {
-  return { app: 'my-golf-coach', schema: 1, coaches: [], sources: [], cards: [], consultations: [], settings: { last: null, focus: null } };
+  return { app: 'my-golf-coach', schema: 1, coaches: [], sources: [], cards: [], consultations: [], settings: { last: null, focus: null, library: LIBRARY_VERSION } };
 }
 
 const put = <T extends { id: string }>(list: T[], item: T) => (list.some((x) => x.id === item.id) ? list.map((x) => (x.id === item.id ? item : x)) : [...list, item]);
@@ -143,7 +143,7 @@ export function importJson(d: AppData, json: string): AppData {
     ...d,
     coaches: merge(d.coaches, r.data.coaches), sources: merge(d.sources, r.data.sources), cards: merge(d.cards, r.data.cards),
     consultations: merge(d.consultations, r.data.consultations),
-    settings: { last: d.settings.last ?? r.data.settings.last, focus: d.settings.focus ?? r.data.settings.focus },
+    settings: { last: d.settings.last ?? r.data.settings.last, focus: d.settings.focus ?? r.data.settings.focus, library: d.settings.library },
   };
   const coachIds = new Set(next.coaches.map((c) => c.id));
   if (next.sources.some((s) => !coachIds.has(s.coachId))) throw new Error('コーチのない資料が含まれています');

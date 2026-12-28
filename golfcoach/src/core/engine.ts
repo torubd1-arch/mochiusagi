@@ -21,7 +21,7 @@ export function symptomsOf(q: Questionnaire): string[] {
   for (const m of q.misses) {
     if (m === '右に外れる') side('右', 'プッシュ', 'プル');
     else if (m === '左に外れる') side('左', 'プッシュ', 'プル');
-    else out.add(m);
+    else if (m === '引っかけ') { out.add('プル'); out.add('フック'); } else out.add(m);
   }
   if (q.theme === 'shot' || q.theme === 'basic') {
     if (q.startDir === '左' || q.startDir === '右') side(q.startDir, 'プッシュ', 'プル');
@@ -30,7 +30,14 @@ export function symptomsOf(q: Questionnaire): string[] {
   return [...out];
 }
 
-const freeText = (q: Questionnaire) => [q.detail, q.conditions, q.thought, q.tried, q.change, q.distance, q.carryRun].join('\n');
+const freeText = (q: Questionnaire) => [q.lies.join('\n'), q.detail, q.conditions, q.thought, q.tried, q.change, q.distance, q.carryRun].join('\n');
+
+/** カードが、症状・場所・言葉のどれかに直接当てはまるか（当てはまらなければ基本の指導） */
+export function isSpecific(card: Card, q: Questionnaire): boolean {
+  const symptoms = symptomsOf(q);
+  const words = freeText(q);
+  return card.symptomTags.some((t) => symptoms.includes(t)) || [...card.conditionTags, ...card.symptomTags].some((t) => t && words.includes(t));
+}
 
 /** カードの点数。0 は「関係がない・使えない」 */
 export function scoreCard(card: Card, q: Questionnaire): number {
@@ -43,16 +50,21 @@ export function scoreCard(card: Card, q: Questionnaire): number {
   const words = freeText(q);
   const sym = card.symptomTags.filter((t) => symptoms.includes(t)).length;
   const key = [...card.conditionTags, ...card.symptomTags].filter((t) => t && words.includes(t)).length;
-  // 症状タグを持つカードは、症状か言葉が合わなければ出さない。タグのないカードはテーマ共通の指導
-  if (card.symptomTags.length && !sym && !key) return 0;
-  return 1 + sym * 10 + key * 3 + card.priority / 10;
+  const place = q.lies.join('\n');
+  const lie = card.conditionTags.filter((t) => t && place.includes(t)).length;
+  // 症状・条件のタグを持つカードは、どれかが合わなければ出さない。タグのないカードはテーマ共通の指導
+  if ((card.symptomTags.length || card.conditionTags.length) && !isSpecific(card, q)) return 0;
+  return 1 + sym * 10 + key * 3 + lie * 20 + card.priority / 10;
 }
 
 export function retrieve(cards: Card[], coachId: string, q: Questionnaire): Card[] {
-  return cards
+  const usable = cards
     .filter((c) => c.coachId === coachId && c.status === 'approved')
     .map((c) => ({ c, s: scoreCard(c, q) }))
-    .filter((x) => x.s > 0)
+    .filter((x) => x.s > 0);
+  // 直接当てはまる資料があれば、基本の指導は混ぜない
+  const specific = usable.filter((x) => isSpecific(x.c, q));
+  return (specific.length ? specific : usable)
     .sort((a, b) => b.s - a.s || b.c.priority - a.c.priority || a.c.id.localeCompare(b.c.id))
     .slice(0, MAX_CARDS)
     .map((x) => x.c);
@@ -85,6 +97,7 @@ export function observations(q: Questionnaire): string[] {
   const shot = q.theme === 'shot' || q.theme === 'basic';
   return [
     `${q.handed === 'right' ? '右' : '左'}打ち・${THEME_LABEL[q.theme]}・${q.club}`,
+    q.lies.length ? `場所：${q.lies.join('、')}` : '',
     q.misses.length ? `ミス：${q.misses.join('、')}` : '',
     shot ? `打ち出し：${q.startDir}／曲がり：${q.curve}` : '',
     `頻度：${q.frequency}`,
@@ -107,7 +120,7 @@ export function followups(q: Questionnaire, found: boolean): string[] {
     q.frequency === '不明' ? 'そのミスは、いつも出ますか？ 時々ですか？' : '',
     q.theme === 'putting' && !q.distance ? '何メートルくらいのパットで起きますか？' : '',
     q.theme === 'approach' && !q.distance ? '何ヤードを狙ったときに起きますか？' : '',
-    !q.conditions ? '傾斜・芝・距離など、起きやすい条件はありますか？' : '',
+    !q.conditions && !q.lies.length ? '傾斜・芝・距離など、起きやすい条件はありますか？' : '',
     !found && !q.detail ? '困っている場面を、言葉でくわしく教えてください。' : '',
   ].filter(Boolean).slice(0, 3);
 }
@@ -119,6 +132,8 @@ export function adviseByRules(data: AppData, coachId: string, q: Questionnaire):
   const top = cards.find((c) => c.recommendedAction.trim());
   const drillCard = [top, ...cards].find((c) => c?.drill.trim());
   const cautions = [...new Set(cards.filter((c) => c.avoidWhen.trim()).map((c) => `次の場合は当てはまりません：${c.avoidWhen}`))];
+  if (cards.length && q.handed === 'left') cautions.unshift('資料は右打ちの人に向けた書き方です。左右を入れ替えて読んでください。');
+  if (cards.length && !cards.some((c) => isSpecific(c, q))) cautions.unshift('この悩みに直接答える資料はまだありません。このコーチの基本の指導を出しています。');
   if (q.pain) cautions.unshift('痛みがあるときは無理に練習しないでください。痛みが続く場合は、医療機関などに相談してください。');
   const advice: Advice = {
     observations: observations(q),

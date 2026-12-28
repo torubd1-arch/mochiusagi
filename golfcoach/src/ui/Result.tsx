@@ -52,7 +52,7 @@ export function Result({ data, go, change, toast, id }: Ctx & { id: string }) {
       {a.sources.length > 0 && (
         <section className="card">
           <h2>根拠となる資料</h2>
-          <p className="muted">下の文は資料をもとにした要約で、本人の発言そのままではありません。</p>
+          <p className="muted">下の文は資料をもとにした要約で、本人の発言そのままではありません。標準の資料は AI が公開記事を読んで要約したものです。くわしくは元の記事で確かめてください。</p>
           <ol>
             {a.sources.map((s) => (
               <li key={s.cardId}>
