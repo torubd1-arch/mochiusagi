@@ -233,6 +233,12 @@ export function computeResults(game, state) {
   });
 }
 
+/** 決着した投目（最後の1投が、そのチームの何投目か）。未完了ならnull */
+export function decidedTurn(game, throws) {
+  if (game.status !== 'completed' || !throws?.length) return null;
+  return throws.reduce((last, t) => (t.sequence > last.sequence ? t : last)).teamTurnNumber;
+}
+
 /** 完了ゲームのみを使った対戦集計（勝利数・記録点合計・完了ゲーム数） */
 export function summarizeSession(session, games) {
   const completed = games.filter((g) => g.status === 'completed' && Array.isArray(g.results));

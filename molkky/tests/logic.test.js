@@ -188,6 +188,15 @@ test('No.20 最後の相手が失格 → 生存チームの記録点50、終了�
   assert.equal(r.records.length, 6);
 });
 
+test('決着した投目は、最後の1投がそのチームの何投目か', () => {
+  const g = { ...makeGame({ A: ['A1', 'A2'], B: ['B1'] }), status: 'completed' };
+  const r = play(g, [S(12), S(1), S(12), S(1), S(12), S(1), S(12), S(1), S(1, 2)]);
+  assert.equal(r.state.finished, true);
+  assert.equal(L.decidedTurn(g, [...r.records].reverse()), 5);
+  assert.equal(L.decidedTurn({ ...g, status: 'inProgress' }, r.records), null);
+  assert.equal(L.decidedTurn(g, []), null);
+});
+
 test('No.21 A2人・B1人・C3人の手番循環', () => {
   const g = makeGame({ A: ['A1', 'A2'], B: ['B1'], C: ['C1', 'C2', 'C3'] });
   const r = play(g, Array(9).fill(S(1)));
