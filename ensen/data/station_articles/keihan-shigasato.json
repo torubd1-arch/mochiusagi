@@ -1,6 +1,6 @@
 {
   "id": "keihan-shigasato",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:keihan-shigasato",
   "catchcopy": "京都への近道、山中越の入口",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
