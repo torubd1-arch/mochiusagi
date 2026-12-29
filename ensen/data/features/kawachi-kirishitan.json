@@ -1,0 +1,239 @@
+{
+  "id": "kawachi-kirishitan",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "河内キリシタンの里を歩く",
+  "lead": "三好長慶が飯盛城で布教を許し、武将たちが次々に洗礼を受けた河内。日本でいちばん古いキリシタンの墓碑や、池に船を浮かべた復活祭の里を、駅から10か所でたどります。",
+  "intro": [
+    {
+      "p": "戦国時代の終わり、生駒山のふもとの河内には、キリスト教を信じる武将の城が並んでいました。始まりは、{{warlord:miyoshi-nagayoshi}}が{{castle:iimori}}で布教を許したことです。",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "p": "この特集では、四條畷から大東、東大阪、八尾、河内長野まで、10か所をたどります。二つの墓碑が、当時の人の名をいまに伝えています。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "castle:iimori",
+      "station": "station:jr-shijonawate",
+      "note": "{{warlord:miyoshi-nagayoshi}}の本拠で、河内のキリシタンの始まりの場所です。長慶は城下での布教を許し、城の中で70人あまりの家臣が洗礼を受けました。山道を登ると、石垣が残っています。",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:tawara-reiman-bohi",
+      "station": "station:jr-shijonawate",
+      "note": "日本でいちばん古いキリシタンの墓碑を展示しています。「天正九年」（1581）の日付と、洗礼名の「礼幡（れいまん）」が刻まれた石です。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:tawara-kawachi",
+      "station": "station:jr-shijonawate",
+      "note": "墓碑の主、田原レイマンの城です。飯盛城の東、大和との境を守っていました。駅からは山の向こう側で、5kmほど離れています。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
+          "source": "shijonawate-tawara-walk"
+        }
+      ]
+    },
+    {
+      "ref": "spot:shinobugaoka-jinja",
+      "station": "station:jr-shinobugaoka",
+      "note": "飯盛城の支城、岡山城があったと伝わる丘です。城主の結城氏はキリシタンで、岡山は、三箇や砂とならぶ信仰の拠点になりました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-shinobugaoka-jinja"
+        },
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:sanga",
+      "station": "station:jr-suminodo",
+      "approx": true,
+      "note": "深野池に浮かぶ島の城です。城主の{{warlord:sanga-yoriteru}}が聖堂を建て、復活祭には京や堺からも信者が集まりました。城の場所は分かっておらず、神社のそばに石碑があります。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:wakae",
+      "station": "station:kintetsu-wakaeiwata",
+      "note": "長慶のあとをついだ{{warlord:miyoshi-yoshitsugu}}の城です。義継の死後、キリシタンの{{warlord:ikeda-norimasa}}らが城を預かり、教正は若江に教会を建てました。",
+      "sources": [
+        {
+          "source": "wp-wakae-jo"
+        },
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    },
+    {
+      "ref": "castle:yao",
+      "station": "station:kintetsu-yao",
+      "approx": true,
+      "note": "本願寺との戦いのあと、教正が移った城です。天正9年（1581）には、城下に800人のキリシタンがいたといいます。",
+      "sources": [
+        {
+          "source": "wp-yao-jo"
+        },
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    },
+    {
+      "ref": "spot:mansho-bohi",
+      "station": "station:kintetsu-kawachiyamamoto",
+      "note": "日本で2番目に古いキリシタンの墓碑があります。漢字の名前「満所」と、ローマ字の読みが並ぶ、めずらしい石です。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:shinkanji-yao",
+      "station": "station:jr-kyuhoji",
+      "note": "布教を許した長慶の墓がある、禅宗の寺です。長慶の葬儀もここで行われました。義継の墓と並んでいます。",
+      "sources": [
+        {
+          "source": "yao-haka"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:eboshigata",
+      "station": "station:nankai-mikkaichicho",
+      "note": "河内の南で、高野街道をおさえる城です。城下にはキリスト教を信じる領主がいて、教会もありました。土塁と堀がよく残り、公園として歩けます。",
+      "sources": [
+        {
+          "source": "wp-eboshigata-jo"
+        },
+        {
+          "source": "bunka-eboshigata"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "調べる側が信者になった",
+      "p": "はじめから歓迎されたわけではありません。フロイスによると、長慶の重臣の{{warlord:matsunaga-hisahide}}は、キリシタンの追放を考えていました。ところが、調べを任された結城忠正が、話を聞くうちに信じるようになり、洗礼を受けたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-yuki-tadamasa"
+        }
+      ]
+    },
+    {
+      "h": "飯盛城の洗礼",
+      "p": "永禄7年（1564）、{{castle:iimori}}で2度にわたって、70人あまりの家臣が洗礼を受けました。三箇の城主や、のちに若江・八尾を治める{{warlord:ikeda-norimasa}}もその一人です。長慶は、この年の7月に亡くなりました。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "h": "京都を追われた宣教師の逃げ場",
+      "p": "永禄8年（1565）、宣教師のヴィレラやフロイスは京都を追われます。このとき身を寄せたのが、{{castle:sanga|三箇}}でした。のちに主君の義継が仏教に戻るよう命じても、{{warlord:sanga-yoriteru}}は断り、一時は堺へ逃れています。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "池に船を浮かべた復活祭",
+      "p": "永禄10年（1567）の復活祭には、京や堺からも信者が集まりました。ミサのあと、たくさんの船を出して魚をとり、船の上で食事をしたと、フロイスが書いています。この祭りは、三箇氏がほろびるまで毎年続きました。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "信長に会った河内の武将たち",
+      "p": "フロイスの手紙によると、天正3年（1575）、三箇マンショ、結城ジョアン、田原レイマンといった河内のキリシタンが、{{warlord:oda-nobunaga}}に会っています。主君が三好氏から信長に替わっても、つながりは続いていました。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "h": "石に刻まれた名前",
+      "p": "河内には、信者の名を刻んだ二つの墓碑が残ります。{{spot:tawara-reiman-bohi|田原礼幡}}は天正9年（1581）8月、{{spot:mansho-bohi|八尾の満所}}は天正10年（1582）5月。日本で一番目と二番目に古いキリシタンの墓碑です。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "h": "三箇の終わり",
+      "p": "天正10年（1582）6月、本能寺の変が起きます。三箇氏は{{warlord:akechi-mitsuhide}}につき、{{battle:yamazaki}}のあと、城も教会も焼かれました。その後、三箇を治めた{{warlord:takayama-ukon}}が大坂に教会を作ると、熱心な信者も大坂へ移っていきます。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "禁じられた信仰",
+      "p": "天正15年（1587）、{{warlord:toyotomi-hideyoshi}}がキリスト教を禁じます。{{castle:eboshigata}}の城下でも、信者の領主たちは追い出され、聖堂もこわされたといいます。長慶が布教を許してから、25年ほどあとのことでした。",
+      "sources": [
+        {
+          "source": "wp-eboshigata-jo"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ]
+    }
+  ],
+  "access_note": "飯盛城と田原礼幡の墓碑は四条畷駅、忍陵神社は隣の忍ケ丘駅、三箇城は住道駅が最寄りで、学研都市線ぞいに一日で回れます。飯盛城へは山道を登ります。田原城は山の向こう側なので、別の日がおすすめです。満所の墓碑の資料館は、河内山本駅から約2km離れています。二つの資料館は、開館日を確かめてからお出かけください。三箇城と八尾城は、正確な場所が分かっていません。"
+}

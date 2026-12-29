@@ -3,7 +3,7 @@
   "status": "published",
   "updated": "2026-12-29",
   "year": 1562,
-  "date_text": "永禄5年（1562）",
+  "date_text": "永禄5年（1562）ごろ",
   "title": "三箇頼照が一族とともにキリスト教に入信する",
   "description": "{{warlord:sanga-yoriteru}}が{{castle:iimori}}で宣教師の仲間の説教を聞き、妻や一族、家臣とともに洗礼を受けた。",
   "certainty": "fact",
@@ -15,6 +15,9 @@
   "sources": [
     {
       "source": "wp-sangajo"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

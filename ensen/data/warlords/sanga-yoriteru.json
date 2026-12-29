@@ -16,6 +16,9 @@
       "sources": [
         {
           "source": "wp-sangajo"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
         }
       ]
     },
@@ -36,10 +39,13 @@
       ]
     }
   ],
-  "notes": "Wikipedia のみ。",
+  "notes": "洗礼を受けた年は、Wikipedia（『大東市史』による）が永禄5年（1562）、大阪府の資料が永禄7年（1564）とする。",
   "sources": [
     {
       "source": "wp-sangajo"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

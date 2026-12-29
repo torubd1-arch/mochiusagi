@@ -44,6 +44,9 @@
         },
         {
           "source": "shijonawate-tawara-walk"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
         }
       ]
     }
@@ -61,6 +64,9 @@
     },
     {
       "source": "shijonawate-momoyama"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

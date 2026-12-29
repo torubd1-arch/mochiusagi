@@ -1,0 +1,16 @@
+{
+  "id": "mansho-roma-ji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "八尾に、ローマ字を刻んだ戦国時代の墓碑がある",
+  "body": "{{spot:mansho-bohi|八尾市の資料館}}にあるキリシタンの墓碑には、漢字の「満所」と、その読みのローマ字が並んでいます。日付は天正10年（1582）5月26日。本能寺の変の数日前です。",
+  "refs": [
+    "spot:mansho-bohi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "pref-osaka-miyoshi"
+    }
+  ]
+}
