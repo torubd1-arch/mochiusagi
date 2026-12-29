@@ -5,7 +5,8 @@
   "title": "日本でいちばん古いキリシタンの墓碑は、四條畷にあった",
   "body": "{{castle:tawara-kawachi}}の城主の寺の跡から、「天正九年」（1581）と刻まれた墓碑が見つかりました。「礼幡」の名は、宣教師の記録に出てくる城主の田原レイマンと一致します。",
   "refs": [
-    "castle:tawara-kawachi"
+    "castle:tawara-kawachi",
+    "spot:tawara-reiman-bohi"
   ],
   "certainty": "fact",
   "sources": [
@@ -14,6 +15,9 @@
     },
     {
       "source": "shijonawate-tawara-walk"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

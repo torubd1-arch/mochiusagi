@@ -17,6 +17,9 @@
       "sources": [
         {
           "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "pref-osaka-miyoshi"
         }
       ]
     },
@@ -32,6 +35,9 @@
   "sources": [
     {
       "source": "wp-ikeda-norimasa"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

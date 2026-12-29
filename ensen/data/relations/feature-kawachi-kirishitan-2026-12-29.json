@@ -1,0 +1,53 @@
+{
+  "id": "feature-kawachi-kirishitan-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:jr-shijonawate",
+      "to": "spot:tawara-reiman-bohi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-kawachiyamamoto",
+      "to": "spot:mansho-bohi",
+      "type": "nearby"
+    },
+    {
+      "from": "spot:tawara-reiman-bohi",
+      "to": "castle:tawara-kawachi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ],
+      "note": "城主の墓碑"
+    },
+    {
+      "from": "warlord:sanga-yoriteru",
+      "to": "castle:iimori",
+      "type": "other",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ],
+      "note": "城の中で洗礼を受ける"
+    },
+    {
+      "from": "warlord:ikeda-norimasa",
+      "to": "castle:iimori",
+      "type": "other",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        }
+      ],
+      "note": "城の中で洗礼を受ける"
+    }
+  ]
+}
