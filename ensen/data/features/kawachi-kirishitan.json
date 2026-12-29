@@ -32,13 +32,16 @@
     {
       "ref": "castle:iimori",
       "station": "station:jr-shijonawate",
-      "note": "{{warlord:miyoshi-nagayoshi}}の本拠で、河内のキリシタンの始まりの場所です。長慶は城下での布教を許し、城の中で70人あまりの家臣が洗礼を受けました。山道を登ると、石垣が残っています。",
+      "note": "{{warlord:miyoshi-nagayoshi}}の本拠で、河内のキリシタンの始まりの場所です。城の中で70人あまりの家臣が洗礼を受けました。石垣や瓦を、信長の安土城より早く取り入れた城でもあります。山道を登ると、石垣が残っています。",
       "sources": [
         {
           "source": "shijonawate-iimori"
         },
         {
           "source": "pref-osaka-miyoshi"
+        },
+        {
+          "source": "daito-iimori-plan-3"
         }
       ]
     },
@@ -68,7 +71,7 @@
     {
       "ref": "spot:shinobugaoka-jinja",
       "station": "station:jr-shinobugaoka",
-      "note": "飯盛城の支城、岡山城があったと伝わる丘です。城主の結城氏はキリシタンで、岡山は、三箇や砂とならぶ信仰の拠点になりました。",
+      "note": "飯盛城の支城、岡山城があったと伝わる丘です。城主の結城ジョアンと、後見役の{{warlord:yuki-yaheiji}}は熱心なキリシタンで、天正4年（1576）ごろ、岡山に教会を建てました。",
       "certainty": "tradition",
       "sources": [
         {
@@ -78,7 +81,7 @@
           "source": "daito-iimori-plan"
         },
         {
-          "source": "wp-sangajo"
+          "source": "wp-yuki-yaheiji"
         }
       ]
     },
@@ -178,6 +181,15 @@
       ]
     },
     {
+      "h": "山の上でもてなされた宣教師",
+      "p": "宣教師たちは、飯盛山の上まで登り、城でもてなしを受けました。長慶の一族が、ふもとではなく山の上で暮らしていたからです。連歌や茶の湯の会も開かれたこの城は、宣教師の報告を通じて、ヨーロッパの本や地図にものりました。",
+      "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        }
+      ]
+    },
+    {
       "h": "京都を追われた宣教師の逃げ場",
       "p": "永禄8年（1565）、宣教師のヴィレラやフロイスは京都を追われます。このとき身を寄せたのが、{{castle:sanga|三箇}}でした。のちに主君の義継が仏教に戻るよう命じても、{{warlord:sanga-yoriteru}}は断り、一時は堺へ逃れています。",
       "sources": [
@@ -192,6 +204,16 @@
       "sources": [
         {
           "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "兜の十字架が命を救う",
+      "p": "元亀元年（1570）、岡山の結城氏の武将、{{warlord:yuki-yaheiji}}は、河内の古橋で米を集めているとき、2,500の敵に襲われます。味方の大半が討たれるなか、金の十字架と「JESUS」の文字を付けた兜が、敵方のキリシタンの目にとまりました。弥平次は助けられ、命拾いしたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-yuki-yaheiji"
         }
       ]
     },
@@ -223,6 +245,19 @@
       ]
     },
     {
+      "h": "金の十字架の旗",
+      "p": "ほかの武将たちも、河内を離れます。{{warlord:ikeda-norimasa}}は豊臣秀次に従い、天正12年（1584）の小牧・長久手の戦いで、金色の十字架の旗を立てて徳川勢の中を突破したと、フロイスが書いています。同じ戦いで、岡山の結城ジョアンは討ち死にしました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "wp-yuki-yaheiji"
+        }
+      ]
+    },
+    {
       "h": "禁じられた信仰",
       "p": "天正15年（1587）、{{warlord:toyotomi-hideyoshi}}がキリスト教を禁じます。{{castle:eboshigata}}の城下でも、信者の領主たちは追い出され、聖堂もこわされたといいます。長慶が布教を許してから、25年ほどあとのことでした。",
       "sources": [
@@ -231,6 +266,18 @@
         },
         {
           "source": "pref-osaka-miyoshi"
+        }
+      ]
+    },
+    {
+      "h": "信仰を捨てなかった二人",
+      "p": "教正が暇を願い出ると、主君の秀次は信仰を認めて引きとめました。弥平次は高山右近、小西行長、有馬晴信に仕えて九州へ渡ります。慶長18年（1613）、信仰を捨てるよう迫られて断り、領地を失って長崎へ追放されました。洗礼を受けてから、49年がたっていました。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "wp-yuki-yaheiji"
         }
       ]
     }

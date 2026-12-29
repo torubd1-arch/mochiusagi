@@ -1,0 +1,16 @@
+{
+  "id": "yaheiji-kabuto",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "兜の十字架が、命を救った",
+  "body": "河内のキリシタン武将{{warlord:yuki-yaheiji}}は、金の十字架と「JESUS」の文字を付けた兜をかぶっていました。戦いで敵に囲まれたとき、兜を見た敵方のキリシタンが助けてくれたと、宣教師フロイスが書いています。",
+  "refs": [
+    "warlord:yuki-yaheiji"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "wp-yuki-yaheiji"
+    }
+  ]
+}

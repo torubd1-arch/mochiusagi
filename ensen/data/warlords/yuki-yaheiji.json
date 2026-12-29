@@ -1,0 +1,40 @@
+{
+  "id": "yuki-yaheiji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "結城弥平次",
+  "kana": "ゆうきやへいじ",
+  "born": "天文13年（1544年）",
+  "career": [
+    {
+      "p": "河内の岡山城主、結城ジョアンのおじで、後見役。永禄7年（1564）に洗礼を受け、ジョルジと名乗った。天正4年（1576）ごろ、ジョアンとともに岡山の教会づくりに力をつくした。",
+      "sources": [
+        {
+          "source": "wp-yuki-yaheiji"
+        }
+      ]
+    },
+    {
+      "p": "元亀元年（1570）、河内の古橋で敵に襲われた。金の十字架と「JESUS」の文字を付けた兜を見た、敵方のキリシタンに助けられたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-yuki-yaheiji"
+        }
+      ]
+    },
+    {
+      "p": "ジョアンの戦死後は、{{warlord:takayama-ukon}}、小西行長、有馬晴信に仕えた。慶長18年（1613）、信仰を捨てることを断り、領地を取り上げられて追放された。",
+      "sources": [
+        {
+          "source": "wp-yuki-yaheiji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-yuki-yaheiji"
+    }
+  ]
+}
