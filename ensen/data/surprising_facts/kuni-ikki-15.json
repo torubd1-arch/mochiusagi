@@ -1,0 +1,17 @@
+{
+  "id": "kuni-ikki-15",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "山城国一揆には、15歳の若者も集まった",
+  "body": "文明17年（1485）、戦をやめさせるために集まった南山城の国人は「上は60歳、下は15、6歳」と当時の記録に書かれています。農民たちも大ぜい集まり、両軍を国の外へ退かせました。",
+  "refs": [
+    "event:yamashiro-ikki-1485",
+    "castle:inayazuma"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "seika-ikki"
+    }
+  ]
+}

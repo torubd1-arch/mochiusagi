@@ -1,0 +1,17 @@
+{
+  "id": "jr-uji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "宇治",
+  "kana": "うじ",
+  "lines": [
+    "line:jr-nara"
+  ],
+  "prefecture": "京都府",
+  "municipality": "宇治市",
+  "lat": 34.89038,
+  "lng": 135.80081,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "室町幕府が終わった、川の中の城"
+}

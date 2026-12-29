@@ -1,0 +1,24 @@
+{
+  "id": "nijo-gosho-1569",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1569,
+  "date_text": "永禄12年（1569）4月",
+  "title": "信長が足利義昭の御所を約70日で築く",
+  "description": "{{warlord:oda-nobunaga}}が、兄の義輝が討たれた場所に、{{warlord:ashikaga-yoshiaki}}の新しい御所を築いた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:nijo-gosho",
+    "warlord:ashikaga-yoshiaki",
+    "warlord:oda-nobunaga",
+    "warlord:murai-sadakatsu"
+  ],
+  "sources": [
+    {
+      "source": "wp-nijo-jo"
+    },
+    {
+      "source": "wp-murai-sadakatsu"
+    }
+  ]
+}

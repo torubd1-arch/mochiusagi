@@ -1,0 +1,32 @@
+{
+  "id": "mikageyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "御影山城",
+  "kana": "みかげやまじょう",
+  "address": "京都府亀岡市千歳町千歳（御影山）",
+  "lat": 35.059406,
+  "lng": 135.578411,
+  "castle_type": "山城",
+  "current_state": "山頂に曲輪や堀切が残る。",
+  "remains": "曲輪・堀切",
+  "remains_exist": "一部あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "出雲大神宮のうしろにそびえる御影山の頂の城。明智光秀が丹波に攻めこんだとき、国衆がここで防いだと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-mikageyama"
+        }
+      ]
+    }
+  ],
+  "notes": "位置はふもとの出雲大神宮のもの。城は背後の山の上にある。",
+  "sources": [
+    {
+      "source": "kameoka-mikageyama"
+    }
+  ]
+}

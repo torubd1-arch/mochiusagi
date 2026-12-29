@@ -1,0 +1,48 @@
+{
+  "id": "kintetsu-tambabashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-tambabashi",
+  "catchcopy": "秀吉が世を去り、家康が政治をとった伏見城",
+  "body": [
+    {
+      "h": "秀吉の最後の城",
+      "p": "駅の東約1.3kmの木幡山に{{castle:fushimi}}がありました。慶長元年（1596）の地震のすぐあと、{{warlord:toyotomi-hideyoshi}}が築きはじめた城です。秀吉は2年後、ここで亡くなりました。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        },
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原の前の激戦",
+      "p": "秀吉の死後は{{warlord:tokugawa-ieyasu}}が入って政治をとりました。慶長5年（1600）、西軍に攻められたときは{{warlord:torii-mototada}}が守り、落城とともに命を落とします（{{battle:fushimi-castle}}）。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    },
+    {
+      "h": "消えた伏見城",
+      "p": "城は家康が建て直しましたが、元和9年（1623）に役目を終えました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    }
+  ]
+}

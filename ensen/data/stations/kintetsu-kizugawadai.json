@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-kizugawadai",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "木津川台",
+  "kana": "きづがわだい",
+  "lines": [
+    "line:kintetsu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "木津川市",
+  "lat": 34.746696,
+  "lng": 135.796054,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

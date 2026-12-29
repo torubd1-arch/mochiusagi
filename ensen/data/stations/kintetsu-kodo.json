@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-kodo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "興戸",
+  "kana": "こうど",
+  "lines": [
+    "line:kintetsu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京田辺市",
+  "lat": 34.80832,
+  "lng": 135.77868,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "本能寺の変の日、家康が渡った木津川"
+}

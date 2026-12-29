@@ -1,0 +1,31 @@
+{
+  "id": "jr-sagano",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "JR嵯峨野線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#7a4fa3",
+  "prefectures": [
+    "京都府"
+  ],
+  "stations": [
+    "station:jr-kyoto",
+    "station:jr-umekojikyotonishi",
+    "station:jr-tambaguchi",
+    "station:jr-nijo",
+    "station:jr-emmachi",
+    "station:jr-hanazono",
+    "station:jr-uzumasa",
+    "station:jr-saga-arashiyama",
+    "station:jr-hozukyo",
+    "station:jr-umahori",
+    "station:jr-kameoka",
+    "station:jr-namikawa",
+    "station:jr-chiyokawa",
+    "station:jr-yagi",
+    "station:jr-yoshitomi",
+    "station:jr-sonobe"
+  ],
+  "data_source": "JR西日本 JR嵯峨野線（山陰本線）の京都〜園部の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

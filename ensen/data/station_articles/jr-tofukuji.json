@@ -1,0 +1,37 @@
+{
+  "id": "jr-tofukuji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-tofukuji",
+  "catchcopy": "関ヶ原のはかりごとが伝わる寺",
+  "body": [
+    {
+      "h": "応仁の乱の戦火",
+      "p": "駅の南東約600mに{{spot:tofukuji}}があります。文明2年（1470）、応仁の乱の戦火で塔頭のいくつかが焼けました。",
+      "sources": [
+        {
+          "source": "wp-tofukuji"
+        }
+      ]
+    },
+    {
+      "h": "密談の茶室",
+      "p": "荒れた塔頭の退耕庵を再興したのが、毛利氏の外交を受け持った僧{{warlord:ankokuji-ekei}}です。ここの茶室「作夢軒」で、恵瓊と{{warlord:ishida-mitsunari}}、宇喜多秀家らが関ヶ原の戦いのはかりごとをしたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の妹の寺",
+      "p": "塔頭の南明院は、{{warlord:toyotomi-hideyoshi}}の妹で、{{warlord:tokugawa-ieyasu}}の妻になった朝日姫の菩提寺です。",
+      "sources": [
+        {
+          "source": "wp-tofukuji"
+        }
+      ]
+    }
+  ]
+}

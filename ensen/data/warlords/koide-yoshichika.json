@@ -1,0 +1,40 @@
+{
+  "id": "koide-yoshichika",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "小出吉親",
+  "kana": "こいでよしちか",
+  "born": "天正18年（1590）",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:sonobe"
+  ],
+  "career": [
+    {
+      "p": "小出吉政の子。大坂の陣では徳川方として戦った。元和5年（1619）、但馬の出石（兵庫県豊岡市）から丹波の園部へ移り、園部藩の初代藩主になった。",
+      "sources": [
+        {
+          "source": "wp-koide-yoshichika"
+        }
+      ]
+    },
+    {
+      "p": "はじめ宍人に住み、園部の陣屋と城下町ができるのを待って、元和7年（1621）に園部へ入った。",
+      "sources": [
+        {
+          "source": "wp-sonobe-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-koide-yoshichika"
+    },
+    {
+      "source": "wp-sonobe-jo"
+    }
+  ]
+}

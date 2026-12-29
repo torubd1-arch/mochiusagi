@@ -1,0 +1,37 @@
+{
+  "id": "shimabara",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "島原",
+  "kana": "しまばら",
+  "kind": "集落",
+  "address": "京都府京都市下京区西新屋敷",
+  "lat": 34.992028,
+  "lng": 135.744083,
+  "background": [
+    {
+      "p": "京都でいちばん古い花街とされる。天正17年（1589）に豊臣秀吉の許しを得て開かれた「二条柳町」が始まりで、六条を経て、寛永18年（1641）にこの地へ移された。",
+      "sources": [
+        {
+          "source": "wp-shimabara-kyoto"
+        }
+      ]
+    },
+    {
+      "p": "急な引っこしの混乱が島原の乱に似ていたため「島原」と呼ばれたという説があるが、ほかにも説がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-shimabara-kyoto"
+        }
+      ]
+    }
+  ],
+  "visible_now": "大門、輪違屋など。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-shimabara-kyoto"
+    }
+  ]
+}

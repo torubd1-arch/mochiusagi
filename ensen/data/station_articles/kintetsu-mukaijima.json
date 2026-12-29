@@ -1,0 +1,52 @@
+{
+  "id": "kintetsu-mukaijima",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-mukaijima",
+  "catchcopy": "家康が移り住んだ、月見の城",
+  "body": [
+    {
+      "h": "川の向こうの支城",
+      "p": "駅の北約1km、宇治川の南岸に{{castle:mukaijima}}がありました。{{warlord:toyotomi-hideyoshi}}が伏見城の支えとして築いた城で、月見のための城だったともいわれます。",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の仮の住まい",
+      "p": "地震で伏見城が倒れると、秀吉は新しい城ができるまで、ここに住みました。",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        }
+      ]
+    },
+    {
+      "h": "三成と家康",
+      "p": "秀吉の死後、慶長4年（1599）に{{warlord:tokugawa-ieyasu}}が入ります。伏見の家康の屋敷が{{warlord:ishida-mitsunari}}の屋敷に近く、危ないためだったともいわれます。三成が7人の武将に襲われた事件は、この城の家康が間に入っておさめました。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        },
+        {
+          "source": "wp-mukaijima-jo"
+        }
+      ]
+    },
+    {
+      "h": "町名に残る城",
+      "p": "城の跡は残っていませんが、「本丸町」「二ノ丸町」という町名が、城のあった場所を伝えています。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    }
+  ]
+}

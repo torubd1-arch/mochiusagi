@@ -1,0 +1,99 @@
+{
+  "id": "makishima",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "槇島城",
+  "kana": "まきしまじょう",
+  "address": "京都府宇治市槇島町大幡",
+  "lat": 34.899086,
+  "lng": 135.797823,
+  "castle_type": "平城",
+  "aliases": [
+    "槙島城"
+  ],
+  "current_state": "住宅地になっている。公園に「槇島城跡」の石碑がある。",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "真木島昭光",
+      "faction": "faction:ashikaga",
+      "to": 1573,
+      "period": "元亀4年（1573）7月まで",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:ashikaga-yoshiaki",
+      "faction": "faction:ashikaga",
+      "from": 1573,
+      "to": 1573,
+      "period": "元亀4年（1573）7月（立てこもる）",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "name": "細川昭元",
+      "faction": "faction:oda",
+      "from": 1573,
+      "period": "元亀4年（1573）7月〜",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "宇治川と巨椋池に囲まれた島に、豪族の真木島氏が築いた城。水に守られた南山城の要害だった。",
+      "sources": [
+        {
+          "source": "wp-makishima-jo"
+        },
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "p": "元亀4年（1573）7月、将軍足利義昭が家臣の真木島昭光を頼って立てこもり、織田信長に対して兵を挙げた。信長は大軍で囲み、義昭は降伏した。",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        },
+        {
+          "source": "uji-kawagishi"
+        }
+      ]
+    },
+    {
+      "p": "戦いのあと、信長は城を細川昭元に預けた。江戸時代の地誌『山城名勝志』には、城跡は茶園になっていると書かれている。",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        },
+        {
+          "source": "uji-kawagishi"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は石碑のある槇島公園の付近。城の正確な範囲は分かっていない。",
+  "sources": [
+    {
+      "source": "wp-makishima-jo"
+    },
+    {
+      "source": "wp-makishima-battle"
+    },
+    {
+      "source": "uji-kawagishi"
+    }
+  ]
+}

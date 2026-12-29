@@ -1,0 +1,60 @@
+{
+  "id": "sonobe",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "園部城",
+  "kana": "そのべじょう",
+  "address": "京都府南丹市園部町小桜町",
+  "lat": 35.105097,
+  "lng": 135.469517,
+  "castle_type": "平山城",
+  "builder": "warlord:koide-yoshichika",
+  "built": "元和5〜7年（1619〜21）",
+  "current_state": "京都府立園部高等学校の敷地になっている。いま残る櫓門・巽櫓・番所は、幕末に城として造り直したときのもの。",
+  "remains": "櫓門・巽櫓・番所・石垣の一部",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:koide-yoshichika",
+      "faction": "faction:tokugawa",
+      "from": 1621,
+      "period": "元和7年（1621）〜",
+      "sources": [
+        {
+          "source": "wp-sonobe-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元和5年（1619）に但馬の出石から移った小出吉親が築いた陣屋。2年ほどかけて城下町とともに整え、園部藩の中心になった。",
+      "sources": [
+        {
+          "source": "wp-sonobe-jo"
+        },
+        {
+          "source": "wp-koide-yoshichika"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代にもこのあたりに波多野氏方の荒木氏綱の城があったとされる。天正6年（1578）4月、明智光秀・滝川一益・丹羽長秀が荒木氏の城の水の手を止めて攻め、降伏させた。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sonobe-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "荒木氏の城が園部城だとする説は、信頼性に問題のある軍記物『籾井家日記』によるもので、確かではない。Wikipedia の本文は天正6年を1577年としているが、天正6年は1578年なので直した。",
+  "sources": [
+    {
+      "source": "wp-sonobe-jo"
+    },
+    {
+      "source": "wp-koide-yoshichika"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "uji-cha-1574",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1574,
+  "date_text": "天正2年（1574）3月27日",
+  "title": "信長が宇治の茶摘みを見物する",
+  "description": "奈良へ向かう途中の{{warlord:oda-nobunaga}}が宇治に寄り、茶摘みと茶づくりを見物した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "station:jr-uji"
+  ],
+  "sources": [
+    {
+      "source": "wp-ujicha"
+    }
+  ]
+}

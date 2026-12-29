@@ -1,0 +1,17 @@
+{
+  "id": "shogun-10000koku",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "敗れた将軍は、負けた場所の領主になった",
+  "body": "槇島城で信長に敗れて京を追われた足利義昭は、秀吉の時代に京へ帰り、槇島に1万石の領地を認められました。兵を挙げてから10年以上あとのことです。",
+  "refs": [
+    "warlord:ashikaga-yoshiaki",
+    "castle:makishima"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-ashikaga-yoshiaki"
+    }
+  ]
+}

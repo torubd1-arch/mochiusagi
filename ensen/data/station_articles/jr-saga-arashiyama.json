@@ -1,0 +1,53 @@
+{
+  "id": "jr-saga-arashiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-saga-arashiyama",
+  "catchcopy": "渡月橋を見下ろす、山の上の城",
+  "body": [
+    {
+      "h": "嵐山は城だった",
+      "p": "渡月橋の向こうの嵐山の頂には、{{castle:arashiyama}}がありました。永正4年（1507）、管領の細川政元が暗殺されると、香西元長は敵の軍勢に備えて、この城の守りを固めます。しかし2か月後に討ち死にしました。",
+      "sources": [
+        {
+          "source": "wp-arashiyama-jo"
+        }
+      ]
+    },
+    {
+      "h": "「今日もほりほり」",
+      "p": "農民たちは嵐山城の堀を掘らされ、香西氏が敗れると、こんどは敵だった三好氏の屋敷の堀を掘らされました。京では「今日もほりほり 明日もほりほり」と、皮肉をこめた歌が詠まれています。",
+      "sources": [
+        {
+          "source": "wp-arashiyama-jo"
+        }
+      ]
+    },
+    {
+      "h": "亀山城から来た門",
+      "p": "嵯峨の寺の多くは応仁の乱で焼けました。{{spot:tenryuji}}も{{spot:daikakuji}}も、応仁2年（1468）に焼けています。大覚寺の「明智門」は、{{warlord:akechi-mitsuhide}}の亀山城から移した門と伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-tenryuji"
+        },
+        {
+          "source": "wp-daikakuji"
+        },
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    },
+    {
+      "h": "秀頼の首塚",
+      "p": "駅の北西約800mの{{spot:seiryoji}}には、{{warlord:toyotomi-hideyori}}の首塚があります。大坂城の三の丸跡から見つかり、秀頼のものとされた骨を葬ったものです。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-seiryoji"
+        }
+      ]
+    }
+  ]
+}

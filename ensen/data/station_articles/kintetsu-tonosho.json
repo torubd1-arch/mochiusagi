@@ -1,0 +1,39 @@
+{
+  "id": "kintetsu-tonosho",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-tonosho",
+  "catchcopy": "京を追われた将軍が、宝物を奪われた道",
+  "body": [
+    {
+      "h": "敗れた将軍",
+      "p": "駅の近くの枇杷庄は、将軍{{warlord:ashikaga-yoshiaki}}が落ちのびた道の途中です。元亀4年（1573）7月、義昭は{{castle:makishima}}で{{warlord:oda-nobunaga}}に敗れました（{{battle:makishima}}）。",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "h": "一揆に襲われる",
+      "p": "7月19日、城を出た義昭は枇杷庄へ下りました。途中で一揆に襲われ、身の回りの宝物を奪われたといいます。",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "h": "河内へ",
+      "p": "翌日には河内の津田へ向かい、{{warlord:miyoshi-yoshitsugu}}の{{castle:wakae}}に入りました。",
+      "sources": [
+        {
+          "source": "wp-makishima-battle"
+        },
+        {
+          "source": "wp-ashikaga-yoshiaki"
+        }
+      ]
+    }
+  ]
+}

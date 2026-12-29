@@ -1,0 +1,17 @@
+{
+  "id": "jr-umahori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "馬堀",
+  "kana": "うまほり",
+  "lines": [
+    "line:jr-sagano"
+  ],
+  "prefecture": "京都府",
+  "municipality": "亀岡市",
+  "lat": 35.0107,
+  "lng": 135.602587,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "本能寺へ向かう光秀が越えた峠"
+}

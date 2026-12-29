@@ -1,0 +1,16 @@
+{
+  "id": "jr-yamashirotaga",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "山城多賀",
+  "kana": "やましろたが",
+  "lines": [
+    "line:jr-nara"
+  ],
+  "prefecture": "京都府",
+  "municipality": "綴喜郡井手町",
+  "lat": 34.817595,
+  "lng": 135.80626,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

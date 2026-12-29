@@ -1,0 +1,24 @@
+{
+  "id": "kameyama-1582",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月1日",
+  "title": "明智光秀が亀山城から出陣する",
+  "description": "1万3千の兵を率い、{{spot:oinosaka}}を越えて京へ向かった。出発の時刻は、夕方とも午後10時ごろともいう。",
+  "certainty": "fact",
+  "refs": [
+    "castle:kameyama-tanba",
+    "spot:oinosaka",
+    "warlord:akechi-mitsuhide",
+    "battle:honnoji-no-hen"
+  ],
+  "sources": [
+    {
+      "source": "kameoka-honnoji"
+    },
+    {
+      "source": "kameoka-history2"
+    }
+  ]
+}

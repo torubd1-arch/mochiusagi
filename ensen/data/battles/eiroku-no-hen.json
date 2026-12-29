@@ -1,0 +1,84 @@
+{
+  "id": "eiroku-no-hen",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "永禄の変",
+  "kana": "えいろくのへん",
+  "start": "永禄8年（1565）5月19日",
+  "place": "京都 二条御所（京都市上京区）",
+  "sides": [
+    {
+      "name": "三好義継・三好三人衆・松永久通",
+      "commanders": [
+        "warlord:miyoshi-yoshitsugu",
+        "warlord:ishinari-tomomichi",
+        "松永久通"
+      ]
+    },
+    {
+      "name": "足利義輝",
+      "commanders": [
+        "warlord:ashikaga-yoshiteru"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "永禄7年（1564）に三好長慶が亡くなると、将軍足利義輝は幕府の力を取り戻そうとし、二条御所の堀や石垣を固めはじめた。",
+      "sources": [
+        {
+          "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "wp-nijo-gosho"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "5月19日の朝、三好義継らの約1万の軍勢が「将軍に訴えたいことがある」と言って御所を囲み、やがて攻めこんだ。御所の堀と石垣はできていたが、門の扉はまだ完成していなかった。",
+      "sources": [
+        {
+          "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "wp-nijo-gosho"
+        }
+      ]
+    },
+    {
+      "p": "義輝はみずから薙刀をふるい、刀に持ちかえて戦ったという。しかし多勢に無勢で、昼前に討たれた。",
+      "sources": [
+        {
+          "source": "wp-eiroku-no-hen"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "御所には火がかけられ、焼け落ちた。義輝の弟（のちの足利義昭）は、織田信長の力を借りて3年後に将軍になる。",
+      "sources": [
+        {
+          "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "wp-ashikaga-yoshiaki"
+        }
+      ]
+    }
+  ],
+  "notes": "三好方がはじめから将軍を討つつもりだったのか、要求が通らず戦いになったのかは、研究者の間で意見が分かれている。松永久秀はこの襲撃の場にいない（加わったのは子の久通）。",
+  "sources": [
+    {
+      "source": "wp-eiroku-no-hen"
+    },
+    {
+      "source": "wp-nijo-gosho"
+    },
+    {
+      "source": "wp-ashikaga-yoshiaki"
+    }
+  ]
+}

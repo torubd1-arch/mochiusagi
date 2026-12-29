@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-iseda",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "伊勢田",
+  "kana": "いせだ",
+  "lines": [
+    "line:kintetsu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "宇治市",
+  "lat": 34.88216,
+  "lng": 135.778995,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

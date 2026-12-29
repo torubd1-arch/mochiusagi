@@ -1,0 +1,38 @@
+{
+  "id": "shorinji-kameoka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "聖隣寺",
+  "kana": "しょうりんじ",
+  "kind": "寺院",
+  "address": "京都府亀岡市東竪町",
+  "lat": 35.00845,
+  "lng": 135.58691,
+  "background": [
+    {
+      "p": "織田信長の供養塔がある。信長の四男で羽柴秀吉の養子になった羽柴秀勝が、亀山城主のとき、本能寺の変で討たれた父のために建てたといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-shorinji"
+        }
+      ]
+    },
+    {
+      "p": "明智光秀が城の守りのために移した毘沙門天の像を、のちの城主の羽柴秀俊（小早川秀秋）がこの寺に安置した。",
+      "sources": [
+        {
+          "source": "kameoka-shorinji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "織田信長の供養塔、毘沙門堂。",
+  "visitable": true,
+  "notes": "位置は「東竪町」の代表点。",
+  "sources": [
+    {
+      "source": "kameoka-shorinji"
+    }
+  ]
+}

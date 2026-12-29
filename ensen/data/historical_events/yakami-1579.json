@@ -1,0 +1,23 @@
+{
+  "id": "yakami-1579",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1579,
+  "date_text": "天正7年（1579）6月1日",
+  "title": "波多野秀治が捕らえられる",
+  "description": "兵糧攻めで八上城が落ち、{{warlord:hatano-hideharu}}は{{castle:kameyama-tanba}}を経て安土へ送られ、処刑された。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:hatano-hideharu",
+    "warlord:akechi-mitsuhide",
+    "castle:kameyama-tanba"
+  ],
+  "sources": [
+    {
+      "source": "kameoka-yakami"
+    },
+    {
+      "source": "wp-hatano-hideharu"
+    }
+  ]
+}

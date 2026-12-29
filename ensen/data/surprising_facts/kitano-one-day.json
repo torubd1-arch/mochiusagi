@@ -1,0 +1,17 @@
+{
+  "id": "kitano-one-day",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "10日続くはずの大茶会は、1日で終わった",
+  "body": "秀吉は北野大茶湯に「来ない者は今後茶をしてはならない」とまで触れを出しました。ところが、10日の予定は初日だけで終わります。九州で一揆が起きたため、秀吉が疲れたためなど、理由には諸説があります。",
+  "refs": [
+    "spot:kitano-tenmangu",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "theory",
+  "sources": [
+    {
+      "source": "wp-kitano-ochanoyu"
+    }
+  ]
+}

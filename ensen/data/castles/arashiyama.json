@@ -1,0 +1,53 @@
+{
+  "id": "arashiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "嵐山城",
+  "kana": "あらしやまじょう",
+  "address": "京都府京都市西京区嵐山元禄山町",
+  "lat": 35.009583,
+  "lng": 135.666389,
+  "castle_type": "山城",
+  "aliases": [
+    "嵯峨城"
+  ],
+  "current_state": "山頂に曲輪や堀切などが残るが、整備はされていない。登る道は分かりにくい。",
+  "remains": "曲輪・堀切・土塁",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "香西元長",
+      "to": 1507,
+      "period": "〜永正4年（1507）",
+      "sources": [
+        {
+          "source": "wp-arashiyama-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "渡月橋を見下ろす嵐山の山頂に築かれた、大規模な山城。応仁の乱のころに築かれ、永正年間に山城の守護代の香西元長が本格的に使ったといわれる。",
+      "sources": [
+        {
+          "source": "wp-arashiyama-jo"
+        }
+      ]
+    },
+    {
+      "p": "永正4年（1507）に管領の細川政元が暗殺されると、元長は細川澄之につき、敵の三好之長らに備えてこの城で籠城の準備をした。しかし2か月後に討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-arashiyama-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "出典は Wikipedia のみ。位置は嵐山の山頂付近。",
+  "sources": [
+    {
+      "source": "wp-arashiyama-jo"
+    }
+  ]
+}

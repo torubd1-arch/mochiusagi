@@ -1,0 +1,42 @@
+{
+  "id": "jr-umekojikyotonishi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-umekojikyotonishi",
+  "catchcopy": "本願寺が京都へ戻り、花街が移ってきた地",
+  "body": [
+    {
+      "h": "秀吉が与えた寺の土地",
+      "p": "駅の北東約800mに{{spot:nishi-honganji}}があります。{{warlord:oda-nobunaga}}と11年にわたって戦った本願寺は、大坂を離れたあと各地を移り、天正19年（1591）に{{warlord:toyotomi-hideyoshi}}から土地を与えられて京都へ戻りました。",
+      "sources": [
+        {
+          "source": "higashihonganji-history"
+        },
+        {
+          "source": "hongwanji-kousha"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の時代に始まる花街",
+      "p": "駅の北には、京都でいちばん古い花街とされる{{spot:shimabara}}があります。天正17年（1589）に秀吉の許しで開かれた「二条柳町」が、場所を変えながら寛永18年（1641）にここへ移りました。",
+      "sources": [
+        {
+          "source": "wp-shimabara-kyoto"
+        }
+      ]
+    },
+    {
+      "h": "土一揆で焼けた東寺",
+      "p": "駅の南東には{{spot:toji}}があります。応仁の乱では焼けませんでしたが、文明18年（1486）の土一揆で金堂などを失いました。",
+      "sources": [
+        {
+          "source": "toji-history"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    }
+  ]
+}

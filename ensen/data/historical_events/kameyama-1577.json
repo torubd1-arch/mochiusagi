@@ -1,0 +1,22 @@
+{
+  "id": "kameyama-1577",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1577,
+  "date_text": "天正5年（1577）ごろ",
+  "title": "明智光秀が丹波亀山城を築く",
+  "description": "丹波攻めの拠点として{{castle:kameyama-tanba}}を築いた。このとき初めて「亀山」の地名が史料に現れる。",
+  "certainty": "fact",
+  "refs": [
+    "castle:kameyama-tanba",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "kameoka-kameyama"
+    },
+    {
+      "source": "kameoka-no1"
+    }
+  ]
+}

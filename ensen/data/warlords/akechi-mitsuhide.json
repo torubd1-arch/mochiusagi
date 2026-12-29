@@ -39,6 +39,28 @@
           "source": "shiga-100jo"
         }
       ]
+    },
+    {
+      "p": "天正3年（1575）から信長の命で丹波を攻めた。波多野秀治の裏切りで苦戦したが、天正5年（1577）ごろに丹波亀山城を築いて足がかりとし、天正7年（1579）に丹波を平定した。",
+      "sources": [
+        {
+          "source": "kameoka-history1"
+        },
+        {
+          "source": "kameoka-yakami"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）5月、愛宕山の愛宕神社に参って連歌の会を開き、6月1日に亀山城から出陣した。老ノ坂を越え、翌2日の未明に本能寺を襲った。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
     }
   ],
   "sources": [
@@ -50,6 +72,18 @@
     },
     {
       "source": "shiga-100jo"
+    },
+    {
+      "source": "kameoka-history1"
+    },
+    {
+      "source": "kameoka-yakami"
+    },
+    {
+      "source": "kameoka-honnoji"
+    },
+    {
+      "source": "kameoka-history2"
     }
   ]
 }

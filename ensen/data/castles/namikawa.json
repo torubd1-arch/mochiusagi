@@ -1,0 +1,60 @@
+{
+  "id": "namikawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "並河城",
+  "kana": "なみかわじょう",
+  "address": "京都府亀岡市大井町並河（法然寺付近）",
+  "lat": 35.02929,
+  "lng": 135.56401,
+  "castle_type": "平城",
+  "current_state": "土塁のような高まりが残る。平成2〜5年の発掘で、石塁や虎口、建物の礎石などが見つかった。",
+  "remains": "土塁状の高まり",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:namikawa-yasuie",
+      "faction": "faction:oda",
+      "to": 1582,
+      "period": "〜天正10年（1582）",
+      "sources": [
+        {
+          "source": "kameoka-no14"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "丹波の国人、並河氏の城。天正3年（1575）、信長は並河氏にも、明智光秀に協力するよう求めた。",
+      "sources": [
+        {
+          "source": "kameoka-no14"
+        },
+        {
+          "source": "kameoka-namikawa"
+        }
+      ]
+    },
+    {
+      "p": "当主の並河易家は光秀の家臣になり、八上城攻めや山崎の戦いに加わった。",
+      "sources": [
+        {
+          "source": "kameoka-namikawa"
+        },
+        {
+          "source": "kameoka-no14"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「大井町並河」の代表点。法然寺付近と推測されている。",
+  "sources": [
+    {
+      "source": "kameoka-no14"
+    },
+    {
+      "source": "kameoka-namikawa"
+    }
+  ]
+}

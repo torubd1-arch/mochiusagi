@@ -1,0 +1,42 @@
+{
+  "id": "jr-momoyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-momoyama",
+  "catchcopy": "二つの伏見城にはさまれた駅",
+  "body": [
+    {
+      "h": "丘の上のはじめの城",
+      "p": "駅の南約300mの丘には、{{warlord:toyotomi-hideyoshi}}のはじめの伏見城、{{castle:shigetsu}}がありました。隠居の屋敷を城に造りかえたものですが、慶長元年（1596）の大地震で倒れます。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "h": "10日後に造り直す",
+      "p": "地震の10日後、秀吉は駅の北東の木幡山に、新しい{{castle:fushimi}}を造りはじめました。慶長3年（1598）、「露と落ち 露と消えにし 我が身かな」で始まる歌を残して、この城で世を去ります。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "h": "焼け落ちた城",
+      "p": "秀吉の死の2年後、城は関ヶ原の戦いの前に西軍に攻められて焼け落ちました（{{battle:fushimi-castle}}）。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "wp-fushimi-jo"
+        }
+      ]
+    }
+  ]
+}

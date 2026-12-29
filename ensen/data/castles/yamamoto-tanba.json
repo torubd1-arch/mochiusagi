@@ -1,0 +1,51 @@
+{
+  "id": "yamamoto-tanba",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "山本城（丹波国）",
+  "kana": "やまもとじょう",
+  "address": "京都府亀岡市篠町山本（如意寺）",
+  "lat": 35.01098,
+  "lng": 135.61624,
+  "castle_type": "館",
+  "current_state": "如意寺になっていて、石垣が残る。京都へ抜ける山道「唐櫃越」の入口にあたる。",
+  "remains": "石垣",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "宇野氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "kameoka-yamamoto"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "山本を治めた宇野氏の城。領主の宇野豊後守は、明智光秀の軍を京都へ案内する役をつとめたといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-yamamoto"
+        }
+      ]
+    },
+    {
+      "p": "光秀から信長を討つ計画への協力を求められた宇野豊後守秀清は、断って光秀をいさめたため、刺客に暗殺されたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-yamamoto"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「篠町山本」の代表点。",
+  "sources": [
+    {
+      "source": "kameoka-yamamoto"
+    }
+  ]
+}

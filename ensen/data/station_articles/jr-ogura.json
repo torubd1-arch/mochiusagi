@@ -1,0 +1,39 @@
+{
+  "id": "jr-ogura",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-ogura",
+  "catchcopy": "敗れた将軍が、のちに領主になった槇島",
+  "body": [
+    {
+      "h": "あきらめない将軍",
+      "p": "駅の北東約1.5kmの{{castle:makishima}}は、将軍{{warlord:ashikaga-yoshiaki}}が{{warlord:oda-nobunaga}}に敗れた城です。義昭は京を追われましたが、将軍をやめず、備後の鞆（広島県福山市）で信長と争いつづけました。",
+      "sources": [
+        {
+          "source": "wp-ashikaga-yoshiaki"
+        },
+        {
+          "source": "wp-makishima-battle"
+        }
+      ]
+    },
+    {
+      "h": "槇島の1万石",
+      "p": "信長の死後、{{warlord:toyotomi-hideyoshi}}の時代に義昭は京へ帰ります。秀吉が認めた1万石の領地は、かつて敗れた槇島でした。",
+      "sources": [
+        {
+          "source": "wp-ashikaga-yoshiaki"
+        }
+      ]
+    },
+    {
+      "h": "小倉へ続く堤",
+      "p": "秀吉は伏見城を築くとき、宇治から小倉へ続く「薗場堤」も造らせました。宇治川を巨椋池から切りはなす、「太閤堤」の一つです。",
+      "sources": [
+        {
+          "source": "wp-taikozutsumi"
+        }
+      ]
+    }
+  ]
+}

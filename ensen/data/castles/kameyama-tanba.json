@@ -1,0 +1,135 @@
+{
+  "id": "kameyama-tanba",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "丹波亀山城",
+  "kana": "たんばかめやまじょう",
+  "address": "京都府亀岡市荒塚町内丸",
+  "lat": 35.013561,
+  "lng": 135.5812,
+  "castle_type": "平山城",
+  "builder": "warlord:akechi-mitsuhide",
+  "built": "天正5年（1577）ごろ",
+  "aliases": [
+    "亀山城（丹波国）"
+  ],
+  "current_state": "明治時代に建物は取り壊された。いまは宗教法人大本の本部で、直された石垣などを、受付で申し込んで見学できる。",
+  "remains": "石垣・堀跡",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:akechi-mitsuhide",
+      "faction": "faction:oda",
+      "from": 1577,
+      "to": 1582,
+      "period": "天正5年（1577）ごろ〜天正10年（1582）",
+      "sources": [
+        {
+          "source": "kameoka-kameyama"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:maeda-geni",
+      "faction": "faction:toyotomi",
+      "to": 1602,
+      "period": "豊臣秀吉の時代〜慶長7年（1602）",
+      "sources": [
+        {
+          "source": "wp-maeda-geni"
+        },
+        {
+          "source": "kameoka-kameyama"
+        }
+      ]
+    },
+    {
+      "name": "岡部長盛",
+      "faction": "faction:tokugawa",
+      "from": 1609,
+      "to": 1621,
+      "period": "慶長14年（1609）〜元和7年（1621）",
+      "sources": [
+        {
+          "source": "wp-kameyama-jo-tanba"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "明智光秀が、丹波を攻める拠点として天正5年（1577）ごろに築いた城。まわりの村の人々を移して城下町も造った。",
+      "sources": [
+        {
+          "source": "kameoka-kameyama"
+        },
+        {
+          "source": "kameoka-history1"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）6月1日、光秀はこの城から1万3千の兵を率いて出陣し、翌日、本能寺を襲った。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    },
+    {
+      "p": "その後は羽柴秀勝、羽柴秀俊（小早川秀秋）、前田玄以などが入った。",
+      "sources": [
+        {
+          "source": "kameoka-shorinji"
+        },
+        {
+          "source": "kameoka-kameyama"
+        },
+        {
+          "source": "wp-kameyama-jo-tanba"
+        }
+      ]
+    },
+    {
+      "p": "慶長15年（1610）、岡部長盛のとき、徳川家康の命で大名たちが工事を手伝い、藤堂高虎の設計で五重の天守を持つ城が完成した。飾りの少ない「層塔型」の天守は、のちの天守に大きな影響を与えたといわれる。",
+      "sources": [
+        {
+          "source": "kameoka-history1"
+        },
+        {
+          "source": "kameoka-kameyama"
+        },
+        {
+          "source": "wp-kameyama-jo-tanba"
+        }
+      ]
+    }
+  ],
+  "notes": "築城の年は、天正5年ごろ（亀岡市）のほか天正6年とする見方もある。見学の可否は事前の確認が必要。",
+  "sources": [
+    {
+      "source": "kameoka-kameyama"
+    },
+    {
+      "source": "kameoka-history1"
+    },
+    {
+      "source": "kameoka-honnoji"
+    },
+    {
+      "source": "kameoka-history2"
+    },
+    {
+      "source": "kameoka-shorinji"
+    },
+    {
+      "source": "wp-kameyama-jo-tanba"
+    },
+    {
+      "source": "wp-maeda-geni"
+    }
+  ]
+}

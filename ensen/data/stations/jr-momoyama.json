@@ -1,0 +1,17 @@
+{
+  "id": "jr-momoyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "桃山",
+  "kana": "ももやま",
+  "lines": [
+    "line:jr-nara"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "lat": 34.932557,
+  "lng": 135.771927,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "二つの伏見城にはさまれた駅"
+}

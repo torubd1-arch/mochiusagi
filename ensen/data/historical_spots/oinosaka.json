@@ -1,0 +1,34 @@
+{
+  "id": "oinosaka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "老ノ坂",
+  "kana": "おいのさか",
+  "kind": "旧街道",
+  "address": "京都府亀岡市篠町王子・京都市西京区",
+  "lat": 34.9933,
+  "lng": 135.61731,
+  "background": [
+    {
+      "p": "丹波と山城の境の峠。天正10年（1582）6月1日の夜、本能寺へ向かう明智光秀の軍勢がここを通ったとされる。",
+      "sources": [
+        {
+          "source": "kameoka-oinosaka"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "位置は「篠町王子」の代表点。",
+  "sources": [
+    {
+      "source": "kameoka-oinosaka"
+    },
+    {
+      "source": "kameoka-history2"
+    }
+  ]
+}

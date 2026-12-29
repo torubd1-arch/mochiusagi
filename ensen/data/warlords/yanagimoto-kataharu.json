@@ -1,0 +1,37 @@
+{
+  "id": "yanagimoto-kataharu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "柳本賢治",
+  "kana": "やなぎもとかたはる",
+  "died": "享禄3年（1530）",
+  "career": [
+    {
+      "p": "細川高国の家臣。大永6年（1526）、弟の香西元盛が高国に殺されると、兄の波多野元清とともに反乱を起こし、丹波の神尾山城（京都府亀岡市）にこもって高国の軍を退けた。",
+      "sources": [
+        {
+          "source": "wp-yanagimoto-kataharu"
+        },
+        {
+          "source": "wp-kannoo-jo"
+        }
+      ]
+    },
+    {
+      "p": "細川晴元・三好元長らと結んで力をふるったが、のちに元長と対立した。享禄3年（1530）、播磨の依藤城を攻めている陣中で暗殺された。",
+      "sources": [
+        {
+          "source": "wp-yanagimoto-kataharu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-yanagimoto-kataharu"
+    },
+    {
+      "source": "wp-kannoo-jo"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "jr-yagi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-yagi",
+  "catchcopy": "マニラで亡くなった、キリシタン城主の城",
+  "body": [
+    {
+      "h": "丹波三大山城",
+      "p": "駅の南西の山に{{castle:yagi-tanba}}があります。丹波の守護代をつとめた内藤氏の拠点で、丹波三大山城の一つです。",
+      "sources": [
+        {
+          "source": "nantan-yagi"
+        }
+      ]
+    },
+    {
+      "h": "松永久秀の弟",
+      "p": "天文22年（1553）、当主の内藤国貞が戦死すると、{{warlord:matsunaga-hisahide}}の弟の長頼が城に入ります。のちに{{warlord:naito-sosho}}と名乗り、丹波の大部分をおさえましたが、永禄8年（1565）に討ち死にしました。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-nagayori"
+        },
+        {
+          "source": "wp-naito-joan"
+        }
+      ]
+    },
+    {
+      "h": "ジョアンと宣教師",
+      "p": "子の{{warlord:naito-joan}}は、キリスト教の洗礼を受けた武将です。天正2年（1574）には、宣教師のルイス・フロイスらを丹波へ招きました。",
+      "sources": [
+        {
+          "source": "wp-naito-joan"
+        }
+      ]
+    },
+    {
+      "h": "光秀に追われる",
+      "p": "その翌年、{{warlord:oda-nobunaga}}の命を受けた{{warlord:akechi-mitsuhide}}が攻めてきて、ジョアンは城を追われます。落城は天正7年（1579）だとする資料もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kameoka-no12"
+        },
+        {
+          "source": "nantan-yagi"
+        },
+        {
+          "source": "kameoka-yagi"
+        }
+      ]
+    },
+    {
+      "h": "海を渡った城主",
+      "p": "ジョアンはのちに小西行長に仕え、文禄の役では使者として北京まで行きました。最後はキリシタン追放令で{{warlord:takayama-ukon}}とともにマニラへ送られ、そこで亡くなります。",
+      "sources": [
+        {
+          "source": "wp-naito-joan"
+        }
+      ]
+    }
+  ]
+}

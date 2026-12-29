@@ -5,7 +5,8 @@
   "name": "奈良",
   "kana": "なら",
   "lines": [
-    "line:jr-yamatoji"
+    "line:jr-yamatoji",
+    "line:jr-nara"
   ],
   "prefecture": "奈良県",
   "municipality": "奈良市",

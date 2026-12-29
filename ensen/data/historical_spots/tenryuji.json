@@ -1,0 +1,36 @@
+{
+  "id": "tenryuji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "天龍寺",
+  "kana": "てんりゅうじ",
+  "kind": "寺院",
+  "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町68",
+  "lat": 35.015964,
+  "lng": 135.673772,
+  "background": [
+    {
+      "p": "応仁2年（1468）、応仁の乱に巻きこまれて伽藍が焼けた。",
+      "sources": [
+        {
+          "source": "wp-tenryuji"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）、豊臣秀吉が寺の領地を寄進した。慶長元年（1596）の大地震でも建物が倒れたが、その後に復興した。",
+      "sources": [
+        {
+          "source": "wp-tenryuji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "夢窓疎石の作と伝わる庭園。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-tenryuji"
+    }
+  ]
+}

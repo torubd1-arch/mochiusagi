@@ -1,0 +1,22 @@
+{
+  "id": "jurakudai-1588",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1588,
+  "date_text": "天正16年（1588）4月14日",
+  "title": "後陽成天皇が聚楽第へ行幸する",
+  "description": "{{warlord:toyotomi-hideyoshi}}は天皇を迎え、その場で大名たちに誓いの書を出させた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:jurakudai",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-toshi18-jurakudai"
+    },
+    {
+      "source": "wp-jurakudai"
+    }
+  ]
+}

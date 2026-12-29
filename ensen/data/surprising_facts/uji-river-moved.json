@@ -1,0 +1,24 @@
+{
+  "id": "uji-river-moved",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "宇治川は、秀吉が流れを変えた川",
+  "body": "宇治川はもともと巨椋池という大きな池に流れこんでいました。秀吉は堤を築いて流れを変え、伏見の城下に港を造り、大坂と船で結びました。",
+  "refs": [
+    "spot:uji-taikozutsumi",
+    "castle:mukaijima",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-taikozutsumi"
+    },
+    {
+      "source": "kyoto-fushimi-azuchi"
+    },
+    {
+      "source": "uji-taikozutsumi"
+    }
+  ]
+}

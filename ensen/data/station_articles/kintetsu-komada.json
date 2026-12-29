@@ -1,0 +1,39 @@
+{
+  "id": "kintetsu-komada",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-komada",
+  "catchcopy": "応仁の乱で、西軍に奪われた村の城",
+  "body": [
+    {
+      "h": "村の武士の城",
+      "p": "駅の近くの下狛に、{{castle:okita-shimokoma}}がありました。東軍の細川勝元に仕えた、大北氏の城です。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "h": "西軍の拠点になる",
+      "p": "文明2年（1470）から、西軍の大内氏が南山城へ攻めこみます。大北城も奪われ、大内氏と大和の古市氏の拠点になりました。文明9年（1477）、両氏が城を捨てて帰り、応仁の乱は終わります。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "h": "戦に疲れた村",
+      "p": "ところが、{{warlord:hatakeyama-yoshinari}}と{{warlord:hatakeyama-masanaga}}の争いで、南山城はまた戦場になりました。戦に疲れた人々は、やがて自分たちで軍勢を追い出します。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        },
+        {
+          "source": "seika-ikki"
+        }
+      ]
+    }
+  ]
+}

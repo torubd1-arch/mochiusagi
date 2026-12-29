@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-tambabashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "近鉄丹波橋",
+  "kana": "きんてつたんばばし",
+  "lines": [
+    "line:kintetsu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "lat": 34.938105,
+  "lng": 135.766425,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "秀吉が世を去り、家康が政治をとった伏見城"
+}
