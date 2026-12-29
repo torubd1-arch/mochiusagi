@@ -1,0 +1,342 @@
+{
+  "id": "onin-no-ran",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "応仁の乱を歩く",
+  "lead": "京都の町を焼き、戦国時代の入り口になった11年の大乱。始まりの神社の森から、東軍と西軍の本拠、激戦の橋、焼けた寺、焼け残ったお堂、そして乱の終わりを告げた南の城まで、駅から訪ねられる17か所でたどります。",
+  "subject": "battle:onin-no-ran",
+  "intro": [
+    {
+      "p": "応仁元年（1467）から文明9年（1477）まで、{{warlord:hosokawa-katsumoto}}の東軍と{{warlord:yamana-sozen}}の西軍が、京都を主な戦場にして戦いました（{{battle:onin-no-ran}}）。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "p": "はじめの激戦地は、いまの今出川駅のまわりに集まっています。両軍の本拠は、直線で約700mしか離れていませんでした。そのあとの戦場は、京都のまわりへ、さらに地方へと広がります。なるべく出来事の順に並べました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        },
+        {
+          "source": "kyoto-ishibumi-muromachi"
+        },
+        {
+          "source": "kyoto-ishibumi-yamana"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "spot:kamigoryo-jinja",
+      "station": "station:subway-kuramaguchi",
+      "note": "乱が始まった場所です。応仁元年1月18日の早朝、神社の森に陣を置いた{{warlord:hatakeyama-masanaga}}を、{{warlord:hatakeyama-yoshinari}}が攻めました。「応仁の乱勃発地」の石碑があります。",
+      "sources": [
+        {
+          "source": "kyotonavi-onin"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:hana-no-gosho",
+      "station": "station:subway-imadegawa",
+      "note": "将軍の{{warlord:ashikaga-yoshimasa}}が住んだ御所で、東軍の本拠になりました。まわりは土塁と堀で囲まれ、天皇や公家、町の人も逃げこみます。いまは石碑が立っています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:yamana-sozen-tei",
+      "station": "station:subway-imadegawa",
+      "note": "西軍の本拠になった山名宗全の屋敷の跡です。石碑が、民家の間と堀川通ぞいの2か所にあります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        },
+        {
+          "source": "kyoto-ishibumi-yamana"
+        }
+      ]
+    },
+    {
+      "ref": "spot:ichijo-modoribashi",
+      "station": "station:subway-imadegawa",
+      "certainty": "tradition",
+      "approx": true,
+      "note": "5月の戦いで攻められた東軍の兵や馬が、この橋から堀川へ数多く落ちたと伝わります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:dodobashi",
+      "station": "station:subway-imadegawa",
+      "approx": true,
+      "note": "花の御所と宗全邸の間にあった橋で、激戦地の一つです。のちの時代の石橋の礎石が残されています。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:nishijin-hi",
+      "station": "station:subway-imadegawa",
+      "note": "西軍の陣があったことが「西陣」の名の由来だと伝える石碑です。うしろの建物は京都市考古資料館で、応仁の乱の跡をめぐる資料も出しています。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nishijin"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:nanzenji",
+      "station": "station:subway-keage",
+      "note": "応仁元年の秋、このあたりで大きな戦いがありました。寺は焼け、江戸時代の初めにようやく立て直されます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyotonavi-nanzenji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:shokokuji",
+      "station": "station:subway-imadegawa",
+      "note": "10月3日、花の御所を囲もうとした西軍と東軍が、境内で戦いました。両軍とも大きな被害を出し、ほとんどの建物が焼けます。となりの同志社大学良心館では、発掘の成果を見られます。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "ref": "spot:fushimi-inari",
+      "station": "station:jr-inari",
+      "note": "応仁2年（1468）、足軽の大将の{{warlord:honekawa-doken}}が、東軍として裏の稲荷山に立てこもり、西軍の食料を運ぶ道を断ちました。しかし6日後に攻められて討たれ、社殿もすべて焼けます。",
+      "sources": [
+        {
+          "source": "inari-onin"
+        },
+        {
+          "source": "wp-honekawa-doken"
+        }
+      ]
+    },
+    {
+      "ref": "castle:funaokayama",
+      "station": "station:subway-kitaoji",
+      "note": "西軍が砦を築いた小さな山です。応仁2年（1468）9月、西軍の留守をねらって東軍が攻め落としました。いまは公園で、石碑があります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-ishibumi-funaokayama"
+        }
+      ]
+    },
+    {
+      "ref": "spot:ryoanji",
+      "station": "station:jr-hanazono",
+      "note": "石庭で有名なこの寺は、東軍の大将の細川勝元が建てた寺でした。そのため西軍に攻められ、応仁2年（1468）に焼けました。",
+      "sources": [
+        {
+          "source": "wp-ryoanji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:tenryuji",
+      "station": "station:jr-saga-arashiyama",
+      "note": "戦いは洛外へ広がり、嵯峨も戦場になりました。天龍寺も応仁2年（1468）に焼けています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "wp-tenryuji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:kajuji",
+      "station": "station:subway-ono",
+      "note": "山科や醍醐にも戦火がおよびました。勧修寺は文明2年（1470）に焼けています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyotonavi-kajuji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:daihoonji",
+      "station": "station:jr-emmachi",
+      "note": "西陣の西にある寺です。まわりの建物は焼けましたが、本堂だけが残りました。1227年に建った国宝で、乱の前の京都を今に伝えます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyotonavi-daihoonji"
+        }
+      ]
+    },
+    {
+      "ref": "castle:wakae",
+      "station": "station:kintetsu-wakaeiwata",
+      "note": "文明9年（1477）、畠山義就は京都を離れて河内へ向かい、この城を攻め落としました。義就たちが引きあげたことで、京都の乱は終わります。城は地下に埋まっています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "higashiosaka-imamukashi"
+        },
+        {
+          "source": "wp-wakae-jo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:okita-shimokoma",
+      "station": "station:kintetsu-komada",
+      "approx": true,
+      "note": "東軍方の城でしたが、西軍に奪われて南山城の拠点になりました。文明9年（1477）、大内氏と古市氏は城を捨てて帰り、乱が終わります。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "ref": "spot:daitokuji",
+      "station": "station:subway-kitaoji",
+      "note": "乱で焼けた寺を、とんち話で知られる一休が、堺の豪商の助けで立て直しました。一休は乱のあいだ、いまの京田辺市の{{spot:shuonan|酬恩庵（一休寺）}}に移っていました。",
+      "sources": [
+        {
+          "source": "kyotonavi-daitokuji"
+        },
+        {
+          "source": "kyotanabe-takigi"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "なぜ始まったのか",
+      "p": "将軍の足利義政には男の子がなく、寛正5年（1464）に弟の義視を跡継ぎに迎えました。ところが翌年、妻の日野富子が義尚を産みます。将軍の跡継ぎの問題に、管領の畠山家・斯波家の家督争いが重なり、有力者の細川勝元と山名宗全の対立が深まりました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "h": "森の中の一日",
+      "p": "応仁元年（1467）1月、管領を務めた畠山政長は将軍への出仕を禁じられ、自分の屋敷に火をつけて上御霊神社の森に陣を置きます。攻めた義就の側には宗全が味方しましたが、勝元は動かず、政長は一日で敗れました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyotonavi-onin"
+        },
+        {
+          "source": "wp-hatakeyama-yoshinari"
+        }
+      ]
+    },
+    {
+      "h": "本拠と本拠のにらみ合い",
+      "p": "5月、味方の軍勢を京都に集めた両軍が、花の御所と宗全邸の間で激しくぶつかります。はじめは兵の多い東軍が押していました。しかし8月、大内政弘の大軍が西軍に加わると形勢は逆転し、10月の相国寺の戦いも、勝ち負けがつきませんでした。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "h": "堀の中のくらし",
+      "p": "東軍は、花の御所のまわりを土塁と堀で囲み、「御構」とよばれる陣地にしました。せまい中に大勢が逃げこんだため、疫病や火事がたびたび起こります。人々は病気がおさまるよう祈って、歌や踊りの会や、盛大な御霊会を開きました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "p": "発掘では、烏丸一条のあたりで大きな堀が見つかりました。烏丸寺之内では、合戦のたびに作り替えたとみられる、曲がった堀の跡も重なっていました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "h": "焼けた上京、残った下京",
+      "p": "戦場になった上京は、大半が焼けました。一方、両軍のくらしを支える商人や職人の町だった下京には、ほとんど火がつけられていません。人々はこの混乱の中で町を守ることを学び、自治のもとを作っていきます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "h": "京都のまわりへ、地方へ",
+      "p": "戦いは一乗寺・山科・醍醐・嵯峨・伏見稲荷などへ広がり、文明元年（1469）には地方にもおよびました。町の中では、足軽が食べ物を運ぶ道をふさいだり、火をつけたりします。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "h": "大将がいなくなっても続いた乱",
+      "p": "文明5年（1473）、宗全と勝元が相次いで亡くなります。それでも戦いは続き、文明9年（1477）に義就が河内へ、大内政弘が本拠地の周防へ帰って、ようやく終わりました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "h": "戦国時代へ",
+      "p": "幕府は全国を動かす力を失い、各地で戦いが続く戦国時代に入ります。京都では、法華宗を信じる町の人々が武装して町を守りましたが、天文5年（1536）の{{battle:tenbun-hokke-no-ran}}で、町は再び焼けてしまいます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-toshi15-hokke"
+        }
+      ]
+    }
+  ],
+  "access_note": "今出川駅と鞍馬口駅のまわりの、御霊神社・相国寺・花の御所跡・百々橋跡・山名宗全邸跡・西陣の碑・一条戻橋は、まとめて歩けます。船岡山と大徳寺、嵐山・龍安寺の方面、伏見・山科の方面、京都の南と東大阪は、日を分けるのがおすすめです。寺社や資料館の公開時間は、出かける前に各施設の案内でご確認ください。",
+  "published_on": "2026-12-29",
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
