@@ -1,0 +1,40 @@
+{
+  "id": "sakai-kyuko",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "堺旧港",
+  "kana": "さかいきゅうこう",
+  "kind": "その他",
+  "address": "大阪府堺市堺区大浜北町",
+  "lat": 34.583486,
+  "lng": 135.458997,
+  "background": [
+    {
+      "p": "中世の堺は、海外との貿易で栄えた港町だった。いまの堺旧港は、江戸時代に造り直された港がもとになっている。戦国時代の港そのものではない。",
+      "sources": [
+        {
+          "source": "sakai-tcb-kyuko"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）7月、{{warlord:kuki-yoshitaka}}の大船が堺に着き、多くの見物人を驚かせた。9月には{{warlord:oda-nobunaga}}が、堺で船の行列を見ている。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1578"
+        }
+      ]
+    }
+  ],
+  "visible_now": "旧堺燈台（明治時代の灯台）",
+  "visitable": true,
+  "notes": "座標は旧堺燈台の位置（Wikipedia）。",
+  "sources": [
+    {
+      "source": "sakai-tcb-kyuko"
+    },
+    {
+      "source": "wp-kizugawaguchi-1578"
+    }
+  ]
+}
