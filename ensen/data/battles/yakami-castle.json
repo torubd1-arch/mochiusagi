@@ -1,0 +1,106 @@
+{
+  "id": "yakami-castle",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "八上城の戦い",
+  "kana": "やかみじょうのたたかい",
+  "start": "天正6年（1578）〜天正7年（1579）6月1日",
+  "place": "丹波国 八上城（兵庫県丹波篠山市）",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:akechi-mitsuhide",
+        "warlord:obata-nagaaki"
+      ]
+    },
+    {
+      "name": "波多野氏",
+      "commanders": [
+        "warlord:hatano-hideharu"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "天正4年（1576）に明智光秀を裏切った波多野秀治は、八上城に立てこもって織田方と戦いつづけた。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-hatano-hideharu"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "光秀は天正6年（1578）から城を囲んだ。同じころ播磨の別所長治や摂津の荒木村重も信長にそむき、光秀は各地を行き来しながら包囲を続けた。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "p": "光秀は八上城と黒井城の間に金山城を築き、二つの城の連絡を断つ。12月には自ら出向いて包囲を固めた。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "wp-kinzan-jo-tanba"
+        }
+      ]
+    },
+    {
+      "p": "包囲は約1年におよび、城の兵糧は尽きた。翌年1月には、光秀方の小畠永明が討ち死にしている。",
+      "sources": [
+        {
+          "source": "wp-hatano-hideharu"
+        },
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-obata-nagaaki"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "天正7年（1579）6月1日に城は落ち、秀治ら兄弟は安土へ送られて処刑された。波多野氏は滅びた。",
+      "sources": [
+        {
+          "source": "wp-hatano-hideharu"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    }
+  ],
+  "notes": "光秀の母が人質になり、城内ではりつけにされたという有名な話は、史実ではないと考えられている。",
+  "sources": [
+    {
+      "source": "bunka-yakami"
+    },
+    {
+      "source": "wp-hatano-hideharu"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "wp-kinzan-jo-tanba"
+    },
+    {
+      "source": "wp-obata-nagaaki"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ishibotoke-ishigaki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "石仏まで積んだ福知山城の石垣",
+  "body": "福知山城の石垣には、石仏・石臼・五輪塔などの「転用石」が500個以上も使われている。光秀に逆らう寺の力をおさえるためだったという説もある。",
+  "refs": [
+    "castle:fukuchiyama"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "fukuchiyama-mitsuhide3"
+    }
+  ]
+}

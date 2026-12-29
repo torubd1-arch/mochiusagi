@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-sakasegawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "逆瀬川",
+  "kana": "さかせがわ",
+  "lines": [
+    "line:hankyu-imazu"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.797024,
+  "lng": 135.350889,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "村重の乱で焼けた、駅前の古い寺"
+}

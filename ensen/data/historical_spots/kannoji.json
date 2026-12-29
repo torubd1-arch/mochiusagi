@@ -1,0 +1,36 @@
+{
+  "id": "kannoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "神呪寺（甲山大師）",
+  "kana": "かんのうじ",
+  "kind": "寺院",
+  "address": "兵庫県西宮市甲山町25-1",
+  "lat": 34.773139,
+  "lng": 135.329778,
+  "background": [
+    {
+      "p": "甲山の中腹にある古い寺。天正6〜7年（1578〜79）の有岡城の戦いに巻きこまれ、多くの建物が焼けた。",
+      "sources": [
+        {
+          "source": "wp-kannoji"
+        }
+      ]
+    },
+    {
+      "p": "文禄3年（1594）には、豊臣秀吉に寺の領地の大半を取り上げられた。",
+      "sources": [
+        {
+          "source": "wp-kannoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "甲山を背にしたお堂。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-kannoji"
+    }
+  ]
+}

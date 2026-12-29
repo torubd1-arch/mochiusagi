@@ -5,7 +5,8 @@
   "name": "淡路",
   "kana": "あわじ",
   "lines": [
-    "line:hankyu-kyoto"
+    "line:hankyu-kyoto",
+    "line:hankyu-senri"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市東淀川区",

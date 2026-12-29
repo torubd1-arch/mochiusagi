@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-kotoen",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "甲東園",
+  "kana": "こうとうえん",
+  "lines": [
+    "line:hankyu-imazu"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.766765,
+  "lng": 135.35981,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

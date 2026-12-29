@@ -1,0 +1,18 @@
+{
+  "id": "hankyu-koyo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "甲陽線",
+  "company": "阪急電鉄",
+  "company_id": "hankyu",
+  "color": "#7a1f2b",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:hankyu-shukugawa",
+    "station:hankyu-kurakuenguchi",
+    "station:hankyu-koyoen"
+  ],
+  "data_source": "阪急甲陽線の夙川〜甲陽園の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

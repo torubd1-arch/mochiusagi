@@ -1,0 +1,58 @@
+{
+  "id": "kinzan-tanba",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "金山城（丹波国）",
+  "kana": "きんざんじょう",
+  "address": "兵庫県丹波篠山市・丹波市の境（金山）",
+  "lat": 35.114083,
+  "lng": 135.114236,
+  "castle_type": "山城",
+  "builder": "warlord:akechi-mitsuhide",
+  "built": "天正6年（1578）",
+  "current_state": "丹波篠山市の史跡。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:akechi-mitsuhide",
+      "faction": "faction:oda",
+      "from": 1578,
+      "period": "天正6年（1578）〜",
+      "sources": [
+        {
+          "source": "wp-kinzan-jo-tanba"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正6年（1578）9月、八上城を囲んだ明智光秀が築いた城。八上城の波多野氏と、黒井城の赤井氏が助け合えないように、二つの間に置いた。",
+      "sources": [
+        {
+          "source": "wp-kinzan-jo-tanba"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "p": "標高540mの山頂からは、八上城・黒井城・高見城をすべて見わたせたという。",
+      "sources": [
+        {
+          "source": "wp-kinzan-jo-tanba"
+        }
+      ]
+    }
+  ],
+  "notes": "出典は Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-kinzan-jo-tanba"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    }
+  ]
+}

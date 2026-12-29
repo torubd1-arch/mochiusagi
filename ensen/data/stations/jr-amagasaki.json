@@ -5,7 +5,8 @@
   "name": "尼崎",
   "kana": "あまがさき",
   "lines": [
-    "line:jr-kobe"
+    "line:jr-kobe",
+    "line:jr-fukuchiyama"
   ],
   "prefecture": "兵庫県",
   "municipality": "尼崎市",

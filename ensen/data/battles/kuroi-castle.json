@@ -1,0 +1,108 @@
+{
+  "id": "kuroi-castle",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "黒井城の戦い",
+  "kana": "くろいじょうのたたかい",
+  "start": "天正3年（1575）10月〜天正4年（1576）1月／天正7年（1579）8月",
+  "place": "丹波国 黒井城（兵庫県丹波市）",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:akechi-mitsuhide"
+      ]
+    },
+    {
+      "name": "赤井氏・荻野氏",
+      "commanders": [
+        "warlord:ogino-naomasa",
+        "warlord:akai-tadaie"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "荻野直正と赤井忠家は一度は織田信長に従った。しかし信長と将軍足利義昭が対立すると義昭の側につき、但馬の竹田城も攻めた。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "wp-akai-tadaie"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）、信長は明智光秀に丹波を攻めさせた。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "光秀は黒井城のまわりに12、3か所の陣を築いて囲んだ。八上城の波多野秀治など、丹波の武士の多くも光秀に従っていた。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "p": "ところが天正4年（1576）1月15日、秀治が突然そむいて光秀の軍を襲った。光秀は敗れて京都へ逃げもどった。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    },
+    {
+      "p": "直正は天正6年（1578）に病死する。光秀は翌年6月に八上城を落とし、8月9日、黒井城を攻めて落とした。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "光秀の丹波攻めは、これでほぼ終わった。信長は天正8年（1580）、丹波を光秀に与えた。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    }
+  ],
+  "notes": "直正と秀治の間に前もって約束があったという話は『籾井家日記』にあるが、確かな記録はない。",
+  "sources": [
+    {
+      "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "wp-akai-tadaie"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    },
+    {
+      "source": "bunka-kuroi"
+    }
+  ]
+}

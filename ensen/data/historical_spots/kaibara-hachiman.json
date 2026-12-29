@@ -1,0 +1,36 @@
+{
+  "id": "kaibara-hachiman",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "柏原八幡宮",
+  "kana": "かいばらはちまんぐう",
+  "kind": "神社",
+  "address": "兵庫県丹波市柏原町柏原",
+  "lat": 35.13016,
+  "lng": 135.07849,
+  "background": [
+    {
+      "p": "万寿元年（1024）に、京都の石清水八幡宮の別宮として始まった。明智光秀の丹波攻めの戦火で焼けた。",
+      "sources": [
+        {
+          "source": "rekihaku-kaibara-hachiman"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉の命令で、天正10年（1582）から3年かけて建て直された。いまの社殿はこのときのもので、国の重要文化財である。",
+      "sources": [
+        {
+          "source": "rekihaku-kaibara-hachiman"
+        }
+      ]
+    }
+  ],
+  "visible_now": "桃山時代の社殿と、三重塔。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "rekihaku-kaibara-hachiman"
+    }
+  ]
+}

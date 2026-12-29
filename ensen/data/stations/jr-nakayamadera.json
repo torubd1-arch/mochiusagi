@@ -1,0 +1,17 @@
+{
+  "id": "jr-nakayamadera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "中山寺",
+  "kana": "なかやまでら",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "lat": 34.8166,
+  "lng": 135.374005,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "秀頼が建て直した、巡礼の寺"
+}

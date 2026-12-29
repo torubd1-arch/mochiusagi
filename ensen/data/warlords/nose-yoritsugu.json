@@ -1,0 +1,77 @@
+{
+  "id": "nose-yoritsugu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "能勢頼次",
+  "kana": "のせよりつぐ",
+  "born": "永禄5年（1562）",
+  "died": "寛永3年（1626）1月18日",
+  "factions": [
+    "faction:nose",
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:maruyama-nose",
+    "castle:jio"
+  ],
+  "career": [
+    {
+      "p": "摂津の能勢郡の領主。天正8年（1580）に兄の頼道が塩川氏に殺され、跡を継いだ。",
+      "sources": [
+        {
+          "source": "wp-maruyama-jo-nose"
+        },
+        {
+          "source": "wp-nose-yoritsugu"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の本能寺の変のあと明智光秀に味方し、秀吉方に攻められて領地を失った。",
+      "sources": [
+        {
+          "source": "nose-jio"
+        },
+        {
+          "source": "wp-nose-yoritsugu"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いで徳川家康の東軍につき、能勢の領地を取り戻した。野間神社を建て直し、慶長7年（1602）から地黄城を築いた。",
+      "sources": [
+        {
+          "source": "nose-jio"
+        },
+        {
+          "source": "wp-nose-yoritsugu"
+        }
+      ]
+    },
+    {
+      "p": "日蓮宗をあつく信仰し、日乾上人を招いて真如寺を開いた。寛永3年（1626）に江戸で亡くなった。",
+      "sources": [
+        {
+          "source": "nose-shinnyoji"
+        },
+        {
+          "source": "wp-nose-yoritsugu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-maruyama-jo-nose"
+    },
+    {
+      "source": "wp-nose-yoritsugu"
+    },
+    {
+      "source": "nose-jio"
+    },
+    {
+      "source": "nose-shinnyoji"
+    }
+  ]
+}

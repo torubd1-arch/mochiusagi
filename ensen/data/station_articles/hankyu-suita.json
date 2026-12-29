@@ -1,0 +1,41 @@
+{
+  "id": "hankyu-suita",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hankyu-suita",
+  "catchcopy": "戦のたびに守りを願った、吹田の人々",
+  "body": [
+    {
+      "h": "水運の町",
+      "p": "吹田は神崎川の船の行き来でにぎわう、京都と西国を結ぶ大切な町でした。戦が起こるたび、村の人々は軍勢の乱暴を禁じる「禁制」という文書を大名からもらいました。",
+      "sources": [
+        {
+          "source": "suita-museum-tayori93"
+        }
+      ]
+    },
+    {
+      "h": "大名たちの禁制",
+      "p": "天正10年（1582）10月の{{warlord:toyotomi-hideyoshi}}を始め、丹羽長秀、{{warlord:ikeda-tsuneoki}}、{{warlord:takayama-ukon}}の禁制が残ります。関ヶ原の戦いのあとは{{warlord:tokugawa-ieyasu}}、大坂の陣の前は{{warlord:toyotomi-hideyori}}から受けました。",
+      "sources": [
+        {
+          "source": "suita-museum-tayori93"
+        }
+      ]
+    },
+    {
+      "h": "消えた吹田城",
+      "p": "戦国時代の領主だった吹田氏は、元亀2年（1571）に{{warlord:wada-koremasa}}に敗れました。そのあとは{{warlord:araki-murashige}}の一族が吹田を名乗りますが、村重の乱で滅びます。吹田城の場所は、いくつかの言い伝えがあってはっきりしません。",
+      "sources": [
+        {
+          "source": "suita-history"
+        },
+        {
+          "source": "suita-museum-tayori93"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

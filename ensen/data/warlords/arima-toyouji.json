@@ -1,0 +1,58 @@
+{
+  "id": "arima-toyouji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "有馬豊氏",
+  "kana": "ありまとようじ",
+  "born": "永禄12年（1569）",
+  "died": "寛永19年（1642）閏9月30日",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:fukuchiyama"
+  ],
+  "career": [
+    {
+      "p": "摂津有馬氏の一族、有馬則頼の子。関ヶ原の戦いで東軍につき、慶長5年（1600）12月に福知山6万石の大名になった。",
+      "sources": [
+        {
+          "source": "wp-arima-toyouji"
+        },
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "p": "福知山城は、豊氏の時代にほぼ完成したと考えられている。領内の検地も行い、「有馬検地」と呼ばれた。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）に父が亡くなると、三田の2万石も継いだ。大坂の陣では徳川方で戦い、元和6年（1620）に九州の久留米21万石へ移った。",
+      "sources": [
+        {
+          "source": "wp-arima-toyouji"
+        },
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-arima-toyouji"
+    },
+    {
+      "source": "fukuchiyama-jo-pdf"
+    },
+    {
+      "source": "wp-sanda-jo"
+    }
+  ]
+}

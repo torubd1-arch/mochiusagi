@@ -1,0 +1,28 @@
+{
+  "id": "heirinji-takarazuka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "平林寺",
+  "kana": "へいりんじ",
+  "kind": "寺院",
+  "address": "兵庫県宝塚市社町4-7",
+  "lat": 34.794961,
+  "lng": 135.350881,
+  "background": [
+    {
+      "p": "聖徳太子が建てたと伝わる古い寺。天正6年（1578）、荒木村重の反乱に巻きこまれて焼け、江戸時代に再興された。",
+      "sources": [
+        {
+          "source": "wp-heirinji-takarazuka"
+        }
+      ]
+    }
+  ],
+  "visible_now": "江戸時代に再興された寺。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-heirinji-takarazuka"
+    }
+  ]
+}

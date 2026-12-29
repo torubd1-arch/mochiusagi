@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-kunijima",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "柴島",
+  "kana": "くにじま",
+  "lines": [
+    "line:hankyu-senri"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市東淀川区",
+  "lat": 34.72867,
+  "lng": 135.51167,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "三好長慶が攻め落とした、川の中の城"
+}

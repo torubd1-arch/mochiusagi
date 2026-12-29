@@ -1,0 +1,70 @@
+{
+  "id": "kinenomiya",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "枳根宮合戦",
+  "kana": "きねのみやかっせん",
+  "start": "天文18年（1549）9月17日",
+  "place": "摂津国 能勢郡（大阪府能勢町森上のあたり）",
+  "sides": [
+    {
+      "name": "塩川氏",
+      "commanders": [
+        "塩川主膳",
+        "塩川修理"
+      ]
+    },
+    {
+      "name": "能勢氏",
+      "commanders": [
+        "能勢小重郎"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "細川氏の家督争いで、能勢氏は細川氏綱の側、塩川氏は細川晴元の側に分かれた。",
+      "sources": [
+        {
+          "source": "nose-kinenomiya"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "山下城の塩川勢が能勢に攻めこんだ。森上城と今西城には能勢の武士たちが集まり、待ちかまえていた。",
+      "sources": [
+        {
+          "source": "nose-kinenomiya"
+        }
+      ]
+    },
+    {
+      "p": "塩川勢は枳根宮（岐尼神社）に火を放って攻めのぼったと伝わるが、能勢方が城から打って出て大勝した。塩川勢の大将の兄弟は討ち死にした。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nose-kinenomiya"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "能勢の人々は、敵の死者を葬って供養した。その塚は「多田塚」と呼ばれた。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nose-kinenomiya"
+        }
+      ]
+    }
+  ],
+  "notes": "能勢町教育委員会の説明板による。Wikipedia「山下城」は、天正年間に塩川国満が能勢頼次の留守に攻めこんだ戦いを「枳根之宮合戦」と書いており、年と内容が食いちがう。",
+  "sources": [
+    {
+      "source": "nose-kinenomiya"
+    }
+  ]
+}

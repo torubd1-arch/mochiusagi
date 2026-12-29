@@ -1,0 +1,17 @@
+{
+  "id": "nose",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "能勢氏",
+  "kana": "のせし",
+  "color": "#6b8e23",
+  "description": "摂津の能勢郡（大阪府能勢町）を治めた一族。本能寺の変のあと領地を失ったが、関ヶ原の戦いの功で戻り、江戸時代は旗本として続いた。",
+  "sources": [
+    {
+      "source": "nose-jio"
+    },
+    {
+      "source": "wp-nose-yoritsugu"
+    }
+  ]
+}

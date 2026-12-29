@@ -1,0 +1,53 @@
+{
+  "id": "shiokawa-nagamitsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "塩川長満",
+  "kana": "しおかわながみつ",
+  "factions": [
+    "faction:shiokawa"
+  ],
+  "residences": [
+    "castle:yamashita"
+  ],
+  "career": [
+    {
+      "p": "塩川国満の子とされる。永禄11年（1568）、上洛した織田信長に従った。",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）に荒木村重が信長にそむくと、いち早く信長に知らせ、感状を受けた。その年の暮れ、領地の加茂村・栄根村と栄根寺を村重方に焼かれたとされる。",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の山崎の戦いでは、羽柴秀吉の軍に加わって戦った。",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    },
+    {
+      "p": "『高代寺日記』は天正14年（1586）10月に病死したとする。能勢氏の領地を攻めたため秀吉に責められて自刃した、という話もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-shiokawa-nagamitsu"
+    }
+  ]
+}

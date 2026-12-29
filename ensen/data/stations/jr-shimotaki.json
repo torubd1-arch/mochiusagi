@@ -1,0 +1,17 @@
+{
+  "id": "jr-shimotaki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "下滝",
+  "kana": "しもたき",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "丹波市",
+  "lat": 35.08787,
+  "lng": 135.09417,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "二つの敵を見下ろした、光秀の山城"
+}

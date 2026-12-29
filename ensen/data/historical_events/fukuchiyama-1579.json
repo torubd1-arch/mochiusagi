@@ -1,0 +1,23 @@
+{
+  "id": "fukuchiyama-1579",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1579,
+  "date_text": "天正7年（1579）ごろ",
+  "title": "明智光秀が福知山城を築く",
+  "description": "丹波を平定した明智光秀が横山城を造り直し、福知山城と名づけた。明智秀満が城代になった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:akechi-mitsuhide",
+    "warlord:akechi-hidemitsu",
+    "castle:fukuchiyama"
+  ],
+  "sources": [
+    {
+      "source": "fukuchiyama-jo-pdf"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    }
+  ]
+}

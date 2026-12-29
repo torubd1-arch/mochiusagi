@@ -1,0 +1,16 @@
+{
+  "id": "hankyu-sakurai",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "桜井",
+  "kana": "さくらい",
+  "lines": [
+    "line:hankyu-minoh"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "箕面市",
+  "lat": 34.816695,
+  "lng": 135.46083,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

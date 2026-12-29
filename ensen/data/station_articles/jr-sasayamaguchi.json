@@ -1,0 +1,59 @@
+{
+  "id": "jr-sasayamaguchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-sasayamaguchi",
+  "catchcopy": "光秀が1年囲んだ城と、家康が築かせた城",
+  "body": [
+    {
+      "h": "二つの城",
+      "p": "駅の東約4kmに{{castle:sasayama}}、さらに東の山に{{castle:yakami}}があります。丹波の中心は、戦国時代の山の城から、江戸時代の平地の城へ移りました。",
+      "sources": [
+        {
+          "source": "bunka-sasayama"
+        },
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "h": "光秀を裏切る",
+      "p": "八上城は波多野氏の本拠です。{{warlord:hatano-hideharu}}は、一度は{{warlord:akechi-mitsuhide}}に従いましたが、天正4年（1576）に裏切って光秀を敗走させました。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "h": "1年の籠城",
+      "p": "天正6年（1578）、光秀は八上城を囲みます。約1年の籠城で兵糧が尽き、翌年6月に城は落ちました（{{battle:yakami-castle}}）。光秀の母がはりつけにされたという話は有名ですが、史実ではないと考えられています。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-hatano-hideharu"
+        },
+        {
+          "source": "wp-yakami-jo"
+        }
+      ]
+    },
+    {
+      "h": "天下の大名が手伝った城",
+      "p": "慶長14年（1609）、{{warlord:tokugawa-ieyasu}}の命令で篠山城が築かれました。諸国の大名が工事を手伝い、その年の9月に完成します。",
+      "sources": [
+        {
+          "source": "bunka-sasayama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

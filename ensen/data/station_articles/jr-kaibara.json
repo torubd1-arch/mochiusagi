@@ -1,0 +1,44 @@
+{
+  "id": "jr-kaibara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kaibara",
+  "catchcopy": "信長の弟が治めた、織田家の城下町",
+  "body": [
+    {
+      "h": "織田家の陣屋",
+      "p": "駅の東約700mに{{castle:kaibara-jinya}}があります。慶長3年（1598）、{{warlord:oda-nobunaga}}の弟の{{warlord:oda-nobukane}}が柏原に入りました。その家が絶えたあと、元禄8年（1695）に信長の次男の子孫が移り、明治まで治めます。",
+      "sources": [
+        {
+          "source": "tamba-kaibara-jinya"
+        },
+        {
+          "source": "wp-kaibara-han"
+        }
+      ]
+    },
+    {
+      "h": "光秀に焼かれ、秀吉が建てた社",
+      "p": "駅のすぐ北の山には{{spot:kaibara-hachiman}}があります。{{warlord:akechi-mitsuhide}}の丹波攻めで焼けましたが、天正10年（1582）から{{warlord:toyotomi-hideyoshi}}の命令で建て直されました。その社殿がいまも残っています。",
+      "sources": [
+        {
+          "source": "rekihaku-kaibara-hachiman"
+        }
+      ]
+    },
+    {
+      "h": "赤井氏の山城",
+      "p": "西の高見城山には、赤井氏の{{castle:takami-tanba}}がありました。天正7年（1579）、{{warlord:akai-tadaie}}が守っていたとき、光秀の家臣に攻められて落ちています。",
+      "sources": [
+        {
+          "source": "tamba-takami"
+        },
+        {
+          "source": "wp-akai-tadaie"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

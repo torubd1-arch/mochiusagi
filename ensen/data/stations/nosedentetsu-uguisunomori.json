@@ -1,0 +1,16 @@
+{
+  "id": "nosedentetsu-uguisunomori",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "鶯の森",
+  "kana": "うぐいすのもり",
+  "lines": [
+    "line:nosedentetsu-myoken"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.847745,
+  "lng": 135.418845,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

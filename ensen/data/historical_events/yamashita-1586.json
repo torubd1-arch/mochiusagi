@@ -1,0 +1,25 @@
+{
+  "id": "yamashita-1586",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1586,
+  "date_text": "天正14年（1586）",
+  "title": "山下城が囲まれ、塩川氏が滅びる",
+  "description": "能勢氏との争いをとがめた豊臣秀吉が軍を送り、山下城を囲んだとされる。塩川氏は領地を失った。",
+  "certainty": "theory",
+  "refs": [
+    "castle:yamashita",
+    "warlord:shiokawa-nagamitsu"
+  ],
+  "sources": [
+    {
+      "source": "kawanishi-chimei"
+    },
+    {
+      "source": "wp-shiokawa-nagamitsu"
+    },
+    {
+      "source": "wp-yamashita-jo"
+    }
+  ]
+}

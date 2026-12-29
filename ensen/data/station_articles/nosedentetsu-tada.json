@@ -1,0 +1,45 @@
+{
+  "id": "nosedentetsu-tada",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nosedentetsu-tada",
+  "catchcopy": "足利将軍も敬った、源氏の霊廟",
+  "body": [
+    {
+      "h": "源氏のふるさと",
+      "p": "駅の西約1.3kmに{{spot:tada-jinja}}があります。清和源氏の祖、源満仲が平安時代に開いた寺が始まりです。同じ源氏の足利将軍家も、代々の遺骨の一部をここに納めました。",
+      "sources": [
+        {
+          "source": "wp-tada-jinja"
+        },
+        {
+          "source": "kawanishi-chimei"
+        }
+      ]
+    },
+    {
+      "h": "鳴り動く廟",
+      "p": "世の中に大事が起きる前、満仲の廟が鳴り動くと信じられ、室町時代にはそのつど幕府へ知らせました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        },
+        {
+          "source": "wp-tada-jinja"
+        }
+      ]
+    },
+    {
+      "h": "織田軍の兵火",
+      "p": "天正5年（1577）には、織田信澄の軍の兵火で社殿が焼けました。いまの社殿は江戸時代に建て直されたものです。",
+      "sources": [
+        {
+          "source": "wp-tada-jinja"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

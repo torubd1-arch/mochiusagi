@@ -1,0 +1,39 @@
+{
+  "id": "hankyu-minoh",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hankyu-minoh",
+  "catchcopy": "信長の兵火と、「宝くじ」の始まり",
+  "body": [
+    {
+      "h": "兵火にあった滝道の寺",
+      "p": "駅の北東約1km、箕面の滝へ向かう道の途中に{{spot:ryuanji-minoh}}があります。戦国時代、{{warlord:oda-nobunaga}}の軍の兵火で建物を失ったといいます。",
+      "sources": [
+        {
+          "source": "wp-ryuanji-minoh"
+        }
+      ]
+    },
+    {
+      "h": "戦国時代の富くじ",
+      "p": "一方、天正3年（1575）には、くじを引く「富会」が開かれました。これを日本の宝くじの始まりとする見方があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-ryuanji-minoh"
+        }
+      ]
+    },
+    {
+      "h": "秀頼が建てた勝尾寺",
+      "p": "さらに東の山中の{{spot:katsuoji}}では、慶長8年（1603）に{{warlord:toyotomi-hideyori}}が山門を建て直しました。いまの本堂も秀頼が再建したものです。",
+      "sources": [
+        {
+          "source": "wp-katsuoji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

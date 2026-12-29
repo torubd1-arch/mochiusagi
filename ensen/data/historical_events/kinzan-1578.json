@@ -1,0 +1,22 @@
+{
+  "id": "kinzan-1578",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1578,
+  "date_text": "天正6年（1578）9月",
+  "title": "明智光秀が金山城を築く",
+  "description": "八上城の波多野氏と黒井城の赤井氏の連絡を断つため、明智光秀が二つの城の間に金山城を築いた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:akechi-mitsuhide",
+    "castle:kinzan-tanba"
+  ],
+  "sources": [
+    {
+      "source": "wp-kinzan-jo-tanba"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    }
+  ]
+}

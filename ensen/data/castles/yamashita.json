@@ -1,0 +1,109 @@
+{
+  "id": "yamashita",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "山下城（一庫城）",
+  "kana": "やましたじょう",
+  "address": "兵庫県川西市山下（城山・向山）",
+  "lat": 34.90062,
+  "lng": 135.410544,
+  "castle_type": "山城",
+  "aliases": [
+    "一庫城",
+    "龍尾城",
+    "獅子山城"
+  ],
+  "abandoned": "天正14年（1586）とされる",
+  "current_state": "城山には登山道があり、大きな堀切が残る。",
+  "remains": "曲輪・土塁・堀切",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "塩川氏",
+      "faction": "faction:shiokawa",
+      "from": 1500,
+      "to": 1586,
+      "period": "1500年ごろ〜天正14年（1586）",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:shiokawa-kunimitsu",
+      "faction": "faction:shiokawa",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        },
+        {
+          "source": "wp-shiokawa-kunimitsu"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:shiokawa-nagamitsu",
+      "faction": "faction:shiokawa",
+      "to": 1586,
+      "period": "〜天正14年（1586）とされる",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "谷をはさんだ城山と向山の二つの山からなる、塩川氏の城。ふもとに城下町があったとみられる。",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        },
+        {
+          "source": "kawanishi-chimei"
+        }
+      ]
+    },
+    {
+      "p": "天文10年（1541）に三好長慶らが攻めた「一庫城」は、この城のことだと考えられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正14年（1586）、能勢氏との争いを豊臣秀吉にとがめられ、片桐且元や池田輝政らの軍に囲まれて城を明け渡したとされる。",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        },
+        {
+          "source": "wp-yamashita-jo"
+        },
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    }
+  ],
+  "notes": "名前や歴史には分からない点が多い。",
+  "sources": [
+    {
+      "source": "wp-yamashita-jo"
+    },
+    {
+      "source": "kawanishi-chimei"
+    },
+    {
+      "source": "wp-shiokawa-nagamitsu"
+    },
+    {
+      "source": "wp-shiokawa-kunimitsu"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-sasayamaguchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "篠山口",
+  "kana": "ささやまぐち",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "丹波篠山市",
+  "lat": 35.056195,
+  "lng": 135.17749,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "光秀が1年囲んだ城と、家康が築かせた城"
+}

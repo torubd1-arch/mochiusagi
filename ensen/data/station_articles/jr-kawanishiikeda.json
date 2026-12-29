@@ -1,0 +1,33 @@
+{
+  "id": "jr-kawanishiikeda",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kawanishiikeda",
+  "catchcopy": "村重方に焼かれた、塩川氏の村",
+  "body": [
+    {
+      "h": "日暮れの焼き討ち",
+      "p": "駅の南にひろがる栄根と加茂は、信長に従った{{warlord:shiokawa-nagamitsu}}の領地でした。天正6年（1578）10月28日、荒木方の軍勢が{{spot:sakane-ji}}に火をかけたと、池田の神社の記録にあります。",
+      "sources": [
+        {
+          "source": "ikeda-wagamachi-136"
+        },
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    },
+    {
+      "h": "信長に知らせた長満",
+      "p": "長満は、{{warlord:araki-murashige}}がそむいたことをいち早く{{warlord:oda-nobunaga}}に知らせ、感状を受けた武将です。同じ年の12月28日にも、村と寺を焼かれたとされます。村重から見れば、裏切り者の土地だったのでしょう。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "wp-shiokawa-nagamitsu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "goryo-jinja-fukuchiyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "御霊神社（福知山）",
+  "kana": "ごりょうじんじゃ",
+  "kind": "神社",
+  "address": "京都府福知山市中ノ",
+  "lat": 35.30127,
+  "lng": 135.12183,
+  "background": [
+    {
+      "p": "明智光秀をまつる神社。江戸時代、火事や水害が続いたため、町の人々が城下町を開いた光秀の霊をなぐさめ、産業の神の祠に合わせてまつった。宝永2年（1705）に広小路で始まり、大正7年（1918）にいまの場所へ移った。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "p": "本能寺の変のちょうど1年前、天正9年（1581）6月2日の日付がある「明智光秀家中軍法」を伝えている。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide3"
+        }
+      ]
+    }
+  ],
+  "visible_now": "大正時代に移ってきた社殿。",
+  "visitable": true,
+  "notes": "位置は「福知山市中ノ」の住所検索による。",
+  "sources": [
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide3"
+    }
+  ]
+}

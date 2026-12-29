@@ -1,0 +1,54 @@
+{
+  "id": "jr-fukuchiyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-fukuchiyama",
+  "catchcopy": "明智光秀を神様としてまつる町",
+  "body": [
+    {
+      "h": "光秀が築いた城",
+      "p": "駅の東約1kmに{{castle:fukuchiyama}}があります。丹波を平定した{{warlord:akechi-mitsuhide}}が、天正7年（1579）ごろ、横山城を造り直して築きました。城は娘婿の{{warlord:akechi-hidemitsu}}が預かります。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "h": "町づくりの恩人",
+      "p": "光秀は城下町を開き、屋敷にかかる税を免除しました。水害を防ぐ堤防も築いたとされ、「明智藪」はその名残と伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "h": "神様になった光秀",
+      "p": "町の人々は江戸時代、光秀を{{spot:goryo-jinja-fukuchiyama}}にまつりました。主君を討った武将が、ここでは町の恩人なのです。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原で敗れた城主",
+      "p": "関ヶ原の戦いのとき、城主の{{warlord:onogi-shigekatsu}}は西軍につき、丹後の田辺城を攻めました。敗れて城に立てこもりましたが、やがて開城し、亀山で自害します。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
+          "source": "wp-onogi-shigekatsu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
