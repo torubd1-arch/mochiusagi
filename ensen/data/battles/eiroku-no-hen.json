@@ -52,6 +52,9 @@
       "sources": [
         {
           "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "kyoto-ishibumi-buei"
         }
       ]
     }
@@ -65,11 +68,14 @@
         },
         {
           "source": "wp-ashikaga-yoshiaki"
+        },
+        {
+          "source": "kyoto-ishibumi-buei"
         }
       ]
     }
   ],
-  "notes": "三好方がはじめから将軍を討つつもりだったのか、要求が通らず戦いになったのかは、研究者の間で意見が分かれている。松永久秀はこの襲撃の場にいない（加わったのは子の久通）。",
+  "notes": "三好方がはじめから将軍を討つつもりだったのか、要求が通らず戦いになったのかは、研究者の間で意見が分かれている。松永久秀はこの襲撃の場にいない（加わったのは子の久通）。義輝の最期は、京都市の石碑の解説では切腹とされる。",
   "sources": [
     {
       "source": "wp-eiroku-no-hen"
@@ -79,6 +85,9 @@
     },
     {
       "source": "wp-ashikaga-yoshiaki"
+    },
+    {
+      "source": "kyoto-ishibumi-buei"
     }
   ]
 }

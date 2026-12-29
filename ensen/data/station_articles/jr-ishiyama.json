@@ -11,6 +11,9 @@
       "sources": [
         {
           "source": "wp-seta-karahashi"
+        },
+        {
+          "source": "rekihaku-140"
         }
       ]
     },
@@ -32,6 +35,9 @@
         },
         {
           "source": "wp-yamaoka-kagetaka"
+        },
+        {
+          "source": "kameoka-history2"
         }
       ]
     },

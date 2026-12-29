@@ -27,6 +27,17 @@
           "source": "wp-wakae-jo"
         }
       ]
+    },
+    {
+      "p": "応仁の乱が終わったあとも、政長との争いは南山城で続いた。文明17年（1485）、土地の武士たちが話し合い、両方の軍を引きあげさせた。これが山城国一揆である。",
+      "sources": [
+        {
+          "source": "seika-ikki"
+        },
+        {
+          "source": "seika-chusei"
+        }
+      ]
     }
   ],
   "sources": [
@@ -35,6 +46,12 @@
     },
     {
       "source": "wp-wakae-jo"
+    },
+    {
+      "source": "seika-ikki"
+    },
+    {
+      "source": "seika-chusei"
     }
   ]
 }

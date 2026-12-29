@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-kumata-jinja"
+        },
+        {
+          "source": "osaka-hirano-kumata"
         }
       ]
     },
@@ -22,16 +25,22 @@
       "sources": [
         {
           "source": "wp-kumata-jinja"
+        },
+        {
+          "source": "osaka-hirano-kumata"
         }
       ]
     }
   ],
   "visible_now": "本殿（重要文化財）・連歌所",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "冬の陣で連歌所が焼けたことの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kumata-jinja"
+    },
+    {
+      "source": "osaka-hirano-kumata"
     }
   ]
 }

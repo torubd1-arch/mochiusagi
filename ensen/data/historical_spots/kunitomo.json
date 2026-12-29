@@ -25,13 +25,24 @@
           "source": "wp-kunitomo"
         }
       ]
+    },
+    {
+      "p": "国友の鉄砲は、信長、秀吉、家康の保護を受けた。国友鉄砲ミュージアムによると、天正3年（1575）の長篠の戦いでは、信長から500挺の注文を受けている。大坂の陣の前には、家康に大きな筒を納めた。",
+      "sources": [
+        {
+          "source": "kunitomo-museum"
+        }
+      ]
     }
   ],
   "visitable": true,
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "天文13年と73軒という数の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kunitomo"
+    },
+    {
+      "source": "kunitomo-museum"
     }
   ]
 }

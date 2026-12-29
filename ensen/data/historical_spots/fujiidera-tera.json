@@ -22,16 +22,22 @@
       "sources": [
         {
           "source": "wp-fujiidera-temple"
+        },
+        {
+          "source": "fujiidera-kannon"
         }
       ]
     }
   ],
   "visible_now": "西門（重要文化財）・本堂",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "明応2年の焼失と、西門の年の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-fujiidera-temple"
+    },
+    {
+      "source": "fujiidera-kannon"
     }
   ]
 }

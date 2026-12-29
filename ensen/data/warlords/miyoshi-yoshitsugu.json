@@ -17,6 +17,9 @@
       "sources": [
         {
           "source": "wp-miyoshi-yoshitsugu"
+        },
+        {
+          "source": "kyoto-ishibumi-buei"
         }
       ]
     },
@@ -55,6 +58,9 @@
     },
     {
       "source": "wp-ikeda-norimasa"
+    },
+    {
+      "source": "kyoto-ishibumi-buei"
     }
   ]
 }

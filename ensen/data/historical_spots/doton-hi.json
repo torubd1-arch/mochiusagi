@@ -18,6 +18,17 @@
       ]
     },
     {
+      "p": "道頓は秀吉からこのあたりの土地をもらい、慶長17年（1612）に自分の財産で堀を掘りはじめた。大坂の陣では豊臣方につき、落城のときに戦死した。",
+      "sources": [
+        {
+          "source": "osaka-chuo-dotonbori"
+        },
+        {
+          "source": "wp-nariyasu-doton"
+        }
+      ]
+    },
+    {
       "p": "「安井道頓」は、平野の有力者だった成安道頓とする説が有力になっている。",
       "certainty": "theory",
       "sources": [
@@ -33,6 +44,9 @@
   "sources": [
     {
       "source": "wp-nariyasu-doton"
+    },
+    {
+      "source": "osaka-chuo-dotonbori"
     }
   ]
 }

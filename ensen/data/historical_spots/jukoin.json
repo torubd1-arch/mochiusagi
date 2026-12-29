@@ -17,6 +17,9 @@
         },
         {
           "source": "wp-miyoshi-nagayoshi"
+        },
+        {
+          "source": "kyoto-komafuda-jukoin"
         }
       ]
     },
@@ -33,19 +36,25 @@
       "sources": [
         {
           "source": "wp-jukoin"
+        },
+        {
+          "source": "kyoto-komafuda-jukoin"
         }
       ]
     }
   ],
   "visible_now": "山門、本堂（重要文化財）",
   "visitable": true,
-  "notes": "中を拝観できる日は、お出かけ前に確認が必要。Wikipedia のみ。",
+  "notes": "中を拝観できる日は、お出かけ前に確認が必要。",
   "sources": [
     {
       "source": "wp-jukoin"
     },
     {
       "source": "wp-miyoshi-nagayoshi"
+    },
+    {
+      "source": "kyoto-komafuda-jukoin"
     }
   ]
 }

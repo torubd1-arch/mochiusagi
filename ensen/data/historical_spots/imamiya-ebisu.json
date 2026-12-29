@@ -14,15 +14,21 @@
       "sources": [
         {
           "source": "wp-imamiya-ebisu"
+        },
+        {
+          "source": "imamiya-tokaebisu"
         }
       ]
     }
   ],
   "visitable": true,
-  "notes": "歴史は Wikipedia のみ。",
+  "notes": "慶長年間という時期と、領地の寄付の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-imamiya-ebisu"
+    },
+    {
+      "source": "imamiya-tokaebisu"
     }
   ]
 }

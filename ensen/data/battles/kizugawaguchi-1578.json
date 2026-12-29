@@ -36,25 +36,34 @@
       "sources": [
         {
           "source": "wp-kizugawaguchi-1578"
+        },
+        {
+          "source": "toba-kuki-pdf"
         }
       ]
     }
   ],
   "result": [
     {
-      "p": "『信長公記』は、織田方の勝利とする。いっぽう毛利方の記録では、毛利の水軍も木津の岸に着いている。本願寺への補給は続き、力がつり合ったとみる説もある。",
+      "p": "『信長公記』は、織田方の勝利とする。鳥羽市も、嘉隆が毛利の水軍を打ち破ったと紹介している。いっぽう毛利方の記録では、毛利の水軍も木津の岸に着いている。本願寺への補給は続き、力がつり合ったとみる説もある。",
       "certainty": "theory",
       "sources": [
         {
           "source": "wp-kizugawaguchi-1578"
+        },
+        {
+          "source": "toba-kuki-pdf"
         }
       ]
     }
   ],
-  "notes": "Wikipedia のみ。",
+  "notes": "大砲で追い払った様子と、毛利方の記録の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kizugawaguchi-1578"
+    },
+    {
+      "source": "toba-kuki-pdf"
     }
   ]
 }

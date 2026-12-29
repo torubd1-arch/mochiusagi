@@ -14,24 +14,39 @@
       "sources": [
         {
           "source": "wp-hiraoka-jinja"
+        },
+        {
+          "source": "hiraoka-keidai"
         }
       ]
     },
     {
-      "p": "慶長7年（1602）に豊臣秀頼が本殿を再建した。橋の擬宝珠や釣灯籠も寄進し、いまも残る。",
+      "p": "慶長7年（1602）に豊臣秀頼が社殿を造り直した。橋の擬宝珠や釣灯籠も納めている。",
       "sources": [
         {
           "source": "wp-hiraoka-jinja"
+        },
+        {
+          "source": "hiraoka-keidai"
+        },
+        {
+          "source": "hiraoka-history"
         }
       ]
     }
   ],
   "visible_now": "本殿・秀頼が寄進した擬宝珠と釣灯籠（文化財）",
   "visitable": true,
-  "notes": "焼けた年は天正2年と天正7年の二つの説がある。Wikipedia のみ。",
+  "notes": "神社は、焼けた年を天正7年（1579）とする。天正2年とする説もある。神社の年表では、本殿を建てた年と釣灯籠を納めた年は慶長10年（1605）で、境内案内の慶長7年と食い違う。",
   "sources": [
     {
       "source": "wp-hiraoka-jinja"
+    },
+    {
+      "source": "hiraoka-keidai"
+    },
+    {
+      "source": "hiraoka-history"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "status": "published",
   "updated": "2026-12-29",
   "title": "「洞ヶ峠」の筒井順慶は、そこにいなかった？",
-  "body": "有利な側につこうと、{{spot:horagatoge}}で様子を見ていたといわれる{{warlord:tsutsui-junkei}}。けれども、確かな史料には、ここに陣を置いた記録がありません。",
+  "body": "有利な側につこうと、{{spot:horagatoge}}で様子を見ていたといわれる{{warlord:tsutsui-junkei}}。けれども当時の記録では、順慶は郡山城で会議を重ねていて、峠には出陣していませんでした。",
   "refs": [
     "spot:horagatoge",
     "warlord:tsutsui-junkei",
@@ -13,6 +13,12 @@
   "sources": [
     {
       "source": "wp-horagatoge"
+    },
+    {
+      "source": "hirakata-horagatoge"
+    },
+    {
+      "source": "koriyama-junkei"
     }
   ]
 }

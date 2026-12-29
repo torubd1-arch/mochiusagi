@@ -27,6 +27,9 @@
         },
         {
           "source": "wp-seta-karahashi"
+        },
+        {
+          "source": "kameoka-history2"
         }
       ]
     }
@@ -37,6 +40,9 @@
     },
     {
       "source": "wp-seta-karahashi"
+    },
+    {
+      "source": "kameoka-history2"
     }
   ]
 }

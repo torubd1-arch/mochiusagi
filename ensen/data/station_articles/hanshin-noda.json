@@ -23,6 +23,9 @@
       "sources": [
         {
           "source": "wp-noda-jo"
+        },
+        {
+          "source": "osaka-noda-jo"
         }
       ]
     },

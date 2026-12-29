@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-konda-hachimangu"
+        },
+        {
+          "source": "habikino-konda"
         }
       ]
     },
@@ -22,16 +25,22 @@
       "sources": [
         {
           "source": "wp-konda-hachimangu"
+        },
+        {
+          "source": "habikino-konda"
         }
       ]
     }
   ],
   "visible_now": "本殿・拝殿",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "羽曳野市の資料は「戦国時代に兵火で焼失し、豊臣氏が再建したといわれる」とする。年や人の名は Wikipedia による。",
   "sources": [
     {
       "source": "wp-konda-hachimangu"
+    },
+    {
+      "source": "habikino-konda"
     }
   ]
 }

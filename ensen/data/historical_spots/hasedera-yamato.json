@@ -18,20 +18,34 @@
       ]
     },
     {
+      "p": "戦乱で荒れていた寺の本堂は、大和を治めた{{warlord:toyotomi-hidenaga}}の力添えで建て直された。寺は秀長が亡くなったあと、供養塔を建てて恩に報いた。",
+      "sources": [
+        {
+          "source": "hasedera-hidenaga"
+        }
+      ]
+    },
+    {
       "p": "境内に豊臣秀長の供養塔がある。",
       "sources": [
         {
           "source": "wp-hasedera"
+        },
+        {
+          "source": "hasedera-hidenaga"
         }
       ]
     }
   ],
   "visible_now": "本堂（国宝）・豊臣秀長供養塔",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "専誉が入った年の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-hasedera"
+    },
+    {
+      "source": "hasedera-hidenaga"
     }
   ]
 }

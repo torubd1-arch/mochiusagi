@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-29",
   "id": "arioka-1579",
   "year": 1579,
-  "date_text": "天正7年（1579）",
+  "date_text": "天正7年（1579）11月",
   "title": "有岡城が落城",
-  "description": "荒木村重が籠城した{{castle:arioka}}が落城した。",
+  "description": "{{warlord:araki-murashige}}が尼崎城へ移ったあと、{{castle:arioka}}では内通する者が出た。織田方の軍に攻めこまれ、城は落ちた。",
   "certainty": "fact",
   "refs": [
     "castle:arioka",
@@ -18,6 +18,9 @@
     },
     {
       "source": "wp-arioka-battle"
+    },
+    {
+      "source": "itami-arioka-2"
     }
   ]
 }

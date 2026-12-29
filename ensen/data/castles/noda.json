@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "noda",
   "name": "野田城",
   "kana": "のだじょう",
@@ -20,6 +20,9 @@
       "sources": [
         {
           "source": "wp-noda-jo"
+        },
+        {
+          "source": "osaka-noda-jo"
         }
       ]
     }
@@ -42,6 +45,9 @@
         },
         {
           "source": "wp-fukushima-jo"
+        },
+        {
+          "source": "osaka-noda-jo"
         }
       ]
     },
@@ -66,7 +72,10 @@
     },
     {
       "source": "wp-fukushima-jo"
+    },
+    {
+      "source": "osaka-noda-jo"
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。座標は Wikipedia の記事による。大阪市の記事（いちょう並木 2014年5月号など）は閲覧できなかった。"
+  "notes": "大阪市は、字名からこの付近が城跡と考えられるとしている。座標は Wikipedia の記事による。"
 }

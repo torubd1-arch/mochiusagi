@@ -61,6 +61,9 @@
         },
         {
           "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "kyoto-ishibumi-buei"
         }
       ]
     },
@@ -72,6 +75,9 @@
         },
         {
           "source": "wp-nijo-gosho"
+        },
+        {
+          "source": "kyoto-ishibumi-kyunijo"
         }
       ]
     },
@@ -83,11 +89,14 @@
         },
         {
           "source": "wp-nijo-gosho"
+        },
+        {
+          "source": "kyoto-ishibumi-kyunijo"
         }
       ]
     }
   ],
-  "notes": "徳川家康の二条城とは別の場所にあった。本能寺の変で織田信忠が立てこもった二条の新御所（下の御所）は「二条新御所」で、これも別の場所にあった。",
+  "notes": "徳川家康の二条城とは別の場所にあった。本能寺の変で織田信忠が立てこもった二条の新御所（下の御所）は「二条新御所」で、これも別の場所にあった。京都市の石碑の解説は、義輝の館が築かれた年を天文16年（1547）としている。",
   "sources": [
     {
       "source": "wp-nijo-gosho"
@@ -100,6 +109,12 @@
     },
     {
       "source": "wp-makishima-battle"
+    },
+    {
+      "source": "kyoto-ishibumi-buei"
+    },
+    {
+      "source": "kyoto-ishibumi-kyunijo"
     }
   ]
 }

@@ -17,6 +17,9 @@
       "sources": [
         {
           "source": "wp-koide-yoshichika"
+        },
+        {
+          "source": "nantan-sonobe-400"
         }
       ]
     },
@@ -35,6 +38,9 @@
     },
     {
       "source": "wp-sonobe-jo"
+    },
+    {
+      "source": "nantan-sonobe-400"
     }
   ]
 }

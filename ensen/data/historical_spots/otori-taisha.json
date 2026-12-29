@@ -14,15 +14,35 @@
       "sources": [
         {
           "source": "wp-otori-taisha"
+        },
+        {
+          "source": "otori-taisha-yuisho"
+        }
+      ]
+    },
+    {
+      "p": "いまの社殿は、明治38年（1905）に焼けたあと、明治42年（1909）にかけて建て直されたもの。",
+      "sources": [
+        {
+          "source": "sakai-otori-kenzobutsu"
+        },
+        {
+          "source": "otori-taisha-yuisho"
         }
       ]
     }
   ],
   "visitable": true,
-  "notes": "座標は Wikipedia の記事による。戦国時代の記述の出典は Wikipedia だけ。",
+  "notes": "座標は Wikipedia の記事による。大坂の陣で焼けたことの出典は Wikipedia だけで、神社の由緒には出てこない。",
   "sources": [
     {
       "source": "wp-otori-taisha"
+    },
+    {
+      "source": "sakai-otori-kenzobutsu"
+    },
+    {
+      "source": "otori-taisha-yuisho"
     }
   ]
 }

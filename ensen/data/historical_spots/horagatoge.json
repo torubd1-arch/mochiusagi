@@ -18,11 +18,17 @@
       ]
     },
     {
-      "p": "{{battle:yamazaki}}のとき、{{warlord:tsutsui-junkei}}がここで勝ちそうな側を見きわめていたと語られる。けれども、順慶がここに陣を置いたことは、確かな史料では確認できない。",
+      "p": "{{battle:yamazaki}}のとき、{{warlord:tsutsui-junkei}}がここで勝ちそうな側を見きわめていたと語られる。けれども当時の記録によると、順慶は郡山城で会議を重ねており、ここには出陣していなかった。",
       "certainty": "tradition",
       "sources": [
         {
           "source": "wp-horagatoge"
+        },
+        {
+          "source": "hirakata-horagatoge"
+        },
+        {
+          "source": "koriyama-junkei"
         }
       ]
     }
@@ -32,6 +38,12 @@
   "sources": [
     {
       "source": "wp-horagatoge"
+    },
+    {
+      "source": "hirakata-horagatoge"
+    },
+    {
+      "source": "koriyama-junkei"
     }
   ]
 }
