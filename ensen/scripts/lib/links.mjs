@@ -10,6 +10,13 @@ function walk(dir, out = []) {
   return out;
 }
 
+// Cloudflare Pages 用の出力では、/ 始まりと拡張子なしのリンクも使う
+function resolveTarget(dir, from, link) {
+  const t = link.startsWith("/") ? path.join(dir, link) : path.resolve(path.dirname(from), link);
+  if (link.endsWith("/")) return path.join(t, "index.html");
+  return !path.extname(t) && fs.existsSync(t + ".html") ? t + ".html" : t;
+}
+
 export function checkLinks(dir) {
   const files = walk(dir);
   const ids = new Map();
@@ -25,7 +32,7 @@ export function checkLinks(dir) {
       if (/^(https?:|mailto:|data:|javascript:)/.test(href)) continue;
       const [p, hash] = href.split("#");
       const clean = p.split("?")[0];
-      const target = clean ? path.resolve(path.dirname(f), clean) : f;
+      const target = clean ? resolveTarget(dir, f, clean) : f;
       if (!fs.existsSync(target)) { broken.push({ from: path.relative(dir, f), href }); continue; }
       if (hash && target.endsWith(".html") && !getIds(target).has(hash)) broken.push({ from: path.relative(dir, f), href });
     }

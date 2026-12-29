@@ -19,6 +19,27 @@ git add -A . && git commit -m "沿線戦国史：〇〇駅を追加" && git push
 
 `main` ブランチに入ると、数分で公開サイトに反映されます。
 
+## Cloudflare Pages（プレビュー）
+
+`npm run build:cloudflare` で、同じ内容を Cloudflare Pages 用に `dist/` へ作ります（コミットしない）。`site/` は変わりません。
+
+- リンクは拡張子なし（Cloudflare が `/x.html` を `/x` へ転送するため）。
+- `_headers` で `*.pages.dev` を検索結果に出さない設定にします。
+- canonical は `base_url` のまま。`base_url` が GitHub Pages 以外なら、canonical・sitemap も拡張子なしになります。
+
+Cloudflare の設定：
+
+| 項目 | 値 |
+|---|---|
+| Production branch | `main` |
+| Framework preset | None |
+| Root directory | `ensen` |
+| Build command | `npm run build:cloudflare` |
+| Build output directory | `dist` |
+| Build watch paths（Include） | `ensen/*` |
+
+**GitHub Pages の設定（Settings → Pages）には独自ドメインを入れないでください。** このリポジトリの全アプリの URL が変わります。
+
 ## 注意
 
 - `.preview/`（レビュー待ちを含む）は `.gitignore` で除外しています。公開しないでください。

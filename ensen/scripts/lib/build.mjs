@@ -7,6 +7,7 @@ import { buildModel } from "./model.mjs";
 import { pathOf } from "./html.mjs";
 import * as P from "./pages.mjs";
 import { sitemap } from "./seo.mjs";
+import { finishForCloudflare } from "./cloudflare.mjs";
 
 export function normalize(s) {
   return String(s ?? "")
@@ -94,7 +95,8 @@ function copyDir(src, dst) {
 }
 
 // root: プロジェクトのフォルダ。dataDir/outDir を変えるとテスト用データで作れる。
-export function buildSite({ root, dataDir, outDir, preview = false, quiet = false, allowErrors = false }) {
+// cloudflare: Cloudflare Pages 用に、拡張子なしのリンクと _headers を付けて仕上げる。
+export function buildSite({ root, dataDir, outDir, preview = false, cloudflare = false, quiet = false, allowErrors = false }) {
   const db = loadData(dataDir);
   const { errors, warnings } = validate(db);
   if (errors.length && !allowErrors) {
@@ -102,6 +104,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, quiet = fals
     e.errors = errors;
     throw e;
   }
+  if (cloudflare) db.meta.site = { ...db.meta.site, host_name: "Cloudflare Pages（Cloudflare, Inc.）" };
   const model = buildModel(db, { preview });
   const pages = [
     P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), ...P.pagesLine(model),
@@ -139,7 +142,8 @@ export function buildSite({ root, dataDir, outDir, preview = false, quiet = fals
     // robots.txt は、独自ドメインの直下に置いたときだけ検索エンジンに読まれる
     fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.base_url}sitemap.xml\n`);
   }
-  fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+  if (cloudflare) finishForCloudflare(outDir, site.base_url);
+  else fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   if (!quiet) {
     console.log(`${preview ? "プレビュー" : "公開用"}サイトを作りました: ${path.relative(root, outDir) || outDir}（${pages.length}ページ）`);
     if (warnings.length) console.log(`注意 ${warnings.length} 件（npm run validate で確認）`);

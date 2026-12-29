@@ -57,6 +57,7 @@
 | `npm test` | 自動テスト |
 | `npm run preview` | レビュー待ちも含めて `.preview/` に作る（公開しない） |
 | `npm run build` | 公開用を `site/` に作る（published だけ） |
+| `npm run build:cloudflare` | Cloudflare Pages 用を `dist/` に作る（コミットしない。`docs/PUBLISH.md`） |
 | `npm run check-links` | `site/` のリンク切れ確認 |
 | `npm run approve -- <参照...> --by 名前` | 利用者が承認した項目を公開にする |
 | `npm run import-stations -- ...` | 国土数値情報から駅の座標を取り込む |
