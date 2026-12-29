@@ -1,5 +1,6 @@
 // データの検証。AI を使わずに、形式・参照・出典・重複を機械的に確かめる。
 // 「検証に合格した」ことは「史実が確認できた」ことを意味しない（人のレビューが別に必要）。
+import { configErrors } from "./seo.mjs";
 import { SCHEMAS, STATUS, CERTAINTY, RELATION_TYPES } from "./schema.mjs";
 import { parseRef, getByRef, REF_TYPES } from "./data.mjs";
 
@@ -177,6 +178,7 @@ export function validate(db) {
     if (!l || typeof l.url !== "string" || !/^https:\/\//.test(l.url)) errors.push(`${where}[${i}]: url は https:// で始めてください`);
   });
   for (const w of db.warlords.values()) checkLinks(w.external_links, `${w.__file} external_links`);
+  for (const m of configErrors(db.meta.site)) errors.push(`meta/site.json: ${m}`);
   if (db.meta.game_links) checkLinks(db.meta.game_links.links, "meta/game_links.json links");
 
   // 武将の足跡

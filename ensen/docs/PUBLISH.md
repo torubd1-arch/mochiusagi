@@ -24,4 +24,6 @@ git add -A . && git commit -m "沿線戦国史：〇〇駅を追加" && git push
 - `.preview/`（レビュー待ちを含む）は `.gitignore` で除外しています。公開しないでください。
 - Pages の設定（Settings → Pages）が「Deploy from a branch」「main / (root)」なら、追加の設定は不要です。
 - 独自ドメインを使う場合や、別リポジトリに分ける場合は、`site.json` の `base_url` を変えてから build します。
-- 検索エンジン向け：各ページに title・description・OGP、`site/sitemap.xml` があります。Google Search Console に sitemap を登録すると早く見つけてもらえます（任意）。
+- 検索エンジン向け：title・description・canonical・OGP・パンくずの構造化データ・`sitemap.xml`（更新日つき）は build のたびに自動で作られます。未調査の駅・検索・訪問記録・404 は noindex で、sitemap にも入りません。駅を調査して公開すると自動で外れます。
+- `robots.txt` も作りますが、検索エンジンが読むのはドメイン直下だけなので、効くのは独自ドメインへ移ってからです。
+- Search Console・GA4・問い合わせフォームの設定は `docs/ROADMAP.md` を見てください。

@@ -11,6 +11,6 @@
   var buttons = document.querySelectorAll(".visit-btn");
   Array.prototype.forEach.call(buttons, function (b) {
     paint(b);
-    b.addEventListener("click", function () { window.VisitStore.toggleVisited(b.getAttribute("data-visit-id")); paint(b); });
+    b.addEventListener("click", function () { var r = window.VisitStore.toggleVisited(b.getAttribute("data-visit-id")); paint(b); window.track(r.visited ? "visit_mark" : "visit_unmark"); });
   });
 })();
