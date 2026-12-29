@@ -1,6 +1,6 @@
 {
   "id": "jr-kii-miyahara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kii-miyahara",
   "catchcopy": "天正の苗木から広がった紀州みかん",
@@ -24,5 +24,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
