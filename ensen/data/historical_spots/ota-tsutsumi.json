@@ -1,0 +1,31 @@
+{
+  "id": "ota-tsutsumi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "太田城水攻め堤跡",
+  "kana": "おおたじょうみずぜめつつみあと",
+  "kind": "その他",
+  "address": "和歌山県和歌山市出水",
+  "lat": 34.237038,
+  "lng": 135.203903,
+  "background": [
+    {
+      "p": "天正13年（1585）、羽柴秀吉が太田城を水攻めにするために築いた堤の一部。出水に南北2か所が残り、調査で長さ66m、高さ2.4mの部分が確認された。鉛の鉄砲玉も見つかっている。",
+      "sources": [
+        {
+          "source": "wakayama-pref-ota-tsutsumi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "堤の土盛り（和歌山県指定史跡）",
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "wakayama-pref-ota-tsutsumi"
+    },
+    {
+      "source": "wakayama-ota-map"
+    }
+  ]
+}

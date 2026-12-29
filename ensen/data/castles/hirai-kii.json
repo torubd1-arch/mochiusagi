@@ -1,0 +1,55 @@
+{
+  "id": "hirai-kii",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "平井城",
+  "kana": "ひらいじょう",
+  "address": "和歌山県和歌山市平井",
+  "castle_type": "不明",
+  "lat": 34.269276,
+  "lng": 135.167938,
+  "lords": [
+    {
+      "warlord": "warlord:suzuki-shigehide",
+      "period": "天正年間",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "鈴木孫一（雑賀孫一）の拠点と伝わる城。段になった丘に柵や塀を設け、中ほどに孫一の屋敷や道場があったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）、中野城を落とした織田軍がここへ攻めかかった。",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
+        {
+          "source": "wp-kishu-seibatsu"
+        }
+      ]
+    }
+  ],
+  "current_state": "平井中央公園のあたり。",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "wakayama-saika-guide"
+    },
+    {
+      "source": "wp-kishu-seibatsu"
+    }
+  ]
+}

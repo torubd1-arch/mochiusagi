@@ -1,0 +1,33 @@
+{
+  "id": "jr-izumi-fuchu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-izumi-fuchu",
+  "catchcopy": "秀頼が片桐且元に造らせた社殿",
+  "body": [
+    {
+      "h": "二つつながった本殿",
+      "p": "駅の北西約1kmに{{spot:anashi-jinja}}があります。慶長7年（1602）、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}を奉行として建て直した神社です。二つの社殿をつないだ珍しい形の本殿が残り、重要文化財になっています。",
+      "sources": [
+        {
+          "source": "wp-anashi-jinja"
+        }
+      ]
+    },
+    {
+      "h": "秀頼の建築ラッシュ",
+      "p": "秀頼はこのころ、鳳の{{spot:otori-taisha}}や、日根野の{{spot:hine-jinja}}など、和泉の神社を次々に建て直していました。",
+      "sources": [
+        {
+          "source": "wp-otori-taisha"
+        },
+        {
+          "source": "izumisano-koho-1909"
+        },
+        {
+          "source": "wp-hine-jinja"
+        }
+      ]
+    }
+  ]
+}

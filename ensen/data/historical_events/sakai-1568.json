@@ -1,0 +1,19 @@
+{
+  "id": "sakai-1568",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1568,
+  "date_text": "永禄11年（1568）",
+  "title": "織田信長、堺を直接治める",
+  "description": "京都に入った織田信長が、自治の町だった堺を直轄地とし、代官を置いた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "station:nankai-sakai"
+  ],
+  "sources": [
+    {
+      "source": "sakai-rekimachi-2"
+    }
+  ]
+}

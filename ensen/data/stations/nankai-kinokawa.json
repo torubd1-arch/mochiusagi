@@ -1,0 +1,17 @@
+{
+  "id": "nankai-kinokawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "紀ノ川",
+  "kana": "きのかわ",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "和歌山市",
+  "lat": 34.254925,
+  "lng": 135.1659,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国",
+  "catchcopy": "雑賀孫一が織田軍をむかえうった城"
+}

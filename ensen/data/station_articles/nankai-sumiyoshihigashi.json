@@ -1,0 +1,30 @@
+{
+  "id": "nankai-sumiyoshihigashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-sumiyoshihigashi",
+  "catchcopy": "淀殿と秀頼が社殿を整えた住吉大社",
+  "body": [
+    {
+      "h": "秀頼の大工事",
+      "p": "駅の西約350mに{{spot:sumiyoshi-taisha}}があります。慶長11年（1606）から翌年にかけて、{{warlord:toyotomi-hideyori}}が社殿や境内を建て直しました。",
+      "sources": [
+        {
+          "source": "wp-sumiyoshi-taisha"
+        }
+      ]
+    },
+    {
+      "h": "今も残る桃山の姿",
+      "p": "このとき造られた石舞台や南門、反橋の石の橋げたが、今も残っています。石舞台は四天王寺・厳島神社とならぶ「日本三舞台」の一つといわれます。",
+      "sources": [
+        {
+          "source": "sumiyoshi-ishibutai"
+        },
+        {
+          "source": "wp-sumiyoshi-taisha"
+        }
+      ]
+    }
+  ]
+}

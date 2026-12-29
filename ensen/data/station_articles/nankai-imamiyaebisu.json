@@ -1,0 +1,27 @@
+{
+  "id": "nankai-imamiyaebisu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-imamiyaebisu",
+  "catchcopy": "石山合戦の最前線になった、木津と今宮",
+  "body": [
+    {
+      "h": "大坂の南の戦場",
+      "p": "駅の西に広がる木津と今宮は、戦国時代に細川氏や三好氏の軍の拠点となり、何度も戦場になりました。",
+      "sources": [
+        {
+          "source": "naniwa-oitachi"
+        }
+      ]
+    },
+    {
+      "h": "にらみ合う陣と城",
+      "p": "{{warlord:oda-nobunaga}}が大坂の本願寺と争った{{battle:ishiyama-kassen}}では、今宮のあたりに織田方の陣が、木津には本願寺を助ける根来・雑賀の人びとの「木津城」が置かれました。織田方と本願寺方が、すぐ近くでにらみ合った場所です。",
+      "sources": [
+        {
+          "source": "naniwa-oitachi"
+        }
+      ]
+    }
+  ]
+}

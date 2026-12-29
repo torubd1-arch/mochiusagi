@@ -1,0 +1,56 @@
+{
+  "id": "otsu-izumi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "大津城（真鍋城）",
+  "kana": "おおつじょう",
+  "aliases": [
+    "真鍋城"
+  ],
+  "address": "大阪府泉大津市神明町7（南溟寺のあたり）",
+  "lat": 34.504448,
+  "lng": 135.401596,
+  "castle_type": "平城",
+  "builder": "真鍋氏",
+  "lords": [
+    {
+      "warlord": "warlord:manabe-sadanari",
+      "period": "天正年間",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "水軍を率いた真鍋氏の城。真鍋氏は織田信長の命で石山合戦に加わり、そのあと羽柴秀吉のもとで根来・雑賀の軍と戦った。",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    },
+    {
+      "p": "文禄4年（1595）、城の荒れ地に南溟寺が移ってきて、寺を中心に町が広がったといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    }
+  ],
+  "current_state": "南溟寺の境内や市街地になっている。",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "izumiotsu-shinmei"
+    },
+    {
+      "source": "wp-manabe-sadanari"
+    }
+  ]
+}

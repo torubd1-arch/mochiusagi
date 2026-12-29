@@ -1,0 +1,18 @@
+{
+  "id": "hashimoto-hashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "和歌山の「橋本」は、秀吉に信頼された僧が架けた橋から",
+  "body": "{{warlord:mokujiki-ogo}}が町を開き、紀の川に約235mの橋を架けたことから「橋本」の名が生まれたといわれます。",
+  "refs": [
+    "warlord:mokujiki-ogo",
+    "spot:ogoji",
+    "station:nankai-hashimoto"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "hashimoto-ogo-kanko"
+    }
+  ]
+}

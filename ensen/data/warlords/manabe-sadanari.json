@@ -1,0 +1,43 @@
+{
+  "id": "manabe-sadanari",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "真鍋貞成",
+  "kana": "まなべさだなり",
+  "factions": [
+    "faction:oda",
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:otsu-izumi"
+  ],
+  "career": [
+    {
+      "p": "大津城（泉大津市）を拠点にした水軍の武将。父は天正4年（1576）、織田方として毛利の水軍と戦って討ち死にした。",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        },
+        {
+          "source": "wp-manabe-sadanari"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）、大津の浦に船300隻で攻め寄せた雑賀・淡路の1,000人あまりを、130人ほどで追い払った。",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "izumiotsu-shinmei"
+    },
+    {
+      "source": "wp-manabe-sadanari"
+    }
+  ]
+}

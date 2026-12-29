@@ -1,0 +1,38 @@
+{
+  "id": "tengachaya-ato",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "天下茶屋跡",
+  "kana": "てんがちゃやあと",
+  "kind": "その他",
+  "address": "大阪府大阪市西成区岸里東2丁目10",
+  "lat": 34.630241,
+  "lng": 135.49678,
+  "background": [
+    {
+      "p": "豊臣秀吉が住吉大社や堺へ向かうときに立ち寄り、茶の湯を楽しんだ茶屋の跡。わき水を気に入り「恵の水」と名づけたという。「殿下茶屋」がなまって天下茶屋になったと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-tengachaya"
+        },
+        {
+          "source": "nishinari-tengachaya"
+        }
+      ]
+    }
+  ],
+  "visible_now": "建物は戦災で焼け、くすのきの大樹と土蔵が残る",
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "osaka-tengachaya"
+    },
+    {
+      "source": "nishinari-tengachaya"
+    },
+    {
+      "source": "wp-tengachaya"
+    }
+  ]
+}

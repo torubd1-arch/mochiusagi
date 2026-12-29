@@ -1,0 +1,16 @@
+{
+  "id": "nankai-tsumori",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "津守",
+  "kana": "つもり",
+  "lines": [
+    "line:nankai-koya"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市西成区",
+  "lat": 34.647085,
+  "lng": 135.483235,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "nankai-kawachinagano",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kawachinagano",
+  "catchcopy": "高野街道をおさえる、戦いの絶えない山城",
+  "body": [
+    {
+      "h": "街道をおさえる城",
+      "p": "駅の南西約1.1kmの山に{{castle:eboshigata}}があります。ふもとを京・堺と紀伊を結ぶ高野街道が通る、大切な場所でした。",
+      "sources": [
+        {
+          "source": "bunka-eboshigata"
+        }
+      ]
+    },
+    {
+      "h": "百年続いた争奪戦",
+      "p": "河内国の守護、畠山氏の城の一つでした。応仁の乱のもとになった畠山氏の家督争いから戦国時代の終わりまで、多くの勢力がこの城をめぐって戦いました。土塁と堀がよく残り、国の史跡になっています。",
+      "sources": [
+        {
+          "source": "bunka-eboshigata"
+        }
+      ]
+    }
+  ]
+}

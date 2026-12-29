@@ -1,0 +1,37 @@
+{
+  "id": "kuwayama-shigeharu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "桑山重晴",
+  "kana": "くわやましげはる",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:wakayama"
+  ],
+  "career": [
+    {
+      "p": "豊臣秀長の家臣。岸和田城の城番を務めたあと、和歌山城代になった。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wakayamajo-history"
+    },
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "wp-kuwayama-shigeharu"
+    }
+  ]
+}

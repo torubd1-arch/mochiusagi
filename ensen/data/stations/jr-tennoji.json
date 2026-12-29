@@ -1,11 +1,12 @@
 {
   "id": "jr-tennoji",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "name": "天王寺",
   "kana": "てんのうじ",
   "lines": [
-    "line:jr-osaka-loop"
+    "line:jr-osaka-loop",
+    "line:jr-hanwa"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市天王寺区",

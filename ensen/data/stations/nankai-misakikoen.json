@@ -1,0 +1,17 @@
+{
+  "id": "nankai-misakikoen",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "みさき公園",
+  "kana": "みさきこうえん",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "泉南郡岬町",
+  "lat": 34.324,
+  "lng": 135.16101,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "嵐の港で秀吉がひげの像を納めた寺"
+}

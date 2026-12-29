@@ -1,0 +1,17 @@
+{
+  "id": "jr-izumi-sunagawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "和泉砂川",
+  "kana": "いずみすながわ",
+  "lines": [
+    "line:jr-hanwa"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "泉南市",
+  "lat": 34.360235,
+  "lng": 135.281195,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "信長が10万ともいう大軍を二手に分けた宿場"
+}

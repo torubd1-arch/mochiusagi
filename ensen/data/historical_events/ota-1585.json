@@ -1,0 +1,25 @@
+{
+  "id": "ota-1585",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）3〜4月",
+  "title": "太田城の水攻め",
+  "description": "秀吉が太田城の周りに堤を築いて水攻めにし、約1か月で降伏させた。",
+  "certainty": "fact",
+  "refs": [
+    "battle:ota-mizuzeme",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:ota-sakon",
+    "castle:ota-kii",
+    "spot:ota-tsutsumi"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-pref-ota-tsutsumi"
+    },
+    {
+      "source": "wakayama-saika-guide"
+    }
+  ]
+}

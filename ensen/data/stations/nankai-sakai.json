@@ -1,0 +1,16 @@
+{
+  "id": "nankai-sakai",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "堺",
+  "kana": "さかい",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "堺市堺区",
+  "lat": 34.58181,
+  "lng": 135.468665,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "catchcopy": "大坂夏の陣の前に焼かれた、自治の町"
+}

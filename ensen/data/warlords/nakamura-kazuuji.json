@@ -1,0 +1,53 @@
+{
+  "id": "nakamura-kazuuji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "中村一氏",
+  "kana": "なかむらかずうじ",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:kishiwada"
+  ],
+  "career": [
+    {
+      "p": "羽柴秀吉の家臣。天正11年（1583）に岸和田城に置かれ、根来・雑賀の軍に備えた。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）3月、秀吉の留守をねらって押し寄せた約3万の軍を、約8,000の兵で防ぎきった（岸和田合戦）。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）、近江の水口城へ移った。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "wp-nakamura-kazuuji"
+    }
+  ]
+}

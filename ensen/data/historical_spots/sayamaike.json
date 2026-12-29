@@ -1,0 +1,35 @@
+{
+  "id": "sayamaike",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "狭山池",
+  "kana": "さやまいけ",
+  "kind": "その他",
+  "address": "大阪府大阪狭山市池尻中2丁目",
+  "lat": 34.5035,
+  "lng": 135.547917,
+  "background": [
+    {
+      "p": "飛鳥時代に造られた大きなため池。慶長13年（1608）、豊臣秀頼の命で片桐且元が大改修を行い、水を取る樋を新しくして、今の大阪市のあたりまで水を送った。",
+      "sources": [
+        {
+          "source": "sayamaike-museum-5"
+        },
+        {
+          "source": "osakasayama-rekishi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "池のほとりの狭山池博物館で、慶長の改修の樋などを展示",
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "sayamaike-museum-5"
+    },
+    {
+      "source": "osakasayama-rekishi"
+    }
+  ]
+}

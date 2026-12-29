@@ -1,0 +1,30 @@
+{
+  "id": "sawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "沢城",
+  "kana": "さわじょう",
+  "address": "大阪府貝塚市澤",
+  "castle_type": "不明",
+  "lat": 34.435116,
+  "lng": 135.339539,
+  "abandoned": "天正13年（1585）開城",
+  "role": [
+    {
+      "p": "海の近くにあった、雑賀衆が守る城。天正13年（1585）の秀吉の紀州攻めで囲まれ、3月23日に仲介を受けて城を明け渡した。貝塚市の戦国時代は、この3日間の戦いで終わったとされる。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    }
+  ],
+  "current_state": "集落になっている。市は遺跡として扱っている。",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索による代表点。城の正確な範囲は未確認。",
+  "sources": [
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    }
+  ]
+}

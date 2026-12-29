@@ -1,0 +1,17 @@
+{
+  "id": "nankai-nishikinohama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "二色浜",
+  "kana": "にしきのはま",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "貝塚市",
+  "lat": 34.432175,
+  "lng": 135.34476,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "秀吉に最後まで抵抗した雑賀衆の城"
+}

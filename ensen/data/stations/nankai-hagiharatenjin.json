@@ -1,0 +1,16 @@
+{
+  "id": "nankai-hagiharatenjin",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "萩原天神",
+  "kana": "はぎはらてんじん",
+  "lines": [
+    "line:nankai-koya"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "堺市東区",
+  "lat": 34.537075,
+  "lng": 135.53503,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

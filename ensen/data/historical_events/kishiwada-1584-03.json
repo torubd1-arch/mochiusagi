@@ -1,0 +1,23 @@
+{
+  "id": "kishiwada-1584-03",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1584,
+  "date_text": "天正12年（1584）3月",
+  "title": "岸和田合戦",
+  "description": "秀吉の留守をねらった根来・雑賀の軍を、中村一氏が岸和田城で防いだ。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kishiwada-1584",
+    "warlord:nakamura-kazuuji",
+    "castle:kishiwada"
+  ],
+  "sources": [
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    }
+  ]
+}

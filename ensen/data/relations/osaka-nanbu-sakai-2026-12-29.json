@@ -1,0 +1,1167 @@
+{
+  "id": "osaka-nanbu-sakai-2026-12-29",
+  "status": "review",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:nankai-tengachaya",
+      "to": "spot:tengachaya-ato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kishinosato-tamade",
+      "to": "spot:tengachaya-ato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sumiyoshitaisha",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sumiyoshihigashi",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sakai",
+      "to": "spot:aguchi-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sakai",
+      "to": "spot:myokokuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sakaihigashi",
+      "to": "spot:myokokuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-sakaihigashi",
+      "to": "spot:aguchi-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-minato",
+      "to": "spot:nanshuji-sakai",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-mozu",
+      "to": "spot:mozu-hachimangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-mozuhachiman",
+      "to": "spot:mozu-hachimangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tsukuno",
+      "to": "spot:ebaraji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-otori",
+      "to": "spot:otori-taisha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kita-shinoda",
+      "to": "spot:hijiri-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-izumi-fuchu",
+      "to": "spot:anashi-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-izumiotsu",
+      "to": "castle:otsu-izumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kishiwada",
+      "to": "castle:kishiwada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kishiwada",
+      "to": "spot:takojizo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-takojizo",
+      "to": "castle:kishiwada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-takojizo",
+      "to": "spot:takojizo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-higashi-kishiwada",
+      "to": "castle:kishiwada-kojo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kumeda",
+      "to": "spot:kumedadera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kaizuka",
+      "to": "spot:gansenji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kaizuka",
+      "to": "castle:hatakenaka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-nishikinohama",
+      "to": "castle:sawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-izumi-hashimoto",
+      "to": "castle:shakuzenji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-izumi-hashimoto",
+      "to": "castle:sengokubori",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-izumi-hashimoto",
+      "to": "castle:hatakenaka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kumatori",
+      "to": "spot:nakake",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kumatori",
+      "to": "castle:tsuchimaru-ameyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hineno",
+      "to": "spot:hine-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hineno",
+      "to": "castle:tsuchimaru-ameyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shinge",
+      "to": "spot:kashii-kosenjo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-yoshiminosato",
+      "to": "spot:kashii-kosenjo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-izumi-tottori",
+      "to": "spot:hata-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-tottorinosho",
+      "to": "spot:hata-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-misakikoen",
+      "to": "spot:richiin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kyoshi",
+      "to": "castle:nakano-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kinokawa",
+      "to": "castle:hirai-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kinokawa",
+      "to": "castle:nakano-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-wakayamashi",
+      "to": "spot:sagimori-betsuin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-wakayamashi",
+      "to": "castle:wakayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakayama",
+      "to": "castle:ota-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakayama",
+      "to": "spot:ota-tsutsumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakayama",
+      "to": "castle:wakayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-osakasayamashi",
+      "to": "spot:sayamaike",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-osakasayamashi",
+      "to": "spot:sayama-jinya",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kawachinagano",
+      "to": "castle:eboshigata",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-mikkaichicho",
+      "to": "castle:eboshigata",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-hashimoto",
+      "to": "spot:ogoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kudoyama",
+      "to": "spot:sanada-an",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-gokurakubashi",
+      "to": "spot:kongobuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-gokurakubashi",
+      "to": "spot:toyotomi-bosho",
+      "type": "nearby"
+    },
+    {
+      "from": "battle:ishiyama-kassen",
+      "to": "station:nankai-imamiyaebisu",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "naniwa-oitachi"
+        }
+      ],
+      "note": "今宮に織田方の陣、木津に本願寺方の木津城が置かれた"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:tengachaya-ato",
+      "type": "other",
+      "sources": [
+        {
+          "source": "osaka-tengachaya"
+        }
+      ],
+      "note": "立ち寄って茶の湯を楽しんだと伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "other",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ],
+      "note": "大政所の病気の回復を祈り、領地を定めた"
+    },
+    {
+      "from": "warlord:yodo-dono",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "other",
+      "sources": [
+        {
+          "source": "sumiyoshi-ishibutai"
+        }
+      ],
+      "note": "秀頼の成長を願い反橋を架け替えた"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-sumiyoshi-taisha"
+        },
+        {
+          "source": "sumiyoshi-ishibutai"
+        }
+      ],
+      "note": "慶長11〜12年（1606〜1607）に社殿などを再興"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ],
+      "note": "大坂冬の陣で神主の家を本陣とした"
+    },
+    {
+      "from": "warlord:ono-harutane",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ],
+      "note": "大坂夏の陣で火をつけた"
+    },
+    {
+      "from": "battle:osaka-fuyu",
+      "to": "spot:sumiyoshi-taisha",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ],
+      "note": "徳川家康の本陣"
+    },
+    {
+      "from": "warlord:miyoshi-motonaga",
+      "to": "spot:aguchi-jinja",
+      "type": "died",
+      "sources": [
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "wp-aguchi-jinja"
+        }
+      ],
+      "note": "近くにあった顕本寺で自害。境内に碑がある"
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "spot:nanshuji-sakai",
+      "type": "founded",
+      "sources": [
+        {
+          "source": "sakai-tcb-nanshuji"
+        }
+      ],
+      "note": "弘治3年（1557）、父の菩提のために建てた"
+    },
+    {
+      "from": "battle:osaka-natsu",
+      "to": "spot:nanshuji-sakai",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "sakai-tcb-nanshuji"
+        }
+      ],
+      "note": "堺の火災で焼けた"
+    },
+    {
+      "from": "warlord:ono-harutane",
+      "to": "station:nankai-sakai",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "wp-ono-harutane"
+        }
+      ],
+      "note": "慶長20年（1615）4月28日、堺の町を焼いた"
+    },
+    {
+      "from": "warlord:miyoshi-jikkyu",
+      "to": "spot:myokokuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-miyoshi-jikkyu"
+        }
+      ],
+      "note": "別邸の土地を寄進した"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:myokokuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "sakai-museum-ieyasu"
+        }
+      ],
+      "note": "本能寺の変のときにいた"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:myokokuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "sakai-tcb-myokokuji"
+        }
+      ],
+      "note": "大蘇鉄を安土城へ移したと伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:ebaraji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "sakai-rekimachi-2"
+        }
+      ],
+      "note": "兵火で焼けた"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:otori-taisha",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-otori-taisha"
+        }
+      ],
+      "note": "慶長7年（1602）に再建"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:otori-taisha",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-otori-taisha"
+        }
+      ],
+      "note": "再建の奉行"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:hijiri-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-hijiri-jinja"
+        }
+      ],
+      "note": "慶長9年（1604）に再建"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:hijiri-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-hijiri-jinja"
+        }
+      ],
+      "note": "再建の奉行"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:anashi-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-anashi-jinja"
+        }
+      ],
+      "note": "慶長7年（1602）に再建"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:anashi-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-anashi-jinja"
+        }
+      ],
+      "note": "再建の奉行"
+    },
+    {
+      "from": "battle:osaka-natsu",
+      "to": "spot:mozu-hachimangu",
+      "type": "damaged",
+      "sources": [
+        {
+          "source": "wp-mozu-hachimangu"
+        }
+      ],
+      "note": "被害を受け、鐘を持ち去られた"
+    },
+    {
+      "from": "warlord:manabe-sadanari",
+      "to": "castle:otsu-izumi",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ],
+      "note": "真鍋氏の居城"
+    },
+    {
+      "from": "battle:kishiwada-1584",
+      "to": "castle:otsu-izumi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ],
+      "note": "同じころ大津の浦にも船で攻め寄せた"
+    },
+    {
+      "from": "warlord:sogo-kazumasa",
+      "to": "castle:kishiwada",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ],
+      "note": "城主となった"
+    },
+    {
+      "from": "warlord:nakamura-kazuuji",
+      "to": "castle:kishiwada",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ],
+      "note": "天正11年（1583）から13年まで"
+    },
+    {
+      "from": "warlord:koide-hidemasa",
+      "to": "castle:kishiwada",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ],
+      "note": "天正13年（1585）から。天守を造った"
+    },
+    {
+      "from": "warlord:hatakeyama-takamasa",
+      "to": "castle:kishiwada",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ],
+      "note": "永禄4年（1561）に囲んだ"
+    },
+    {
+      "from": "battle:kishiwada-1584",
+      "to": "castle:kishiwada",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ],
+      "note": "中村一氏が守りきった"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:kishiwada",
+      "type": "other",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ],
+      "note": "天正13年（1585）、紀州攻めのときに入った"
+    },
+    {
+      "from": "battle:kumeda",
+      "to": "spot:kumedadera",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ],
+      "note": "貝吹山古墳に三好実休の本陣"
+    },
+    {
+      "from": "warlord:miyoshi-jikkyu",
+      "to": "spot:kumedadera",
+      "type": "died",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ],
+      "note": "永禄5年（1562）に討ち死に"
+    },
+    {
+      "from": "battle:kishiwada-1584",
+      "to": "spot:takojizo",
+      "type": "other",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ],
+      "note": "蛸が城を救ったという伝説",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:kennyo",
+      "to": "spot:gansenji",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "kaizuka-gansenji"
+        }
+      ],
+      "note": "天正11年（1583）から13年まで"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:gansenji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "kaizuka-gansenji"
+        }
+      ],
+      "note": "慶長15年（1610）に寺内町の特権を認めた"
+    },
+    {
+      "from": "battle:sengokubori",
+      "to": "castle:sengokubori",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ],
+      "note": "3月21日に落城"
+    },
+    {
+      "from": "battle:sengokubori",
+      "to": "castle:shakuzenji",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ],
+      "note": "3月22日に開城"
+    },
+    {
+      "from": "battle:sengokubori",
+      "to": "castle:sawa",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ],
+      "note": "3月23日に開城"
+    },
+    {
+      "from": "battle:sengokubori",
+      "to": "castle:hatakenaka",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ],
+      "note": "みずから焼いて退いた"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:sengokubori",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "kaizuka-sengokubori"
+        }
+      ],
+      "note": "天正13年（1585）に攻め落とした"
+    },
+    {
+      "from": "battle:sengokubori",
+      "to": "spot:hine-jinja",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        },
+        {
+          "source": "izumisano-koho-2011"
+        }
+      ],
+      "note": "同じ紀州攻めで焼けた"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:hine-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        },
+        {
+          "source": "izumisano-koho-2011"
+        }
+      ],
+      "note": "焼けた社殿や堂を再建"
+    },
+    {
+      "from": "battle:kashii",
+      "to": "spot:kashii-kosenjo",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ],
+      "note": "慶長20年（1615）4月29日"
+    },
+    {
+      "from": "battle:kashii",
+      "to": "battle:osaka-natsu",
+      "type": "other",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ],
+      "note": "大坂夏の陣の戦いの一つ"
+    },
+    {
+      "from": "warlord:ban-naoyuki",
+      "to": "spot:kashii-kosenjo",
+      "type": "died",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        },
+        {
+          "source": "wp-ban-naoyuki"
+        }
+      ],
+      "note": "討ち死にし、墓がある"
+    },
+    {
+      "from": "warlord:tannowa-shigemasa",
+      "to": "spot:kashii-kosenjo",
+      "type": "died",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        },
+        {
+          "source": "wp-ban-naoyuki"
+        }
+      ],
+      "note": "討ち死にし、墓がある"
+    },
+    {
+      "from": "warlord:tannowa-shigemasa",
+      "to": "station:nankai-tannowa",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-tannowa-shigemasa"
+        }
+      ],
+      "note": "淡輪氏の本拠地"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:hata-jinja",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "hannan-oitachi"
+        }
+      ],
+      "note": "天正5年（1577）に陣を置いたとされる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:hata-jinja",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-hata-jinja"
+        }
+      ],
+      "note": "慶長5年（1600）に再建"
+    },
+    {
+      "from": "battle:saika-1577",
+      "to": "station:jr-izumi-sunagawa",
+      "type": "other",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "信長が信達で軍を二手に分けた"
+    },
+    {
+      "from": "battle:saika-1577",
+      "to": "station:nankai-izumisano",
+      "type": "other",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "信長が陣を置き、のちに城を築かせた"
+    },
+    {
+      "from": "battle:saika-1577",
+      "to": "station:nankai-tannowa",
+      "type": "other",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "浜手の軍の通り道"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "battle:saika-1577",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "浜手の軍に加わった"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "battle:saika-1577",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "山手の軍に加わった"
+    },
+    {
+      "from": "battle:saika-1577",
+      "to": "castle:nakano-kii",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ],
+      "note": "2月に織田方が落とした"
+    },
+    {
+      "from": "battle:saika-1577",
+      "to": "castle:hirai-kii",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
+        {
+          "source": "wp-kishu-seibatsu"
+        }
+      ],
+      "note": "中野城のあとに攻めた"
+    },
+    {
+      "from": "warlord:suzuki-shigehide",
+      "to": "castle:hirai-kii",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ],
+      "note": "拠点と伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:richiin",
+      "type": "other",
+      "sources": [
+        {
+          "source": "misaki-bunkazai"
+        }
+      ],
+      "note": "嵐を避けて立ち寄り、像を納めたと伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hidetsugu",
+      "to": "station:nankai-tottorinosho",
+      "type": "other",
+      "sources": [
+        {
+          "source": "hannan-map-densho"
+        }
+      ],
+      "note": "娘のお菊がかくまわれたと伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:kennyo",
+      "to": "spot:sagimori-betsuin",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ],
+      "note": "天正8年（1580）から11年まで"
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "castle:wakayama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ],
+      "note": "天正13年（1585）"
+    },
+    {
+      "from": "warlord:kuwayama-shigeharu",
+      "to": "castle:wakayama",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ],
+      "note": "城代となった"
+    },
+    {
+      "from": "warlord:asano-nagaakira",
+      "to": "castle:wakayama",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ],
+      "note": "大坂の陣のころの城主"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:wakayama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ],
+      "note": "弟の秀長に命じて築かせた"
+    },
+    {
+      "from": "battle:ota-mizuzeme",
+      "to": "castle:ota-kii",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "wakayama-pref-ota-tsutsumi"
+        }
+      ],
+      "note": "堤を築いて水攻めにした"
+    },
+    {
+      "from": "battle:ota-mizuzeme",
+      "to": "spot:ota-tsutsumi",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wakayama-pref-ota-tsutsumi"
+        }
+      ],
+      "note": "水攻めの堤の一部"
+    },
+    {
+      "from": "warlord:ota-sakon",
+      "to": "castle:ota-kii",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
+        {
+          "source": "wp-ota-jo-kii"
+        }
+      ],
+      "note": "立てこもって抵抗した"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:sayamaike",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "sayamaike-museum-5"
+        }
+      ],
+      "note": "慶長13年（1608）の改修を命じた"
+    },
+    {
+      "from": "warlord:katagiri-katsumoto",
+      "to": "spot:sayamaike",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "sayamaike-museum-5"
+        }
+      ],
+      "note": "改修を指揮した"
+    },
+    {
+      "from": "warlord:hojo-ujimori",
+      "to": "spot:sayama-jinya",
+      "type": "other",
+      "sources": [
+        {
+          "source": "osakasayama-rekishi"
+        }
+      ],
+      "note": "狭山藩の初代藩主（陣屋は次の代から）"
+    },
+    {
+      "from": "warlord:nakamura-kazuuji",
+      "to": "castle:eboshigata",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-eboshigata-jo"
+        }
+      ],
+      "note": "天正12年（1584）に直したとされる"
+    },
+    {
+      "from": "warlord:mokujiki-ogo",
+      "to": "spot:ogoji",
+      "type": "founded",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ],
+      "note": "天正13年（1585）に草庵を建てた"
+    },
+    {
+      "from": "warlord:mokujiki-ogo",
+      "to": "spot:kongobuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ],
+      "note": "秀吉と交渉し、山が攻められるのを防いだ"
+    },
+    {
+      "from": "warlord:sanada-masayuki",
+      "to": "spot:sanada-an",
+      "type": "died",
+      "sources": [
+        {
+          "source": "wakayama-kanko-kudoyama"
+        }
+      ],
+      "note": "九度山で亡くなった"
+    },
+    {
+      "from": "warlord:sanada-nobushige",
+      "to": "spot:sanada-an",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "kudoyama-yukimura"
+        }
+      ],
+      "note": "慶長5年（1600）から大坂の陣まで"
+    },
+    {
+      "from": "warlord:toyotomi-hidetsugu",
+      "to": "spot:kongobuji",
+      "type": "died",
+      "sources": [
+        {
+          "source": "wp-toyotomi-hidetsugu"
+        }
+      ],
+      "note": "文禄4年（1595）、前身の青巌寺で切腹"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:toyotomi-bosho",
+      "type": "grave",
+      "sources": [
+        {
+          "source": "wakayama-pref-toyotomi-bosho"
+        }
+      ],
+      "note": "豊臣家の墓所"
+    }
+  ]
+}

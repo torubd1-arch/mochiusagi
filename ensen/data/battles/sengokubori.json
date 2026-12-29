@@ -1,0 +1,86 @@
+{
+  "id": "sengokubori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "千石堀城・貝塚の戦い",
+  "kana": "せんごくぼりじょうのたたかい",
+  "start": "天正13年（1585）3月21日",
+  "end": "同月23日",
+  "place": "和泉国 近木川流域（大阪府貝塚市）",
+  "sides": [
+    {
+      "name": "羽柴方",
+      "commanders": [
+        "羽柴秀吉",
+        "羽柴秀次",
+        "中村一氏"
+      ]
+    },
+    {
+      "name": "紀州勢",
+      "commanders": [
+        "根来衆",
+        "雑賀衆",
+        "地元の農民"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "近木川は、秀吉の勢力と根来・雑賀の勢力の境目で、川沿いに根来衆の城がならんでいた。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "kaizuka-sengokubori"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "3月21日、岸和田城に入った秀吉の数万の大軍が城々に攻めかかり、千石堀城はその日のうちに落ちた。農民たちが守る畠中城は、みずから城を焼いて退いた。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    },
+    {
+      "p": "根来衆の積善寺城は22日、雑賀衆の沢城は23日に、仲介を受けて城を明け渡した。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "秀吉はそのまま根来寺へ進み、寺は焼け落ちた。戦った村人は罰せられずに村へ帰り、のちに村役人になった者もいた。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    },
+    {
+      "source": "kaizuka-sengokubori"
+    },
+    {
+      "source": "izumisano-koho-1909"
+    },
+    {
+      "source": "wp-sengokubori-jo"
+    }
+  ]
+}

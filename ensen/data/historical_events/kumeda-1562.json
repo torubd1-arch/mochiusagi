@@ -1,0 +1,24 @@
+{
+  "id": "kumeda-1562",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1562,
+  "date_text": "永禄5年（1562）3月",
+  "title": "久米田の戦いで三好実休が討ち死に",
+  "description": "畠山高政の軍に本陣を攻められ、三好長慶の弟の実休が討ち死にした。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kumeda",
+    "warlord:miyoshi-jikkyu",
+    "warlord:hatakeyama-takamasa",
+    "spot:kumedadera"
+  ],
+  "sources": [
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    }
+  ]
+}

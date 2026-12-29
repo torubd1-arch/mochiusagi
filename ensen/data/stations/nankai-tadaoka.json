@@ -1,0 +1,16 @@
+{
+  "id": "nankai-tadaoka",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "忠岡",
+  "kana": "ただおか",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "泉北郡忠岡町",
+  "lat": 34.48858,
+  "lng": 135.39777,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国"
+}

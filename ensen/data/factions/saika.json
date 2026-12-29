@@ -1,0 +1,17 @@
+{
+  "id": "saika",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "雑賀衆",
+  "kana": "さいかしゅう",
+  "color": "#8a5a12",
+  "description": "紀伊国の紀ノ川河口部（今の和歌山市周辺）の5つの地域に分かれ、話し合いで自治を行った集団。海運や漁業、農業のかたわら鉄砲を使いこなし、傭兵としても活躍した。本願寺方の主力として織田信長と戦った。",
+  "sources": [
+    {
+      "source": "wakayamajo-history"
+    },
+    {
+      "source": "izumisano-koho-1908"
+    }
+  ]
+}

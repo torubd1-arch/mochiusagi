@@ -1,0 +1,23 @@
+{
+  "id": "sengokubori-1585",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）3月21〜23日",
+  "title": "羽柴秀吉、近木川の城々を落とす",
+  "description": "千石堀城が1日で落ち、積善寺城・沢城も城を明け渡した。",
+  "certainty": "fact",
+  "refs": [
+    "battle:sengokubori",
+    "warlord:toyotomi-hideyoshi",
+    "castle:sengokubori",
+    "castle:shakuzenji",
+    "castle:sawa",
+    "castle:hatakenaka"
+  ],
+  "sources": [
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jr-izumi-tottori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-izumi-tottori",
+  "catchcopy": "信長が陣を置いた波太神社",
+  "body": [
+    {
+      "h": "信長の陣",
+      "p": "駅の西約1.7kmに{{spot:hata-jinja}}があります。天正5年（1577）、{{warlord:oda-nobunaga}}が雑賀攻めの途中で陣を置いたとされる神社です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-oitachi"
+        }
+      ]
+    },
+    {
+      "h": "焼けて建って、また焼けて",
+      "p": "その後、天正13年（1585）に{{warlord:toyotomi-hideyoshi}}の紀州攻めで焼け、慶長5年（1600）に{{warlord:toyotomi-hideyori}}が建て直しました。ところが慶長20年（1615）の大坂夏の陣で、また焼けたといいます。",
+      "sources": [
+        {
+          "source": "wp-hata-jinja"
+        }
+      ]
+    }
+  ]
+}

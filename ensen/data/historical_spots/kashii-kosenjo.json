@@ -1,0 +1,40 @@
+{
+  "id": "kashii-kosenjo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "樫井古戦場",
+  "kana": "かしいこせんじょう",
+  "kind": "古戦場",
+  "address": "大阪府泉佐野市南中樫井",
+  "lat": 34.382748,
+  "lng": 135.296921,
+  "background": [
+    {
+      "p": "慶長20年（1615）4月29日、大坂夏の陣の最初の戦いの一つがあった村。家々を取りあって戦い、豊臣方の塙直之（団右衛門）と淡輪重政が討ち死にした。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    },
+    {
+      "p": "熊野街道ぞいに、二人の墓がとなりあって残る。",
+      "sources": [
+        {
+          "source": "wp-ban-naoyuki"
+        }
+      ]
+    }
+  ],
+  "visible_now": "塙直之・淡輪重政の墓",
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "izumisano-koho-1511"
+    },
+    {
+      "source": "wp-ban-naoyuki"
+    }
+  ]
+}

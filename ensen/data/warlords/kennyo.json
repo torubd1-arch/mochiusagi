@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "kennyo",
   "name": "顕如",
   "kana": "けんにょ",
@@ -13,6 +13,20 @@
       "sources": [
         {
           "source": "wp-noda-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）、信長と和睦して大坂を出て、紀伊の鷺森に移った。天正11年（1583）には貝塚に移り、2年ほど本願寺を置いた。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "kaizuka-gansenji"
         }
       ]
     },
@@ -31,6 +45,15 @@
     },
     {
       "source": "wp-tenma-honganji"
+    },
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    },
+    {
+      "source": "kaizuka-gansenji"
+    },
+    {
+      "source": "izumisano-koho-1908"
     }
   ]
 }

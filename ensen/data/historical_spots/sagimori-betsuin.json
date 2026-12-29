@@ -1,0 +1,40 @@
+{
+  "id": "sagimori-betsuin",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "本願寺鷺森別院",
+  "kana": "ほんがんじさぎのもりべついん",
+  "kind": "寺院",
+  "address": "和歌山県和歌山市鷺ノ森1",
+  "lat": 34.236194,
+  "lng": 135.171,
+  "background": [
+    {
+      "p": "雑賀の門徒の中心だった寺。天正8年（1580）、織田信長と和睦して大坂を出た顕如が移り、天正11年（1583）に貝塚へ移るまで本願寺が置かれた。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "wp-sagimori"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "izumisano-koho-1908"
+    },
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    },
+    {
+      "source": "wp-sagimori"
+    }
+  ]
+}

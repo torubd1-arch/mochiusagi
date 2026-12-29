@@ -1,0 +1,36 @@
+{
+  "id": "hojo-ujimori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "北条氏盛",
+  "kana": "ほうじょううじもり",
+  "career": [
+    {
+      "p": "小田原の北条氏の一族。豊臣秀吉に敗れて北条氏が滅びると、父の氏規とともに高野山に入ったが、のちに許された。",
+      "sources": [
+        {
+          "source": "wp-hojo-ujimori"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）に父の領地を継いで1万1,000石の大名となり、狭山藩の初代藩主となった。",
+      "sources": [
+        {
+          "source": "wp-hojo-ujimori"
+        },
+        {
+          "source": "osakasayama-rekishi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "osakasayama-rekishi"
+    },
+    {
+      "source": "wp-hojo-ujimori"
+    }
+  ]
+}

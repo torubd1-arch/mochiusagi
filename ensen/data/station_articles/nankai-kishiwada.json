@@ -1,0 +1,42 @@
+{
+  "id": "nankai-kishiwada",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kishiwada",
+  "catchcopy": "秀吉が紀州攻めの足場にした城",
+  "body": [
+    {
+      "h": "三好一族の城",
+      "p": "駅の西約700mに{{castle:kishiwada}}があります。戦国時代には{{warlord:miyoshi-nagayoshi}}の弟、{{warlord:sogo-kazumasa}}が城主になりました。永禄4年（1561）に一存が急死すると、{{warlord:hatakeyama-takamasa}}の軍に囲まれ、{{battle:kumeda}}につながります。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ]
+    },
+    {
+      "h": "紀州攻めの足場",
+      "p": "天正11年（1583）、{{warlord:toyotomi-hideyoshi}}は{{warlord:nakamura-kazuuji}}をこの城に置き、紀州の根来・雑賀の軍に備えました。2年後には秀吉自身が大軍とともに入り、ここから紀州攻めを始めます。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "h": "小出秀政の天守",
+      "p": "続いて城主になった秀吉の叔父、{{warlord:koide-hidemasa}}が天守を造り、慶長2年（1597）に完成させました。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    }
+  ]
+}

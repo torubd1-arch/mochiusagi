@@ -1,0 +1,46 @@
+{
+  "id": "ban-naoyuki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "塙直之（塙団右衛門）",
+  "kana": "ばんなおゆき",
+  "aliases": [
+    "塙団右衛門"
+  ],
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "died": "慶長20年（1615）4月29日",
+  "career": [
+    {
+      "p": "大坂の陣で豊臣方に加わった浪人。知人に手紙で築城の動きなどをたずね、仕官の機会をうかがっていた。残る自筆の署名は「半団右衛門勝忠」である。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    },
+    {
+      "p": "慶長20年（1615）4月29日、樫井の戦いで先鋒として浅野軍と戦い、討ち死にした。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        },
+        {
+          "source": "wp-kashii-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "izumisano-koho-1511"
+    },
+    {
+      "source": "wp-ban-naoyuki"
+    },
+    {
+      "source": "wp-kashii-battle"
+    }
+  ]
+}

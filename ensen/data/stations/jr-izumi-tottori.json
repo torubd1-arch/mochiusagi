@@ -1,0 +1,17 @@
+{
+  "id": "jr-izumi-tottori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "和泉鳥取",
+  "kana": "いずみとっとり",
+  "lines": [
+    "line:jr-hanwa"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "阪南市",
+  "lat": 34.342465,
+  "lng": 135.263245,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "信長が陣を置いた波太神社"
+}

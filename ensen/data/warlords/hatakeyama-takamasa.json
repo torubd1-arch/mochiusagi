@@ -1,0 +1,36 @@
+{
+  "id": "hatakeyama-takamasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "畠山高政",
+  "kana": "はたけやまたかまさ",
+  "career": [
+    {
+      "p": "河内・紀伊の守護家の武将。三好氏と対立し、永禄4年（1561）に近江の六角義賢らとともに兵を挙げて岸和田城を囲んだ。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "p": "永禄5年（1562）3月、久米田の戦いで三好実休を討ち取った。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "kishiwada-nenpyo"
+    }
+  ]
+}

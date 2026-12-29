@@ -1,0 +1,17 @@
+{
+  "id": "nankai-izumiotsu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "泉大津",
+  "kana": "いずみおおつ",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "泉大津市",
+  "lat": 34.5034,
+  "lng": 135.40682,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "130人で300隻を追い払った水軍の城"
+}

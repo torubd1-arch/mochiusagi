@@ -1,0 +1,105 @@
+{
+  "id": "kishiwada",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "岸和田城",
+  "kana": "きしわだじょう",
+  "address": "大阪府岸和田市岸城町9-1",
+  "lat": 34.45882,
+  "lng": 135.37078,
+  "castle_type": "平城",
+  "built": "16世紀ごろ（くわしくは不明）",
+  "lords": [
+    {
+      "warlord": "warlord:sogo-kazumasa",
+      "period": "永禄年間",
+      "sources": [
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:nakamura-kazuuji",
+      "from": 1583,
+      "to": 1585,
+      "period": "天正11年〜13年（1583〜1585）",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:koide-hidemasa",
+      "from": 1585,
+      "period": "天正13年（1585）から",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "16世紀の中ごろには和泉国の守護代だった松浦氏の城で、のちに三好長慶の弟の十河一存が城主となった。いつ築かれたのかは分かっていない。",
+      "sources": [
+        {
+          "source": "kishiwada-toshokan-shiro"
+        },
+        {
+          "source": "kishiwada-jikkyu-hi"
+        },
+        {
+          "source": "kishiwada-iseki"
+        }
+      ]
+    },
+    {
+      "p": "天正11年（1583）、羽柴秀吉が中村一氏を置き、根来・雑賀の軍に備える最前線にした。翌年の岸和田合戦では大軍を防ぎきり、天正13年（1585）には秀吉がここを足場に紀州へ攻め込んだ。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "p": "同じ年に城主となった小出秀政が天守を造り、慶長2年（1597）に完成させた。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    },
+    {
+      "p": "大坂夏の陣（1615）では大野治胤らの豊臣方に囲まれたが、豊臣方が樫井の戦いで敗れたため、囲みは解かれた。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    }
+  ],
+  "current_state": "本丸・二の丸の石垣と堀が残る。今の天守は昭和に再建されたもの。",
+  "remains": "石垣・堀",
+  "remains_exist": "一部あり",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "kishiwada-toshokan-shiro"
+    },
+    {
+      "source": "kishiwada-iseki"
+    }
+  ]
+}

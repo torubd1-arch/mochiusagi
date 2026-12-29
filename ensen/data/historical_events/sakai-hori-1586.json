@@ -1,0 +1,19 @@
+{
+  "id": "sakai-hori-1586",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1586,
+  "date_text": "天正14年（1586）",
+  "title": "豊臣秀吉、堺の濠を埋めさせる",
+  "description": "町を守る環濠を埋めるよう秀吉が命じ、少しずつ埋められていった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:toyotomi-hideyoshi",
+    "station:nankai-sakai"
+  ],
+  "sources": [
+    {
+      "source": "sakai-kangotoshi"
+    }
+  ]
+}

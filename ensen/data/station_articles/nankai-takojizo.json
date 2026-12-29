@@ -1,0 +1,31 @@
+{
+  "id": "nankai-takojizo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-takojizo",
+  "catchcopy": "蛸の大軍が城を救った伝説の駅",
+  "body": [
+    {
+      "h": "3万対8,000",
+      "p": "駅の北約300mに{{castle:kishiwada}}があります。天正12年（1584）3月、{{warlord:toyotomi-hideyoshi}}が尾張へ出陣したすきに、根来・雑賀の約3万の軍が攻め寄せました。{{warlord:nakamura-kazuuji}}は約8,000の兵で守りきりました。これが{{battle:kishiwada-1584}}です。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "h": "蛸に乗った法師",
+      "p": "このとき、大蛸に乗った法師と数千の蛸があらわれ、敵を倒したという伝説があります。法師の正体は、城の堀から見つかった傷だらけの地蔵でした。地蔵は駅の北西約600mの{{spot:takojizo}}で大切にまつられ、駅名にもなっています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ]
+}

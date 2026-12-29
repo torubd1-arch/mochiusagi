@@ -1,0 +1,39 @@
+{
+  "id": "nankai-tottorinosho",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-tottorinosho",
+  "catchcopy": "秀次の娘と伝わるお菊の悲劇",
+  "body": [
+    {
+      "h": "秀次の娘、お菊",
+      "p": "このあたりは、昔「波有手」と呼ばれた村です。{{warlord:toyotomi-hidetsugu}}と淡輪氏の娘の間に生まれたお菊という女性が、秀次の切腹のあと、ここにかくまわれたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-map-densho"
+        }
+      ]
+    },
+    {
+      "h": "男の姿で走った使者",
+      "p": "お菊は紀州の山口家に嫁ぎました。{{battle:osaka-natsu}}のとき、浅野軍の出陣を大坂城へ知らせるため、髪を切って男の姿で走ります。しかし樫井川で{{battle:kashii}}に行きあい、密書をなくして捕らえられ、処刑されました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-map-densho"
+        }
+      ]
+    },
+    {
+      "h": "信長街道",
+      "p": "駅の近くには「信長街道」と呼ばれる道も通っています。{{warlord:oda-nobunaga}}が雑賀を攻めたときに整えられた道といわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-map-densho"
+        }
+      ]
+    }
+  ]
+}

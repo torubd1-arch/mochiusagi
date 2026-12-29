@@ -1,0 +1,22 @@
+{
+  "id": "kaizuka-honganji-1583",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1583,
+  "date_text": "天正11年（1583）7月",
+  "title": "本願寺、貝塚へ移る",
+  "description": "顕如が紀伊の鷺森から貝塚に移り、天正13年8月まで本願寺が置かれた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:kennyo",
+    "spot:gansenji"
+  ],
+  "sources": [
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    },
+    {
+      "source": "kaizuka-gansenji"
+    }
+  ]
+}

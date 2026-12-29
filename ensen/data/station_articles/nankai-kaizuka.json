@@ -1,0 +1,43 @@
+{
+  "id": "nankai-kaizuka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kaizuka",
+  "catchcopy": "2年間だけ本願寺の本山になった町",
+  "body": [
+    {
+      "h": "夜の海へ逃げた人びと",
+      "p": "駅の北約300mに{{spot:gansenji}}があります。寺を中心に栄えた貝塚寺内町は、天正5年（1577）に{{warlord:oda-nobunaga}}の軍に攻められました。立てこもった人びとは、夜にまぎれて海へ逃れたといいます。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    },
+    {
+      "h": "三日三晩の踊り",
+      "p": "天正11年（1583）7月、紀伊の鷺森にいた{{warlord:kennyo}}が移ってきて、貝塚は本願寺の本山の町になりました。人びとが喜んで三日三晩踊り明かしたのが、「貝塚三夜音頭」の始まりと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "kaizuka-gansenji"
+        }
+      ]
+    },
+    {
+      "h": "お寺が治めた町",
+      "p": "本願寺は2年ほどで大坂の天満へ移りました。寺を任された卜半家は、慶長15年（1610）に{{warlord:tokugawa-ieyasu}}から特権を認められ、江戸時代を通じて町を治めました。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "kaizuka-gansenji"
+        }
+      ]
+    }
+  ]
+}

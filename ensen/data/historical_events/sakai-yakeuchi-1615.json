@@ -1,0 +1,27 @@
+{
+  "id": "sakai-yakeuchi-1615",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1615,
+  "date_text": "慶長20年（1615）4月28日",
+  "title": "堺の町が焼かれる",
+  "description": "大坂夏の陣の前に、豊臣方の大野治胤らが堺に火をかけ、町が焼け落ちた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:ono-harutane",
+    "battle:osaka-natsu",
+    "spot:nanshuji-sakai",
+    "station:nankai-sakai"
+  ],
+  "sources": [
+    {
+      "source": "sakai-kangotoshi"
+    },
+    {
+      "source": "sakai-museum-ieyasu"
+    },
+    {
+      "source": "wp-ono-harutane"
+    }
+  ]
+}

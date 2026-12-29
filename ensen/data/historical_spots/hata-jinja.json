@@ -1,0 +1,40 @@
+{
+  "id": "hata-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "波太神社",
+  "kana": "はたじんじゃ",
+  "kind": "神社",
+  "address": "大阪府阪南市石田167",
+  "lat": 34.342831,
+  "lng": 135.244614,
+  "background": [
+    {
+      "p": "天正5年（1577）、織田信長が紀州の雑賀を攻めたときに陣を置いたとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-oitachi"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）の秀吉の紀州攻めで焼け、慶長5年（1600）に豊臣秀頼が片桐且元を奉行として再建したが、大坂夏の陣でまた焼けたという。",
+      "sources": [
+        {
+          "source": "wp-hata-jinja"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "hannan-oitachi"
+    },
+    {
+      "source": "wp-hata-jinja"
+    }
+  ]
+}

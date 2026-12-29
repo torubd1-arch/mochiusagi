@@ -1,0 +1,87 @@
+{
+  "id": "wakayama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "和歌山城",
+  "kana": "わかやまじょう",
+  "address": "和歌山県和歌山市一番丁3",
+  "lat": 34.227455,
+  "lng": 135.172195,
+  "castle_type": "平山城",
+  "built": "天正13年（1585）",
+  "builder": "豊臣秀長",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "from": 1585,
+      "period": "天正13年（1585）",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:kuwayama-shigeharu",
+      "period": "天正14年（1586）ごろから城代",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        },
+        {
+          "source": "wp-wakayama-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:asano-nagaakira",
+      "period": "大坂の陣のころ",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正13年（1585）、紀州を平定した羽柴秀吉が弟の秀長に命じて「岡山」（今の虎伏山）に築かせた。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "p": "秀長が大和郡山へ移ると、家臣の桑山重晴が城代となった。関ヶ原の戦いのあとは浅野幸長が入り、天守や城下町を整えた。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "p": "元和5年（1619）、徳川家康の子の頼宣が入り、紀州徳川家の城となった。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    }
+  ],
+  "current_state": "和歌山城公園として石垣や堀が残る。",
+  "remains": "石垣・堀・門",
+  "remains_exist": "あり",
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "wakayamajo-history"
+    },
+    {
+      "source": "wakayama-hideyoshi-hidenaga"
+    },
+    {
+      "source": "wp-wakayama-jo"
+    }
+  ]
+}

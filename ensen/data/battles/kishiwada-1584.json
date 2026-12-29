@@ -1,0 +1,72 @@
+{
+  "id": "kishiwada-1584",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "岸和田合戦",
+  "kana": "きしわだかっせん",
+  "start": "天正12年（1584）3月",
+  "place": "和泉国 岸和田城（大阪府岸和田市）",
+  "sides": [
+    {
+      "name": "羽柴方",
+      "commanders": [
+        "中村一氏"
+      ]
+    },
+    {
+      "name": "紀州勢",
+      "commanders": [
+        "根来衆",
+        "雑賀衆"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "羽柴秀吉が尾張で徳川家康らと戦うため（小牧・長久手の戦い）、大坂を留守にした。根来・雑賀の軍がそのすきをついた。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "約3万の軍が岸和田城へ押し寄せたが、城主の中村一氏は約8,000の兵で守りきった。海からは大津（泉大津市）にも船で攻め寄せ、真鍋氏が追い払った。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "根来・雑賀の軍は敗れて退いた。翌年、秀吉は大軍を率いて紀州へ攻め込む。",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ],
+  "notes": "中村一氏を岸和田城に置いた最初の時期は、岸和田市100周年のページが天正5年（1577）以後の信長の時代、市史年表が天正11年（1583）とする。年表に合わせた。",
+  "sources": [
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "izumiotsu-shinmei"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nankai-hashimoto",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-hashimoto",
+  "catchcopy": "秀吉から高野山を救った僧が開いた町",
+  "body": [
+    {
+      "h": "高野山を救った僧",
+      "p": "駅の南西約250mに{{spot:ogoji}}があります。天正13年（1585）、根来寺を焼いた{{warlord:toyotomi-hideyoshi}}は、高野山にも降伏を迫りました。使者の一人になった僧の{{warlord:mokujiki-ogo}}が交渉し、山は攻められずにすみました。",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ]
+    },
+    {
+      "h": "「応其の高野」",
+      "p": "秀吉は「応其が高野山をたちゆくようにしたのだから、高野の応其ではなく、応其の高野と思うように」と話したといわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ]
+    },
+    {
+      "h": "橋のたもとの町",
+      "p": "応其は同じ年、荒れ地を開いて町を作り、紀の川に橋を架けました。「橋本」の名はこの橋から生まれたといわれます。秀吉から塩の市を開く許しももらい、町は大いに栄えました。",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        },
+        {
+          "source": "hashimoto-ogo-kanko"
+        }
+      ]
+    }
+  ]
+}

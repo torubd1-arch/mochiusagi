@@ -1,0 +1,30 @@
+{
+  "id": "nankai-izumiotsu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-izumiotsu",
+  "catchcopy": "130人で300隻を追い払った水軍の城",
+  "body": [
+    {
+      "h": "織田方の水軍の城",
+      "p": "駅の西約500mの南溟寺のあたりに、水軍を率いた真鍋氏の{{castle:otsu-izumi}}がありました。天正4年（1576）、当主は織田方として木津川口で毛利の水軍と戦い、討ち死にしました。",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        }
+      ]
+    },
+    {
+      "h": "130人対300隻",
+      "p": "天正12年（1584）、雑賀・淡路の1,000人あまりが船300隻で大津の浦に攻め寄せました。あとを継いだ{{warlord:manabe-sadanari}}は、130人ほどでこれを追い払ったといわれます。同じころ、南の岸和田城でも{{battle:kishiwada-1584}}が起きていました。",
+      "sources": [
+        {
+          "source": "izumiotsu-shinmei"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ]
+}

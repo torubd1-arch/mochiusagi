@@ -1,0 +1,28 @@
+{
+  "id": "mozu-hachimangu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "百舌鳥八幡宮",
+  "kana": "もずはちまんぐう",
+  "kind": "神社",
+  "address": "大阪府堺市北区百舌鳥赤畑町5丁706",
+  "lat": 34.55414,
+  "lng": 135.49472,
+  "background": [
+    {
+      "p": "戦国時代の戦乱や大坂夏の陣で被害を受けた神社。このとき鐘が幕府軍に持ち去られ、今は滋賀県長浜市の寺にあるという。",
+      "sources": [
+        {
+          "source": "wp-mozu-hachimangu"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。戦国時代の記述の出典は Wikipedia だけ。",
+  "sources": [
+    {
+      "source": "wp-mozu-hachimangu"
+    }
+  ]
+}

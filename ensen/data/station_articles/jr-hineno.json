@@ -1,0 +1,42 @@
+{
+  "id": "jr-hineno",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-hineno",
+  "catchcopy": "公家の領主が住んだ荘園と、焼かれた神社",
+  "body": [
+    {
+      "h": "村に住んだ公家の日記",
+      "p": "日根野のあたりは、公家の九条家の荘園「日根荘」でした。文亀元年（1501）、前の関白だった九条政基は、みずから村に移り住みます。約4年間の日記には、戦乱を避けて{{castle:tsuchimaru-ameyama}}の山へこもった日のことも書かれています。",
+      "sources": [
+        {
+          "source": "wp-hinenosho"
+        },
+        {
+          "source": "izumisano-koho-2110"
+        }
+      ]
+    },
+    {
+      "h": "焼け残った国宝の塔",
+      "p": "駅の南東約2.2kmの{{spot:hine-jinja}}は、荘園を守る神社とお寺です。天正13年（1585）、{{warlord:toyotomi-hideyoshi}}の紀州攻めで焼けましたが、慈眼院の多宝塔は焼け残り、今は国宝になっています。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        },
+        {
+          "source": "izumisano-koho-2011"
+        }
+      ]
+    },
+    {
+      "h": "秀頼による再建",
+      "p": "社殿は{{warlord:toyotomi-hideyori}}が建て直し、本殿などが今も残ります。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        }
+      ]
+    }
+  ]
+}

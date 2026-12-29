@@ -1,0 +1,46 @@
+{
+  "id": "sengokubori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "千石堀城",
+  "kana": "せんごくぼりじょう",
+  "address": "大阪府貝塚市名越・橋本",
+  "lat": 34.41646,
+  "lng": 135.36943,
+  "castle_type": "平山城",
+  "builder": "根来寺の僧兵たち",
+  "abandoned": "天正13年（1585）落城",
+  "role": [
+    {
+      "p": "根来衆が近木川沿いの丘に築いた出城の一つ。東側に二重、西側に一重の堀をめぐらせていた。",
+      "sources": [
+        {
+          "source": "kaizuka-sengokubori"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）3月21日、羽柴秀吉の大軍に攻められて1日で落ちた。根来衆は全滅して城は焼けたが、秀吉方の被害も大きかった。",
+      "sources": [
+        {
+          "source": "kaizuka-sengokubori"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    }
+  ],
+  "current_state": "丘の上に堀や土橋の跡が残り、説明板がある。",
+  "remains": "堀・土橋・虎口",
+  "remains_exist": "あり",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "kaizuka-sengokubori"
+    },
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    }
+  ]
+}

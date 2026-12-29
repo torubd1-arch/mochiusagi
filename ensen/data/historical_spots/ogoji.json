@@ -1,0 +1,43 @@
+{
+  "id": "ogoji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "応其寺",
+  "kana": "おうごじ",
+  "kind": "寺院",
+  "address": "和歌山県橋本市橋本2丁目3-4",
+  "lat": 34.31662,
+  "lng": 135.613281,
+  "background": [
+    {
+      "p": "木食応其が天正13年（1585）に住まいとして建てた草庵が始まり。応其は荒れ地を開いて町を作り、紀の川に橋を架けた。これが「橋本」の名の由来とされる。",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        },
+        {
+          "source": "hashimoto-ogo-kanko"
+        }
+      ]
+    },
+    {
+      "p": "応其が自分で書いたと伝わる連歌の書が残る。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "hashimoto-ogo"
+    },
+    {
+      "source": "hashimoto-ogo-kanko"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "myokokuji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "妙國寺",
+  "kana": "みょうこくじ",
+  "kind": "寺院",
+  "address": "大阪府堺市堺区材木町東4丁1-4",
+  "lat": 34.580578,
+  "lng": 135.480728,
+  "background": [
+    {
+      "p": "永禄5年（1562）に僧の日珖が開いた寺。土地は三好実休が寄進した別邸だった。",
+      "sources": [
+        {
+          "source": "sakai-tcb-myokokuji"
+        },
+        {
+          "source": "wp-miyoshi-jikkyu"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）6月2日、本能寺の変が起きたとき、徳川家康がここにいた。家康は追手が来る前に三河へ向かった。",
+      "sources": [
+        {
+          "source": "sakai-museum-ieyasu"
+        }
+      ]
+    },
+    {
+      "p": "織田信長が安土城へ移した大蘇鉄が、夜ごと「堺に帰りたい」と泣いたので返された、という話が伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sakai-tcb-myokokuji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "国の天然記念物の大蘇鉄",
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "sakai-tcb-myokokuji"
+    },
+    {
+      "source": "sakai-museum-ieyasu"
+    },
+    {
+      "source": "wp-miyoshi-jikkyu"
+    }
+  ]
+}
