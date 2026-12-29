@@ -1,0 +1,39 @@
+{
+  "id": "jr-shimotaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-shimotaki",
+  "catchcopy": "二つの敵を見下ろした、光秀の山城",
+  "body": [
+    {
+      "h": "光秀が築いた山城",
+      "p": "駅の北東約3.4kmの山の上に{{castle:kinzan-tanba}}があります。天正6年（1578）9月、{{warlord:akechi-mitsuhide}}が築いた城です。",
+      "sources": [
+        {
+          "source": "wp-kinzan-jo-tanba"
+        }
+      ]
+    },
+    {
+      "h": "敵と敵の間に",
+      "p": "東には波多野氏の{{castle:yakami}}、北には赤井氏の{{castle:kuroi}}がありました。光秀はその間に城を置き、二つの敵が助け合えないようにしたのです。山頂からは両方の城が見えたといいます。",
+      "sources": [
+        {
+          "source": "wp-kinzan-jo-tanba"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "h": "作戦の結果",
+      "p": "翌年、八上城も黒井城も落ち、光秀は丹波を平定しました。",
+      "sources": [
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    }
+  ]
+}

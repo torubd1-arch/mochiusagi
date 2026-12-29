@@ -1,0 +1,51 @@
+{
+  "id": "jr-sanda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-sanda",
+  "catchcopy": "三つの国の境で、城主が次々に代わった町",
+  "body": [
+    {
+      "h": "有馬氏の町",
+      "p": "駅の西約800mに{{castle:sanda}}がありました。摂津・播磨・丹波を結ぶ場所で、室町時代から赤松氏の一族の有馬氏が治めました。",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "sanda-tsuwamono"
+        }
+      ]
+    },
+    {
+      "h": "荒木氏の三田城",
+      "p": "有馬氏のあとに入ったのは、伊丹の{{warlord:araki-murashige}}の一族、荒木平太夫（{{warlord:kinoshita-shigekata}}）とされます。村重が信長にそむくと、城は{{warlord:toyotomi-hideyoshi}}の軍に囲まれて落ちました。",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "sanda-tsuwamono"
+        }
+      ]
+    },
+    {
+      "h": "信長の記録に出る「さんだ」",
+      "p": "『信長公記』には「さんだの城」と書かれています。いまと同じ読み方が、このころすでに使われていたことが分かります。",
+      "sources": [
+        {
+          "source": "sanda-tsuwamono"
+        }
+      ]
+    },
+    {
+      "h": "九鬼氏の陣屋へ",
+      "p": "その後は山崎氏、有馬氏、松平氏と代わり、寛永10年（1633）に九鬼氏が入って明治まで続きました。城跡はいま、高校と小学校になっています。",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    }
+  ]
+}

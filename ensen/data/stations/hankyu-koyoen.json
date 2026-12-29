@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-koyoen",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "甲陽園",
+  "kana": "こうようえん",
+  "lines": [
+    "line:hankyu-koyo"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "lat": 34.760563,
+  "lng": 135.33064,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "有岡城の戦いで焼けた、甲山の寺"
+}

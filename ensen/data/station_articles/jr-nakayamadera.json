@@ -1,0 +1,30 @@
+{
+  "id": "jr-nakayamadera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-nakayamadera",
+  "catchcopy": "秀頼が建て直した、巡礼の寺",
+  "body": [
+    {
+      "h": "第24番の札所",
+      "p": "駅の北西約600mに{{spot:nakayama-dera}}があります。西国三十三所の第24番札所で、古くから巡礼の人が訪れました。",
+      "sources": [
+        {
+          "source": "nakayamadera-history"
+        }
+      ]
+    },
+    {
+      "h": "戦火と再建",
+      "p": "天正6年（1578）、{{warlord:araki-murashige}}の乱で寺の建物はすべて焼けました。いまの伽藍のもとは、慶長8年（1603）に{{warlord:toyotomi-hideyori}}の願いで{{warlord:katagiri-katsumoto}}が建て直したものです。",
+      "sources": [
+        {
+          "source": "nakayamadera-hondo"
+        },
+        {
+          "source": "nakayamadera-history"
+        }
+      ]
+    }
+  ]
+}

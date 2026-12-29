@@ -1,0 +1,42 @@
+{
+  "id": "tomomasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "友政城",
+  "kana": "ともまさじょう",
+  "address": "兵庫県丹波市市島町中竹田",
+  "lat": 35.24866,
+  "lng": 135.12257,
+  "castle_type": "山城",
+  "aliases": [
+    "日裏ケ城"
+  ],
+  "current_state": "丹波市の史跡。本丸などの段が4段残る。市は、元の形をとどめる数少ない城跡の一つと紹介している。",
+  "remains": "曲輪",
+  "remains_exist": "あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "標高約200mの尾根の先にある山城。日裏ケ城ともいう。黒井城など、まわりの城と連絡を取り合う拠点だった。",
+      "sources": [
+        {
+          "source": "tamba-tomomasa"
+        }
+      ]
+    },
+    {
+      "p": "天正年間に落城したとされる。石垣は使わず、尾根をけずって段々の曲輪を造っている。",
+      "sources": [
+        {
+          "source": "tamba-tomomasa"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「市島町中竹田」の代表点。",
+  "sources": [
+    {
+      "source": "tamba-tomomasa"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "takami-tanba",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "高見城（丹波国）",
+  "kana": "たかみじょう",
+  "address": "兵庫県丹波市柏原町大新屋",
+  "lat": 35.13021,
+  "lng": 135.04524,
+  "castle_type": "山城",
+  "aliases": [
+    "佐野城"
+  ],
+  "abandoned": "天正7年（1579）に落城",
+  "current_state": "丹波市の史跡。尾根に石垣や土塁の跡が残る。",
+  "remains": "曲輪・石垣・土塁",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "赤井家清",
+      "faction": "faction:akai",
+      "to": 1557,
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "tamba-takami"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:akai-tadaie",
+      "faction": "faction:akai",
+      "to": 1579,
+      "period": "〜天正7年（1579）",
+      "sources": [
+        {
+          "source": "tamba-takami"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "標高485mの高見城山にある山城。鎌倉時代の終わりに仁木頼章が築いたとされ、佐野城ともいう。",
+      "sources": [
+        {
+          "source": "tamba-takami"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代は赤井氏の城になった。天正7年（1579）、赤井忠家が城主のとき、明智光秀の家臣の四方田政孝に攻められて落ちた。",
+      "sources": [
+        {
+          "source": "tamba-takami"
+        },
+        {
+          "source": "wp-akai-tadaie"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「柏原町大新屋」の代表点で、山頂の城跡ではない。",
+  "sources": [
+    {
+      "source": "tamba-takami"
+    },
+    {
+      "source": "wp-akai-tadaie"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "kuroi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "黒井城",
+  "kana": "くろいじょう",
+  "address": "兵庫県丹波市春日町黒井",
+  "lat": 35.179167,
+  "lng": 135.104056,
+  "castle_type": "山城",
+  "aliases": [],
+  "current_state": "国の史跡。天守などの建物は残っていないが、山上に自然石を積んだ石垣が残る。",
+  "remains": "石垣・曲輪",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "荻野秋清",
+      "faction": "faction:akai",
+      "to": 1554,
+      "period": "〜天文23年（1554）",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:ogino-naomasa",
+      "faction": "faction:akai",
+      "from": 1554,
+      "to": 1578,
+      "period": "天文23年（1554）〜天正6年（1578）",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:saito-toshimitsu",
+      "faction": "faction:oda",
+      "from": 1579,
+      "to": 1582,
+      "period": "天正7年（1579）〜天正10年（1582）",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        },
+        {
+          "source": "wp-kuroi-jo"
+        }
+      ]
+    },
+    {
+      "name": "堀尾吉晴",
+      "faction": "faction:toyotomi",
+      "period": "山崎の戦いのあと",
+      "sources": [
+        {
+          "source": "wp-kuroi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "標高356mの猪ノ口山にある山城。三方にのびる尾根にも砦を置き、山全体を要塞にした。荻野直正（赤井直正）の居城として知られる。",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        },
+        {
+          "source": "rekihaku-kuroi"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）に明智光秀に囲まれたが、波多野秀治の寝返りで光秀は敗走した。直正が病死した翌年の天正7年（1579）8月、2度目の攻撃で落ちた。",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "p": "落城後は、光秀の重臣の斎藤利三が入った。山上の石垣は、利三のころより後に築かれたと考えられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "rekihaku-kuroi"
+        },
+        {
+          "source": "tamba-kuroi-qa"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）の小牧・長久手の戦いのとき、直正の弟の赤井時直が徳川家康に味方して立てこもった。これが城での最後の戦いになった。",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        },
+        {
+          "source": "wp-kuroi-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "丹波市は、熊への注意と登山に向いた服装を呼びかけている。",
+  "sources": [
+    {
+      "source": "bunka-kuroi"
+    },
+    {
+      "source": "rekihaku-kuroi"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "tamba-kuroi-qa"
+    },
+    {
+      "source": "wp-kuroi-jo"
+    }
+  ]
+}

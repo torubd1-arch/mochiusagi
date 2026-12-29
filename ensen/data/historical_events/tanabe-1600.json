@@ -1,0 +1,23 @@
+{
+  "id": "tanabe-1600",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1600,
+  "date_text": "慶長5年（1600）7月〜",
+  "title": "福知山城主が田辺城を攻める",
+  "description": "西軍の小野木重勝が約1万5,000の軍を率いて、細川幽斎の丹後田辺城を囲んだ。関ヶ原で西軍が敗れたあと、重勝は福知山城を開いて自害した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:onogi-shigekatsu",
+    "castle:fukuchiyama",
+    "warlord:hosokawa-fujitaka"
+  ],
+  "sources": [
+    {
+      "source": "wp-onogi-shigekatsu"
+    },
+    {
+      "source": "fukuchiyama-jo-pdf"
+    }
+  ]
+}

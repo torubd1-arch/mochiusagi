@@ -1,0 +1,118 @@
+{
+  "id": "sanda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "三田城",
+  "kana": "さんだじょう",
+  "address": "兵庫県三田市屋敷町・天神",
+  "lat": 34.886884,
+  "lng": 135.22114,
+  "castle_type": "平山城",
+  "aliases": [
+    "車瀬城",
+    "三田陣屋"
+  ],
+  "current_state": "跡地は有馬高校と三田小学校になり、石碑がある。",
+  "remains": "建物はなく、発掘調査で堀や礎石が見つかった",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "有馬国秀",
+      "to": 1575,
+      "period": "〜天正3年（1575）",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:kinoshita-shigekata",
+      "faction": "faction:araki",
+      "period": "荒木村重の支配のころ",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "wp-kinoshita-shigekata"
+        }
+      ]
+    },
+    {
+      "name": "山崎片家・家盛",
+      "faction": "faction:toyotomi",
+      "from": 1582,
+      "to": 1600,
+      "period": "天正10年（1582）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    },
+    {
+      "name": "有馬則頼",
+      "faction": "faction:tokugawa",
+      "from": 1601,
+      "to": 1602,
+      "period": "慶長6年（1601）〜慶長7年（1602）",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "wp-arima-toyouji"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "摂津・播磨・丹波を結ぶ要所にあった城。古くは有馬氏の拠点で、戦国時代の終わりに荒木村重の一族が入った。",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "sanda-tsuwamono"
+        }
+      ]
+    },
+    {
+      "p": "荒木村重が織田信長にそむくと、羽柴秀吉の軍に囲まれて落ちた。落城の年は、天正6年（1578）とも天正7年（1579）ごろともいう。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        },
+        {
+          "source": "sanda-tsuwamono"
+        }
+      ]
+    },
+    {
+      "p": "山崎氏、有馬氏、松平氏のあと、寛永10年（1633）に九鬼氏が入り、陣屋をかまえて明治まで治めた。",
+      "sources": [
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "時代によって呼び名や城の範囲がちがう。",
+  "sources": [
+    {
+      "source": "wp-sanda-jo"
+    },
+    {
+      "source": "sanda-tsuwamono"
+    },
+    {
+      "source": "wp-kinoshita-shigekata"
+    },
+    {
+      "source": "wp-arima-toyouji"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kuroi-1554",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1554,
+  "date_text": "天文23年（1554）1月",
+  "title": "荻野直正が黒井城を奪う",
+  "description": "荻野直正が一族の荻野秋清を倒し、黒井城に入った。以後「悪右衛門」と名乗る。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:ogino-naomasa",
+    "castle:kuroi"
+  ],
+  "sources": [
+    {
+      "source": "bunka-kuroi"
+    },
+    {
+      "source": "wp-ogino-naomasa"
+    }
+  ]
+}

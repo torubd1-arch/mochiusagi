@@ -1,0 +1,46 @@
+{
+  "id": "noma-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "野間神社",
+  "kana": "のまじんじゃ",
+  "kind": "神社",
+  "address": "大阪府豊能郡能勢町地黄",
+  "lat": 34.95744,
+  "lng": 135.46762,
+  "background": [
+    {
+      "p": "能勢氏にあつく敬われた古い神社。天正年間、織田信澄の軍や隣の塩川氏との争いで、社殿が何度も焼かれた。",
+      "sources": [
+        {
+          "source": "nose-noma"
+        }
+      ]
+    },
+    {
+      "p": "能勢氏が領地を失っていた天正19年（1591）、領主の島津義弘が願いを聞き入れ、能勢頼次を願主として社殿を建て直した。",
+      "sources": [
+        {
+          "source": "nose-noma"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いのあと頼次が領地に帰ると、領民が残らず境内に集まり、三日三晩、祝いの酒をくみかわしたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nose-noma"
+        }
+      ]
+    }
+  ],
+  "visible_now": "大鳥居と社殿。",
+  "visitable": true,
+  "notes": "位置は「地黄」の代表点。",
+  "sources": [
+    {
+      "source": "nose-noma"
+    }
+  ]
+}

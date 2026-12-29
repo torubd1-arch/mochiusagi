@@ -1,0 +1,17 @@
+{
+  "id": "nosedentetsu-sasabe",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "笹部",
+  "kana": "ささべ",
+  "lines": [
+    "line:nosedentetsu-myoken"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.893675,
+  "lng": 135.416445,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "三好長慶の軍を退けた、一庫城"
+}

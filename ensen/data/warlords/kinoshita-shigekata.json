@@ -1,0 +1,56 @@
+{
+  "id": "kinoshita-shigekata",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "木下重堅（荒木平太夫）",
+  "kana": "きのしたしげかた",
+  "aliases": [
+    "荒木平太夫"
+  ],
+  "died": "慶長5年（1600）11月13日",
+  "factions": [
+    "faction:araki",
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:sanda"
+  ],
+  "career": [
+    {
+      "p": "はじめ荒木平太夫と名乗り、荒木村重の一族として三田城に入ったとされる。のちに羽柴秀吉に仕え、「木下」の姓を受けた。",
+      "sources": [
+        {
+          "source": "wp-kinoshita-shigekata"
+        },
+        {
+          "source": "wp-sanda-jo"
+        }
+      ]
+    },
+    {
+      "p": "村重が信長にそむいたとき、三田城を明け渡して降伏したという説、はじめから秀吉のもとにいたという説などがあり、はっきりしない。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kinoshita-shigekata"
+        }
+      ]
+    },
+    {
+      "p": "因幡の若桜で2万石を領した。慶長5年（1600）の関ヶ原の戦いで西軍につき、11月に摂津の天王寺で切腹した。",
+      "sources": [
+        {
+          "source": "wp-kinoshita-shigekata"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kinoshita-shigekata"
+    },
+    {
+      "source": "wp-sanda-jo"
+    }
+  ]
+}

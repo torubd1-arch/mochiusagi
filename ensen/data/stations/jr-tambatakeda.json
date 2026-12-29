@@ -1,0 +1,17 @@
+{
+  "id": "jr-tambatakeda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "丹波竹田",
+  "kana": "たんばたけだ",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "丹波市",
+  "lat": 35.243735,
+  "lng": 135.134095,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "黒井城を支えた、尾根の上の連絡拠点"
+}

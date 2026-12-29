@@ -1,0 +1,37 @@
+{
+  "id": "hirota-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "廣田神社",
+  "kana": "ひろたじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県西宮市大社町7-7",
+  "lat": 34.752972,
+  "lng": 135.339972,
+  "background": [
+    {
+      "p": "古くから朝廷に敬われた神社。慶長9年（1604）、豊臣秀頼が、いまの西宮神社とともに大がかりに社殿を改めた。",
+      "sources": [
+        {
+          "source": "wp-hirota-jinja"
+        }
+      ]
+    },
+    {
+      "p": "神社はのちに水害のため、享保9年（1724）に徳川吉宗によって廣田山へ移された。昭和20年（1945）の空襲で社殿を失い、戦後、東側のいまの場所に移っている。",
+      "sources": [
+        {
+          "source": "wp-hirota-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "戦後に建て直された社殿。",
+  "visitable": true,
+  "notes": "秀頼の時代の社殿は、いまとは別の場所にあった。",
+  "sources": [
+    {
+      "source": "wp-hirota-jinja"
+    }
+  ]
+}

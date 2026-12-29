@@ -1,0 +1,17 @@
+{
+  "id": "jr-kuroi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "黒井",
+  "kana": "くろい",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "丹波市",
+  "lat": 35.16852,
+  "lng": 135.097325,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "光秀を一度は破った「丹波の赤鬼」の城"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "fukuchiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "福知山城",
+  "kana": "ふくちやまじょう",
+  "address": "京都府福知山市字内記",
+  "lat": 35.296806,
+  "lng": 135.129667,
+  "castle_type": "平山城",
+  "builder": "warlord:akechi-mitsuhide",
+  "built": "天正7年（1579）ごろ",
+  "current_state": "福知山城公園。天守は昭和61年（1986）の再建で、中は郷土資料館になっている。",
+  "remains": "天守台・本丸の石垣、銅門番所",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:akechi-mitsuhide",
+      "faction": "faction:oda",
+      "from": 1579,
+      "to": 1582,
+      "period": "天正7年（1579）〜天正10年（1582）",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:akechi-hidemitsu",
+      "faction": "faction:oda",
+      "to": 1582,
+      "period": "光秀の城代",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "faction": "faction:toyotomi",
+      "from": 1582,
+      "period": "天正10年（1582）ごろ",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "name": "杉原家次",
+      "faction": "faction:toyotomi",
+      "from": 1583,
+      "to": 1584,
+      "period": "天正11年（1583）ごろ〜天正12年（1584）",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:onogi-shigekatsu",
+      "faction": "faction:toyotomi",
+      "from": 1587,
+      "to": 1600,
+      "period": "天正15年（1587）ごろ〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:arima-toyouji",
+      "faction": "faction:tokugawa",
+      "from": 1600,
+      "to": 1620,
+      "period": "慶長5年（1600）〜元和6年（1620）",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "明智光秀が天正7年（1579）ごろ、土地の武士の塩見氏（横山氏）の城を造り直して築いた。娘婿の明智秀満が城代をつとめた。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "p": "石垣には、石仏や五輪塔などを使った「転用石」が500個以上もある。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide3"
+        }
+      ]
+    },
+    {
+      "p": "光秀のあとは羽柴秀長、杉原家次、小野木重勝などが城主になった。慶長5年（1600）に入った有馬豊氏の時代に、ほぼ完成したと考えられている。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        }
+      ]
+    },
+    {
+      "p": "寛文9年（1669）からは朽木氏が13代続いた。明治6年（1873）の廃城令で多くの建物が失われ、昭和61年（1986）に天守が再建された。",
+      "sources": [
+        {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
+          "source": "wp-fukuchiyama-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "fukuchiyama-jo-pdf"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide3"
+    },
+    {
+      "source": "wp-fukuchiyama-jo"
+    }
+  ]
+}

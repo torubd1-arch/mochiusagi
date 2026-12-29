@@ -1,0 +1,57 @@
+{
+  "id": "akai-tadaie",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "赤井忠家",
+  "kana": "あかいただいえ",
+  "died": "慶長10年（1605）",
+  "factions": [
+    "faction:akai"
+  ],
+  "residences": [
+    "castle:takami-tanba"
+  ],
+  "career": [
+    {
+      "p": "赤井氏の当主で、荻野直正のおい。幼いころに父の家清を亡くし、直正に支えられた。永禄13年（1570）、織田信長から領地を認められた。",
+      "sources": [
+        {
+          "source": "wp-akai-tadaie"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "p": "のちに信長と敵対し、天正7年（1579）、明智光秀の軍に黒井城と高見城を落とされた。忠家は遠江へのがれた。",
+      "sources": [
+        {
+          "source": "wp-akai-tadaie"
+        },
+        {
+          "source": "tamba-takami"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いでは東軍につき、大和国十市郡で2,000石を領した。慶長10年（1605）に伏見で亡くなった。",
+      "sources": [
+        {
+          "source": "wp-akai-tadaie"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-akai-tadaie"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "tamba-takami"
+    }
+  ]
+}

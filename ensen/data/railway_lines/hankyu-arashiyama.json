@@ -1,0 +1,19 @@
+{
+  "id": "hankyu-arashiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "嵐山線",
+  "company": "阪急電鉄",
+  "company_id": "hankyu",
+  "color": "#7a1f2b",
+  "prefectures": [
+    "京都府"
+  ],
+  "stations": [
+    "station:hankyu-katsura",
+    "station:hankyu-kamikatsura",
+    "station:hankyu-matsuotaisha",
+    "station:hankyu-arashiyama"
+  ],
+  "data_source": "阪急嵐山線の桂〜嵐山の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

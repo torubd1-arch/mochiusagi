@@ -1,0 +1,48 @@
+{
+  "id": "kozenji-kuroi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "興禅寺",
+  "kana": "こうぜんじ",
+  "kind": "寺院",
+  "address": "兵庫県丹波市春日町黒井",
+  "lat": 35.17779,
+  "lng": 135.10068,
+  "background": [
+    {
+      "p": "黒井城のふもとの館（下館）の跡とされる寺。荻野直正が屋敷を造り直し、水堀や石垣を備えたとみられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kuroi-jo"
+        },
+        {
+          "source": "rekihaku-kuroi"
+        }
+      ]
+    },
+    {
+      "p": "落城後は明智光秀の重臣の斎藤利三が住んだといわれる。利三の娘で、徳川家光の乳母になった春日局が生まれた所と伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "bunka-kuroi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "高い石垣と水堀、楼門。",
+  "visitable": true,
+  "notes": "位置は「春日町黒井」の寺の付近を、地図の住所検索で求めたもの。",
+  "sources": [
+    {
+      "source": "wp-kuroi-jo"
+    },
+    {
+      "source": "rekihaku-kuroi"
+    },
+    {
+      "source": "bunka-kuroi"
+    }
+  ]
+}

@@ -5,7 +5,8 @@
   "name": "桂",
   "kana": "かつら",
   "lines": [
-    "line:hankyu-kyoto"
+    "line:hankyu-kyoto",
+    "line:hankyu-arashiyama"
   ],
   "prefecture": "京都府",
   "municipality": "京都市西京区",

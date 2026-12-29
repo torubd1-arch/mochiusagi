@@ -1,0 +1,42 @@
+{
+  "id": "hatano-motohide",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "波多野元秀",
+  "kana": "はたのもとひで",
+  "factions": [
+    "faction:hatano"
+  ],
+  "residences": [
+    "castle:yakami"
+  ],
+  "career": [
+    {
+      "p": "丹波の八上城主。管領の細川晴元を助け、三好長慶と戦いつづけた。長慶の軍は何度も八上城を攻めた。",
+      "sources": [
+        {
+          "source": "wp-hatano-motohide"
+        }
+      ]
+    },
+    {
+      "p": "永禄2年（1559）12月ごろ、八上城を三好方に奪われたが、永禄9年（1566）2月に取り戻した。まもなく亡くなったとみられ、秀治が跡を継いだ。",
+      "sources": [
+        {
+          "source": "wp-hatano-motohide"
+        },
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-hatano-motohide"
+    },
+    {
+      "source": "bunka-yakami"
+    }
+  ]
+}

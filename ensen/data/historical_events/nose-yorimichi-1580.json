@@ -1,0 +1,23 @@
+{
+  "id": "nose-yorimichi-1580",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1580,
+  "date_text": "天正8年（1580）9月17日",
+  "title": "能勢頼道が山下城で殺される",
+  "description": "能勢郡の領主の能勢頼道が、信長に従う塩川氏に招かれて殺された。弟の頼次が跡を継いだ。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yamashita",
+    "castle:maruyama-nose",
+    "warlord:nose-yoritsugu"
+  ],
+  "sources": [
+    {
+      "source": "wp-maruyama-jo-nose"
+    },
+    {
+      "source": "wp-shiokawa-nagamitsu"
+    }
+  ]
+}

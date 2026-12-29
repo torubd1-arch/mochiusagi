@@ -1,0 +1,17 @@
+{
+  "id": "jr-kawanishiikeda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "川西池田",
+  "kana": "かわにしいけだ",
+  "lines": [
+    "line:jr-fukuchiyama"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.82489,
+  "lng": 135.40981,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "村重方に焼かれた、塩川氏の村"
+}

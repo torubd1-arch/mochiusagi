@@ -1,0 +1,67 @@
+{
+  "id": "kaibara-jinya",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "柏原陣屋",
+  "kana": "かいばらじんや",
+  "address": "兵庫県丹波市柏原町柏原683",
+  "lat": 35.1273,
+  "lng": 135.08473,
+  "castle_type": "館",
+  "built": "正徳4年（1714）",
+  "current_state": "国の史跡。長屋門と表御殿の一部が残る。",
+  "remains": "長屋門・表御殿の一部",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "織田信休",
+      "from": 1695,
+      "period": "元禄8年（1695）〜",
+      "sources": [
+        {
+          "source": "tamba-kaibara-jinya"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "織田氏が治めた柏原藩の屋敷と役所の跡。慶長3年（1598）、織田信長の弟の信包が柏原に入ったが、その家は3代で絶えた。",
+      "sources": [
+        {
+          "source": "tamba-kaibara-jinya"
+        },
+        {
+          "source": "wp-kaibara-han"
+        }
+      ]
+    },
+    {
+      "p": "元禄8年（1695）、信長の次男の信雄の流れをくむ織田信休が、大和の宇陀松山から2万石で移ってきた。いまの陣屋は、正徳4年（1714）に信休が造ったのが始まりである。",
+      "sources": [
+        {
+          "source": "tamba-kaibara-jinya"
+        },
+        {
+          "source": "wp-kaibara-han"
+        }
+      ]
+    },
+    {
+      "p": "文政元年（1818）に多くが焼け、建て直された。明治になると小学校として使われた。",
+      "sources": [
+        {
+          "source": "tamba-kaibara-jinya"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tamba-kaibara-jinya"
+    },
+    {
+      "source": "wp-kaibara-han"
+    }
+  ]
+}

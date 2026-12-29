@@ -1,0 +1,17 @@
+{
+  "id": "sasayama-katasugi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "家康が「堅すぎる」と責めた城",
+  "body": "篠山城は徳川家康の命令で築かれた。できあがると、家康は守りが堅すぎることを責めたといわれる。",
+  "refs": [
+    "castle:sasayama",
+    "warlord:tokugawa-ieyasu"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "bunka-sasayama"
+    }
+  ]
+}

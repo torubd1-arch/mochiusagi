@@ -1,0 +1,160 @@
+{
+  "id": "yakami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "八上城",
+  "kana": "やかみじょう",
+  "address": "兵庫県丹波篠山市八上（高城山）",
+  "lat": 35.061781,
+  "lng": 135.255717,
+  "castle_type": "山城",
+  "abandoned": "慶長14年（1609）",
+  "current_state": "国の史跡。山の上に曲輪や土塁、堀の跡が残る。",
+  "remains": "曲輪・土塁・空堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "波多野氏",
+      "faction": "faction:hatano",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:hatano-motohide",
+      "faction": "faction:hatano",
+      "from": 1548,
+      "period": "天文17年（1548）〜永禄2年（1559）ごろ、永禄9年（1566）〜",
+      "sources": [
+        {
+          "source": "wp-hatano-motohide"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:hatano-hideharu",
+      "faction": "faction:hatano",
+      "to": 1579,
+      "period": "〜天正7年（1579）",
+      "sources": [
+        {
+          "source": "wp-hatano-hideharu"
+        },
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "name": "前田茂勝",
+      "from": 1602,
+      "to": 1608,
+      "period": "慶長7年（1602）〜慶長13年（1608）",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "name": "松平康重",
+      "faction": "faction:tokugawa",
+      "from": 1608,
+      "to": 1609,
+      "period": "慶長13年（1608）〜慶長14年（1609）",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "bunka-sasayama"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "丹波を代表する国人、波多野氏の本拠。標高約460mの高城山を中心に、東西約3kmに広がる大きな山城である。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        }
+      ]
+    },
+    {
+      "p": "波多野清秀が応仁の乱の手柄で多紀郡に入り、一族が力を広げた。永禄2年（1559）ごろ三好方に奪われたが、永禄9年（1566）に取り戻した。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-hatano-motohide"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）から明智光秀に包囲され、約1年の籠城の末に落ちた。波多野氏は滅びた。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "wp-yakami-jo"
+        },
+        {
+          "source": "wp-kuroi-battle"
+        }
+      ]
+    },
+    {
+      "p": "城内には「はりつけの松跡」と呼ばれる場所がある。人質にされた光秀の母がはりつけにされたという話が伝わるが、史実ではないと考えられている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sasayama-yakami-gaiyou"
+        },
+        {
+          "source": "wp-yakami-jo"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）に前田茂勝が5万石で入り、慶長13年（1608）に松平康重に代わった。翌年、篠山城ができると役目を終えた。",
+      "sources": [
+        {
+          "source": "bunka-yakami"
+        },
+        {
+          "source": "bunka-sasayama"
+        }
+      ]
+    }
+  ],
+  "notes": "見学には山登りの準備が必要。",
+  "sources": [
+    {
+      "source": "bunka-yakami"
+    },
+    {
+      "source": "wp-hatano-motohide"
+    },
+    {
+      "source": "wp-yakami-jo"
+    },
+    {
+      "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "sasayama-yakami-gaiyou"
+    },
+    {
+      "source": "bunka-sasayama"
+    },
+    {
+      "source": "wp-hatano-hideharu"
+    }
+  ]
+}

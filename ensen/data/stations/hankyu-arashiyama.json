@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-arashiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "嵐山",
+  "kana": "あらしやま",
+  "lines": [
+    "line:hankyu-arashiyama"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市西京区",
+  "lat": 35.00987,
+  "lng": 135.68233,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "渡月橋を見下ろした、戦国の山城"
+}

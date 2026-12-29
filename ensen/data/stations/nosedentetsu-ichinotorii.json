@@ -1,0 +1,16 @@
+{
+  "id": "nosedentetsu-ichinotorii",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "一の鳥居",
+  "kana": "いちのとりい",
+  "lines": [
+    "line:nosedentetsu-myoken"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "lat": 34.87947,
+  "lng": 135.419997,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

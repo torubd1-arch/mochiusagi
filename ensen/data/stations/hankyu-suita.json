@@ -1,0 +1,17 @@
+{
+  "id": "hankyu-suita",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "吹田",
+  "kana": "すいた",
+  "lines": [
+    "line:hankyu-senri"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "吹田市",
+  "lat": 34.759605,
+  "lng": 135.517295,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "戦のたびに守りを願った、吹田の人々"
+}

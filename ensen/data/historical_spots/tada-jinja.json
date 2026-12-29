@@ -1,0 +1,54 @@
+{
+  "id": "tada-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "多田神社",
+  "kana": "ただじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県川西市多田院多田所町1-1",
+  "lat": 34.861278,
+  "lng": 135.402611,
+  "background": [
+    {
+      "p": "清和源氏の祖の源満仲が、平安時代に多田院という寺として建てた。足利将軍の遺骨も納められ、武士にあつく敬われた。",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        },
+        {
+          "source": "wp-tada-jinja"
+        }
+      ]
+    },
+    {
+      "p": "室町時代、国に大きな事が起こる前には、満仲の廟が鳴り動いて知らせると信じられた。多田院はそのたびに幕府へ報告した。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        },
+        {
+          "source": "wp-tada-jinja"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）、織田信澄の軍の兵火で社殿が焼けた。その後、江戸時代に建て直された。",
+      "sources": [
+        {
+          "source": "wp-tada-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "江戸時代に建て直された社殿。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "kawanishi-chimei"
+    },
+    {
+      "source": "wp-tada-jinja"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "tada-ginzan",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "多田銀銅山",
+  "kana": "ただぎんどうざん",
+  "kind": "その他",
+  "address": "兵庫県川辺郡猪名川町銀山",
+  "lat": 34.893611,
+  "lng": 135.356944,
+  "background": [
+    {
+      "p": "川西市・猪名川町などに広がる銀と銅の鉱山。天正年間に豊臣秀吉が本格的に開き、直接治めたと伝えられる。",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        },
+        {
+          "source": "wp-tada-ginzan"
+        }
+      ]
+    },
+    {
+      "p": "採掘量の多かった坑道には、「瓢箪間歩」「台所間歩」など、秀吉にちなむ名が残る。",
+      "sources": [
+        {
+          "source": "kawanishi-chimei"
+        }
+      ]
+    }
+  ],
+  "visible_now": "国の史跡。坑道の跡が残る。",
+  "visitable": true,
+  "notes": "公開の様子は、出かける前に猪名川町の案内で確認してほしい。",
+  "sources": [
+    {
+      "source": "kawanishi-chimei"
+    },
+    {
+      "source": "wp-tada-ginzan"
+    }
+  ]
+}

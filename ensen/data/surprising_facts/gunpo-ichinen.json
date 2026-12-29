@@ -1,0 +1,18 @@
+{
+  "id": "gunpo-ichinen",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "本能寺の変の1年前、光秀は信長への恩を書いていた",
+  "body": "天正9年（1581）6月2日の「明智光秀家中軍法」には、落ちぶれた自分を引き立ててくれた信長への感謝が書かれている。本能寺の変は、ちょうど1年後の同じ6月2日に起きた。",
+  "refs": [
+    "warlord:akechi-mitsuhide",
+    "warlord:oda-nobunaga",
+    "battle:honnoji-no-hen"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "fukuchiyama-mitsuhide3"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ryuanji-minoh",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "瀧安寺",
+  "kana": "りゅうあんじ",
+  "kind": "寺院",
+  "address": "大阪府箕面市箕面公園2-23",
+  "lat": 34.842522,
+  "lng": 135.472428,
+  "background": [
+    {
+      "p": "箕面の滝へ向かう道の途中にある、山伏の修行で知られた寺。戦国時代、織田信長の軍の兵火で建物を焼かれたという。",
+      "sources": [
+        {
+          "source": "wp-ryuanji-minoh"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）には、くじで当たりを決めてお守りを授ける「富会」が行われた。日本の宝くじの始まりとする見方もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-ryuanji-minoh"
+        }
+      ]
+    }
+  ],
+  "visible_now": "箕面川ぞいに建つお堂。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-ryuanji-minoh"
+    }
+  ]
+}

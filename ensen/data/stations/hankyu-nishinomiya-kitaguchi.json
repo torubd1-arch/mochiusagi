@@ -5,7 +5,8 @@
   "name": "西宮北口",
   "kana": "にしのみやきたぐち",
   "lines": [
-    "line:hankyu-kobe"
+    "line:hankyu-kobe",
+    "line:hankyu-imazu"
   ],
   "prefecture": "兵庫県",
   "municipality": "西宮市",

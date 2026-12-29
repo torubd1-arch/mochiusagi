@@ -1,0 +1,78 @@
+{
+  "id": "hitokura-castle",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "一庫城の戦い",
+  "kana": "ひとくらじょうのたたかい",
+  "start": "天文10年（1541）8月〜9月",
+  "place": "摂津国 一庫城（兵庫県川西市の山下城とされる）",
+  "sides": [
+    {
+      "name": "細川晴元",
+      "commanders": [
+        "warlord:miyoshi-nagayoshi",
+        "warlord:miyoshi-masanaga",
+        "波多野秀忠"
+      ]
+    },
+    {
+      "name": "塩川氏",
+      "commanders": [
+        "warlord:shiokawa-kunimitsu",
+        "warlord:kizawa-nagamasa",
+        "warlord:miyake-kunimura",
+        "伊丹親興"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "塩川氏は、滅ぼされた細川高国と縁つづきだった。細川晴元は、三好長慶らに塩川氏の一庫城を攻めさせた。",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        },
+        {
+          "source": "wp-shiokawa-kunimitsu"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "親戚の伊丹親興と三宅国村は、この攻撃は不当だと将軍に訴え、木沢長政に助けを求めた。",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        }
+      ]
+    },
+    {
+      "p": "長政らの軍が伊丹城に集まると、三好軍は囲みを解き、9月29日に越水城へ退いた。",
+      "sources": [
+        {
+          "source": "wp-yamashita-jo"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "長政はこのあと晴元と対立を深め、翌年の太平寺の戦いで討ち死にする。",
+      "sources": [
+        {
+          "source": "wp-shiokawa-kunimitsu"
+        }
+      ]
+    }
+  ],
+  "notes": "城主は、国満の父の政年だったとする記録もある。出典は Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-yamashita-jo"
+    },
+    {
+      "source": "wp-shiokawa-kunimitsu"
+    }
+  ]
+}

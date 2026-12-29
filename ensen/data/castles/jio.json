@@ -1,0 +1,77 @@
+{
+  "id": "jio",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "地黄城（地黄陣屋）",
+  "kana": "じおうじょう",
+  "address": "大阪府豊能郡能勢町地黄",
+  "lat": 34.957184,
+  "lng": 135.461791,
+  "castle_type": "平城",
+  "builder": "warlord:nose-yoritsugu",
+  "built": "慶長7年（1602）着工",
+  "aliases": [
+    "地黄陣屋",
+    "丸山新城"
+  ],
+  "current_state": "旧東中学校の前に、高い石垣が残る。",
+  "remains": "石垣",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:nose-yoritsugu",
+      "faction": "faction:nose",
+      "from": 1602,
+      "to": 1621,
+      "period": "慶長7年（1602）〜元和7年（1621）",
+      "sources": [
+        {
+          "source": "nose-jio"
+        },
+        {
+          "source": "wp-jio-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "関ヶ原の戦いで領地を取り戻した能勢頼次が、慶長7年（1602）から築いた城。元和元年（1615）に完成したという。",
+      "sources": [
+        {
+          "source": "nose-jio"
+        },
+        {
+          "source": "wp-jio-jo"
+        }
+      ]
+    },
+    {
+      "p": "東西75m、南北110m。石垣と堀で囲み、北の隅には三層の楼閣があったと伝えられる。古い丸山城の石や木も運んで使ったという。",
+      "sources": [
+        {
+          "source": "nose-jio"
+        },
+        {
+          "source": "wp-jio-jo"
+        }
+      ]
+    },
+    {
+      "p": "能勢氏は旗本として、明治2年（1869）までここを拠点に治めた。",
+      "sources": [
+        {
+          "source": "nose-jio"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nose-jio"
+    },
+    {
+      "source": "wp-jio-jo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mitsuhide-kami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "福知山では、明智光秀が神様",
+  "body": "本能寺の変で主君を討った明智光秀だが、福知山では城下町を開いた恩人として御霊神社にまつられている。町の人が屋敷にかかる税の免除や堤防づくりに感謝し、語りついできたという。",
+  "refs": [
+    "warlord:akechi-mitsuhide",
+    "spot:goryo-jinja-fukuchiyama"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    }
+  ]
+}

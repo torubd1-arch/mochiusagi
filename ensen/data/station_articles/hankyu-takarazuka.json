@@ -1,0 +1,41 @@
+{
+  "id": "hankyu-takarazuka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:hankyu-takarazuka",
+  "catchcopy": "秀吉も通った、有馬への湯の道",
+  "body": [
+    {
+      "h": "有馬へ向かう街道",
+      "p": "宝塚のまちには、大坂や京都から有馬温泉へ向かう街道が通っていました。湯治が好きだった{{warlord:toyotomi-hideyoshi}}も、この道を通った可能性があります。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map"
+        }
+      ]
+    },
+    {
+      "h": "川に守られた寺内町",
+      "p": "街道のかなめが、駅の東約2kmの小浜です。{{spot:goshoji-kohama}}を中心にした、堀で守られた寺内町でした。{{warlord:araki-murashige}}が{{warlord:oda-nobunaga}}と戦ったときは、信長方について難をのがれたといいます。",
+      "sources": [
+        {
+          "source": "takarazuka-sanpo-map"
+        },
+        {
+          "source": "wp-kohama-juku"
+        }
+      ]
+    },
+    {
+      "h": "利休の茶の井戸",
+      "p": "天正17年（1589）、有馬へ向かう秀吉は千利休と小浜で休み、井戸の水で茶をたてさせたと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kohama-juku"
+        }
+      ]
+    }
+  ]
+}
