@@ -1,6 +1,6 @@
 {
   "id": "jr-kii-hiki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kii-hiki",
   "catchcopy": "熊野水軍、安宅氏の城の群れ",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-kimiidera",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kimiidera",
   "catchcopy": "白い狐が守った紀三井寺",
@@ -30,5 +30,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
