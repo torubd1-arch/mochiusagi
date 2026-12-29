@@ -1,7 +1,7 @@
 {
   "id": "keihan-yodo",
-  "status": "review",
-  "updated": "2026-12-28",
+  "status": "published",
+  "updated": "2026-12-29",
   "station": "station:keihan-yodo",
   "catchcopy": "淀殿が鶴松を産んだ、もう一つの淀城",
   "body": [
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "keihan-noe",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:keihan-noe",
   "catchcopy": "三好政長の榎並城と、大坂冬の陣の今福",
@@ -42,5 +42,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

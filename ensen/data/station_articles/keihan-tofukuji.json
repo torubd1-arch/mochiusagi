@@ -1,6 +1,6 @@
 {
   "id": "keihan-tofukuji",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:keihan-tofukuji",
   "catchcopy": "毛利の外交僧・安国寺恵瓊の寺",
@@ -48,5 +48,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
