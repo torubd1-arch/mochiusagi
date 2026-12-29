@@ -166,9 +166,8 @@
     },
     {
       "ref": "spot:akechi-yabu",
-      "station": "station:jr-rokujizo",
+      "station": "station:subway-ishida",
       "certainty": "tradition",
-      "approx": true,
       "note": "居城の坂本城へ帰る途中の光秀が、土地の人に襲われたと伝わる場所です。",
       "sources": [
         {
@@ -178,7 +177,7 @@
     },
     {
       "ref": "spot:akechi-kubizuka",
-      "station": "station:keihan-sanjo",
+      "station": "station:subway-higashiyama",
       "certainty": "tradition",
       "note": "光秀の首を埋めたと伝わる塚です。はじめは粟田口のあたりにあり、のちに今の三条白川へ移されました。",
       "sources": [
@@ -273,7 +272,7 @@
       ]
     },
     {
-      "p": "当時の本能寺は、堀や石垣を備えた寺でした。それでも光秀の大軍には持ちこたえられず、信長は自害に追い込まれます。近くにいた長男の信忠は二条の御所に移って戦い、{{warlord:murai-sadakatsu}}たちとともに討たれました。",
+      "p": "当時の本能寺は、堀や石垣を備えた寺でした。それでも光秀の大軍には持ちこたえられず、信長は自害に追い込まれます。近くにいた長男の{{warlord:oda-nobutada|信忠}}は{{castle:nijo-shingosho}}に移って戦い、{{warlord:murai-sadakatsu}}たちとともに討たれました。",
       "sources": [
         {
           "source": "kyoto-arc-kouza204"
@@ -283,6 +282,9 @@
         },
         {
           "source": "wp-murai-sadakatsu"
+        },
+        {
+          "source": "maibun-oshikojidono"
         }
       ]
     },

@@ -1,0 +1,51 @@
+{
+  "id": "subway-matsugasaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:subway-matsugasaki",
+  "catchcopy": "村ごと法華宗、まっさきに攻められた城",
+  "body": [
+    {
+      "h": "村の全員が信者",
+      "p": "松ヶ崎は、徳治2年（1307）に村の全員が法華宗（日蓮宗）に変わった村です。戦国時代、京都の法華宗の人々は武器を持って町を守り、近くの松ヶ崎の農民とも力を合わせました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        }
+      ]
+    },
+    {
+      "h": "京都を焼いた戦いは、ここから",
+      "p": "しかし、比叡山延暦寺との対立が深まります。天文5年（1536）7月22日の早朝、延暦寺の軍が最初に襲ったのが{{castle:matsugasaki}}でした。城は落ち、村の寺の妙泉寺も焼けます。続いて京都の町が攻められ、下京は焼け野原になりました（{{battle:tenbun-hokke-no-ran}}）。",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        }
+      ]
+    },
+    {
+      "h": "小学校に残る石垣",
+      "p": "妙泉寺は天正3年（1575）に再興されました。発掘で見つかった、折れ曲がった石垣の一部が、いまも松ヶ崎小学校の中に残されています。寺はのちに隣の寺と合わさり、涌泉寺になりました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        },
+        {
+          "source": "kyoto-arc-leaflet303"
+        },
+        {
+          "source": "kyoto-arc-leaflet189"
+        }
+      ]
+    },
+    {
+      "p": "8月16日の夜に「妙」「法」の字の送り火がともる山は、この村の信仰とつながっています。「妙」の字は、村が法華宗に変わったときに始まったと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        }
+      ]
+    }
+  ]
+}

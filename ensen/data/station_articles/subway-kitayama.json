@@ -1,0 +1,27 @@
+{
+  "id": "subway-kitayama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:subway-kitayama",
+  "catchcopy": "堀と「構」で町を守った、上賀茂の人々",
+  "body": [
+    {
+      "h": "神社の人々の自治の町",
+      "p": "駅の北西約1.6kmに{{spot:kamigamo-jinja}}があります。戦国時代、門前に住む神社の氏人たちは、自分たちで町を治め、敵に備えました。",
+      "sources": [
+        {
+          "source": "kyoto-area-kamigamo"
+        }
+      ]
+    },
+    {
+      "h": "いまも流れる水路",
+      "p": "町のまわりには、守りのための「構」や「堀」が造られました。いまも社家の町並みを流れる明神川の水路は、そのなごりとされています。のちには暮らしの水や、農業の水として使われてきました。",
+      "sources": [
+        {
+          "source": "kyoto-area-kamigamo"
+        }
+      ]
+    }
+  ]
+}

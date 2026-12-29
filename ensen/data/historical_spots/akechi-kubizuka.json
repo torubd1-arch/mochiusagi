@@ -6,13 +6,16 @@
   "kana": "あけちみつひでのくびづか",
   "kind": "墓所",
   "address": "京都府京都市東山区梅宮町474-23",
-  "lat": 35.008289,
-  "lng": 135.780655,
+  "lat": 35.008389,
+  "lng": 135.780417,
   "background": [
     {
-      "p": "明智光秀の首を埋めたと伝わる塚。光秀は首を知恩院で灰にするよう命じたが、たどり着けず、粟田口のあたりに埋められたという。塚はのちに、いまの三条白川へ移された。",
+      "p": "明智光秀の首塚と伝わる石塔。首は粟田口のあたりに埋められ、その塚に建てられた五重の石塔が、のちにいまの場所へ移されたという。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-kubizuka"
+        },
         {
           "source": "kyotonavi-akechi"
         }
@@ -28,12 +31,15 @@
       ]
     }
   ],
-  "visible_now": "塚。",
+  "visible_now": "五重の石塔と石碑。",
   "visitable": true,
-  "notes": "位置は「梅宮町474番地」の住所検索による。",
+  "notes": "座標は石碑（京都のいしぶみデータベース HI036）の位置。",
   "sources": [
     {
       "source": "kyotonavi-akechi"
+    },
+    {
+      "source": "kyoto-ishibumi-kubizuka"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "subway-karasuma-oike",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "烏丸御池",
+  "kana": "からすまおいけ",
+  "lines": [
+    "line:subway-tozai",
+    "line:subway-karasuma"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市中京区",
+  "lat": 35.010503,
+  "lng": 135.759628,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "信長がほれこんだ庭と、息子の最期"
+}

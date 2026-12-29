@@ -1,0 +1,48 @@
+{
+  "id": "subway-kuramaguchi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:subway-kuramaguchi",
+  "catchcopy": "戦国時代は、この森の戦いから始まった",
+  "body": [
+    {
+      "h": "自分の屋敷を焼いた武将",
+      "p": "駅のすぐ近くの{{spot:kamigoryo-jinja}}は、{{battle:onin-no-ran}}が始まった場所です。応仁元年（1467）1月17日の夜、{{warlord:hatakeyama-masanaga}}は自分の屋敷に火をつけ、2,000ほどの兵とこの神社の森に陣を置きました。",
+      "sources": [
+        {
+          "source": "kyotonavi-onin"
+        }
+      ]
+    },
+    {
+      "h": "来なかった味方",
+      "p": "翌18日の早朝、家督を争う{{warlord:hatakeyama-yoshinari}}が3,000あまりの兵で攻めかかります。義就には{{warlord:yamana-sozen}}が味方しましたが、政長が頼りにした{{warlord:hosokawa-katsumoto}}は動きませんでした。一日じゅう戦い、政長は敗れます。",
+      "sources": [
+        {
+          "source": "kyotonavi-onin"
+        }
+      ]
+    },
+    {
+      "p": "この小さな戦いは、やがて京都を焼きつくす11年の大乱になりました。神社の前には「応仁の乱勃発地」の石碑があります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-ishibumi-onin"
+        }
+      ]
+    },
+    {
+      "h": "信長親子の灰を集めた寺",
+      "p": "駅の南東の{{spot:amidaji-teramachi}}には、本能寺の変のあと、信長と{{warlord:oda-nobutada|信忠}}の遺骨の灰を集めて葬ったという話が伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-area-shokokuji"
+        }
+      ]
+    }
+  ]
+}

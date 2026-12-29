@@ -1,0 +1,54 @@
+{
+  "id": "matsugasaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "松ヶ崎城",
+  "kana": "まつがさきじょう",
+  "address": "京都府京都市左京区松ケ崎堀町",
+  "lat": 35.054199,
+  "lng": 135.783737,
+  "castle_type": "不明",
+  "current_state": "妙泉寺は大正7年（1918）に本涌寺と合わさり、涌泉寺になっている。",
+  "remains": "妙泉寺の石垣の一部（小学校の中に移築）",
+  "remains_exist": "一部あり",
+  "abandoned": "天文5年（1536）落城",
+  "lords": [],
+  "role": [
+    {
+      "p": "法華宗（日蓮宗）を信じる松ヶ崎の村の人々が、戦いに備えた城。村は徳治2年（1307）に全員が法華宗に変わり、京都の外の大きな拠点の一つだった。",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        }
+      ]
+    },
+    {
+      "p": "天文5年（1536）7月、天文法華の乱で比叡山延暦寺の軍に真っ先に攻められて落ち、村の妙泉寺も焼けた。",
+      "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        },
+        {
+          "source": "kyoto-arc-leaflet303"
+        }
+      ]
+    },
+    {
+      "p": "村の寺の妙泉寺の跡からは、折れ曲がった石垣が発掘され、一部が松ヶ崎小学校の中に移されている。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet303"
+        }
+      ]
+    }
+  ],
+  "notes": "城の正確な場所は確認できていない。座標は、村の寺の跡を受けつぐ涌泉寺のある「松ケ崎堀町」の代表点。",
+  "sources": [
+    {
+      "source": "kyoto-toshi15-hokke"
+    },
+    {
+      "source": "kyoto-arc-leaflet303"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "kyoto-shinjo-1597",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1597,
+  "date_text": "慶長2年（1597）",
+  "title": "秀吉が最後の城、京都新城を築く",
+  "description": "御所の南東に約5か月で完成した。9月に秀頼が御所へ参るときに使った。",
+  "certainty": "fact",
+  "refs": [
+    "castle:kyoto-shinjo",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:toyotomi-hideyori"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet413"
+    }
+  ]
+}

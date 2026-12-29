@@ -1,0 +1,76 @@
+{
+  "id": "myokenji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "妙顕寺城",
+  "kana": "みょうけんじじょう",
+  "address": "京都府京都市中京区押小路通小川西入",
+  "lat": 35.012028,
+  "lng": 135.753667,
+  "castle_type": "平城",
+  "built": "天正11年（1583）",
+  "builder": "羽柴秀吉（豊臣秀吉）",
+  "current_state": "町の下に埋まっている。石碑がある。2024年の調査で、城の池とみられる跡が見つかった。",
+  "remains": "地上にはない",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:toyotomi",
+      "from": 1583,
+      "period": "天正11年（1583）〜",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-myokenjijo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正11年（1583）、羽柴秀吉が法華宗の妙顕寺を別の場所へ移し、その跡に造らせた城。京都での宿と役所を兼ねた。普請は前田玄以が担当し、下京の町の人々に堀を掘らせた。",
+      "sources": [
+        {
+          "source": "kyoto-myokenjijo-2024"
+        },
+        {
+          "source": "kyoto-ishibumi-myokenjijo"
+        }
+      ]
+    },
+    {
+      "p": "堀をめぐらせ、天守もあったとされる。ふだんは前田玄以がここに住み、公家と会ったり、京都の政治の仕事をしたりした。",
+      "sources": [
+        {
+          "source": "kyoto-myokenjijo-2024"
+        },
+        {
+          "source": "kyotonavi-myokenjijo"
+        }
+      ]
+    },
+    {
+      "p": "天正14年（1586）に聚楽第の築造が始まり、秀吉がそちらへ移ると、役目を終えた。いまの「古城町」という町名は、この城にちなむ。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-myokenjijo"
+        },
+        {
+          "source": "kyoto-myokenjijo-2024"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は石碑（京都のいしぶみデータベース NA005）の位置。妙顕寺が移された年は、天正11年とする資料と天正12年とする資料がある。",
+  "sources": [
+    {
+      "source": "kyoto-myokenjijo-2024"
+    },
+    {
+      "source": "kyoto-ishibumi-myokenjijo"
+    },
+    {
+      "source": "kyotonavi-myokenjijo"
+    }
+  ]
+}

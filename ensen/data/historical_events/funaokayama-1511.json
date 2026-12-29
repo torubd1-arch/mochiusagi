@@ -1,0 +1,19 @@
+{
+  "id": "funaokayama-1511",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1511,
+  "date_text": "永正8年（1511）",
+  "title": "船岡山の戦い",
+  "description": "船岡山に城を築いた細川澄元が、足利義尹（義稙）・細川高国・大内義興の軍に敗れた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:funaokayama",
+    "warlord:hosokawa-takakuni"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-ishibumi-funaokayama"
+    }
+  ]
+}

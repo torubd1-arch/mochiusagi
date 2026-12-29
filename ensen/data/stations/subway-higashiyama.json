@@ -1,0 +1,17 @@
+{
+  "id": "subway-higashiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "東山",
+  "kana": "ひがしやま",
+  "lines": [
+    "line:subway-tozai"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市東山区",
+  "lat": 35.00944,
+  "lng": 135.77982,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "光秀の首塚と、信長が陣を置いた知恩院"
+}

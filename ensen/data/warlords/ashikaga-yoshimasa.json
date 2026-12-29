@@ -1,0 +1,42 @@
+{
+  "id": "ashikaga-yoshimasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "足利義政",
+  "kana": "あしかがよしまさ",
+  "factions": [
+    "faction:ashikaga"
+  ],
+  "career": [
+    {
+      "p": "室町幕府の8代将軍。跡継ぎとして弟の義視を迎えたあと、子の義尚が生まれたことが、応仁・文明の乱の原因の一つになった。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "p": "長禄3年（1459）に花の御所（室町殿）へ移り、大きな滝の石組みを持つ庭を造らせた。文明6年（1474）に御所を義尚に譲った。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet383"
+        },
+        {
+          "source": "kyoto-toshi12-hananogosho"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kyoto-toshi14-onin"
+    },
+    {
+      "source": "kyoto-arc-leaflet383"
+    },
+    {
+      "source": "kyoto-toshi12-hananogosho"
+    }
+  ]
+}

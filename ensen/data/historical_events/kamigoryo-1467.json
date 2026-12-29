@@ -1,0 +1,24 @@
+{
+  "id": "kamigoryo-1467",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1467,
+  "date_text": "応仁元年（1467）1月18日",
+  "title": "応仁の乱が始まる",
+  "description": "上御霊神社の森に陣を置いた畠山政長を、畠山義就が攻めた。",
+  "certainty": "fact",
+  "refs": [
+    "battle:onin-no-ran",
+    "spot:kamigoryo-jinja",
+    "warlord:hatakeyama-masanaga",
+    "warlord:hatakeyama-yoshinari"
+  ],
+  "sources": [
+    {
+      "source": "kyotonavi-onin"
+    },
+    {
+      "source": "kyoto-arc-leaflet304"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hosokawa-katsumoto",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "細川勝元",
+  "kana": "ほそかわかつもと",
+  "career": [
+    {
+      "p": "室町幕府の管領。{{warlord:hatakeyama-masanaga}}を後押しし、山名宗全と激しく対立した。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "p": "応仁元年（1467）からの応仁・文明の乱では、花の御所を本拠とする東軍を率いた。乱が終わる前の文明5年（1473）、宗全に続いて亡くなった。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kyoto-toshi14-onin"
+    },
+    {
+      "source": "kyoto-arc-leaflet304"
+    }
+  ]
+}

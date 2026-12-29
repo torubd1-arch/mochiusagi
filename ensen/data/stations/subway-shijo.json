@@ -1,0 +1,16 @@
+{
+  "id": "subway-shijo",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "四条",
+  "kana": "しじょう",
+  "lines": [
+    "line:subway-karasuma"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市下京区",
+  "lat": 35.00281,
+  "lng": 135.759675,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

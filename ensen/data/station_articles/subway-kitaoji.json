@@ -1,0 +1,47 @@
+{
+  "id": "subway-kitaoji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:subway-kitaoji",
+  "catchcopy": "信長の葬儀が行われた大徳寺",
+  "body": [
+    {
+      "h": "秀吉が開いた大葬儀",
+      "p": "駅の西約1.2kmにある{{spot:daitokuji}}は、{{battle:honnoji-no-hen}}のあと、{{warlord:toyotomi-hideyoshi}}が{{warlord:oda-nobunaga}}の葬儀を盛大に行った寺です。秀吉は信長を弔う総見院も建てました。",
+      "sources": [
+        {
+          "source": "kyoto-daitokuji-map"
+        },
+        {
+          "source": "kyotonavi-sokenin"
+        }
+      ]
+    },
+    {
+      "p": "葬儀では、香木で作った信長の木像が火葬にされ、香りが京都の町に広がったといわれます。もう一体の木像は、いまも総見院にあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-sokenin"
+        }
+      ]
+    },
+    {
+      "h": "何度も戦場になった船岡山",
+      "p": "その南の船岡山は、たびたび戦場になりました（{{castle:funaokayama}}）。応仁の乱では西軍が砦を築き、応仁2年（1468）に東軍の{{warlord:hosokawa-katsumoto}}が攻め落とします。永正8年（1511）には、ここに城を築いた細川澄元が、{{warlord:hosokawa-takakuni}}や大内義興の軍に敗れました。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-funaokayama"
+        }
+      ]
+    },
+    {
+      "p": "山の上には、明治13年（1880）に建てられた、信長をまつる建勲神社があります。",
+      "sources": [
+        {
+          "source": "kyoto-area-daitokuji"
+        }
+      ]
+    }
+  ]
+}

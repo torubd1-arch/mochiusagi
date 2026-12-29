@@ -1,0 +1,19 @@
+{
+  "id": "sanboin-1598",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1598,
+  "date_text": "慶長3年（1598）4月〜5月",
+  "title": "秀吉が醍醐寺三宝院の庭を造らせる",
+  "description": "秀吉が自分で庭の形を決め、聚楽第から名石の藤戸石を運ばせて、40日ほどで庭を造らせた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:daigoji",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet326"
+    }
+  ]
+}

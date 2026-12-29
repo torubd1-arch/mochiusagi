@@ -4,11 +4,6 @@
   "updated": "2026-12-29",
   "edges": [
     {
-      "from": "station:jr-rokujizo",
-      "to": "spot:akechi-yabu",
-      "type": "nearby"
-    },
-    {
       "from": "station:keihan-sanjo",
       "to": "spot:akechi-kubizuka",
       "type": "nearby"

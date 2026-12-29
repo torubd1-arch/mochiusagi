@@ -1,0 +1,23 @@
+{
+  "id": "sekibutsu-ishigaki-nijo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "地下鉄を掘ったら、信長の城が出た",
+  "body": "地下鉄烏丸線の工事に先立つ調査で、織田信長が将軍足利義昭のために築いた城の石垣と堀が見つかった。石垣には石仏や墓石、石臼まで使われていた。",
+  "refs": [
+    "castle:nijo-gosho",
+    "warlord:oda-nobunaga"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet303"
+    },
+    {
+      "source": "kyoto-arc-leaflet42"
+    },
+    {
+      "source": "kyoto-kyunijojo"
+    }
+  ]
+}

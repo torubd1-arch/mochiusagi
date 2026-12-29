@@ -1,0 +1,57 @@
+{
+  "id": "subway-marutamachi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:subway-marutamachi",
+  "catchcopy": "地下鉄の工事で見つかった、信長の城",
+  "body": [
+    {
+      "h": "将軍が討たれた場所",
+      "p": "駅の北に、将軍の御所がありました（{{castle:nijo-gosho}}）。永禄8年（1565）、ここで将軍の{{warlord:ashikaga-yoshiteru}}が三好勢に襲われて命を落とします（{{battle:eiroku-no-hen}}）。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-buei"
+        }
+      ]
+    },
+    {
+      "h": "60日で建てた城",
+      "p": "永禄12年（1569）、{{warlord:oda-nobunaga}}は新しい将軍の{{warlord:ashikaga-yoshiaki}}のために、同じ場所を広げて大きな城を築きました。宣教師のフロイスは、石仏まで集めてわずか60日ほどで建てたことに驚いています。",
+      "sources": [
+        {
+          "source": "kyoto-kyunijojo"
+        },
+        {
+          "source": "kyoto-ishibumi-kyunijo"
+        },
+        {
+          "source": "wp-nijo-gosho"
+        }
+      ]
+    },
+    {
+      "h": "フロイスの話は本当だった",
+      "p": "城は義昭が追放されると壊され、忘れられました。ところが地下鉄烏丸線の工事に先立つ調査で、二重の堀と石垣が見つかります。石垣には本当に、石仏や墓石、石臼が使われていました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet303"
+        },
+        {
+          "source": "kyoto-arc-leaflet42"
+        },
+        {
+          "source": "kyoto-kyunijojo"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の「幻の城」",
+      "p": "駅の北東、御苑の中には{{warlord:toyotomi-hideyoshi}}の最後の城もありました（{{castle:kyoto-shinjo}}）。長く「幻の城」とよばれていましたが、2019年度に石垣と堀が初めて見つかりました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet413"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "onin-no-ran",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "応仁・文明の乱",
+  "kana": "おうにん・ぶんめいのらん",
+  "start": "応仁元年（1467）1月18日",
+  "end": "文明9年（1477）",
+  "aliases": [
+    "応仁の乱"
+  ],
+  "place": "山城国 京都（とくに上京）から各地へ",
+  "sides": [
+    {
+      "name": "東軍",
+      "commanders": [
+        "warlord:hosokawa-katsumoto",
+        "warlord:hatakeyama-masanaga"
+      ]
+    },
+    {
+      "name": "西軍",
+      "commanders": [
+        "warlord:yamana-sozen",
+        "warlord:hatakeyama-yoshinari"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "将軍足利義政の跡継ぎの問題と、管領の畠山家・斯波家の家督争いに、細川勝元と山名宗全の対立が結びついて起きた。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-ishibumi-onin"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "応仁元年1月18日、上御霊神社の森で畠山政長と義就が戦い、これが始まりになった。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        },
+        {
+          "source": "kyotonavi-onin"
+        }
+      ]
+    },
+    {
+      "p": "5月には、東軍の本拠の花の御所と、西軍の本拠の山名宗全邸をはさむ地域で激しい戦いになった。8月に大内政弘の大軍が西軍に加わり、10月には相国寺で決戦があったが、勝負はつかなかった。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "p": "そのあと大きな戦いは減り、戦場は京都のまわりや地方へ広がった。文明5年（1473）に宗全と勝元が相次いで亡くなっても、戦いは続いた。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "文明9年（1477）、畠山義就が河内へ、大内政弘が周防へ帰り、11年の乱が終わった。上京の町の大半が焼け、室町幕府は全国を動かす力を失った。各地で戦いが続く戦国時代へ入っていく。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    }
+  ],
+  "notes": "始まりの日は、都市史14が1月17日の夜、そのほかの資料が1月18日とする。18日に合わせた。",
+  "sources": [
+    {
+      "source": "kyoto-toshi14-onin"
+    },
+    {
+      "source": "kyoto-ishibumi-onin"
+    },
+    {
+      "source": "kyoto-arc-leaflet304"
+    },
+    {
+      "source": "kyotonavi-onin"
+    }
+  ]
+}
