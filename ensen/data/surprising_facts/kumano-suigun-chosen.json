@@ -1,0 +1,18 @@
+{
+  "id": "kumano-suigun-chosen",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "朝鮮へ渡った熊野の水軍",
+  "body": "豊臣秀吉の朝鮮出兵で、安宅・周参見・小山・高川原・玉置といった紀伊の領主たちは、藤堂高虎のもとで水軍として海を渡った。朝鮮の城に米を預けたことを、連名で高虎に報告している。",
+  "refs": [
+    "warlord:todo-takatora",
+    "warlord:toyotomi-hideyoshi",
+    "castle:ataka-yakata"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "shirahama-ataka-3"
+    }
+  ]
+}

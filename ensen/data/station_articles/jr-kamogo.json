@@ -1,0 +1,30 @@
+{
+  "id": "jr-kamogo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kamogo",
+  "catchcopy": "三つの里が守った、戦国の社",
+  "body": [
+    {
+      "h": "永禄2年の本殿",
+      "p": "駅の南約500mの{{spot:sango-hachiman}}は、黒田・丁・丸田の三つの里の鎮守です。本殿が建ったのは永禄2年（1559）。桶狭間の戦いの前の年にあたります。",
+      "sources": [
+        {
+          "source": "kainan-sango-hachiman"
+        },
+        {
+          "source": "wakayama-bunkazai-549"
+        }
+      ]
+    },
+    {
+      "h": "後ろ盾を失った寺",
+      "p": "駅の東約1.5kmには{{spot:zenpukuin}}があります。大きな寺の一部でしたが、支えていた加茂氏が力を失うと荒れてしまいました。それでも国宝の釈迦堂は、鎌倉時代の姿のまま残っています。",
+      "sources": [
+        {
+          "source": "kainan-zenpukuin"
+        }
+      ]
+    }
+  ]
+}

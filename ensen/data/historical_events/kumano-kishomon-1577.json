@@ -1,0 +1,19 @@
+{
+  "id": "kumano-kishomon-1577",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1577,
+  "date_text": "天正5年（1577）7月8日",
+  "title": "熊野の領主たちが起請文を交わす",
+  "description": "織田信長の紀州攻めから約4か月後、安宅光定が、久木小山氏・周参見氏・温井氏と、神仏に誓う起請文を交わした。",
+  "certainty": "fact",
+  "refs": [
+    "castle:ataka-yakata",
+    "warlord:oda-nobunaga"
+  ],
+  "sources": [
+    {
+      "source": "shirahama-ataka-3"
+    }
+  ]
+}

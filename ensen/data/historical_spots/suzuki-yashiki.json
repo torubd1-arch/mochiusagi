@@ -1,0 +1,37 @@
+{
+  "id": "suzuki-yashiki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "鈴木屋敷",
+  "kana": "すずきやしき",
+  "kind": "その他",
+  "address": "和歌山県海南市藤白486",
+  "lat": 34.14489,
+  "lng": 135.208298,
+  "background": [
+    {
+      "p": "藤白の鈴木氏の屋敷。平安時代の終わりごろに熊野から移り住み、熊野の信仰を全国に広めた。全国の鈴木姓のルーツとされる。",
+      "sources": [
+        {
+          "source": "kainan-suzuki-yashiki"
+        }
+      ]
+    },
+    {
+      "p": "池のある庭は室町時代の末ごろ、建物の一部は江戸時代の後期につくられた。",
+      "sources": [
+        {
+          "source": "kainan-suzuki-yashiki"
+        }
+      ]
+    }
+  ],
+  "visible_now": "庭園と建物",
+  "visitable": true,
+  "notes": "座標は、となりの藤白神社（藤白466）の位置。",
+  "sources": [
+    {
+      "source": "kainan-suzuki-yashiki"
+    }
+  ]
+}

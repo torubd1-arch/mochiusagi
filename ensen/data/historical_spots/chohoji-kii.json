@@ -1,0 +1,43 @@
+{
+  "id": "chohoji-kii",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "長保寺",
+  "kana": "ちょうほうじ",
+  "kind": "寺院",
+  "address": "和歌山県海南市下津町上689",
+  "lat": 34.109512,
+  "lng": 135.165619,
+  "background": [
+    {
+      "p": "長保2年（1000）に創建されたと伝わる。鎌倉時代から南北朝時代の本堂・多宝塔・大門が、いずれも国宝になっている。",
+      "sources": [
+        {
+          "source": "kainan-chohoji"
+        },
+        {
+          "source": "wakayama-bunkazai-550"
+        }
+      ]
+    },
+    {
+      "p": "{{warlord:asano-yoshinaga}}が5石の領地を寄付した。寛文6年（1666）には徳川頼宣が、紀州徳川家の墓所に定めた。",
+      "sources": [
+        {
+          "source": "kainan-chohoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂・多宝塔・大門（国宝）、和歌山藩主徳川家墓所",
+  "visitable": true,
+  "notes": "令和5年（2023）の豪雨による土砂崩れの復旧工事のため、拝観できないと市が案内している（2026年12月時点）。",
+  "sources": [
+    {
+      "source": "kainan-chohoji"
+    },
+    {
+      "source": "wakayama-bunkazai-550"
+    }
+  ]
+}

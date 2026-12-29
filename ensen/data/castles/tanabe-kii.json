@@ -1,0 +1,51 @@
+{
+  "id": "tanabe-kii",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "田辺城",
+  "kana": "たなべじょう",
+  "address": "和歌山県田辺市上屋敷三丁目",
+  "lat": 33.728962,
+  "lng": 135.373703,
+  "castle_type": "平城",
+  "remains": "水門の跡",
+  "remains_exist": "一部あり",
+  "aliases": [
+    "錦水城"
+  ],
+  "lords": [
+    {
+      "name": "浅野知近",
+      "period": "慶長11年（1606）〜",
+      "sources": [
+        {
+          "source": "wakayama-pref-tanabejo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長11年（1606）、浅野家の家老の浅野知近が、会津川の河口に築いた城。錦水城とも呼ばれた。",
+      "sources": [
+        {
+          "source": "wakayama-pref-tanabejo"
+        }
+      ]
+    },
+    {
+      "p": "明治4年（1871）の廃藩置県のあとに解体された。いまは水門の跡が、城の面影を残している。",
+      "sources": [
+        {
+          "source": "wakayama-pref-tanabejo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は上屋敷三丁目の代表点。京都府舞鶴市などにも同じ名前の城がある。",
+  "sources": [
+    {
+      "source": "wakayama-pref-tanabejo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ataka-zaimoku",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "天下人の催促に、すぐには従わなかった領主",
+  "body": "秀吉は大坂城の工事に使う材木を運ぶよう、熊野の安宅氏と久木小山氏に命じた。ところが両氏は、何度催促されても材木を渡さずにとどめておいたことがあった。",
+  "refs": [
+    "castle:ataka-yakata",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "shirahama-ataka-3"
+    }
+  ]
+}

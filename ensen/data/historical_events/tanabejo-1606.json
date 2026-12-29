@@ -1,0 +1,18 @@
+{
+  "id": "tanabejo-1606",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1606,
+  "date_text": "慶長11年（1606）",
+  "title": "田辺城が築かれる",
+  "description": "浅野家の家老の浅野知近が、会津川の河口に田辺城を築いた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:tanabe-kii"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-pref-tanabejo"
+    }
+  ]
+}

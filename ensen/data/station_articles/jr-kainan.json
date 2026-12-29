@@ -1,0 +1,36 @@
+{
+  "id": "jr-kainan",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kainan",
+  "catchcopy": "全国の「鈴木さん」のふるさと",
+  "body": [
+    {
+      "h": "熊野を広めた一族",
+      "p": "駅の南約1kmに、藤白神社と{{spot:suzuki-yashiki}}があります。藤白の鈴木氏は、平安時代の終わりごろに熊野から移り住み、熊野の信仰を全国に広めました。全国の鈴木姓のルーツとされています。",
+      "sources": [
+        {
+          "source": "kainan-suzuki-yashiki"
+        }
+      ]
+    },
+    {
+      "h": "室町の終わりの庭",
+      "p": "屋敷の池のある庭は、室町時代の末ごろのものです。敷地は、熊野古道の藤白王子の跡として国の史跡になっています。",
+      "sources": [
+        {
+          "source": "kainan-suzuki-yashiki"
+        }
+      ]
+    },
+    {
+      "h": "峠の寺",
+      "p": "藤白坂を登った峠には{{spot:jizobuji}}があります。本堂の柱には永正10年（1513）の文字が刻まれ、このころ建てられたと考えられています。",
+      "sources": [
+        {
+          "source": "kainan-jizobuji"
+        }
+      ]
+    }
+  ]
+}

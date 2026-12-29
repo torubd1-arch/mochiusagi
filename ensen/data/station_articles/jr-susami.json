@@ -1,0 +1,36 @@
+{
+  "id": "jr-susami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-susami",
+  "catchcopy": "周参見氏、水軍として海を渡る",
+  "body": [
+    {
+      "h": "熊野詣でを迎えた武士",
+      "p": "ここは、戦国時代に周参見氏が治めた土地です。応永34年（1427）には、足利義満ゆかりの人びとの熊野詣でを、安宅氏や山本氏とともに出迎えました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "手を結んで生きのびる",
+      "p": "天正5年（1577）、周参見氏は{{castle:ataka-yakata|安宅氏}}・久木小山氏らと、神仏に誓う起請文を交わしました。天正13年（1585）の{{battle:kishu-zeme-1585|秀吉の紀州攻め}}では、抵抗をやめて従い、領地を認められたとされます。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "藤堂高虎のもとで",
+      "p": "朝鮮出兵では、{{warlord:todo-takatora}}のもとで、ほかの紀伊の領主と一緒に水軍として海を渡りました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    }
+  ]
+}
