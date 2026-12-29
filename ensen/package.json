@@ -7,6 +7,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
+    "build:cloudflare": "node scripts/build.mjs --cloudflare && node scripts/check-links.mjs dist",
     "preview": "node scripts/build.mjs --preview",
     "serve": "node scripts/serve.mjs",
     "status": "node scripts/status.mjs",

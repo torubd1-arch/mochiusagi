@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "tokugawa",
   "name": "徳川氏（徳川家康）",
   "kana": "とくがわし",
@@ -10,6 +10,9 @@
     {
       "source": "osaka-castle-plan-ch2",
       "locator": "p.18"
+    },
+    {
+      "source": "osaka-chuo-osakajo"
     }
   ]
 }

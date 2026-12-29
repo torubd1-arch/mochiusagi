@@ -1,3 +1,5 @@
 # レビュー用のプレビュー（レビュー待ち・下書きを含むので公開しない）
 .preview/
+# Cloudflare Pages 用の出力（Cloudflare が build のたびに作る）
+dist/
 node_modules/

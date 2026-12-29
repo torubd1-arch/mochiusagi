@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "ishiyama-kassen",
   "name": "石山合戦",
   "kana": "いしやまかっせん",
@@ -42,6 +42,9 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     }
@@ -64,6 +67,12 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     }
@@ -74,6 +83,9 @@
     },
     {
       "source": "wp-noda-jo"
+    },
+    {
+      "source": "osaka-chuo-osakajo"
     }
   ],
   "notes": "始まりの年（1570）は Wikipedia（野田城）による。大阪市の資料は「足かけ11年」とする。"

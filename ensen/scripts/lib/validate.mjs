@@ -150,6 +150,7 @@ export function validate(db) {
   // 出典
   for (const s of db.sources.values()) {
     if (s.checked === true && !s.accessed) errors.push(`${s.__file}: 確認済みの出典には確認日（accessed）が必要です`);
+    if (s.closed_on && s.url) errors.push(`${s.__file}: 公開が終わった資料（closed_on）は、url を closed_url に移してください`);
     if (!s.url && !s.publisher) warnings.push(`${s.__file}: URL も発行者もありません`);
   }
 

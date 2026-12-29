@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "honganji",
   "name": "本願寺（大坂本願寺）",
   "kana": "ほんがんじ",
@@ -10,6 +10,12 @@
     {
       "source": "osaka-castle-plan-ch2",
       "locator": "p.17-18"
+    },
+    {
+      "source": "osaka-chuo-osakajo"
+    },
+    {
+      "source": "osaka-sanpomichi-osakajo"
     }
   ]
 }

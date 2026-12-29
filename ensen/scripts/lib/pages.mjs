@@ -722,7 +722,7 @@ ${contact ? `<p><a class="btn" href="${esc(contact)}" target="_blank" rel="noope
 export function pagePrivacy(model) {
   const ctx = makeCtx(model, 0);
   const cfg = siteConfig(model);
-  const host = /github\.io/.test(cfg.base_url || "") ? "GitHub Pages（GitHub, Inc.）" : cfg.host_name || "ホスティング事業者";
+  const host = cfg.host_name || (/github\.io/.test(cfg.base_url || "") ? "GitHub Pages（GitHub, Inc.）" : "ホスティング事業者");
   const body = `<h1>プライバシーポリシー</h1>
 <section class="block"><h2>訪問記録</h2><p>訪問済みの印・日付・メモ・「行きたい」は、お使いの端末のブラウザの中（localStorage）だけに保存されます。運営者や外部のサーバーへ送ることはありません。ブラウザのデータを消すと記録も消えます。</p></section>
 <section class="block"><h2>外部サービスへの通信</h2><p>ページを表示すると、次のサービスへ IP アドレス・ブラウザの種類・見ているページなどの情報が送られます。</p><ul>

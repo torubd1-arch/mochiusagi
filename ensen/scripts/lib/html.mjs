@@ -96,8 +96,9 @@ export function makeCtx(model, depth) {
       const meta = [s.author, s.publisher].filter(Boolean).map(esc).join("・");
       const loc = [...c.locators].map(esc).join("、");
       const acc = s.accessed ? `（確認日 ${esc(s.accessed)}）` : "";
+      const closed = s.closed_on ? `<span class="note">（ネットでの公開は終了）</span>` : "";
       const unchecked = s.checked ? "" : `<span class="badge badge-status">未確認</span>`;
-      return `<li id="src-${i + 1}">${title}${meta ? `　${meta}` : ""}${loc ? `　${loc}` : ""}${acc}${unchecked}</li>`;
+      return `<li id="src-${i + 1}">${title}${meta ? `　${meta}` : ""}${loc ? `　${loc}` : ""}${acc}${closed}${unchecked}</li>`;
     }).join("");
     return `<section class="sources" id="sources"><h2>出典</h2><ol>${items}</ol>
 <p class="note">本文の［番号］は上の出典に対応します。諸説ある内容・伝承・推測は本文中にその旨を表示しています。</p></section>`;
