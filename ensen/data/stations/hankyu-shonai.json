@@ -1,7 +1,7 @@
 {
   "id": "hankyu-shonai",
-  "status": "unresearched",
-  "updated": "2026-12-01",
+  "status": "review",
+  "updated": "2026-12-29",
   "name": "庄内",
   "kana": "しょうない",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.750345,
   "lng": 135.47514,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "応仁の乱で取り合った椋橋城"
 }

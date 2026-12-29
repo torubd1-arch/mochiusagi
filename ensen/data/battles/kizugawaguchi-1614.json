@@ -1,0 +1,61 @@
+{
+  "id": "kizugawaguchi-1614",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "木津川口の戦い（大坂冬の陣）",
+  "kana": "きづがわぐちのたたかい（おおさかふゆのじん）",
+  "start": "慶長19年（1614）11月",
+  "place": "摂津国 木津川口の砦（大阪市）",
+  "sides": [
+    {
+      "name": "徳川方",
+      "commanders": [
+        "蜂須賀至鎮",
+        "warlord:asano-nagaakira",
+        "池田忠雄"
+      ]
+    },
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "明石全登"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "{{battle:osaka-fuyu}}の最初の戦い。豊臣方は木津川の河口に砦を置き、明石全登が約800人で守っていた。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "全登が軍議で大坂城へ行っていた留守の未明に、徳川方の3,000人あまりが、川と陸の両方から攻めた。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "砦は落ち、大坂城と海を結ぶ補給の道が断たれた。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    }
+  ],
+  "notes": "始まりの日は、Wikipedia の中でも11月9日と11月19日に分かれるため、月までとした。Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-kizugawaguchi-1614"
+    }
+  ]
+}

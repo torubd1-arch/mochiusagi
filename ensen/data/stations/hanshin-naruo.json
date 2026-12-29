@@ -1,6 +1,6 @@
 {
   "id": "hanshin-naruo",
-  "status": "unresearched",
+  "status": "review",
   "updated": "2026-12-29",
   "name": "鳴尾・武庫川女子大前",
   "kana": "なるお・むこがわじょしだいまえ",
@@ -12,5 +12,6 @@
   "lat": 34.719683,
   "lng": 135.370387,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "秀吉の時代の、命がけの水争い"
 }

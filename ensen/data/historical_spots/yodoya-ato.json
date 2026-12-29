@@ -1,0 +1,51 @@
+{
+  "id": "yodoya-ato",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "淀屋の屋敷跡",
+  "kana": "よどやのやしきあと",
+  "kind": "その他",
+  "address": "大阪府大阪市中央区北浜4丁目（淀屋橋の南詰の西側）",
+  "lat": 34.69235,
+  "lng": 135.500994,
+  "background": [
+    {
+      "p": "大坂の豪商、淀屋の屋敷があった場所。初代の常安は、秀吉が伏見城にいたころ、淀川の堤の工事を請け負って財をなした。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        }
+      ]
+    },
+    {
+      "p": "大坂の陣では徳川方につき、{{warlord:tokugawa-ieyasu}}と秀忠に、茶臼山と岡山の陣屋を提供したという。のちに中之島を開いた。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        },
+        {
+          "source": "wp-yodoya"
+        }
+      ]
+    },
+    {
+      "p": "屋敷は約33,000平方メートルもあったが、宝永2年（1705）に財産を取り上げられた。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑",
+  "visitable": true,
+  "notes": "座標は淀屋橋駅の位置（Wikipedia）。碑は橋の南詰の西側にある。",
+  "sources": [
+    {
+      "source": "osaka-yodoya-ato"
+    },
+    {
+      "source": "wp-yodoya"
+    }
+  ]
+}

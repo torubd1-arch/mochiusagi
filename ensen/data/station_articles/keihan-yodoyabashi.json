@@ -1,0 +1,42 @@
+{
+  "id": "keihan-yodoyabashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-yodoyabashi",
+  "catchcopy": "大坂の陣で、徳川に味方した豪商",
+  "body": [
+    {
+      "h": "堤の工事で築いた財",
+      "p": "橋の南に{{spot:yodoya-ato}}があります。初代の淀屋常安は、{{warlord:toyotomi-hideyoshi}}が伏見城にいたころ、淀川の堤の工事を請け負って財をなしました。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        }
+      ]
+    },
+    {
+      "h": "家康の陣屋を用意",
+      "p": "大坂の陣で、常安は徳川方につきます。{{warlord:tokugawa-ieyasu}}に茶臼山の陣屋を、秀忠に岡山の陣屋を提供し、兵の食料も用意したといいます。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        },
+        {
+          "source": "wp-yodoya"
+        }
+      ]
+    },
+    {
+      "h": "橋に残った名前",
+      "p": "戦いのあとは中之島を開き、2代目は米の市で栄えました。駅名の淀屋橋は、この淀屋にちなみます。",
+      "sources": [
+        {
+          "source": "osaka-yodoya-ato"
+        },
+        {
+          "source": "osaka-kita-yodoyabashi"
+        }
+      ]
+    }
+  ]
+}

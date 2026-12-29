@@ -1,7 +1,7 @@
 {
   "id": "jr-momodani",
-  "status": "unresearched",
-  "updated": "2026-12-02",
+  "status": "review",
+  "updated": "2026-12-29",
   "name": "桃谷",
   "kana": "ももだに",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.65853,
   "lng": 135.528,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "将軍秀忠が、勝利を祝った山"
 }

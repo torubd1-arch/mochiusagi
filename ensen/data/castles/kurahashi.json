@@ -1,0 +1,59 @@
+{
+  "id": "kurahashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "椋橋城",
+  "kana": "くらはしじょう",
+  "address": "大阪府豊中市庄本町1丁目付近（推定地の一つ、椋橋総社）",
+  "lat": 34.743417,
+  "lng": 135.460667,
+  "castle_type": "平城",
+  "remains": "なし（位置は推定）",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "薬師寺与一",
+      "period": "文明2年（1470）",
+      "sources": [
+        {
+          "source": "toyonaka-rekishi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "応仁の乱で、東軍と西軍が取り合った城。文明2年（1470）7月に西軍が攻め、東軍の{{warlord:hosokawa-katsumoto}}は、守った家来に感状（手がらをほめる手紙）を与えた。",
+      "sources": [
+        {
+          "source": "toyonaka-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "同じ年の8月にも、西軍の大内政弘の軍に攻められた。",
+      "sources": [
+        {
+          "source": "toyonaka-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、織田信長が荒木村重を攻めたときには、{{warlord:ikeda-tsuneoki}}と、子の元助・{{warlord:ikeda-terumasa|輝政}}がここに砦を置いたという。",
+      "sources": [
+        {
+          "source": "wp-kurahashi-sosha"
+        }
+      ]
+    }
+  ],
+  "notes": "城の正確な場所は分かっていない。座標は、推定地の一つの椋橋総社。尼崎市戸ノ内町の治田寺付近とする説もある。",
+  "sources": [
+    {
+      "source": "toyonaka-rekishi"
+    },
+    {
+      "source": "wp-kurahashi-sosha"
+    }
+  ]
+}

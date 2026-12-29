@@ -1,0 +1,46 @@
+{
+  "id": "jr-shin-osaka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-shin-osaka",
+  "catchcopy": "将軍の首塚と、ガラシャの墓",
+  "body": [
+    {
+      "h": "殺された将軍の寺",
+      "p": "駅の東約600mの{{spot:sozenji}}は、嘉吉元年（1441）に殺された将軍、足利義教を葬った縁で再興された寺です。境内に首塚があります。",
+      "sources": [
+        {
+          "source": "higashiyodogawa-map"
+        },
+        {
+          "source": "wp-sozenji"
+        }
+      ]
+    },
+    {
+      "h": "ガラシャの墓",
+      "p": "細川家の菩提寺でもあり、{{warlord:hosokawa-gracia}}の遺骨を、夫の忠興が納めたと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-sozenji"
+        },
+        {
+          "source": "higashiyodogawa-map"
+        }
+      ]
+    },
+    {
+      "h": "川の中州の城",
+      "p": "その南東には{{castle:kunijima}}がありました。天文18年（1549）、{{warlord:miyoshi-nagayoshi}}が攻め落とし、{{battle:eguchi}}へ進みます。",
+      "sources": [
+        {
+          "source": "wp-kunijima-jo"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    }
+  ]
+}

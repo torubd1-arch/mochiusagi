@@ -1,0 +1,46 @@
+{
+  "id": "kintetsu-osaka-uehommachi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-osaka-uehommachi",
+  "catchcopy": "信長が、足をうたれながら救った砦",
+  "body": [
+    {
+      "h": "囲まれた明智光秀",
+      "p": "天正4年（1576）5月、駅の南西にあった天王寺の砦で、{{warlord:akechi-mitsuhide}}と佐久間信栄が、本願寺の大軍に囲まれました。",
+      "sources": [
+        {
+          "source": "wp-tennoji-1576"
+        }
+      ]
+    },
+    {
+      "h": "足軽にまじる信長",
+      "p": "{{warlord:oda-nobunaga}}は、約3,000の兵で約15,000の敵に突っこみます。自分も足軽にまじって指揮をとり、足に鉄砲の弾を受けました。",
+      "sources": [
+        {
+          "source": "wp-tennoji-1576"
+        }
+      ]
+    },
+    {
+      "h": "止められても攻める",
+      "p": "砦の味方と合流すると、家老が止めるのも聞かず、もう一度攻めて勝ちます。このあと{{battle:ishiyama-kassen}}は、本願寺の籠城戦に変わりました。",
+      "sources": [
+        {
+          "source": "wp-tennoji-1576"
+        }
+      ]
+    },
+    {
+      "h": "真田丸も近い",
+      "p": "駅の北には、{{battle:osaka-fuyu}}で{{warlord:sanada-nobushige}}が築いた{{castle:sanadamaru}}があったと考えられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    }
+  ]
+}

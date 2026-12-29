@@ -1,0 +1,39 @@
+{
+  "id": "nankai-shiomibashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-shiomibashi",
+  "catchcopy": "留守の砦を落とされた「橙武者」",
+  "body": [
+    {
+      "h": "川を守る砦",
+      "p": "慶長19年（1614）の{{battle:osaka-fuyu}}で、豊臣方は木津川ぞいに砦を並べ、海からの補給を守りました。その一つが、駅の北の西長堀のあたりにあった博労淵の砦です。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    },
+    {
+      "h": "主のいない夜",
+      "p": "守将の{{warlord:susukida-kanesuke}}は、11月29日、砦を人に任せて遊びに出ます。その夜、徳川方が船と陸から攻めこみ、砦は落ちました（{{battle:bakurofuchi}}）。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    },
+    {
+      "h": "名誉を取りもどす戦い",
+      "p": "兼相は「橙武者」とあざけられました。半年後の{{battle:domyoji}}で、兼相は奮戦して討ち死にします。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        },
+        {
+          "source": "wp-susukida-kanesuke"
+        }
+      ]
+    }
+  ]
+}

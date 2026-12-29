@@ -1,0 +1,36 @@
+{
+  "id": "jr-kyobashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kyobashi",
+  "catchcopy": "大坂城の北、秀吉が本願寺を呼んだ川べり",
+  "body": [
+    {
+      "h": "本願寺の跡の城",
+      "p": "駅の南西に{{castle:osaka}}があります。{{warlord:toyotomi-hideyoshi}}は天正11年（1583）、大坂の本願寺の跡に、この城を築き始めました。",
+      "sources": [
+        {
+          "source": "osaka-castle-plan-ch2"
+        }
+      ]
+    },
+    {
+      "h": "城のそばの本願寺",
+      "p": "2年後、秀吉は城の北の対岸の天満に、本願寺を呼びもどします。{{spot:tenma-honganji}}は、駅の西の造幣局のあたりです。6年後には京都へ移され、いまの西本願寺になりました。",
+      "sources": [
+        {
+          "source": "wp-tenma-honganji"
+        }
+      ]
+    },
+    {
+      "h": "三好一族の争い",
+      "p": "駅の北には、三好政長の{{castle:enami}}があったと考えられています。天文18年（1549）の{{battle:eguchi}}で政長が討たれ、子の政勝は城を捨てて逃げました。",
+      "sources": [
+        {
+          "source": "wp-enami-jo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "osaka-hanshin-hoi-2026-12-29",
+  "status": "review",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:keihan-yodoyabashi",
+      "to": "spot:yodoya-ato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-namba",
+      "to": "spot:doton-hi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-osaka-uehommachi",
+      "to": "castle:sanadamaru",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-momodani",
+      "to": "spot:okachiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shin-imamiya",
+      "to": "spot:imamiya-ebisu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shin-imamiya",
+      "to": "spot:isshinji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyobashi",
+      "to": "castle:osaka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyobashi",
+      "to": "spot:tenma-honganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyobashi",
+      "to": "castle:enami",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-shonai",
+      "to": "castle:kurahashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-senrioka",
+      "to": "castle:miyake",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-mukonoso",
+      "to": "castle:tomatsu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-koshienguchi",
+      "to": "castle:kawarabayashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-inano",
+      "to": "spot:hiyodorizuka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-inano",
+      "to": "castle:tsukaguchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-suma",
+      "to": "spot:sumadera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-hajinosato",
+      "to": "spot:domyoji-tenmangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shin-osaka",
+      "to": "spot:sozenji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shin-osaka",
+      "to": "castle:kunijima",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-himejima",
+      "to": "castle:owada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-obayashi",
+      "to": "spot:heirinji-takarazuka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-doi",
+      "to": "spot:bunroku-tsutsumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-doi",
+      "to": "spot:nanshuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-taisho",
+      "to": "battle:kizugawaguchi-1576",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-taisho",
+      "to": "battle:kizugawaguchi-1578",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-ashiharacho",
+      "to": "battle:kizugawaguchi-1614",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-shiomibashi",
+      "to": "battle:bakurofuchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-fukushima",
+      "to": "battle:noda-fukushima",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:imamiya-ebisu",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-imamiya-ebisu"
+        }
+      ],
+      "note": "慶長年間に社殿を建てる"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:sumadera",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-sumadera"
+        }
+      ],
+      "note": "慶長7年（1602）に本堂を再建"
+    },
+    {
+      "from": "battle:osaka-natsu",
+      "to": "spot:okachiyama",
+      "type": "other",
+      "sources": [
+        {
+          "source": "osaka-ikuno-shiseki"
+        }
+      ],
+      "note": "徳川秀忠が戦勝の宴を開く"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "spot:yodoya-ato",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-yodoya"
+        }
+      ],
+      "note": "淀屋常安が茶臼山の陣屋を提供"
+    }
+  ]
+}
