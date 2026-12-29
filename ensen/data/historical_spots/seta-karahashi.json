@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-seta-karahashi"
+        },
+        {
+          "source": "rekihaku-140"
         }
       ]
     },
@@ -33,19 +36,28 @@
         },
         {
           "source": "wp-yamaoka-kagetaka"
+        },
+        {
+          "source": "kameoka-history2"
         }
       ]
     }
   ],
   "visible_now": "いまの橋",
   "visitable": true,
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "信長の架け替えと、仮の橋に3日かかったことの出典は Wikipedia だけ。亀岡市の年表では、光秀は6月2日に橋を落とされ、4日に直った橋を渡っている。",
   "sources": [
     {
       "source": "wp-seta-karahashi"
     },
     {
       "source": "wp-yamaoka-kagetaka"
+    },
+    {
+      "source": "rekihaku-140"
+    },
+    {
+      "source": "kameoka-history2"
     }
   ]
 }

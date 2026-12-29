@@ -14,15 +14,21 @@
       "sources": [
         {
           "source": "wp-chushojima"
+        },
+        {
+          "source": "kyoto-fushimi-mukashi-h1801"
         }
       ],
       "certainty": "tradition"
     }
   ],
-  "notes": "地名の由来を裏付ける公的な資料は見つからず、出典は Wikipedia だけ。伝承として扱う。座標は国土地理院の住所検索（東柳町）による代表点。",
+  "notes": "座標は国土地理院の住所検索（東柳町）による代表点。脇坂安治の役職は、京都市伏見区の資料では「中務大輔」、Wikipedia では「中務少輔」。",
   "sources": [
     {
       "source": "wp-chushojima"
+    },
+    {
+      "source": "kyoto-fushimi-mukashi-h1801"
     }
   ]
 }

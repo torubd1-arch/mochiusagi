@@ -14,16 +14,22 @@
       "sources": [
         {
           "source": "wp-hijiri-jinja"
+        },
+        {
+          "source": "bunka-hijiri-honden"
         }
       ]
     }
   ],
   "visible_now": "本殿・三神社本殿など（重要文化財）",
   "visitable": true,
-  "notes": "座標は Wikipedia の記事による。出典は Wikipedia だけ。",
+  "notes": "座標は Wikipedia の記事による。文化庁の資料で確かめたのは、本殿が慶長9年（1604）に建てられたこと。信長・秀吉・秀頼とのかかわりは Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-hijiri-jinja"
+    },
+    {
+      "source": "bunka-hijiri-honden"
     }
   ]
 }

@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-sumadera"
+        },
+        {
+          "source": "sumadera-engi"
         }
       ]
     },
@@ -22,16 +25,27 @@
       "sources": [
         {
           "source": "wp-sumadera"
+        },
+        {
+          "source": "sumadera-engi"
+        },
+        {
+          "source": "sumadera-guide"
         }
       ]
     }
   ],
   "visible_now": "本堂",
   "visitable": true,
-  "notes": "歴史は Wikipedia のみ。",
   "sources": [
     {
       "source": "wp-sumadera"
+    },
+    {
+      "source": "sumadera-engi"
+    },
+    {
+      "source": "sumadera-guide"
     }
   ]
 }

@@ -14,6 +14,17 @@
       "sources": [
         {
           "source": "wp-ryoanji"
+        },
+        {
+          "source": "kyoto-komafuda-ryoanji"
+        }
+      ]
+    },
+    {
+      "p": "明応8年（1499）に細川政元が再興した。のちに豊臣秀吉や徳川氏も、寺の領地を寄付している。",
+      "sources": [
+        {
+          "source": "kyoto-komafuda-ryoanji"
         }
       ]
     },
@@ -31,6 +42,9 @@
   "sources": [
     {
       "source": "wp-ryoanji"
+    },
+    {
+      "source": "kyoto-komafuda-ryoanji"
     }
   ]
 }

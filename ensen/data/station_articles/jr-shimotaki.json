@@ -11,6 +11,9 @@
       "sources": [
         {
           "source": "wp-kinzan-jo-tanba"
+        },
+        {
+          "source": "sasayama-kinzan-jo"
         }
       ]
     },
@@ -23,6 +26,9 @@
         },
         {
           "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "sasayama-kinzan-jo"
         }
       ]
     },
@@ -32,6 +38,9 @@
       "sources": [
         {
           "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "sasayama-kinzan-jo"
         }
       ]
     }

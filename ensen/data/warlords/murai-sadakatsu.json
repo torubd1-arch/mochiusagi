@@ -22,6 +22,9 @@
       "sources": [
         {
           "source": "wp-murai-sadakatsu"
+        },
+        {
+          "source": "myoshinji-kouen"
         }
       ]
     },
@@ -33,6 +36,9 @@
         },
         {
           "source": "wp-nijo-jo"
+        },
+        {
+          "source": "myoshinji-kouen"
         }
       ]
     }
@@ -43,6 +49,9 @@
     },
     {
       "source": "wp-nijo-jo"
+    },
+    {
+      "source": "myoshinji-kouen"
     }
   ]
 }

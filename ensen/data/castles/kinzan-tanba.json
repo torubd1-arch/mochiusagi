@@ -21,6 +21,9 @@
       "sources": [
         {
           "source": "wp-kinzan-jo-tanba"
+        },
+        {
+          "source": "sasayama-kinzan-jo"
         }
       ]
     }
@@ -34,6 +37,9 @@
         },
         {
           "source": "wp-kuroi-battle"
+        },
+        {
+          "source": "sasayama-kinzan-jo"
         }
       ]
     },
@@ -44,15 +50,27 @@
           "source": "wp-kinzan-jo-tanba"
         }
       ]
+    },
+    {
+      "p": "翌年に八上城と黒井城が落ちたあとも、10月に工事が行われた記録がある。天正10年（1582）の本能寺の変のあと、使われなくなったと考えられている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "sasayama-kinzan-jo"
+        }
+      ]
     }
   ],
-  "notes": "出典は Wikipedia のみ。",
+  "notes": "本丸の西に、歌川広重の浮世絵にも描かれた「鬼の架橋」という岩がある。",
   "sources": [
     {
       "source": "wp-kinzan-jo-tanba"
     },
     {
       "source": "wp-kuroi-battle"
+    },
+    {
+      "source": "sasayama-kinzan-jo"
     }
   ]
 }

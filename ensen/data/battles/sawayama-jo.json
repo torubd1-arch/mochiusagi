@@ -52,12 +52,23 @@
           "source": "wp-sawayama-battle"
         }
       ]
+    },
+    {
+      "p": "戦いのあと、家康の命で井伊直政が城主になった。直政の没後に{{castle:hikone}}が築かれはじめると、佐和山城は使われなくなった。",
+      "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        }
+      ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "滋賀県文化財保護協会の資料で確かめたのは、関ヶ原の三日後に落城したことと、そのあとの城主。城内の人数や裏切りの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-sawayama-battle"
+    },
+    {
+      "source": "shiga-bunkazai-sawayama-2009"
     }
   ]
 }

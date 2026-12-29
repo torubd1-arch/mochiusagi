@@ -25,6 +25,9 @@
       "sources": [
         {
           "source": "wp-shima-kiyooki"
+        },
+        {
+          "source": "shiga-mitsunari"
         }
       ]
     }
@@ -32,6 +35,9 @@
   "sources": [
     {
       "source": "wp-shima-kiyooki"
+    },
+    {
+      "source": "shiga-mitsunari"
     }
   ]
 }

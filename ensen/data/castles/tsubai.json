@@ -19,6 +19,18 @@
       "sources": [
         {
           "source": "wp-tsubai-jo"
+        },
+        {
+          "source": "pref-nara-tsubai"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代の終わりには、筒井方の左近と、信貴山城に入った松永久秀が、この城をめぐって何度も争ったとされる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "pref-nara-tsubai"
         }
       ]
     },
@@ -30,12 +42,24 @@
           "source": "wp-tsubai-jo"
         }
       ]
+    },
+    {
+      "p": "天正8年（1580）、織田信長が筒井順慶に、郡山城をのぞく大和の城を壊させた。椿井城も、このとき捨てられたとみられる。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "pref-nara-tsubai"
+        }
+      ]
     }
   ],
-  "notes": "座標は住所検索による椿井の代表点で、城の位置ではない。Wikipedia（優先度C）のみ。",
+  "notes": "座標は住所検索による椿井の代表点で、城の位置ではない。",
   "sources": [
     {
       "source": "wp-tsubai-jo"
+    },
+    {
+      "source": "pref-nara-tsubai"
     }
   ]
 }

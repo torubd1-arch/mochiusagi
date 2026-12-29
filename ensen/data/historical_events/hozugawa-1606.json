@@ -1,9 +1,9 @@
 {
-  "id": "hozugawa-1608",
+  "id": "hozugawa-1606",
   "status": "published",
   "updated": "2026-12-29",
-  "year": 1608,
-  "date_text": "慶長年間（1608年ごろ）",
+  "year": 1606,
+  "date_text": "慶長11年（1606）",
   "title": "角倉了以が保津川を船が通れるようにする",
   "description": "京都の豪商の角倉了以が、自分の財産を使って川を整え、米や穀物を船で運べるようにした。",
   "certainty": "fact",
@@ -13,6 +13,12 @@
   "sources": [
     {
       "source": "wp-suminokura-ryoi"
+    },
+    {
+      "source": "kameoka-hozugawa"
+    },
+    {
+      "source": "pref-kyoto-hozugawa"
     }
   ]
 }

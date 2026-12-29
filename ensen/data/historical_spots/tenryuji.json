@@ -14,11 +14,25 @@
       "sources": [
         {
           "source": "wp-tenryuji"
+        },
+        {
+          "source": "tenryuji-about"
         }
       ]
     },
     {
-      "p": "天正13年（1585）、豊臣秀吉が寺の領地を寄進した。慶長元年（1596）の大地震でも建物が倒れたが、その後に復興した。",
+      "p": "応仁の乱などの痛手は大きく、天正13年（1585）に豊臣秀吉の寄進を受けるまで復興できなかったという。",
+      "sources": [
+        {
+          "source": "wp-tenryuji"
+        },
+        {
+          "source": "tenryuji-about"
+        }
+      ]
+    },
+    {
+      "p": "慶長元年（1596）の大地震でも建物が倒れたが、その後に復興した。",
       "sources": [
         {
           "source": "wp-tenryuji"
@@ -31,6 +45,9 @@
   "sources": [
     {
       "source": "wp-tenryuji"
+    },
+    {
+      "source": "tenryuji-about"
     }
   ]
 }

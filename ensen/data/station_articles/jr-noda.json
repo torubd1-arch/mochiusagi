@@ -1,7 +1,7 @@
 {
   "id": "jr-noda",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "station": "station:jr-noda",
   "catchcopy": "石山合戦のはじまりの城があった",
   "body": [
@@ -24,6 +24,9 @@
         },
         {
           "source": "wp-fukushima-jo"
+        },
+        {
+          "source": "osaka-noda-jo"
         }
       ]
     },

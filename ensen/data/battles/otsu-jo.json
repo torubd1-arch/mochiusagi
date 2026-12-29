@@ -45,6 +45,9 @@
         },
         {
           "source": "wp-otsu-jo"
+        },
+        {
+          "source": "rekihaku-note09"
         }
       ]
     },
@@ -66,6 +69,9 @@
       "sources": [
         {
           "source": "wp-otsu-jo"
+        },
+        {
+          "source": "rekihaku-note09"
         }
       ]
     }
@@ -76,6 +82,9 @@
     },
     {
       "source": "wp-otsu-jo"
+    },
+    {
+      "source": "rekihaku-note09"
     }
   ]
 }

@@ -23,6 +23,9 @@
       "sources": [
         {
           "source": "wp-uozumi-jo"
+        },
+        {
+          "source": "hyogo-densetsu-term"
         }
       ]
     }
@@ -41,6 +44,23 @@
       "sources": [
         {
           "source": "wp-miki-kassen"
+        },
+        {
+          "source": "hyogo-densetsu-term"
+        },
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "p": "海からの補給はうまくいかなかった。織田方が三木との間の道を番屋や堀、柵でふさぎ、兵糧を運べなくしたためである。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        },
+        {
+          "source": "hyogo-densetsu-term"
         }
       ]
     },
@@ -49,17 +69,26 @@
       "sources": [
         {
           "source": "wp-uozumi-jo"
+        },
+        {
+          "source": "hyogo-densetsu-term"
         }
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "築いた人は、兵庫県立歴史博物館では南北朝時代の赤松長範とする。",
   "sources": [
     {
       "source": "wp-uozumi-jo"
     },
     {
       "source": "wp-miki-kassen"
+    },
+    {
+      "source": "hyogo-densetsu-term"
+    },
+    {
+      "source": "miki-tsukejiro"
     }
   ]
 }

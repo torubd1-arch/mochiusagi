@@ -11,6 +11,9 @@
       "sources": [
         {
           "source": "wp-eboshigata-jo"
+        },
+        {
+          "source": "bunka-eboshigata"
         }
       ]
     },

@@ -18,19 +18,33 @@
         },
         {
           "source": "wp-shigisan-battle"
+        },
+        {
+          "source": "pref-nara-hisahide-haka"
+        }
+      ]
+    },
+    {
+      "p": "久秀が自害する前の日、この寺は久秀の軍に焼かれたと、当時の奈良の僧の日記にある。寺は、自分たちを焼いた武将の墓を守ってきたことになる。",
+      "sources": [
+        {
+          "source": "pref-nara-hisahide-haka"
         }
       ]
     }
   ],
   "visible_now": "松永久秀の墓",
   "visitable": true,
-  "notes": "座標は本町2丁目の代表点。Wikipedia のみ。",
+  "notes": "座標は本町2丁目の代表点。",
   "sources": [
     {
       "source": "wp-matsunaga-hisahide"
     },
     {
       "source": "wp-shigisan-battle"
+    },
+    {
+      "source": "pref-nara-hisahide-haka"
     }
   ]
 }

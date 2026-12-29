@@ -20,6 +20,9 @@
       "sources": [
         {
           "source": "wp-otori-taisha"
+        },
+        {
+          "source": "otori-taisha-yuisho"
         }
       ]
     }

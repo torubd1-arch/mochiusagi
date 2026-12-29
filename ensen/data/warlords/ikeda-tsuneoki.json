@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "ikeda-tsuneoki",
   "name": "池田恒興",
   "kana": "いけだつねおき",
@@ -24,11 +24,22 @@
           "source": "wp-hanakuma-jo"
         }
       ]
+    },
+    {
+      "p": "天正8年（1580）8月、信長から摂津一国を与えられ、子の元助（之助）が伊丹城（もとの有岡城）に入った。",
+      "sources": [
+        {
+          "source": "itami-arioka-4"
+        }
+      ]
     }
   ],
   "sources": [
     {
       "source": "wp-hanakuma-jo"
+    },
+    {
+      "source": "itami-arioka-4"
     }
   ]
 }

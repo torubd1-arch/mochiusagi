@@ -11,6 +11,9 @@
       "sources": [
         {
           "source": "wp-sumadera"
+        },
+        {
+          "source": "sumadera-engi"
         }
       ]
     },
@@ -20,6 +23,12 @@
       "sources": [
         {
           "source": "wp-sumadera"
+        },
+        {
+          "source": "sumadera-engi"
+        },
+        {
+          "source": "sumadera-guide"
         }
       ]
     },
@@ -29,6 +38,9 @@
       "sources": [
         {
           "source": "wp-imamiya-ebisu"
+        },
+        {
+          "source": "imamiya-tokaebisu"
         }
       ]
     }

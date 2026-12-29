@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-hirota-jinja"
+        },
+        {
+          "source": "hirota-enkaku"
         }
       ]
     },
@@ -32,6 +35,9 @@
   "sources": [
     {
       "source": "wp-hirota-jinja"
+    },
+    {
+      "source": "hirota-enkaku"
     }
   ]
 }

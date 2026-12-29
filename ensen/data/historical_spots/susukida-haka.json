@@ -14,16 +14,22 @@
       "sources": [
         {
           "source": "wp-susukida-kanesuke"
+        },
+        {
+          "source": "kashiwara-tamate"
         }
       ]
     }
   ],
   "visible_now": "墓碑",
   "visitable": true,
-  "notes": "座標は誉田7丁目の代表点。Wikipedia のみ。",
+  "notes": "座標は誉田7丁目の代表点。墓を建てた人の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-susukida-kanesuke"
+    },
+    {
+      "source": "kashiwara-tamate"
     }
   ]
 }

@@ -11,6 +11,9 @@
       "sources": [
         {
           "source": "wp-kenshoji"
+        },
+        {
+          "source": "yao-kyuhoji-machinami"
         }
       ]
     },

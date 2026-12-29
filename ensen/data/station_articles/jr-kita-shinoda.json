@@ -20,6 +20,9 @@
       "sources": [
         {
           "source": "wp-hijiri-jinja"
+        },
+        {
+          "source": "bunka-hijiri-honden"
         }
       ]
     }

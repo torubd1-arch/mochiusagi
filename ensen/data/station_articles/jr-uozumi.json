@@ -23,6 +23,12 @@
         },
         {
           "source": "wp-miki-kassen"
+        },
+        {
+          "source": "hyogo-densetsu-term"
+        },
+        {
+          "source": "miki-tsukejiro"
         }
       ]
     },
@@ -35,6 +41,12 @@
         },
         {
           "source": "wp-miki-kassen"
+        },
+        {
+          "source": "hyogo-densetsu-term"
+        },
+        {
+          "source": "miki-tsukejiro"
         }
       ]
     }
