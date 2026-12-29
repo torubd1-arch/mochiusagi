@@ -1,6 +1,6 @@
 {
   "id": "subway-kyoto-shiyakusho-mae",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:subway-kyoto-shiyakusho-mae",
   "catchcopy": "「本能寺の変」の寺が、ここに引っ越した",
@@ -45,5 +45,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

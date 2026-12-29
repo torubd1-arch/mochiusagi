@@ -1,6 +1,6 @@
 {
   "id": "subway-karasuma-oike",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:subway-karasuma-oike",
   "catchcopy": "信長がほれこんだ庭と、息子の最期",
@@ -46,5 +46,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

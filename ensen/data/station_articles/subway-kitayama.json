@@ -1,6 +1,6 @@
 {
   "id": "subway-kitayama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:subway-kitayama",
   "catchcopy": "堀と「構」で町を守った、上賀茂の人々",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
