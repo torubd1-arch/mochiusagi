@@ -1,0 +1,40 @@
+{
+  "id": "sanyo-nishi-shimmachi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-nishi-shimmachi",
+  "catchcopy": "高山右近の港の城",
+  "body": [
+    {
+      "h": "右近の新しい城",
+      "p": "駅の西、明石川の河口の西側に{{castle:funage}}がありました。天正13年（1585）、高槻から移ってきた{{warlord:takayama-ukon}}が築き始めた城です。",
+      "sources": [
+        {
+          "source": "akashi-funage"
+        }
+      ]
+    },
+    {
+      "h": "その前の城",
+      "p": "右近より前、このあたりには三木城の別所氏の支城「林ノ城」があったとする説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-funage-jo"
+        }
+      ]
+    },
+    {
+      "h": "明石城に生まれ変わる",
+      "p": "元和6年（1620）、小笠原忠真は新しくできた明石城へ移りました。明石城の建物には、船上城と{{castle:miki}}の材料が使われたといいます。",
+      "sources": [
+        {
+          "source": "bunka-akashi-jo"
+        },
+        {
+          "source": "akashi-funage"
+        }
+      ]
+    }
+  ]
+}

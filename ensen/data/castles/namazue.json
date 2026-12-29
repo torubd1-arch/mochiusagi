@@ -1,0 +1,54 @@
+{
+  "id": "namazue",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "鯰江城",
+  "kana": "なまずえじょう",
+  "address": "滋賀県東近江市鯰江町",
+  "lat": 35.108833,
+  "lng": 136.242139,
+  "castle_type": "平城",
+  "abandoned": "天正元年（1573）",
+  "current_state": "住宅地になり、土塁の一部と石碑が残る。",
+  "remains": "土塁の一部",
+  "remains_exist": "一部あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "六角氏の家臣、鯰江氏の城。観音寺城を失った六角義治がここに入り、信長に抵抗した。「近江守護六角氏の最後の城」とされる。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-namazue-jo"
+        }
+      ]
+    },
+    {
+      "p": "城主の鯰江貞景は、堀を増やし、土塁を高くして備えた。天正元年（1573）9月、{{warlord:shibata-katsuie}}らの軍に攻められて落ちる。",
+      "sources": [
+        {
+          "source": "wp-namazue-jo"
+        }
+      ]
+    },
+    {
+      "p": "貞景の子の定春は豊臣秀吉に仕え、大阪に「鯰江」の地名を残したという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-namazue-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-namazue-jo"
+    }
+  ]
+}

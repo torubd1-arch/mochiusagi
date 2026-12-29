@@ -1,0 +1,17 @@
+{
+  "id": "mizukuchi-kawara",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "瓦が証明した、城の引っ越し",
+  "body": "{{castle:mizukuchi-okayama}}には、よその寺や城をこわして部材を運んだという記録がありました。発掘すると、矢川寺や大溝城と同じ瓦が見つかり、記録が正しかったことが分かりました。",
+  "refs": [
+    "castle:mizukuchi-okayama",
+    "warlord:natsuka-masaie"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "bunka-mizukuchi"
+    }
+  ]
+}

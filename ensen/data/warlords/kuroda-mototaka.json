@@ -1,0 +1,46 @@
+{
+  "id": "kuroda-mototaka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "黒田職隆",
+  "kana": "くろだもとたか",
+  "born": "大永4年（1524）",
+  "died": "天正13年（1585）",
+  "career": [
+    {
+      "p": "{{warlord:kuroda-yoshitaka}}（官兵衛）の父。御着城の{{warlord:kodera-masamoto}}に仕え、姫路城をあずかった。",
+      "sources": [
+        {
+          "source": "wp-kuroda-mototaka"
+        }
+      ]
+    },
+    {
+      "p": "官兵衛が有岡城に閉じこめられていた間、家臣たちは職隆の命令に従うと誓い、職隆は織田方に味方し続けた。",
+      "sources": [
+        {
+          "source": "wp-kuroda-mototaka"
+        }
+      ]
+    },
+    {
+      "p": "晩年は国府山城にいたとされ、天正13年（1585）に亡くなった。姫路市の妻鹿に廟所がある。",
+      "sources": [
+        {
+          "source": "himeji-mototaka"
+        },
+        {
+          "source": "wp-kuroda-mototaka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kuroda-mototaka"
+    },
+    {
+      "source": "himeji-mototaka"
+    }
+  ]
+}

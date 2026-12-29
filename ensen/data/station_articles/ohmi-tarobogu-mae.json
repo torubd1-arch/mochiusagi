@@ -1,0 +1,37 @@
+{
+  "id": "ohmi-tarobogu-mae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-tarobogu-mae",
+  "catchcopy": "戦に巻き込まれた天狗の山",
+  "body": [
+    {
+      "h": "岩山の神社",
+      "p": "駅の北にそびえる岩山の中腹に、{{spot:tarobogu}}があります。天狗の「太郎坊」が守ると伝わる神社です。",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ]
+    },
+    {
+      "h": "焼けた50あまりの建物",
+      "p": "永禄11年（1568）、すぐ北の{{castle:mitsukuri}}をめぐって信長と六角氏が戦うと、この社も巻き込まれました。社殿と50あまりの僧の住まいは、ほとんど焼けたといいます。",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ]
+    },
+    {
+      "h": "信長をねらった男",
+      "p": "荒れた太郎坊には、のちに信長を鉄砲でねらった杉谷善住坊が住んでいたという話もあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ]
+    }
+  ]
+}

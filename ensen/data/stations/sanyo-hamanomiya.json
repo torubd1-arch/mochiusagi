@@ -1,0 +1,16 @@
+{
+  "id": "sanyo-hamanomiya",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "浜の宮",
+  "kana": "はまのみや",
+  "lines": [
+    "line:sanyo-main"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "lat": 34.740835,
+  "lng": 134.833975,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国"
+}

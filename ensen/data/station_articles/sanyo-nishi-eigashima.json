@@ -1,0 +1,30 @@
+{
+  "id": "sanyo-nishi-eigashima",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-nishi-eigashima",
+  "catchcopy": "番屋と柵でふさがれた兵糧の道",
+  "body": [
+    {
+      "h": "海から来た兵糧",
+      "p": "駅の南、海の近くに{{castle:uozumi}}がありました。三木合戦のとき、毛利方の船が運んできた兵糧は、ここから三木城へ送られるはずでした。",
+      "sources": [
+        {
+          "source": "wp-uozumi-jo"
+        },
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "h": "届かない米",
+      "p": "織田方は、魚住と三木の間に番屋や堀、柵をならべ、道をふさぎます。天正7年（1579）、三木城の食べ物はどんどん足りなくなっていきました（{{battle:miki-kassen}}）。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    }
+  ]
+}

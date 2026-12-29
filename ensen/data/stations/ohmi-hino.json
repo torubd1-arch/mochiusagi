@@ -1,0 +1,17 @@
+{
+  "id": "ohmi-hino",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "日野",
+  "kana": "ひの",
+  "lines": [
+    "line:ohmi-main"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "日野町",
+  "lat": 35.01225,
+  "lng": 136.21946,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "信長の妻子を守った城"
+}

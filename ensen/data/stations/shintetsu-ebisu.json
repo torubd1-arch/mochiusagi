@@ -1,0 +1,17 @@
+{
+  "id": "shintetsu-ebisu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "恵比須",
+  "kana": "えびす",
+  "lines": [
+    "line:shintetsu-ao"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "三木市",
+  "lat": 34.797755,
+  "lng": 134.998575,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "秀吉が茶会を開いた本陣"
+}

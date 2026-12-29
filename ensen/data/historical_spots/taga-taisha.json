@@ -1,0 +1,37 @@
+{
+  "id": "taga-taisha",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "多賀大社",
+  "kana": "たがたいしゃ",
+  "kind": "神社",
+  "address": "滋賀県犬上郡多賀町多賀604",
+  "lat": 35.22556,
+  "lng": 136.29111,
+  "background": [
+    {
+      "p": "長生きの神として信じられてきた神社。明応3年（1494）には、{{warlord:rokkaku-takayori}}が境内に不動院という寺を建てた。",
+      "sources": [
+        {
+          "source": "wp-taga-taisha"
+        }
+      ]
+    },
+    {
+      "p": "天正16年（1588）、{{warlord:toyotomi-hideyoshi}}は母の大政所の延命を祈り、米1万石をおさめた。「3年、それがだめなら2年、せめて30日でも」と願ったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-taga-taisha"
+        }
+      ]
+    }
+  ],
+  "visible_now": "奥書院の庭園（国の名勝）・太閤橋（寛永15年〈1638〉）・天文24年（1555）の銘がある鐘",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-taga-taisha"
+    }
+  ]
+}

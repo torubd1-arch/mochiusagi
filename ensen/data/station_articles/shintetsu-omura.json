@@ -1,0 +1,39 @@
+{
+  "id": "shintetsu-omura",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:shintetsu-omura",
+  "catchcopy": "兵糧をめぐる最後の決戦",
+  "body": [
+    {
+      "h": "城の外へ打って出る",
+      "p": "天正7年（1579）9月10日、毛利方は食べ物の尽きかけた三木城へ兵糧を入れようと、平田・大村のあたりをおそいました。城からも別所方が打って出ます。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "h": "届かなかった兵糧",
+      "p": "平田の陣を守っていた織田方の谷大膳（衛好）は、討ち死にしました。しかし別所方も秀吉の反撃を受け、多くの武将を失います。兵糧は城に届きませんでした。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        },
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "h": "せばまる包囲",
+      "p": "このあと、秀吉は付城をさらに城の近くへ寄せました。毛利方が大がかりに兵糧を運ぶことは、もうありませんでした（{{battle:miki-kassen}}）。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    }
+  ]
+}

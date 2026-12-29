@@ -1,0 +1,16 @@
+{
+  "id": "shintetsu-flower-town",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "フラワータウン",
+  "kana": "ふらわーたうん",
+  "lines": [
+    "line:shintetsu-sanda"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "三田市",
+  "lat": 34.885503,
+  "lng": 135.202417,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

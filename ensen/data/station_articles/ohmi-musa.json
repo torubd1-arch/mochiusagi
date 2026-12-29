@@ -1,0 +1,31 @@
+{
+  "id": "ohmi-musa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-musa",
+  "catchcopy": "柴田勝家と「瓶割」の城",
+  "body": [
+    {
+      "h": "勝家がまかされた城",
+      "p": "駅の南の山に、{{castle:chokoji}}がありました。もとは六角氏の支城です。信長が攻め落とし、{{warlord:shibata-katsuie}}を城主にしました。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "水がめを割る",
+      "p": "城を囲まれて水が足りなくなったとき、勝家は残りの水がめを割り、兵に覚悟を決めさせたといいます。この話から「瓶割山城」ともよばれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-chokoji-jo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "taiko-yudono",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "太閤の湯殿館（湯山御殿跡）",
+  "kana": "たいこうのゆどのかん（ゆのやまごてんあと）",
+  "kind": "その他",
+  "address": "兵庫県神戸市北区有馬町",
+  "lat": 34.798056,
+  "lng": 135.2475,
+  "background": [
+    {
+      "p": "{{warlord:toyotomi-hideyoshi}}が有馬に建てた「湯山御殿」の、湯船のあとを公開している。",
+      "sources": [
+        {
+          "source": "kobe-arima"
+        },
+        {
+          "source": "wp-arima-onsen"
+        }
+      ]
+    },
+    {
+      "p": "秀吉は、戦乱や火事で衰えた有馬を立て直した。人生の節目ごとに湯治に訪れ、その数は9回にのぼるという。",
+      "sources": [
+        {
+          "source": "kobe-arima"
+        },
+        {
+          "source": "wp-arima-onsen"
+        }
+      ]
+    }
+  ],
+  "visible_now": "岩風呂の遺構・出土品（開館日は確かめてから）",
+  "visitable": true,
+  "notes": "座標はおよその位置（有馬温泉の中心部）。",
+  "sources": [
+    {
+      "source": "kobe-arima"
+    },
+    {
+      "source": "wp-arima-onsen"
+    }
+  ]
+}

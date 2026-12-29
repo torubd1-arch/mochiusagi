@@ -1,0 +1,17 @@
+{
+  "id": "ohmi-taga-taisha-mae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "多賀大社前",
+  "kana": "たがたいしゃまえ",
+  "lines": [
+    "line:ohmi-taga"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "多賀町",
+  "lat": 35.226422,
+  "lng": 136.28413,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "秀吉が母の長生きを願った社"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "sanyo-mega",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-mega",
+  "catchcopy": "官兵衛の父が眠る町",
+  "body": [
+    {
+      "h": "父の城、父の墓",
+      "p": "妻鹿には、{{warlord:kuroda-yoshitaka}}（官兵衛）の父、{{warlord:kuroda-mototaka}}の廟所があります。その北約800mの山が、職隆が晩年にいたとされる国府山城の跡です。",
+      "sources": [
+        {
+          "source": "himeji-mototaka"
+        }
+      ]
+    },
+    {
+      "h": "姫路城をゆずる",
+      "p": "天正8年（1580）、官兵衛は姫路城を{{warlord:toyotomi-hideyoshi}}に差し出し、自分は国府山城へ移りました。翌年、秀吉は姫路城に三重の天守を築きます。",
+      "sources": [
+        {
+          "source": "rekihaku-himeji-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "200年後に見つかった墓",
+      "p": "職隆の墓は長く忘れられていました。天明3年（1783）に見つかり、福岡藩の役人が確かめて、翌年に廟が整えられました。",
+      "sources": [
+        {
+          "source": "himeji-mototaka"
+        },
+        {
+          "source": "wp-kuroda-mototaka"
+        }
+      ]
+    }
+  ]
+}

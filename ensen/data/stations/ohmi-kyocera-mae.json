@@ -1,0 +1,16 @@
+{
+  "id": "ohmi-kyocera-mae",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "京セラ前",
+  "kana": "きょうせらまえ",
+  "lines": [
+    "line:ohmi-main"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "東近江市",
+  "lat": 35.07484,
+  "lng": 136.180405,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "shintetsu-sanda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "三田線・公園都市線",
+  "company": "神戸電鉄",
+  "company_id": "shintetsu",
+  "color": "#3d8b5a",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:shintetsu-arimaguchi",
+    "station:shintetsu-gosha",
+    "station:shintetsu-okaba",
+    "station:shintetsu-taoji",
+    "station:shintetsu-niro",
+    "station:shintetsu-dojo-minamiguchi",
+    "station:shintetsu-dojo",
+    "station:shintetsu-yokoyama",
+    "station:shintetsu-sandahommachi",
+    "station:shintetsu-sanda",
+    "station:shintetsu-flower-town",
+    "station:shintetsu-minami-woody-town",
+    "station:shintetsu-woody-town-chuo"
+  ],
+  "data_source": "神戸電鉄 三田線の有馬口〜三田と、公園都市線の横山〜ウッディタウン中央の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

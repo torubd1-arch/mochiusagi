@@ -1,0 +1,45 @@
+{
+  "id": "sanyo-kameyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-kameyama",
+  "catchcopy": "英賀から引っ越してきた御坊",
+  "body": [
+    {
+      "h": "播磨門徒の中心",
+      "p": "駅のすぐそばに{{spot:kameyama-hontokuji}}があります。播磨の浄土真宗の中心だった寺で、もとは海辺の英賀にありました。",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        },
+        {
+          "source": "rekihaku-honganji"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の命令で",
+      "p": "天正8年（1580）、{{castle:aga}}を攻めた{{warlord:toyotomi-hideyoshi}}は、寺をこの場所へ移させます。英賀は、本願寺に味方して信長と戦った町でした。",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        },
+        {
+          "source": "wp-miki-michiaki"
+        }
+      ]
+    },
+    {
+      "h": "二つの本徳寺",
+      "p": "江戸時代に東西の本願寺が分かれると、東本願寺の側は姫路の船場に別の本徳寺を建てました。",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        },
+        {
+          "source": "rekihaku-honganji"
+        }
+      ]
+    }
+  ]
+}

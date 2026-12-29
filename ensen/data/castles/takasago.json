@@ -1,0 +1,43 @@
+{
+  "id": "takasago",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "高砂城",
+  "kana": "たかさごじょう",
+  "address": "兵庫県高砂市高砂町東宮町（高砂神社付近）",
+  "lat": 34.743806,
+  "lng": 134.803556,
+  "castle_type": "不明",
+  "abandoned": "元和元年（1615）",
+  "current_state": "池田氏が城を築いた場所は、高砂神社になっている。",
+  "remains": "目立つ跡は確認できていない",
+  "remains_exist": "不明",
+  "lords": [],
+  "role": [
+    {
+      "p": "三木合戦で別所方についた、加古川の河口の城。毛利方の船が運んできた兵糧を陸揚げし、川や山の道を通って三木城へ送った。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "慶長6年（1601）、姫路城主の{{warlord:ikeda-terumasa}}は、高砂神社の敷地に新しい城を築くことを決め、神社を移した。城は元和元年（1615）の一国一城令で廃城になり、神社は元の場所へもどった。",
+      "sources": [
+        {
+          "source": "wp-takasago-jinja"
+        }
+      ]
+    }
+  ],
+  "notes": "三木合戦のときの城の正確な場所は確認できていない。座標は、池田氏の城が築かれた高砂神社の位置。",
+  "sources": [
+    {
+      "source": "wp-miki-kassen"
+    },
+    {
+      "source": "wp-takasago-jinja"
+    }
+  ]
+}

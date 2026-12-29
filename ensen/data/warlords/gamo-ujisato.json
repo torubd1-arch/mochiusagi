@@ -1,0 +1,47 @@
+{
+  "id": "gamo-ujisato",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "蒲生氏郷",
+  "kana": "がもううじさと",
+  "born": "弘治2年（1556）",
+  "died": "文禄4年（1595）",
+  "career": [
+    {
+      "p": "蒲生賢秀の子。信長の人質となったが気に入られ、信長の娘を妻にむかえた。",
+      "sources": [
+        {
+          "source": "wp-gamo-ujisato"
+        }
+      ]
+    },
+    {
+      "p": "「目の輝きがふつうの者とちがう。わが婿にしよう」と、信長が初めて会ったときに言ったと『蒲生氏郷記』が伝える。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-gamo-ujisato"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）に日野から伊勢の松ヶ島12万石へ移り、のちに会津92万石の大名となった。キリシタンで、千利休の弟子でもあった。",
+      "sources": [
+        {
+          "source": "wp-hino-jo"
+        },
+        {
+          "source": "wp-gamo-ujisato"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-gamo-ujisato"
+    },
+    {
+      "source": "wp-hino-jo"
+    }
+  ]
+}

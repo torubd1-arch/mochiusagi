@@ -1,0 +1,37 @@
+{
+  "id": "ohmi-taga-taisha-mae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-taga-taisha-mae",
+  "catchcopy": "秀吉が母の長生きを願った社",
+  "body": [
+    {
+      "h": "せめて30日でも",
+      "p": "駅の東に{{spot:taga-taisha}}があります。天正16年（1588）、{{warlord:toyotomi-hideyoshi}}は病気の母のため、「3年、それがだめなら2年、せめて30日でも」と延命を祈り、米1万石をおさめたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-taga-taisha"
+        }
+      ]
+    },
+    {
+      "h": "太閤橋の年",
+      "p": "境内の「太閤橋」は、秀吉の名でよばれていますが、寛永15年（1638）につくられたものです。",
+      "sources": [
+        {
+          "source": "wp-taga-taisha"
+        }
+      ]
+    },
+    {
+      "h": "二度焼かれた敏満寺",
+      "p": "駅の南には、敏満寺という大きな寺がありました。永禄5年（1562）に{{warlord:azai-nagamasa}}に攻められ、120もあったという僧の住まいの多くが焼けます。元亀3年（1572）には信長にも攻められ、残った建物もすべて失いました。発掘では、土塁や空堀など、城のような備えも見つかっています。",
+      "sources": [
+        {
+          "source": "shiga-course2"
+        }
+      ]
+    }
+  ]
+}

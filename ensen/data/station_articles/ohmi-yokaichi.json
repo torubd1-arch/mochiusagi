@@ -1,0 +1,42 @@
+{
+  "id": "ohmi-yokaichi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-yokaichi",
+  "catchcopy": "六角氏、最後の城へ",
+  "body": [
+    {
+      "h": "愛知川のがけの城",
+      "p": "観音寺城を失った六角義治は、あきらめませんでした。駅の東約4kmの{{castle:namazue}}に入り、信長と戦い続けます。愛知川のがけを利用した城でした。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-namazue-jo"
+        }
+      ]
+    },
+    {
+      "h": "焼かれた「地上の天国」",
+      "p": "近くの百済寺も義治に味方したため、信長に焼き討ちされます。宣教師フロイスが「地上の天国」とたたえた大きな寺でした。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "shiga-course2"
+        }
+      ]
+    },
+    {
+      "h": "大阪に残った名前",
+      "p": "天正元年（1573）9月、鯰江城は{{warlord:shibata-katsuie}}らに攻められて落ちました。城の名は、城主の子が移り住んだという大阪の「鯰江」にも残っています。",
+      "sources": [
+        {
+          "source": "wp-namazue-jo"
+        }
+      ]
+    }
+  ]
+}

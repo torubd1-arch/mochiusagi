@@ -1,0 +1,16 @@
+{
+  "id": "sanyo-fujie",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "藤江",
+  "kana": "ふじえ",
+  "lines": [
+    "line:sanyo-main"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "明石市",
+  "lat": 34.663395,
+  "lng": 134.947595,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国"
+}

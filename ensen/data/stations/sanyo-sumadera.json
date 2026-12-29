@@ -1,0 +1,16 @@
+{
+  "id": "sanyo-sumadera",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "須磨寺",
+  "kana": "すまでら",
+  "lines": [
+    "line:sanyo-main"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市須磨区",
+  "lat": 34.646025,
+  "lng": 135.11624,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国"
+}

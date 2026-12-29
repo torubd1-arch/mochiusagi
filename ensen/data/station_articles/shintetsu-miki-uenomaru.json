@@ -1,0 +1,51 @@
+{
+  "id": "shintetsu-miki-uenomaru",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:shintetsu-miki-uenomaru",
+  "catchcopy": "「干し殺し」の三木城",
+  "body": [
+    {
+      "h": "囲まれた城",
+      "p": "駅のそばの台地が{{castle:miki}}の跡です。天正6年（1578）、城主の{{warlord:bessho-nagaharu}}は織田信長から離れ、{{warlord:toyotomi-hideyoshi}}の大軍に囲まれました。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        },
+        {
+          "source": "miki-koho-shiro"
+        }
+      ]
+    },
+    {
+      "h": "届かない食べ物",
+      "p": "秀吉は力で攻めず、周りに付城を築いて食べ物の道を断ちます。餓死した人は数千人にのぼり、「三木の干し殺し」とよばれました。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "h": "長治の決断",
+      "p": "天正8年（1580）1月17日、長治は城兵の命を助けることを条件に、一族とともに自害します。1年10か月の籠城でした。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "h": "上の丸公園",
+      "p": "本丸の跡は上の丸公園になっていて、長治の辞世の歌の碑があります。",
+      "sources": [
+        {
+          "source": "wp-miki-jo"
+        },
+        {
+          "source": "miki-koho-bessho"
+        }
+      ]
+    }
+  ]
+}

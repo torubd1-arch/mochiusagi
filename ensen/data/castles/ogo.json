@@ -1,0 +1,91 @@
+{
+  "id": "ogo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "淡河城",
+  "kana": "おうごじょう",
+  "address": "兵庫県神戸市北区淡河町淡河",
+  "lat": 34.812361,
+  "lng": 135.09611,
+  "castle_type": "平山城",
+  "abandoned": "元和元年（1615）",
+  "current_state": "本丸の跡が公園になっている。",
+  "remains": "本丸跡・堀",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "淡河定範（弾正）",
+      "to": 1579,
+      "period": "〜天正7年（1579）",
+      "sources": [
+        {
+          "source": "wp-ogo-jo"
+        }
+      ]
+    },
+    {
+      "name": "有馬則頼",
+      "from": 1579,
+      "to": 1601,
+      "period": "天正7年（1579）ごろ〜慶長6年（1601）",
+      "sources": [
+        {
+          "source": "wp-ogo-jo"
+        },
+        {
+          "source": "wp-arima-noriyori"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "別所氏についた淡河氏の城。海から三木城へ兵糧を運ぶ道の、大切な中継地だった。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        },
+        {
+          "source": "wp-ogo-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正7年（1579）、織田方に攻められて城を明けわたす。その後、{{warlord:toyotomi-hideyoshi}}に従った有馬則頼が城主になった。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        },
+        {
+          "source": "wp-ogo-jo"
+        }
+      ]
+    },
+    {
+      "p": "城主の淡河定範（弾正）は、雌の馬を放って敵の馬を混乱させ、{{warlord:toyotomi-hidenaga}}の軍を破ったと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "miki-koho-toyotomi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kobe-yamajiro"
+    },
+    {
+      "source": "wp-ogo-jo"
+    },
+    {
+      "source": "miki-tsukejiro"
+    },
+    {
+      "source": "miki-koho-toyotomi"
+    },
+    {
+      "source": "wp-arima-noriyori"
+    }
+  ]
+}

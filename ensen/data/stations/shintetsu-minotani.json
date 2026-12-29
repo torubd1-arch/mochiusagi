@@ -1,0 +1,17 @@
+{
+  "id": "shintetsu-minotani",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "箕谷",
+  "kana": "みのたに",
+  "lines": [
+    "line:shintetsu-arima"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神戸市北区",
+  "lat": 34.756905,
+  "lng": 135.155755,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "焼かれた山の寺、丹生山"
+}

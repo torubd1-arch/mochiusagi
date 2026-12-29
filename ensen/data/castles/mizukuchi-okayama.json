@@ -1,0 +1,105 @@
+{
+  "id": "mizukuchi-okayama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "水口岡山城",
+  "kana": "みなくちおかやまじょう",
+  "address": "滋賀県甲賀市水口町水口（古城山）",
+  "lat": 34.970111,
+  "lng": 136.180944,
+  "castle_type": "山城",
+  "built": "天正13年（1585）",
+  "builder": "中村一氏",
+  "current_state": "国の史跡。古城山の山中に跡が残る。",
+  "remains": "石垣・曲輪",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:nakamura-kazuuji",
+      "from": 1585,
+      "to": 1590,
+      "period": "天正13年（1585）〜天正18年（1590）",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "wp-mizukuchi-okayama"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:masuda-nagamori",
+      "from": 1590,
+      "to": 1595,
+      "period": "天正18年（1590）〜文禄4年（1595）",
+      "sources": [
+        {
+          "source": "wp-mizukuchi-okayama"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:natsuka-masaie",
+      "from": 1595,
+      "to": 1600,
+      "period": "文禄4年（1595）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "wp-mizukuchi-okayama"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正13年（1585）、豊臣秀吉の命令で{{warlord:nakamura-kazuuji}}が築いた。甲賀を直接治め、東国をおさえるための城とみられる。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "一氏のあとは、{{warlord:masuda-nagamori}}、{{warlord:natsuka-masaie}}と、豊臣政権の奉行が続けて城主になった。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "wp-mizukuchi-okayama"
+        }
+      ]
+    },
+    {
+      "p": "矢川寺の建物をこわして運び、のちには大溝城の天守も解体して使った。文献にあるこの話は、両方の場所と同じ瓦が出土して裏付けられた。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いで正家が西軍についたため、城は東軍に接収され、その後しばらくして廃城になった。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "bunka-mizukuchi"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-mizukuchi-okayama"
+    }
+  ]
+}

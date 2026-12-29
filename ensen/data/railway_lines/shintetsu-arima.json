@@ -1,0 +1,31 @@
+{
+  "id": "shintetsu-arima",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "神戸電鉄有馬線",
+  "company": "神戸電鉄",
+  "company_id": "shintetsu",
+  "color": "#b0483a",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:shintetsu-shinkaichi",
+    "station:shintetsu-minatogawa",
+    "station:shintetsu-nagata",
+    "station:shintetsu-maruyama",
+    "station:shintetsu-hiyodorigoe",
+    "station:shintetsu-suzurandai",
+    "station:shintetsu-kita-suzurandai",
+    "station:shintetsu-yamanomachi",
+    "station:shintetsu-minotani",
+    "station:shintetsu-tanigami",
+    "station:shintetsu-hanayama",
+    "station:shintetsu-oike",
+    "station:shintetsu-rokko",
+    "station:shintetsu-karatodai",
+    "station:shintetsu-arimaguchi",
+    "station:shintetsu-arima-onsen"
+  ],
+  "data_source": "神戸電鉄 有馬線と、直通する神戸高速線の新開地〜有馬温泉の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}
