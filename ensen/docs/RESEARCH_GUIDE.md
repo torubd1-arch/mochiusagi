@@ -27,7 +27,7 @@
 7. **出典と記述を照合する**：本文の段落ごとに、出典のどこに書いてあるか（`locator`）を確認する。確認できない文は削るか、推測・伝承と明記する。
 8. **検証する**：`npm run validate` → `npm test`。
 9. **レビュー待ちで保存する**：`status: "review"`。`npm run preview` で `.preview/` を作り、見た目も確認する。調査メモを `research/notes/` に残す。
-10. **照合して公開する**：`ensen/CLAUDE.md` の「公開の方針」どおり照合し、`npm run approve -- <参照...> --by "AI照合（人の確認なし）"` → `npm run build` → コミット。
+10. **承認後に公開する**：利用者が承認したら `npm run approve -- <参照...> --by <名前>` → `npm run build` → コミット。
 
 ## 2. 調べ方
 
