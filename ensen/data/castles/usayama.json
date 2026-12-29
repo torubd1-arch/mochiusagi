@@ -1,0 +1,77 @@
+{
+  "id": "usayama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "宇佐山城",
+  "kana": "うさやまじょう",
+  "address": "滋賀県大津市（近江神宮の背後、宇佐山の山頂）",
+  "lat": 35.033749,
+  "lng": 135.846608,
+  "castle_type": "山城",
+  "built": "元亀元年（1570）",
+  "builder": "森可成",
+  "aliases": [
+    "志賀山城"
+  ],
+  "current_state": "山頂に放送局の中継塔が建つ。",
+  "remains": "石垣",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:mori-yoshinari",
+      "faction": "faction:oda",
+      "from": 1570,
+      "to": 1570,
+      "period": "元亀元年（1570）",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "京都と大津を結ぶ山中越と逢坂越の、二つの道を守るために織田信長が築かせた山城。森可成が元亀元年（1570）に築き、最初の城主になった。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "rekihaku-069"
+        }
+      ]
+    },
+    {
+      "p": "同じ年、浅井・朝倉の軍との戦いで森可成が討ち死にした。最後の城主は明智光秀と伝えられる。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "otsu-usayama-gojoin"
+        }
+      ]
+    },
+    {
+      "p": "標高336mの山頂に本丸・二の丸・三の丸があり、背の高い石垣が所々に残る。琵琶湖と湖西の平野を一望できる。",
+      "sources": [
+        {
+          "source": "rekihaku-069"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は宇佐山の山頂。",
+  "sources": [
+    {
+      "source": "otsu-rekibun-3"
+    },
+    {
+      "source": "rekihaku-069"
+    },
+    {
+      "source": "otsu-usayama-gojoin"
+    }
+  ]
+}

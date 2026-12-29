@@ -1,0 +1,18 @@
+{
+  "id": "shakado-miidera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "比叡山でいちばん古い建物は、三井寺から来た",
+  "body": "延暦寺に残る建物でいちばん古いのは西塔の釈迦堂。もとは三井寺の金堂で、豊臣秀吉が文禄4年（1595）に移させた。",
+  "refs": [
+    "spot:enryakuji",
+    "spot:miidera",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "enryakuji-saito"
+    }
+  ]
+}

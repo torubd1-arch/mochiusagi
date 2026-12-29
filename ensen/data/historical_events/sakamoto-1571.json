@@ -1,0 +1,19 @@
+{
+  "id": "sakamoto-1571",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1571,
+  "date_text": "元亀2年（1571）12月",
+  "title": "坂本城を築き始める",
+  "description": "明智光秀が比叡山の木を切り出し、坂本城を築き始めた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:sakamoto",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "otsu-sakamoto-leaf"
+    }
+  ]
+}

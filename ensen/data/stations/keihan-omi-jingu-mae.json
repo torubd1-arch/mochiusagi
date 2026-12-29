@@ -1,0 +1,17 @@
+{
+  "id": "keihan-omi-jingu-mae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "近江神宮前",
+  "kana": "おうみじんぐうまえ",
+  "lines": [
+    "line:keihan-ishiyama-sakamoto"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 35.027565,
+  "lng": 135.85574,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "信長の道を守って死んだ、森可成の山城"
+}

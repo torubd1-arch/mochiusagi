@@ -1,0 +1,46 @@
+{
+  "id": "osaka-no-seki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "逢坂の関跡",
+  "kana": "おうさかのせきあと",
+  "kind": "旧街道",
+  "address": "滋賀県大津市大谷町",
+  "lat": 34.99511,
+  "lng": 135.85498,
+  "background": [
+    {
+      "p": "都と東国を結ぶ東海道の関所の跡。古代から交通の要所で、戦国時代にも、京都と大津を結ぶ「逢坂越」は軍勢の通り道になった。",
+      "sources": [
+        {
+          "source": "rekihaku-103"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）9月、関ヶ原へ向かう西軍の毛利勢1万5000は、逢坂越で大津城を囲んだ。",
+      "sources": [
+        {
+          "source": "rekihaku-rekishi4"
+        }
+      ]
+    }
+  ],
+  "visible_now": "関跡の碑。",
+  "visitable": true,
+  "notes": "座標は大谷町の番地の位置で、碑とは少しずれることがある。",
+  "sources": [
+    {
+      "source": "rekihaku-103"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    },
+    {
+      "source": "rekihaku-rekishi4"
+    }
+  ]
+}

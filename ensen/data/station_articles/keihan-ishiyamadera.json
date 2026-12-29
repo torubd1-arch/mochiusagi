@@ -1,0 +1,39 @@
+{
+  "id": "keihan-ishiyamadera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-ishiyamadera",
+  "catchcopy": "将軍義昭が陣を置き、淀殿がよみがえらせた寺",
+  "body": [
+    {
+      "h": "武将が陣を置く寺",
+      "p": "瀬田川に沿って歩くと{{spot:ishiyamadera}}に着きます。京都へ上る道の要所にあるため、たびたび武将の陣に使われました。",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ]
+    },
+    {
+      "h": "義昭と信長の戦い",
+      "p": "天正元年（1573）、{{warlord:ashikaga-yoshiaki}}は{{warlord:oda-nobunaga}}と争い、この寺を陣地にしました。多くの堂が戦いの火で焼け、寺の領地五千石も信長に取り上げられます。それでも、本堂・多宝塔・鐘楼は焼け残りました。",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ]
+    },
+    {
+      "h": "淀殿の寄進",
+      "p": "寺をよみがえらせたのは{{warlord:yodo-dono}}です。慶長年間に寄進をして、大がかりな修復と再建が行われました。いまの石山寺の姿は、このときにできたものです。本堂の礼堂は慶長7年（1602）の建築です。",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        },
+        {
+          "source": "ishiyamadera-precincts"
+        }
+      ]
+    }
+  ]
+}

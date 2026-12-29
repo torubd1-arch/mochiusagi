@@ -1,0 +1,23 @@
+{
+  "id": "sakamoto-1582",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月",
+  "title": "坂本城が焼ける",
+  "description": "山崎の戦いのあと、明智秀満が光秀の妻子とともに城に火を放ち、自害した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:sakamoto",
+    "warlord:akechi-hidemitsu",
+    "battle:yamazaki"
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "otsu-sakamoto-leaf"
+    }
+  ]
+}

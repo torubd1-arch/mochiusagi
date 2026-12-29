@@ -1,0 +1,38 @@
+{
+  "id": "seianji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "盛安寺",
+  "kana": "せいあんじ",
+  "kind": "寺院",
+  "address": "滋賀県大津市坂本一丁目17",
+  "lat": 35.058304,
+  "lng": 135.868134,
+  "background": [
+    {
+      "p": "室町時代の文明年間（1469〜87）に、越前の大名・朝倉氏の家臣の杉若盛安が建て直したという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "rekihaku-048"
+        }
+      ]
+    },
+    {
+      "p": "客殿は、伏見城の建物の部材を使ったものという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "rekihaku-048"
+        }
+      ]
+    }
+  ],
+  "visible_now": "客殿（重要文化財）と庭園。拝観には事前の連絡が必要。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "rekihaku-048"
+    }
+  ]
+}

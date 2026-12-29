@@ -1,0 +1,49 @@
+{
+  "id": "seta",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "瀬田城",
+  "kana": "せたじょう",
+  "address": "滋賀県大津市瀬田二丁目",
+  "lat": 34.971039,
+  "lng": 135.907806,
+  "castle_type": "平城",
+  "current_state": "市街地",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:yamaoka-kagetaka",
+      "faction": "faction:oda",
+      "period": "天正10年（1582）ごろ",
+      "sources": [
+        {
+          "source": "rekihaku-161"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "室町時代に、甲賀郡出身の山岡氏が築いた城。瀬田の唐橋のすぐそばにあり、京都への入口をおさえていた。",
+      "sources": [
+        {
+          "source": "rekihaku-161"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）、城主の山岡景隆は、安土城へ向かう明智光秀を止めるために瀬田橋を焼き落とした。『太閤記』に見える話である。",
+      "sources": [
+        {
+          "source": "rekihaku-161"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は瀬田二丁目の中心で、おおよその位置。",
+  "sources": [
+    {
+      "source": "rekihaku-161"
+    }
+  ]
+}

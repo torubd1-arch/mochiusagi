@@ -1,0 +1,17 @@
+{
+  "id": "keihan-ishiyamadera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "石山寺",
+  "kana": "いしやまでら",
+  "lines": [
+    "line:keihan-ishiyama-sakamoto"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 34.9673,
+  "lng": 135.903435,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "将軍義昭が陣を置き、淀殿がよみがえらせた寺"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "keihan-ano",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-ano",
+  "catchcopy": "天下の城を支えた、石積みの里",
+  "body": [
+    {
+      "h": "穴太衆のふるさと",
+      "p": "穴太は、石垣づくりの職人「穴太衆」のふるさとです。もとは延暦寺の工事を受け持っていましたが、{{warlord:oda-nobunaga}}の安土城をはじめ、各地の城の石垣を築くようになりました。",
+      "sources": [
+        {
+          "source": "rekihaku-050"
+        }
+      ]
+    },
+    {
+      "h": "自然の石を積む",
+      "p": "形を整えない自然の石を、そのまま巧みに積み上げるのが特徴です。じょうぶなことから城に向いていました。坂本の町に並ぶ石垣で、いまもその技を見られます。",
+      "sources": [
+        {
+          "source": "rekihaku-050"
+        }
+      ]
+    },
+    {
+      "h": "古墳の上の砦",
+      "p": "西の山の頂には{{castle:tsubokasayama}}があります。{{battle:shiga-no-jin}}で浅井・朝倉の軍が立てこもった砦で、4世紀ごろの古墳の上に造られていました。",
+      "sources": [
+        {
+          "source": "rekihaku-049"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "朝倉の家臣の寺",
+      "p": "駅の北には{{spot:seianji}}があります。朝倉氏の家臣が建て直したといい、客殿は伏見城の部材を使ったものと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "rekihaku-048"
+        }
+      ]
+    }
+  ]
+}

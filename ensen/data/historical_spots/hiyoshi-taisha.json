@@ -1,0 +1,43 @@
+{
+  "id": "hiyoshi-taisha",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "日吉大社",
+  "kana": "ひよしたいしゃ",
+  "kind": "神社",
+  "address": "滋賀県大津市坂本五丁目1-1",
+  "lat": 35.071711,
+  "lng": 135.859741,
+  "background": [
+    {
+      "p": "全国の日吉・日枝・山王神社の総本社。元亀2年（1571）の比叡山焼き討ちで社はことごとく焼けた。",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉が復興に力をつくした。幼名の「日吉丸」と「猿」のあだ名から、猿を神の使いとするこの社を特別に思ったためという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        }
+      ]
+    }
+  ],
+  "visible_now": "国宝の東本宮本殿、大宮川にかかる石の橋など。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "shiga-guide1"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "keihan-otani",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-otani",
+  "catchcopy": "大津城を囲む大軍が通った、逢坂の道",
+  "body": [
+    {
+      "h": "都を守る関所",
+      "p": "大谷駅は、京都と大津を分ける逢坂山の峠にあります。{{spot:osaka-no-seki}}の碑が近くに建ち、古代には都を守る関所がありました。",
+      "sources": [
+        {
+          "source": "rekihaku-103"
+        }
+      ]
+    },
+    {
+      "h": "信長が守らせた二つの道",
+      "p": "{{warlord:oda-nobunaga}}は、この逢坂越と、北の山中越の二つの道を守るために{{castle:usayama}}を築かせました。峠をおさえることは、京都への出入りをおさえることだったのです。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "西軍が越えた峠",
+      "p": "慶長5年（1600）9月、関ヶ原へ向かう西軍の毛利勢1万5000は、逢坂越で{{castle:otsu}}を囲みました（{{battle:otsu-jo}}）。",
+      "sources": [
+        {
+          "source": "rekihaku-rekishi4"
+        }
+      ]
+    }
+  ]
+}

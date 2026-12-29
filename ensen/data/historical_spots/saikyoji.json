@@ -1,0 +1,57 @@
+{
+  "id": "saikyoji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "西教寺",
+  "kana": "さいきょうじ",
+  "kind": "寺院",
+  "address": "滋賀県大津市坂本五丁目13-1",
+  "lat": 35.081462,
+  "lng": 135.864073,
+  "background": [
+    {
+      "p": "天台真盛宗の総本山。元亀2年（1571）の焼き討ちで焼けたあと、明智光秀が復興を助け、仮の本堂や鐘楼を建て直した。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "mlit-saikyoji"
+        }
+      ]
+    },
+    {
+      "p": "元亀4年（1573）、光秀は今堅田の戦いで討ち死にした家臣をとむらうため、寺に米を寄進した。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ]
+    },
+    {
+      "p": "総門は、光秀が坂本城の城門を寄進したものと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "visible_now": "光秀と妻の墓、坂本城から移したと伝わる総門など。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "mlit-saikyoji"
+    },
+    {
+      "source": "otsu-sakamoto-leaf"
+    }
+  ]
+}

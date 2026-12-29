@@ -1,0 +1,17 @@
+{
+  "id": "mitsunari-icho",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "三成がつながれたイチョウ",
+  "body": "大津市の和田神社には、関ヶ原の戦いに敗れた石田三成がつながれたというイチョウの木がある。",
+  "refs": [
+    "spot:wada-jinja",
+    "warlord:ishida-mitsunari"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "rekihaku-127"
+    }
+  ]
+}

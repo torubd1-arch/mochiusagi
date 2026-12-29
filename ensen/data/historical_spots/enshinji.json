@@ -1,0 +1,28 @@
+{
+  "id": "enshinji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "縁心寺",
+  "kana": "えんしんじ",
+  "kind": "寺院",
+  "address": "滋賀県大津市丸の内町7",
+  "lat": 34.99633,
+  "lng": 135.893295,
+  "background": [
+    {
+      "p": "膳所城の初代城主の戸田一西が、慶長7年（1602）に創建した。のちに膳所藩主の本多家の菩提寺になった。",
+      "sources": [
+        {
+          "source": "rekihaku-128"
+        }
+      ]
+    }
+  ],
+  "visible_now": "戸田一西と、本多家代々の墓。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "rekihaku-128"
+    }
+  ]
+}

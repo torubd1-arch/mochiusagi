@@ -1,0 +1,48 @@
+{
+  "id": "keihan-hamaotsu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-hamaotsu",
+  "catchcopy": "百艘の船を集めた、湖の港の城",
+  "body": [
+    {
+      "h": "町ごと引っ越した城",
+      "p": "駅の湖側、バスターミナルのあたりが{{castle:otsu}}の本丸の跡です。天正14年（1586）ごろ、{{warlord:toyotomi-hideyoshi}}の家臣の{{warlord:asano-nagamasa}}が、坂本城を廃して築きました。坂本から城下町も移され、いまも両方に同じ町名が残っています。",
+      "sources": [
+        {
+          "source": "rekihaku-114"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "大津百艘船",
+      "p": "長政は、坂本や堅田などの港から百艘の船を集め、「大津百艘船」をつくりました。大津から荷物や旅人を運ぶ仕事を独り占めできる代わりに、城主の用を務めます。そのあとの城主たちも、この約束を守りました。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原のあと、家康が入る",
+      "p": "慶長5年（1600）、城主の{{warlord:kyogoku-takatsugu}}が西軍の大軍をここで食い止めました。勝った{{warlord:tokugawa-ieyasu}}は大津城に入り、戦いの後始末をしています。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "城から港町へ",
+      "p": "城はまもなく膳所城に役目をゆずりました。江戸時代には、本丸の跡が幕府の代官所と米蔵に、堀が荷揚げ場になり、「大津百町」とよばれる大きな町が育ちます。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    }
+  ]
+}

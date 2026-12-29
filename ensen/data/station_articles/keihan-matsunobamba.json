@@ -1,0 +1,69 @@
+{
+  "id": "keihan-matsunobamba",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-matsunobamba",
+  "catchcopy": "光秀が築いた、幻の水城",
+  "body": [
+    {
+      "h": "比叡山の木で建てた城",
+      "p": "駅の東、琵琶湖のほとりに{{castle:sakamoto}}がありました。元亀2年（1571）、比叡山を焼き討ちした{{warlord:oda-nobunaga}}が、{{warlord:akechi-mitsuhide}}に築かせた城です。光秀は比叡山の木を切り出して工事を始めました。",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "安土城に次ぐ城",
+      "p": "大小二つの天守をそなえ、城の中に湖の水を引きこんでいたとされます。安土城より早く天守を持った城です。宣教師フロイスは、安土城に次ぐ豪華な城だと書いています。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "rekihaku-059"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "船でもてなす",
+      "p": "天正3年（1575）には、訪ねてきた薩摩の島津家久を、光秀がみずから船で案内しました。天正10年（1582）1月には、小天守で茶会を開いています。",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ]
+    },
+    {
+      "h": "炎の中で終わる",
+      "p": "その年の6月、{{battle:yamazaki}}で光秀が敗れると、{{warlord:akechi-hidemitsu}}が光秀の妻子とともに城に火を放ち、自害しました。城は{{spot:saikyoji|西教寺}}の総門や{{spot:shoju-raikoji}}の表門に、門だけを残すと伝えられます。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ]
+    },
+    {
+      "h": "よみがえる幻の城",
+      "p": "城は建て直されましたが、築城からおよそ15年で役目を終えました。長く「幻の城」とよばれましたが、近年、幅9mの堀と石垣が見つかり、令和7年（2025）に国の史跡になりました。湖の中には、いまも石垣の列が残っています。",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        },
+        {
+          "source": "rekihaku-059"
+        }
+      ]
+    }
+  ]
+}

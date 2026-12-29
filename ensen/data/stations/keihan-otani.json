@@ -1,0 +1,17 @@
+{
+  "id": "keihan-otani",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "大谷",
+  "kana": "おおたに",
+  "lines": [
+    "line:keihan-keishin"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 34.99431,
+  "lng": 135.853165,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "大津城を囲む大軍が通った、逢坂の道"
+}

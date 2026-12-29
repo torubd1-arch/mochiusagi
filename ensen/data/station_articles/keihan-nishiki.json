@@ -1,0 +1,28 @@
+{
+  "id": "keihan-nishiki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-nishiki",
+  "catchcopy": "石田三成がつながれたイチョウの木",
+  "body": [
+    {
+      "h": "敗れた三成の木",
+      "p": "錦駅の東に{{spot:wada-jinja}}があります。境内の大きなイチョウは、関ヶ原の戦いに敗れた{{warlord:ishida-mitsunari}}がつながれた木だと伝えられています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "rekihaku-127"
+        }
+      ]
+    },
+    {
+      "h": "藩校の門",
+      "p": "神社の門は、膳所藩の学校「遵義堂」から移したものです。本殿は戦国時代より前の鎌倉時代の建物で、重要文化財になっています。",
+      "sources": [
+        {
+          "source": "rekihaku-127"
+        }
+      ]
+    }
+  ]
+}

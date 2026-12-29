@@ -1,0 +1,23 @@
+{
+  "id": "usayama-1570",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1570,
+  "date_text": "元亀元年（1570）",
+  "title": "宇佐山城が築かれる",
+  "description": "織田信長の命で、森可成が京都への道を守る山城を築いた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:usayama",
+    "warlord:mori-yoshinari",
+    "warlord:oda-nobunaga"
+  ],
+  "sources": [
+    {
+      "source": "rekihaku-069"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    }
+  ]
+}

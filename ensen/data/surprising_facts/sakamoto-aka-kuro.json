@@ -1,0 +1,17 @@
+{
+  "id": "sakamoto-aka-kuro",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "坂本城は赤と黒のツートンカラー？",
+  "body": "明智光秀の坂本城の跡からは、赤い瓦と黒い瓦が出ている。赤い瓦は城が焼けた証拠とされてきたが、科学分析で、初めから赤く焼いたものがあると分かった。赤と黒の屋根だった可能性がある。",
+  "refs": [
+    "castle:sakamoto",
+    "warlord:akechi-mitsuhide"
+  ],
+  "certainty": "inference",
+  "sources": [
+    {
+      "source": "otsu-sakamoto-leaf"
+    }
+  ]
+}

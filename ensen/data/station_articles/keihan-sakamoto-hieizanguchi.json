@@ -1,0 +1,60 @@
+{
+  "id": "keihan-sakamoto-hieizanguchi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:keihan-sakamoto-hieizanguchi",
+  "catchcopy": "焼き討ちから立ち上がった、比叡山の門前町",
+  "body": [
+    {
+      "h": "商いでにぎわう町",
+      "p": "坂本は、比叡山{{spot:enryakuji|延暦寺}}と{{spot:hiyoshi-taisha}}の門前町です。室町時代には運送業者や金貸しがひしめく、にぎやかな商いの町でもありました。",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        }
+      ]
+    },
+    {
+      "h": "焼き討ちの日",
+      "p": "元亀2年（1571）9月12日、{{warlord:oda-nobunaga}}の軍がこの町に火を放ちます（{{battle:hieizan-yakiuchi}}）。延暦寺が、信長の敵の浅井・朝倉と手を結んでいたためでした。町も社も、山の上の堂も焼き払われ、多くの人が殺されました。",
+      "sources": [
+        {
+          "source": "rekihaku-theme2"
+        },
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ]
+    },
+    {
+      "h": "光秀と秀吉の復興",
+      "p": "このあと一帯を任された{{warlord:akechi-mitsuhide}}は、焼けた{{spot:saikyoji}}の復興を助けました。寺には光秀と妻の墓があります。{{warlord:toyotomi-hideyoshi}}も、日吉大社の復興に力をつくします。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "mlit-saikyoji"
+        },
+        {
+          "source": "shiga-guide1"
+        }
+      ]
+    },
+    {
+      "h": "石垣の町を歩く",
+      "p": "江戸時代の初めには、天海が延暦寺の復興を進めました。元和元年（1615）に天海が建てた{{spot:shigain}}は、駅から歩いてすぐです。町に続く石垣は、穴太衆の積み方で築かれています。",
+      "sources": [
+        {
+          "source": "rekihaku-045"
+        },
+        {
+          "source": "rekihaku-046"
+        },
+        {
+          "source": "rekihaku-050"
+        }
+      ]
+    }
+  ]
+}

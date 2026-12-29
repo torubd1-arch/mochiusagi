@@ -1,0 +1,16 @@
+{
+  "id": "keihan-misasagi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "御陵",
+  "kana": "みささぎ",
+  "lines": [
+    "line:keihan-keishin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市山科区",
+  "lat": 34.99598,
+  "lng": 135.801885,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

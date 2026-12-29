@@ -1,0 +1,541 @@
+{
+  "id": "keihan-otsu-2026-12-29",
+  "status": "review",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:keihan-shinomiya",
+      "to": "spot:yamashina-nanden",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-otani",
+      "to": "spot:osaka-no-seki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-hamaotsu",
+      "to": "castle:otsu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-miidera",
+      "to": "spot:miidera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-omi-jingu-mae",
+      "to": "castle:usayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-shigasato",
+      "to": "castle:usayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-shigasato",
+      "to": "castle:tsubokasayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-ano",
+      "to": "castle:tsubokasayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-ano",
+      "to": "spot:seianji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-matsunobamba",
+      "to": "castle:sakamoto",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-matsunobamba",
+      "to": "spot:seianji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-sakamoto-hieizanguchi",
+      "to": "spot:shigain",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-sakamoto-hieizanguchi",
+      "to": "spot:hiyoshi-taisha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-sakamoto-hieizanguchi",
+      "to": "spot:saikyoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-sakamoto-hieizanguchi",
+      "to": "spot:shoju-raikoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-sakamoto-hieizanguchi",
+      "to": "spot:enryakuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-nishiki",
+      "to": "spot:wada-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-zeze-hommachi",
+      "to": "castle:zeze",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-zeze-hommachi",
+      "to": "spot:enshinji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-zeze-hommachi",
+      "to": "spot:wada-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-karahashi-mae",
+      "to": "spot:seta-karahashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-karahashi-mae",
+      "to": "castle:seta",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-ishiyamadera",
+      "to": "spot:ishiyamadera",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:sakamoto",
+      "type": "built",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "元亀2年（1571）"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:sakamoto",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ],
+      "note": "天正10年（1582）まで"
+    },
+    {
+      "from": "warlord:akechi-hidemitsu",
+      "to": "castle:sakamoto",
+      "type": "died",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ],
+      "note": "天正10年（1582）6月、城に火を放って自害"
+    },
+    {
+      "from": "warlord:asano-nagamasa",
+      "to": "castle:sakamoto",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "最後の城主"
+    },
+    {
+      "from": "warlord:asano-nagamasa",
+      "to": "castle:otsu",
+      "type": "built",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "rekihaku-114"
+        }
+      ],
+      "note": "天正14年（1586）ごろ"
+    },
+    {
+      "from": "battle:yamazaki",
+      "to": "castle:sakamoto",
+      "type": "other",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "光秀が敗れたあと、坂本城が焼ける"
+    },
+    {
+      "from": "warlord:mori-yoshinari",
+      "to": "castle:usayama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "rekihaku-069"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "元亀元年（1570）"
+    },
+    {
+      "from": "warlord:mori-yoshinari",
+      "to": "castle:usayama",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "otsu-usayama-gojoin"
+        }
+      ],
+      "note": "最初の城主"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:usayama",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "otsu-usayama-gojoin"
+        }
+      ],
+      "note": "最後の城主と伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:mori-yoshinari",
+      "to": "spot:shoju-raikoji",
+      "type": "grave",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "遺骸を葬ったと伝わる"
+    },
+    {
+      "from": "warlord:mori-yoshinari",
+      "to": "battle:shiga-no-jin",
+      "type": "died",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "元亀元年（1570）"
+    },
+    {
+      "from": "battle:shiga-no-jin",
+      "to": "castle:usayama",
+      "type": "located_at",
+      "sources": [
+        {
+          "source": "rekihaku-kouza-h20"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "信長方の城"
+    },
+    {
+      "from": "battle:shiga-no-jin",
+      "to": "castle:tsubokasayama",
+      "type": "located_at",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "rekihaku-049"
+        }
+      ],
+      "note": "浅井・朝倉方の陣"
+    },
+    {
+      "from": "warlord:azai-nagamasa",
+      "to": "castle:tsubokasayama",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "rekihaku-049"
+        }
+      ],
+      "note": "元亀元年（1570）、浅井・朝倉の軍が陣を取る"
+    },
+    {
+      "from": "battle:hieizan-yakiuchi",
+      "to": "spot:enryakuji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "rekihaku-theme2"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "元亀2年（1571）9月12日"
+    },
+    {
+      "from": "battle:hieizan-yakiuchi",
+      "to": "spot:hiyoshi-taisha",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "rekihaku-theme2"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "元亀2年（1571）9月12日"
+    },
+    {
+      "from": "battle:hieizan-yakiuchi",
+      "to": "spot:saikyoji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "mlit-saikyoji"
+        }
+      ],
+      "note": "元亀2年（1571）"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:enryakuji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ],
+      "note": "元亀2年（1571）"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:enryakuji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "enryakuji-saito"
+        },
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ],
+      "note": "文禄4年（1595）、釈迦堂を移す"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:hiyoshi-taisha",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        }
+      ],
+      "note": "焼き討ちのあとの復興"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "spot:saikyoji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "mlit-saikyoji"
+        }
+      ],
+      "note": "焼き討ちのあとの復興"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "spot:saikyoji",
+      "type": "grave",
+      "sources": [
+        {
+          "source": "mlit-saikyoji"
+        },
+        {
+          "source": "rekihaku-044"
+        }
+      ],
+      "note": "光秀と妻の墓がある"
+    },
+    {
+      "from": "castle:sakamoto",
+      "to": "spot:saikyoji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "総門は坂本城の城門と伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "castle:sakamoto",
+      "to": "spot:shoju-raikoji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "表門に坂本城の城門の部材が使われた可能性が高い"
+    },
+    {
+      "from": "warlord:yamaoka-doami",
+      "to": "spot:miidera",
+      "type": "built",
+      "sources": [
+        {
+          "source": "miidera-kojoin"
+        }
+      ],
+      "note": "慶長6年（1601）、光浄院客殿"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:miidera",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "miidera-kangakuin"
+        }
+      ],
+      "note": "慶長5年（1600）、勧学院客殿の施主"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:miidera",
+      "type": "other",
+      "sources": [
+        {
+          "source": "enryakuji-saito"
+        }
+      ],
+      "note": "文禄4年（1595）、金堂を比叡山へ移す"
+    },
+    {
+      "from": "warlord:ashikaga-yoshiaki",
+      "to": "spot:ishiyamadera",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ],
+      "note": "天正元年（1573）"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:ishiyamadera",
+      "type": "other",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ],
+      "note": "寺の領地五千石を取り上げる"
+    },
+    {
+      "from": "warlord:yodo-dono",
+      "to": "spot:ishiyamadera",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ],
+      "note": "慶長年間（1596〜1615）に寄進"
+    },
+    {
+      "from": "warlord:ishida-mitsunari",
+      "to": "spot:wada-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "rekihaku-127"
+        }
+      ],
+      "note": "イチョウにつながれたと伝わる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "castle:zeze",
+      "to": "spot:enshinji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "rekihaku-128"
+        }
+      ],
+      "note": "初代城主の戸田一西が創建"
+    },
+    {
+      "from": "warlord:yamaoka-kagetaka",
+      "to": "castle:seta",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "rekihaku-161"
+        }
+      ],
+      "note": "天正10年（1582）ごろの城主"
+    },
+    {
+      "from": "battle:otsu-jo",
+      "to": "spot:osaka-no-seki",
+      "type": "other",
+      "sources": [
+        {
+          "source": "rekihaku-rekishi4"
+        }
+      ],
+      "note": "西軍が逢坂越で大津城を囲む"
+    }
+  ]
+}

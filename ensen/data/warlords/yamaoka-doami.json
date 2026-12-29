@@ -1,0 +1,33 @@
+{
+  "id": "yamaoka-doami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "山岡道阿弥",
+  "kana": "やまおかどうあみ",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "三井寺（園城寺）の僧であり、豊臣秀吉に仕えた武将でもあった。",
+      "sources": [
+        {
+          "source": "miidera-kojoin"
+        }
+      ]
+    },
+    {
+      "p": "慶長6年（1601）、三井寺に光浄院客殿を建てた。武家の時代の接客のしきたりを形にした書院造の代表で、国宝になっている。",
+      "sources": [
+        {
+          "source": "miidera-kojoin"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "miidera-kojoin"
+    }
+  ]
+}
