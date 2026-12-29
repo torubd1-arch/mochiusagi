@@ -1,0 +1,30 @@
+{
+  "id": "nankai-ozaki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-ozaki",
+  "catchcopy": "秀吉の根来攻めで焼かれた大きな寺",
+  "body": [
+    {
+      "h": "根来寺の仲間の大寺",
+      "p": "駅の南東約700mの長楽寺は、かつて七つの堂がそろう大きな寺でした。根来寺に属していたため、天正13年（1585）、{{warlord:toyotomi-hideyoshi}}の根来寺攻めで焼けてしまいました。",
+      "sources": [
+        {
+          "source": "hannan-bunkazai"
+        }
+      ]
+    },
+    {
+      "h": "首をほうむった地蔵",
+      "p": "同じとき、近くの波有手村でも、紀州側についた寺が焼かれ、僧たちが首を斬られました。村人は首を集めてほうむり、石の地蔵を建てたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hannan-bunkazai"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "toyotomi-bosho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "豊臣家墓所",
+  "kana": "とよとみけぼしょ",
+  "kind": "墓所",
+  "address": "和歌山県伊都郡高野町高野山550（奥之院）",
+  "lat": 34.224236,
+  "lng": 135.604141,
+  "background": [
+    {
+      "p": "高野山の奥之院にある豊臣一族の墓所。花崗岩の五輪塔で、台石からの高さは2.72m。秀吉は木食応其を信頼して高野攻めを思いとどまり、のちに高野山を保護した。",
+      "sources": [
+        {
+          "source": "wakayama-pref-toyotomi-bosho"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "wakayama-pref-toyotomi-bosho"
+    }
+  ]
+}

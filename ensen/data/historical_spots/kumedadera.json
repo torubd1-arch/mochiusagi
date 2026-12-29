@@ -1,0 +1,34 @@
+{
+  "id": "kumedadera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "久米田寺・貝吹山古墳",
+  "kana": "くめだでら・かいぶきやまこふん",
+  "kind": "古戦場",
+  "address": "大阪府岸和田市池尻町934",
+  "lat": 34.459461,
+  "lng": 135.411667,
+  "background": [
+    {
+      "p": "久米田池のほとりにある古い寺。永禄5年（1562）の久米田の戦いでは、三好実休が近くの貝吹山古墳に本陣を置いた。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "kishiwada-jikkyu-hi"
+    }
+  ]
+}

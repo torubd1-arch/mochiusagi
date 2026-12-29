@@ -1,0 +1,28 @@
+{
+  "id": "asano-nagaakira",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "浅野長晟",
+  "kana": "あさのながあきら",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:wakayama"
+  ],
+  "career": [
+    {
+      "p": "紀伊国和歌山の大名。徳川方として慶長20年（1615）に大坂へ出陣し、樫井の戦いで豊臣方の先鋒を破った。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "izumisano-koho-1511"
+    }
+  ]
+}

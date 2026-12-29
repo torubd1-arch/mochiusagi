@@ -1,0 +1,18 @@
+{
+  "id": "takojizo-densetsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "駅名の「蛸地蔵」は、蛸の軍団が城を守った伝説から",
+  "body": "{{battle:kishiwada-1584}}のとき、大蛸に乗った法師と数千の蛸が敵を倒したという伝説があります。その地蔵をまつるのが{{spot:takojizo}}です。",
+  "refs": [
+    "spot:takojizo",
+    "battle:kishiwada-1584",
+    "station:nankai-takojizo"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "kishiwada-m100-tatakai"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "jr-izumi-sunagawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-izumi-sunagawa",
+  "catchcopy": "信長が10万ともいう大軍を二手に分けた宿場",
+  "body": [
+    {
+      "h": "信長軍の分かれ道",
+      "p": "駅のまわりは、熊野街道の宿場「信達」があったところです。天正5年（1577）2月、雑賀へ向かう{{warlord:oda-nobunaga}}がここへ軍を進め、山手と浜手の二手に分けました（{{battle:saika-1577}}）。軍勢は10万だったともいわれます。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "wp-saikashu"
+        }
+      ]
+    },
+    {
+      "h": "村重も光秀もいた",
+      "p": "山手には佐久間信盛・羽柴秀吉・{{warlord:araki-murashige}}ら、浜手には滝川一益・{{warlord:akechi-mitsuhide}}・筒井順慶らが進みました。のちに信長にそむく村重と光秀が、ならんで信長のために戦っています。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

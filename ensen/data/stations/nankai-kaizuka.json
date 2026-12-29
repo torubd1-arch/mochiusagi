@@ -1,0 +1,17 @@
+{
+  "id": "nankai-kaizuka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "貝塚",
+  "kana": "かいづか",
+  "lines": [
+    "line:nankai-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "貝塚市",
+  "lat": 34.445295,
+  "lng": 135.357345,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "和泉国",
+  "catchcopy": "2年間だけ本願寺の本山になった町"
+}

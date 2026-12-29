@@ -1,0 +1,38 @@
+{
+  "id": "nankai-izumisano",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-izumisano",
+  "catchcopy": "信長が雑賀へのおさえに城を築かせた町",
+  "body": [
+    {
+      "h": "信長のおさえの城",
+      "p": "天正5年（1577）2月、{{warlord:oda-nobunaga}}は大軍を率いて雑賀へ向かい、佐野に陣を置きました（{{battle:saika-1577}}）。雑賀衆と講和して引き上げるとき、また動きだすのに備えて、佐野に城を築くよう命じています。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ]
+    },
+    {
+      "h": "根来寺は味方だった",
+      "p": "城には信長の一族の津田信張と、根来寺の僧の杉之坊が置かれました。このころの根来寺は、信長の味方だったのです。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        }
+      ]
+    },
+    {
+      "h": "8年後には敵の城",
+      "p": "8年後、佐野の城は{{warlord:toyotomi-hideyoshi}}に敵対する根来・雑賀の人びとが立てこもる城になり、紀州攻めの中で落ちたとされます。くわしい場所は、調べた資料では分かりませんでした。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1909"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

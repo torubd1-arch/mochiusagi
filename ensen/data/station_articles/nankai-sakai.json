@@ -1,0 +1,53 @@
+{
+  "id": "nankai-sakai",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-sakai",
+  "catchcopy": "大坂夏の陣の前に焼かれた、自治の町",
+  "body": [
+    {
+      "h": "濠に守られた自治の町",
+      "p": "駅の東に広がる堺は、深い濠に囲まれた商人の町でした。海外との貿易で栄え、町の有力者が話し合いで自治を行いました。{{warlord:oda-nobunaga}}がお金を出すよう求めたとき、町の人は濠を深くして備えたという記録があります。",
+      "sources": [
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "sakai-rekimachi-2"
+        }
+      ]
+    },
+    {
+      "h": "三好元長の最期",
+      "p": "享禄5年（1532）、{{warlord:miyoshi-motonaga}}は一向一揆に攻められ、堺の顕本寺で自害しました。寺は駅の南東約800mの{{spot:aguchi-jinja}}の近くにあったとされ、神社に元長の碑があります。堺はその後、子の{{warlord:miyoshi-nagayoshi}}ら三好一族の重要な拠点になりました。",
+      "sources": [
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "wp-aguchi-jinja"
+        },
+        {
+          "source": "sakai-museum-miyoshi"
+        }
+      ]
+    },
+    {
+      "h": "大坂の陣で焼け落ちる",
+      "p": "{{warlord:toyotomi-hideyoshi}}は天正14年（1586）、濠を埋めるよう命じました。それでも町はにぎわい続けましたが、慶長20年（1615）4月28日、{{battle:osaka-natsu}}の直前に豊臣方の{{warlord:ono-harutane}}に火をかけられ、焼け落ちました。今の町割りは、そのあと江戸幕府が整えたものです。",
+      "sources": [
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "sakai-museum-ieyasu"
+        },
+        {
+          "source": "wp-ono-harutane"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "nankai-kawachinagano",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "河内長野",
+  "kana": "かわちながの",
+  "lines": [
+    "line:nankai-koya"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "河内長野市",
+  "lat": 34.451105,
+  "lng": 135.573155,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "高野街道をおさえる、戦いの絶えない山城"
+}

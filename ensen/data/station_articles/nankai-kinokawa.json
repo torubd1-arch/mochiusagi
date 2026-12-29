@@ -1,0 +1,43 @@
+{
+  "id": "nankai-kinokawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kinokawa",
+  "catchcopy": "雑賀孫一が織田軍をむかえうった城",
+  "body": [
+    {
+      "h": "雑賀孫一の里",
+      "p": "駅の北約1.6kmの平井は、鉄砲で名高い雑賀衆の{{warlord:suzuki-shigehide}}（孫一）の拠点でした。丘の{{castle:hirai-kii}}に、孫一の屋敷や道場があったと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ]
+    },
+    {
+      "h": "信長も攻めきれず",
+      "p": "天正5年（1577）、{{warlord:oda-nobunaga}}の軍は西の{{castle:nakano-kii}}を落とし、平井に攻めかかりました（{{battle:saika-1577}}）。しかし雑賀衆はねばり強く戦い、孫一らが誓紙を出すと、信長は兵を引きました。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ]
+    },
+    {
+      "h": "なぞの多い英雄",
+      "p": "「雑賀孫一」は一人ではなく、何人かの話が混ざって伝わったと考えられています。確かなことは、あまり分かっていません。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-suzuki-shigehide"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

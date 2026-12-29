@@ -1,0 +1,44 @@
+{
+  "id": "nankai-wakayamashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-wakayamashi",
+  "catchcopy": "秀吉が弟に築かせた和歌山城",
+  "body": [
+    {
+      "h": "大坂を出た本願寺",
+      "p": "駅の東約500mに{{spot:sagimori-betsuin}}があります。天正8年（1580）、{{warlord:oda-nobunaga}}と和睦して大坂を出た{{warlord:kennyo}}が、本願寺を移した寺です。顕如は3年後に貝塚へ移るまで、ここにいました。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1908"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "wp-sagimori"
+        }
+      ]
+    },
+    {
+      "h": "秀吉が弟に築かせた城",
+      "p": "駅の南東約1.1kmの{{castle:wakayama}}は、天正13年（1585）、紀州を平定した{{warlord:toyotomi-hideyoshi}}が弟の{{warlord:toyotomi-hidenaga}}に築かせた城です。それまで紀州の北部には、大きな戦国大名がいませんでした。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "h": "徳川御三家の城へ",
+      "p": "城は秀長の家臣の{{warlord:kuwayama-shigeharu}}に任され、関ヶ原の戦いのあとは浅野氏が入りました。元和5年（1619）からは、{{warlord:tokugawa-ieyasu}}の子の頼宣に始まる紀州徳川家の城になります。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "saika-1577-02",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1577,
+  "date_text": "天正5年（1577）2月",
+  "title": "織田信長、雑賀を攻める",
+  "description": "大坂の本願寺を助ける雑賀衆をおさえるため、信長が大軍で紀伊に攻め込んだ。",
+  "certainty": "fact",
+  "refs": [
+    "battle:saika-1577",
+    "warlord:oda-nobunaga",
+    "warlord:suzuki-shigehide",
+    "castle:nakano-kii",
+    "castle:hirai-kii"
+  ],
+  "sources": [
+    {
+      "source": "izumisano-koho-1908"
+    }
+  ]
+}

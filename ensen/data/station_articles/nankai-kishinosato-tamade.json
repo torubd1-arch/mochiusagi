@@ -1,0 +1,30 @@
+{
+  "id": "nankai-kishinosato-tamade",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kishinosato-tamade",
+  "catchcopy": "秀吉がわき水をほめた茶屋の跡",
+  "body": [
+    {
+      "h": "秀吉が名づけた水",
+      "p": "駅の北東約250mに{{spot:tengachaya-ato}}があります。となりの天下茶屋駅より、こちらの駅のほうが近い場所です。{{warlord:toyotomi-hideyoshi}}はここのわき水を気に入り、「恵の水」と名づけたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-tengachaya"
+        }
+      ]
+    },
+    {
+      "h": "今に残るもの",
+      "p": "茶屋を営んだ芽木家の建物は戦災で焼け、今はくすのきの大樹と土蔵などが残っています。",
+      "sources": [
+        {
+          "source": "nishinari-tengachaya"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ebaraji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "家原寺",
+  "kana": "えばらじ",
+  "kind": "寺院",
+  "address": "大阪府堺市西区家原寺町1丁8-20",
+  "lat": 34.538155,
+  "lng": 135.47374,
+  "background": [
+    {
+      "p": "行基が生まれた地に開いたと伝わる寺。戦国時代に織田信長の兵火で焼け、天正2年（1574）に再建された。",
+      "sources": [
+        {
+          "source": "sakai-rekimachi-2"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "sakai-rekimachi-2"
+    }
+  ]
+}

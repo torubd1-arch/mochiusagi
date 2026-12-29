@@ -1,0 +1,38 @@
+{
+  "id": "jr-shinge",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-shinge",
+  "catchcopy": "大坂夏の陣の最初の戦い、樫井合戦",
+  "body": [
+    {
+      "h": "夏の陣はここから",
+      "p": "駅の北約1.2kmに{{spot:kashii-kosenjo}}があります。慶長20年（1615）4月29日、大坂夏の陣の最初の戦いの一つ、{{battle:kashii}}が起きた村です。大坂城へ向かう{{warlord:asano-nagaakira}}の軍約5,000人を、豊臣方の先鋒が追いかけました。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    },
+    {
+      "h": "戦場になった村",
+      "p": "武士たちは村の家々を取りあって戦いました。村人は焼けていく家を残し、山の方へ逃れたと考えられています。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    },
+    {
+      "h": "豊臣家滅亡へ",
+      "p": "敗れた豊臣方は大坂城へ退き、翌月に{{castle:osaka}}が落ちて豊臣家は滅びました。",
+      "sources": [
+        {
+          "source": "izumisano-koho-1511"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

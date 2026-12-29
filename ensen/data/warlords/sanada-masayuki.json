@@ -1,0 +1,39 @@
+{
+  "id": "sanada-masayuki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "真田昌幸",
+  "kana": "さなだまさゆき",
+  "residences": [
+    "spot:sanada-an"
+  ],
+  "career": [
+    {
+      "p": "信濃国上田城主。真田信繁（幸村）の父。慶長5年（1600）の関ヶ原の戦いで西軍に加わり、領地を失って高野山への蟄居を命じられた。",
+      "sources": [
+        {
+          "source": "kudoyama-yukimura"
+        }
+      ]
+    },
+    {
+      "p": "その年の冬に高野山から九度山へ移り、亡くなるまでの11年をここで過ごした。",
+      "sources": [
+        {
+          "source": "kudoyama-yukimura"
+        },
+        {
+          "source": "wakayama-kanko-kudoyama"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kudoyama-yukimura"
+    },
+    {
+      "source": "wakayama-kanko-kudoyama"
+    }
+  ]
+}

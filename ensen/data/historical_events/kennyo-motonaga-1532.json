@@ -1,0 +1,22 @@
+{
+  "id": "kennyo-motonaga-1532",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1532,
+  "date_text": "享禄5年（1532）6月20日",
+  "title": "三好元長、堺の顕本寺で自害",
+  "description": "一向一揆に攻められた三好元長が、堺の顕本寺で自害した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:miyoshi-motonaga",
+    "spot:aguchi-jinja"
+  ],
+  "sources": [
+    {
+      "source": "sakai-kangotoshi"
+    },
+    {
+      "source": "wp-miyoshi-motonaga"
+    }
+  ]
+}

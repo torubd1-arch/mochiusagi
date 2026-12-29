@@ -1,0 +1,29 @@
+{
+  "id": "nankai-mikkaichicho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-mikkaichicho",
+  "catchcopy": "秀吉が紀州攻めに使った烏帽子形城",
+  "body": [
+    {
+      "h": "紀州攻めの備え",
+      "p": "駅の北西約1.1kmに{{castle:eboshigata}}があります。天正12年（1584）、{{warlord:toyotomi-hideyoshi}}の命で、岸和田城の{{warlord:nakamura-kazuuji}}がこの城を直したとされます。翌年の紀州攻めにそなえるためでした。",
+      "sources": [
+        {
+          "source": "wp-eboshigata-jo"
+        }
+      ]
+    },
+    {
+      "h": "キリシタンの城下",
+      "p": "そのころの城下には、キリスト教を信じる領主がいて、教会もありました。しかし天正15年（1587）に秀吉がキリスト教を禁じると、領主たちは追い出され、聖堂もこわされたといいます。",
+      "sources": [
+        {
+          "source": "wp-eboshigata-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

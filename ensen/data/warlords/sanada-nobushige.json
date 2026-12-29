@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "sanada-nobushige",
   "name": "真田信繁",
   "kana": "さなだのぶしげ",
@@ -11,6 +11,17 @@
     "faction:toyotomi"
   ],
   "career": [
+    {
+      "p": "真田昌幸の子。慶長5年（1600）の関ヶ原の戦いで父と西軍に加わって敗れ、高野山へ送られた。その冬に九度山へ移り、14年を過ごした。",
+      "sources": [
+        {
+          "source": "kudoyama-yukimura"
+        },
+        {
+          "source": "wakayama-kanko-kudoyama"
+        }
+      ]
+    },
     {
       "p": "慶長19年（1614）の大坂冬の陣で、豊臣方として大坂城の南に出城「真田丸」を築いた。攻め寄せた前田利常・井伊直孝・松平忠直らの軍勢を破ったとされる。",
       "sources": [
@@ -49,6 +60,12 @@
     },
     {
       "source": "wp-sanadamaru"
+    },
+    {
+      "source": "kudoyama-yukimura"
+    },
+    {
+      "source": "wakayama-kanko-kudoyama"
     }
   ]
 }

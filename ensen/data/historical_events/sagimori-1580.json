@@ -1,0 +1,23 @@
+{
+  "id": "sagimori-1580",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1580,
+  "date_text": "天正8年（1580）",
+  "title": "顕如、大坂を出て紀伊の鷺森へ",
+  "description": "織田信長と和睦した顕如が大坂の本願寺を出て、鷺森に移った。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:kennyo",
+    "spot:sagimori-betsuin",
+    "battle:ishiyama-kassen"
+  ],
+  "sources": [
+    {
+      "source": "izumisano-koho-1908"
+    },
+    {
+      "source": "wp-sagimori"
+    }
+  ]
+}

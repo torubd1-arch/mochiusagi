@@ -1,0 +1,58 @@
+{
+  "id": "miyoshi-jikkyu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三好実休",
+  "kana": "みよしじっきゅう",
+  "aliases": [
+    "三好義賢"
+  ],
+  "factions": [
+    "faction:miyoshi"
+  ],
+  "died": "永禄5年（1562）3月5日",
+  "career": [
+    {
+      "p": "三好長慶の弟。本拠の阿波のほか、讃岐・河内などを治めて三好政権を支えた。",
+      "sources": [
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ]
+    },
+    {
+      "p": "僧の日珖に帰依し、堺の別邸の土地を妙国寺のために寄進した。",
+      "sources": [
+        {
+          "source": "wp-miyoshi-jikkyu"
+        }
+      ]
+    },
+    {
+      "p": "永禄5年（1562）3月5日、久米田の戦いで畠山高政の軍と戦い、討ち死にした。流れ矢に当たったとする記録と、手薄になった本陣を根来衆に襲われたとする説明がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kishiwada-nenpyo"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kishiwada-jikkyu-hi"
+    },
+    {
+      "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "wp-miyoshi-jikkyu"
+    }
+  ]
+}

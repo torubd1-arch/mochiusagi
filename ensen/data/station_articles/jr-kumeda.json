@@ -1,0 +1,42 @@
+{
+  "id": "jr-kumeda",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kumeda",
+  "catchcopy": "三好実休が討ち死にした、池のほとりの古墳",
+  "body": [
+    {
+      "h": "古墳を本陣にする",
+      "p": "駅の南東約900mに、{{battle:kumeda}}の舞台となった{{spot:kumedadera}}があります。永禄4年（1561）、岸和田城を囲んだ{{warlord:hatakeyama-takamasa}}に対し、{{warlord:miyoshi-jikkyu}}は久米田池のそばの貝吹山古墳に本陣を置きました。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    },
+    {
+      "h": "手薄になった本陣",
+      "p": "数か月のにらみ合いの末、永禄5年（1562）3月に決着がつきます。前へ出た部隊と本陣の間があき、残った100騎ほどの兵とともに実休は討ち死にしました。流れ矢に当たったとする記録もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "kishiwada-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "三好家のかげり",
+      "p": "敗れた三好軍は堺へ退き、阿波へ帰りました。兄の{{warlord:miyoshi-nagayoshi}}が築いた三好家は、ここから勢いを失っていきます。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

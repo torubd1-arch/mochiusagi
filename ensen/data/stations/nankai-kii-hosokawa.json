@@ -1,0 +1,16 @@
+{
+  "id": "nankai-kii-hosokawa",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "紀伊細川",
+  "kana": "きいほそかわ",
+  "lines": [
+    "line:nankai-koya"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "伊都郡高野町",
+  "lat": 34.23574,
+  "lng": 135.553685,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

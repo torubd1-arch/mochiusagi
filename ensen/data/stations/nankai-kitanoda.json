@@ -1,0 +1,16 @@
+{
+  "id": "nankai-kitanoda",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "北野田",
+  "kana": "きたのだ",
+  "lines": [
+    "line:nankai-koya"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "堺市東区",
+  "lat": 34.52293,
+  "lng": 135.543205,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ota-mizuzeme",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "太田城の水攻め",
+  "kana": "おおたじょうのみずぜめ",
+  "start": "天正13年（1585）3月",
+  "end": "同年4月",
+  "place": "紀伊国 太田城（和歌山県和歌山市）",
+  "sides": [
+    {
+      "name": "羽柴方",
+      "commanders": [
+        "羽柴秀吉",
+        "羽柴秀長"
+      ]
+    },
+    {
+      "name": "雑賀方",
+      "commanders": [
+        "太田左近"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "和泉の城々と根来寺を攻め落とした秀吉に対し、雑賀の人びとが太田城に立てこもった。",
+      "sources": [
+        {
+          "source": "wakayama-pref-hideyoshi"
+        },
+        {
+          "source": "wakayama-pref-ota-tsutsumi"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "秀吉は城の周りに長い堤を短い間に築き、用水を利用して水を引き入れた。堤の一部がこわれたが、すぐに直して水攻めを続けた。",
+      "sources": [
+        {
+          "source": "wakayama-ota-map"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "約1か月で城は開いた。秀吉は一揆の指導者を処刑する一方、農民の命は助け、武器を持つことを禁じた。",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
+        {
+          "source": "izumisano-koho-1909"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wakayama-ota-map"
+    },
+    {
+      "source": "wakayama-pref-ota-tsutsumi"
+    },
+    {
+      "source": "izumisano-koho-1909"
+    },
+    {
+      "source": "wakayama-saika-guide"
+    },
+    {
+      "source": "wp-ota-jo-kii"
+    }
+  ]
+}

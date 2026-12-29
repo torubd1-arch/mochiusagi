@@ -1,0 +1,43 @@
+{
+  "id": "nanshuji-sakai",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "南宗寺",
+  "kana": "なんしゅうじ",
+  "kind": "寺院",
+  "address": "大阪府堺市堺区南旅篭町東3丁1-2",
+  "lat": 34.568764,
+  "lng": 135.468689,
+  "background": [
+    {
+      "p": "弘治3年（1557）、三好長慶が父の元長の菩提を弔うため、大林宗套を招いて開いた禅寺。千利休好みの茶室や、千家一門の供養塔もある。",
+      "sources": [
+        {
+          "source": "sakai-tcb-nanshuji"
+        }
+      ]
+    },
+    {
+      "p": "大坂夏の陣で焼けたあと、沢庵宗彭らが今の場所に再建した。三好一族の墓所や、長慶の肖像画が伝わる。",
+      "sources": [
+        {
+          "source": "sakai-tcb-nanshuji"
+        },
+        {
+          "source": "sakai-museum-miyoshi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "仏殿・山門・唐門（重要文化財）、枯山水の庭",
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "sakai-tcb-nanshuji"
+    },
+    {
+      "source": "sakai-museum-miyoshi"
+    }
+  ]
+}

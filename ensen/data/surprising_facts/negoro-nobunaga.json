@@ -1,0 +1,22 @@
+{
+  "id": "negoro-nobunaga",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "根来寺は、信長の味方で、秀吉の敵だった",
+  "body": "天正5年（1577）の雑賀攻めで、根来寺の杉之坊は{{warlord:oda-nobunaga}}の軍を案内しました。ところが8年後、根来寺は{{warlord:toyotomi-hideyoshi}}に攻められて焼け落ちます。",
+  "refs": [
+    "faction:negoro",
+    "battle:saika-1577",
+    "battle:sengokubori",
+    "station:nankai-izumisano"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "izumisano-koho-1908"
+    },
+    {
+      "source": "izumisano-koho-1909"
+    }
+  ]
+}

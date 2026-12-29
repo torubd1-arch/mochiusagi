@@ -1,0 +1,29 @@
+{
+  "id": "anashi-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "泉穴師神社",
+  "kana": "いずみあなしじんじゃ",
+  "kind": "神社",
+  "address": "大阪府泉大津市豊中町1丁目1-1",
+  "lat": 34.49653,
+  "lng": 135.41978,
+  "background": [
+    {
+      "p": "天正3年（1575）に織田信長から領地を認められた。慶長7年（1602）、豊臣秀頼が片桐且元を奉行として本殿などを再建した。",
+      "sources": [
+        {
+          "source": "wp-anashi-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・春日社（重要文化財）",
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。出典は Wikipedia だけ。",
+  "sources": [
+    {
+      "source": "wp-anashi-jinja"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "kongobuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "金剛峯寺",
+  "kana": "こんごうぶじ",
+  "kind": "寺院",
+  "address": "和歌山県伊都郡高野町高野山132",
+  "lat": 34.21408,
+  "lng": 135.58417,
+  "background": [
+    {
+      "p": "高野山の中心の寺。天正13年（1585）、豊臣秀吉が降伏を迫ったが、木食応其らの交渉で攻められずにすんだ。",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        }
+      ]
+    },
+    {
+      "p": "今の金剛峯寺の前身の一つ、青巌寺は、文禄4年（1595）に豊臣秀次が切腹した場所である。",
+      "sources": [
+        {
+          "source": "wp-toyotomi-hidetsugu"
+        },
+        {
+          "source": "wp-kongobuji"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "hashimoto-ogo"
+    },
+    {
+      "source": "wp-kongobuji"
+    },
+    {
+      "source": "wp-toyotomi-hidetsugu"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sayamaike-1608",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1608,
+  "date_text": "慶長13年（1608）",
+  "title": "狭山池の大改修",
+  "description": "豊臣秀頼の命で、片桐且元が狭山池を大きく直した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:sayamaike",
+    "warlord:toyotomi-hideyori",
+    "warlord:katagiri-katsumoto"
+  ],
+  "sources": [
+    {
+      "source": "sayamaike-museum-5"
+    },
+    {
+      "source": "osakasayama-rekishi"
+    }
+  ]
+}

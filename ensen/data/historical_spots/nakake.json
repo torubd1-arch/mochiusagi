@@ -1,0 +1,36 @@
+{
+  "id": "nakake",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "中家住宅",
+  "kana": "なかけじゅうたく",
+  "kind": "その他",
+  "address": "大阪府泉南郡熊取町五門西1丁目11-18",
+  "lat": 34.40073,
+  "lng": 135.350433,
+  "background": [
+    {
+      "p": "室町・戦国時代に根来寺と深く結びついた有力な家の屋敷。寺の子院の成真院に子弟を送り、その力で和泉や紀伊の田畑を買い集めた。",
+      "sources": [
+        {
+          "source": "kumatori-nakake"
+        }
+      ]
+    },
+    {
+      "p": "成真院の主だった根来盛重は徳川家に仕え、関ヶ原の戦いや大坂の陣で戦って旗本になった。",
+      "sources": [
+        {
+          "source": "kumatori-nakake"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "kumatori-nakake"
+    }
+  ]
+}

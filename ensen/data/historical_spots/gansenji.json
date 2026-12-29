@@ -1,0 +1,43 @@
+{
+  "id": "gansenji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "願泉寺（貝塚御坊）",
+  "kana": "がんせんじ",
+  "kind": "寺院",
+  "address": "大阪府貝塚市中846",
+  "lat": 34.447971,
+  "lng": 135.358078,
+  "background": [
+    {
+      "p": "寺の町として栄えた貝塚寺内町の中心。天正5年（1577）に織田信長の軍に攻められ、立てこもった人びとは夜にまぎれて海へ逃れた。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    },
+    {
+      "p": "天正11年（1583）、紀伊の鷺森にいた顕如が移ってきて、天正13年に大坂の天満へ移るまで本願寺が置かれた。慶長15年（1610）には徳川家康が寺内町の特権を認めた。",
+      "sources": [
+        {
+          "source": "kaizuka-gansenji"
+        },
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        }
+      ]
+    }
+  ],
+  "visible_now": "江戸時代前期の本堂などの建物（重要文化財）",
+  "visitable": true,
+  "notes": "座標は国土地理院の住所検索による代表点。",
+  "sources": [
+    {
+      "source": "kaizuka-gansenji"
+    },
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    }
+  ]
+}

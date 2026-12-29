@@ -1,0 +1,33 @@
+{
+  "id": "jr-higashi-kishiwada",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-higashi-kishiwada",
+  "catchcopy": "「岸和田」の名の起こりと伝わる古い城",
+  "body": [
+    {
+      "h": "もう一つの岸和田城",
+      "p": "駅の北西約900m、野田町のあたりに{{castle:kishiwada-kojo}}がありました。「岸和田」の名の起こりになったという言い伝えのある城です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kishiwada-iseki"
+        }
+      ]
+    },
+    {
+      "h": "発掘で見えた姿",
+      "p": "平成の発掘調査で、尾根を五角形に削って土塁を築いた跡が見つかりました。土器などから、15世紀の終わりから16世紀の初めごろに使われていたとみられます。今の{{castle:kishiwada}}は、そのあとに栄えた城です。",
+      "sources": [
+        {
+          "source": "kishiwada-iseki"
+        },
+        {
+          "source": "kishiwada-toshokan-shiro"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

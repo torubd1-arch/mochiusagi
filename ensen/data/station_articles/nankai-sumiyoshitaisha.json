@@ -1,0 +1,41 @@
+{
+  "id": "nankai-sumiyoshitaisha",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-sumiyoshitaisha",
+  "catchcopy": "豊臣家が祈り、家康が本陣を置いた社",
+  "body": [
+    {
+      "h": "豊臣家の祈り",
+      "p": "駅の東約300mの{{spot:sumiyoshi-taisha}}は、豊臣家が深く信仰した神社です。{{warlord:toyotomi-hideyoshi}}は母の大政所の病気が治るよう祈りました。{{warlord:yodo-dono}}は{{warlord:toyotomi-hideyori}}の成長を願って反橋を架け替え、秀頼は石舞台などを造りました。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        },
+        {
+          "source": "sumiyoshi-ishibutai"
+        }
+      ]
+    },
+    {
+      "h": "家康の本陣になる",
+      "p": "その秀頼を攻めた{{battle:osaka-fuyu}}で、{{warlord:tokugawa-ieyasu}}はこの神社の神主の家を本陣にしました。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "豊臣方が火をつける",
+      "p": "翌年の{{battle:osaka-natsu}}では、豊臣方の{{warlord:ono-harutane}}（道犬）が、神社の建物や民家に火をつけました。豊臣家が整えた神社を、豊臣方の武将が焼いたことになります。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

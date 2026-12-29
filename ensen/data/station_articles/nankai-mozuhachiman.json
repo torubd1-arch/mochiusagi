@@ -1,0 +1,29 @@
+{
+  "id": "nankai-mozuhachiman",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-mozuhachiman",
+  "catchcopy": "大坂の陣で鐘を持ち去られた神社",
+  "body": [
+    {
+      "h": "戦乱で荒れた神社",
+      "p": "駅の南西約800mに{{spot:mozu-hachimangu}}があります。戦国時代の戦乱や{{battle:osaka-natsu}}で被害を受け、荒れてしまった神社です。",
+      "sources": [
+        {
+          "source": "wp-mozu-hachimangu"
+        }
+      ]
+    },
+    {
+      "h": "滋賀県に渡った鐘",
+      "p": "このとき、神社の鐘は幕府軍に持ち去られました。その鐘は今、滋賀県長浜市の勝福寺にあり、市の文化財になっています。",
+      "sources": [
+        {
+          "source": "wp-mozu-hachimangu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

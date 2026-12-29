@@ -1,0 +1,45 @@
+{
+  "id": "aguchi-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "開口神社",
+  "kana": "あぐちじんじゃ",
+  "kind": "神社",
+  "address": "大阪府堺市堺区甲之町東2丁",
+  "lat": 34.576861,
+  "lng": 135.474583,
+  "background": [
+    {
+      "p": "中世の堺の南半分を守る神社で、「大寺」と呼ばれた。となりの発掘調査では、慶長20年（1615）の火災で焼けた会所や庭、中国や朝鮮の茶道具が大量に見つかった。",
+      "sources": [
+        {
+          "source": "sakai-kaisho"
+        }
+      ]
+    },
+    {
+      "p": "三好元長が自害した顕本寺はこの近くにあり、境内に元長戦死の碑が立つ。",
+      "sources": [
+        {
+          "source": "wp-aguchi-jinja"
+        },
+        {
+          "source": "sakai-kangotoshi"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "sakai-kaisho"
+    },
+    {
+      "source": "sakai-kangotoshi"
+    },
+    {
+      "source": "wp-aguchi-jinja"
+    }
+  ]
+}

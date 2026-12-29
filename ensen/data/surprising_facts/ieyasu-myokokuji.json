@@ -1,0 +1,19 @@
+{
+  "id": "ieyasu-myokokuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "本能寺の変の日、家康は堺のお寺にいた",
+  "body": "天正10年（1582）6月2日、{{warlord:tokugawa-ieyasu}}は堺の{{spot:myokokuji}}にいました。光秀の追手がかかる前に堺を離れ、三河へ帰りつきました。",
+  "refs": [
+    "warlord:tokugawa-ieyasu",
+    "spot:myokokuji",
+    "battle:honnoji-no-hen",
+    "station:nankai-sakaihigashi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "sakai-museum-ieyasu"
+    }
+  ]
+}

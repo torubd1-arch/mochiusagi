@@ -1,0 +1,57 @@
+{
+  "id": "sumiyoshi-taisha",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "住吉大社",
+  "kana": "すみよしたいしゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市住吉区住吉2丁目9-89",
+  "lat": 34.61239,
+  "lng": 135.49378,
+  "background": [
+    {
+      "p": "摂津国の一宮。石山合戦のころ本願寺方に火をつけられ、織田信長が神職の家に泊まった記録もある。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        },
+        {
+          "source": "wp-sumiyoshi-taisha"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉は母の大政所の病気が治るよう祈り、領地を定めた。淀殿は秀頼の成長を願って反橋を架け替え、秀頼は石舞台などを造った。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        },
+        {
+          "source": "sumiyoshi-ishibutai"
+        }
+      ]
+    },
+    {
+      "p": "大坂冬の陣では徳川家康が神主の家を本陣とした。夏の陣では、豊臣方の大野道犬に火をつけられた。",
+      "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        }
+      ]
+    }
+  ],
+  "visible_now": "反橋・石舞台・南門などが残る",
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "sumiyoshi-nenpyo"
+    },
+    {
+      "source": "sumiyoshi-ishibutai"
+    },
+    {
+      "source": "wp-sumiyoshi-taisha"
+    }
+  ]
+}

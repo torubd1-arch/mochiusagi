@@ -1,0 +1,41 @@
+{
+  "id": "tsuchimaru-ameyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "土丸・雨山城",
+  "kana": "つちまる・あめやまじょう",
+  "address": "大阪府泉佐野市土丸・熊取町",
+  "lat": 34.362446,
+  "lng": 135.356949,
+  "castle_type": "山城",
+  "role": [
+    {
+      "p": "紀州と和泉を結ぶ道をおさえる、二つの峰にまたがる山城。南北朝時代から戦国時代にかけての曲輪などが残る。",
+      "sources": [
+        {
+          "source": "izumisano-koho-2110"
+        }
+      ]
+    },
+    {
+      "p": "日根荘の領主だった公家の九条政基は、村に住んでいたころ、戦乱を避けてこの山の城にこもったと日記に書いている。",
+      "sources": [
+        {
+          "source": "wp-hinenosho"
+        }
+      ]
+    }
+  ],
+  "current_state": "山頂に龍王社がまつられている。国の史跡「日根荘遺跡」の一部。",
+  "remains": "曲輪・武者隠しなど",
+  "remains_exist": "あり",
+  "notes": "座標は国土地理院の住所検索（泉佐野市土丸）による代表点で、山頂の位置ではない。",
+  "sources": [
+    {
+      "source": "izumisano-koho-2110"
+    },
+    {
+      "source": "wp-hinenosho"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "nankai-gokurakubashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-gokurakubashi",
+  "catchcopy": "秀次が切腹し、豊臣家が眠る高野山",
+  "body": [
+    {
+      "h": "秀次の最期の地",
+      "p": "この駅からケーブルカーで高野山へ登れます。駅の南約2.3kmの{{spot:kongobuji}}は、{{warlord:toyotomi-hideyoshi}}が母のために建てた青巌寺がもとになった寺です。文禄4年（1595）、秀吉の甥で関白だった{{warlord:toyotomi-hidetsugu}}が、青巌寺で切腹しました。",
+      "sources": [
+        {
+          "source": "wp-kongobuji"
+        },
+        {
+          "source": "wp-toyotomi-hidetsugu"
+        }
+      ]
+    },
+    {
+      "h": "攻めるはずが守り手に",
+      "p": "天正13年（1585）、秀吉は高野山にも降伏を迫りましたが、{{warlord:mokujiki-ogo}}らの交渉で攻めるのをやめ、のちには山を手厚く保護しました。",
+      "sources": [
+        {
+          "source": "hashimoto-ogo"
+        },
+        {
+          "source": "wakayama-pref-toyotomi-bosho"
+        }
+      ]
+    },
+    {
+      "h": "豊臣家のお墓",
+      "p": "奥之院には{{spot:toyotomi-bosho}}があります。高さ2.7mほどの石の五輪塔です。",
+      "sources": [
+        {
+          "source": "wakayama-pref-toyotomi-bosho"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

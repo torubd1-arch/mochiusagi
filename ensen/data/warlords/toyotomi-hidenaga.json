@@ -1,0 +1,48 @@
+{
+  "id": "toyotomi-hidenaga",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "豊臣秀長",
+  "kana": "とよとみひでなが",
+  "aliases": [
+    "羽柴秀長"
+  ],
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:wakayama"
+  ],
+  "career": [
+    {
+      "p": "豊臣秀吉の弟。天正13年（1585）の紀州攻めのあと、秀吉の命で和歌山城を築かせた。",
+      "sources": [
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "p": "和泉・紀伊を与えられ、のちに大和郡山城へ移った。和歌山城は家臣の桑山重晴に任せた。",
+      "sources": [
+        {
+          "source": "kaizuka-chiiki-keikaku"
+        },
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wakayamajo-history"
+    },
+    {
+      "source": "kaizuka-chiiki-keikaku"
+    },
+    {
+      "source": "wp-toyotomi-hidenaga"
+    }
+  ]
+}
