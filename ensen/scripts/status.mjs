@@ -21,7 +21,7 @@ const pub = buildModel(db, { preview: false });
 const stationState = (sref) => pub.stationResearched(sref) ? "公開済み" : preview.stationResearched(sref) ? "レビュー待ち/下書き" : "未調査";
 
 if (args.includes("--review")) {
-  for (const c of ["station_articles", "warlords", "castles", "battles", "historical_spots", "historical_events", "surprising_facts", "relations", "territories", "factions"]) {
+  for (const c of ["features", "station_articles", "warlords", "castles", "battles", "historical_spots", "historical_events", "surprising_facts", "relations", "territories", "factions"]) {
     for (const r of db[c].values()) if (r.status === "review" || r.status === "draft") console.log(`${r.status}\t${r.__file}`);
   }
 } else if (args.includes("--unchecked")) {

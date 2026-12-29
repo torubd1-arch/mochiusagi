@@ -11,7 +11,7 @@ const INLINE_REF_RE = /\{\{([a-z_]+:[a-z0-9-]+)(?:\|([^}]*))?\}\}/g;
 // 歴史の内容を持つコレクション（出典が必須）
 export const HISTORY_COLLECTIONS = [
   "warlords", "castles", "battles", "historical_spots", "historical_events", "factions",
-  "territories", "surprising_facts", "station_articles",
+  "territories", "surprising_facts", "station_articles", "features",
 ];
 
 function typeOk(value, type, db, problems, where) {
@@ -91,7 +91,7 @@ function checkParagraphs(paras, db, errors, warnings, where, status) {
   });
 }
 
-const PARAGRAPH_FIELDS = ["career", "personality", "achievements", "role", "background", "course", "result", "aftermath", "body"];
+const PARAGRAPH_FIELDS = ["career", "personality", "achievements", "role", "background", "course", "result", "aftermath", "body", "intro"];
 
 export function validate(db) {
   const errors = [...db.loadErrors];
@@ -193,6 +193,24 @@ export function validate(db) {
         if (!f.sources || !f.sources.length) errors.push(`${where}: 足跡の地点にも出典が必要です`);
       }
       if (f.sources) checkCitations(f.sources, db, errors, warnings, where, w.status === "published");
+    });
+  }
+
+  // 特集：巡る場所
+  for (const f of db.features.values()) {
+    if (!(f.stops || []).length) errors.push(`${f.__file}: stops（巡る場所）が1つもありません`);
+    const seen = new Set();
+    (f.stops || []).forEach((s, i) => {
+      const where = `${f.__file} stops[${i}]`;
+      const place = getByRef(db, s.ref);
+      const type = (parseRef(s.ref) || {}).type;
+      if (!["castle", "spot"].includes(type) || !place) errors.push(`${where}: ref は登録済みの城か史跡にしてください（${s.ref}）`);
+      if (seen.has(s.ref)) errors.push(`${where}: ${s.ref} が2回出てきます`);
+      seen.add(s.ref);
+      if ((parseRef(s.station) || {}).type !== "station" || !getByRef(db, s.station)) errors.push(`${where}: station は登録済みの駅にしてください（${s.station}）`);
+      checkParagraphs([{ p: s.note, sources: s.sources, certainty: s.certainty }], db, errors, warnings, where, f.status);
+      // 公開する特集から、公開していない場所へ案内しない
+      if (f.status === "published" && place && place.status !== "published") errors.push(`${where}: ${s.ref} がまだ公開されていません`);
     });
   }
 

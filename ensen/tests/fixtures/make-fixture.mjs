@@ -45,6 +45,10 @@ put("historical_spots", { id: "mihon-ji", status: "published", updated: D, name:
 put("historical_spots", { id: "mihon-hi", status: "draft", updated: D, name: "見本碑", kana: "みほんひ", kind: "石碑", address: "大阪府見本市", lat: 34.80, lng: 135.401, sources: [] });
 put("historical_events", { id: "ev-1578", status: "published", updated: D, year: 1578, date_text: "1578年", title: "見本合戦がはじまる", description: "{{castle:mihon-jo}}で戦いがあった（架空）。", certainty: "fact", refs: ["battle:mihon-kassen", "castle:mihon-jo"], sources: [{ source: "src-a" }] });
 put("surprising_facts", { id: "mihon-fact", status: "published", updated: D, title: "見本寺は戦国時代に一度焼けていた（架空）", body: "{{spot:mihon-ji}}は{{battle:mihon-kassen}}で焼けたと伝わる。<script>alert(1)</script>", refs: ["spot:mihon-ji", "station:mihon-b"], certainty: "tradition", sources: [{ source: "src-a", locator: "p.5" }] });
+put("features", { id: "mihon-tokushu", status: "published", updated: D, published_on: D, title: "見本太郎を巡る（架空）", lead: "見本線で巡る架空の特集。", subject: "warlord:mihon-taro",
+  intro: [{ p: "架空の特集の導入。", sources: [{ source: "src-a" }] }],
+  stops: [{ ref: "castle:mihon-jo", station: "station:mihon-b", note: "架空の城。", sources: [{ source: "src-a" }] }, { ref: "spot:mihon-ji", station: "station:mihon-b", approx: true, certainty: "tradition", note: "架空の寺。", sources: [{ source: "src-a" }] }],
+  body: [{ h: "見本の見出し", p: "架空の本文。", sources: [{ source: "src-a" }] }] });
 put("station_articles", { id: "mihon-b", status: "published", updated: D, station: "station:mihon-b", catchcopy: "山城と寺の町（架空）", reviewed_by: "テスト", reviewed_on: D,
   body: [{ h: "見本城の時代", p: "{{warlord:mihon-taro}}が{{castle:mihon-jo}}に入った（架空）。", sources: [{ source: "src-a", locator: "p.10" }] }, { p: "寺は焼けたと伝わる。", certainty: "tradition", sources: [{ source: "src-a" }] }] });
 put("territories", { id: "mihon-ke-1560", status: "published", updated: D, faction: "faction:mihon-ke", year: 1560, certainty: "estimated", label: "テスト用の推定範囲", geometry: { type: "Polygon", coordinates: [[[135.37, 34.80], [135.39, 34.80], [135.39, 34.82], [135.37, 34.82], [135.37, 34.80]]] }, sources: [{ source: "src-a" }] });

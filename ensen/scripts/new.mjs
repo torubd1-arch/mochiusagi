@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 新しいデータのひな形を作る（status: draft）。
 // 使い方: node scripts/new.mjs <種類> <id> <名前>
-//   種類: warlord castle battle spot event fact faction territory article source relation game image
+//   種類: feature warlord castle battle spot event fact faction territory article source relation game image
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,6 +19,7 @@ const T = {
   fact: { title: name, body: "", refs: [], certainty: "fact", sources: [] },
   faction: { name, kana: "", color: "#888888", leaders: [], description: "", sources: [] },
   territory: { faction: "", year: 0, certainty: "estimated", geometry: { type: "Polygon", coordinates: [] }, label: name || "", sources: [] },
+  feature: { title: name, lead: "", intro: [], stops: [], body: [] },
   article: { station: "", catchcopy: "", body: [] },
   source: { title: name, author: "", publisher: "", url: "", kind: "その他", priority: "C", accessed: today, checked: false },
   relation: { edges: [] },

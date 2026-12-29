@@ -3,7 +3,7 @@ import { parseRef, getByRef, refOf } from "./data.mjs";
 import { RELATION_TYPES } from "./schema.mjs";
 
 const HISTORY = new Set(["warlords", "castles", "battles", "historical_spots", "historical_events", "factions",
-  "territories", "surprising_facts", "station_articles", "game_parameters", "relations", "images"]);
+  "territories", "surprising_facts", "station_articles", "game_parameters", "relations", "images", "features"]);
 
 export function distanceKm(a, b) {
   const R = 6371;
@@ -122,6 +122,10 @@ export function buildModel(db, { preview = false } = {}) {
     return m.list("surprising_facts").filter((f) => (f.refs || []).some((r) => set.has(r)));
   };
 
+  // 特集：新しい順。ある項目を題材・巡る場所・最寄り駅にしている特集
+  m.features = () => m.list("features").sort((a, b) => (b.published_on || b.updated || "").localeCompare(a.published_on || a.updated || "") || a.id.localeCompare(b.id));
+  m.featuresOf = (ref) => m.features().filter((f) => f.subject === ref || (f.stops || []).some((s) => s.ref === ref || s.station === ref));
+
   // 駅別記事
   m.articleOf = (sref) => {
     const list = m.list("station_articles").filter((a) => a.station === sref);
@@ -157,10 +161,11 @@ export function buildModel(db, { preview = false } = {}) {
     const ids = [];
     const add = (c) => { const id = typeof c === "string" ? c : c && c.source; if (id && !ids.includes(id)) ids.push(id); };
     (rec.sources || []).forEach(add);
-    for (const f of ["career", "personality", "achievements", "role", "background", "course", "result", "aftermath", "body"]) {
+    for (const f of ["career", "personality", "achievements", "role", "background", "course", "result", "aftermath", "body", "intro"]) {
       (Array.isArray(rec[f]) ? rec[f] : []).forEach((p) => (p.sources || []).forEach(add));
     }
     (rec.footsteps || []).forEach((f) => (f.sources || []).forEach(add));
+    (rec.stops || []).forEach((s) => (s.sources || []).forEach(add));
     return ids.map((id) => db.sources.get(id)).filter(Boolean);
   };
 
