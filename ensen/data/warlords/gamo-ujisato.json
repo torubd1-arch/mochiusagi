@@ -1,0 +1,59 @@
+{
+  "id": "gamo-ujisato",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "蒲生氏郷",
+  "kana": "がもううじさと",
+  "born": "弘治2年（1556）",
+  "died": "文禄4年（1595）",
+  "career": [
+    {
+      "p": "蒲生賢秀の子で、日野の中野城で生まれたと伝わる。信長の人質となって岐阜へ送られ、初陣で手がらを立てて、信長の娘の冬姫を妻にむかえた。",
+      "sources": [
+        {
+          "source": "hino-ujisato"
+        }
+      ]
+    },
+    {
+      "p": "「目の輝きがふつうの者とちがう。わが婿にしよう」と、信長が初めて会ったときに言ったと『蒲生氏郷記』が伝える。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-gamo-ujisato"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）に伊勢の松ヶ島12万石へ移り、のちに会津で約92万石の大名となった。徳川家康・毛利輝元に次ぐ大きさである。高山右近らのすすめでキリシタンになった。",
+      "sources": [
+        {
+          "source": "hino-ujisato"
+        },
+        {
+          "source": "hino-nakano"
+        }
+      ]
+    },
+    {
+      "p": "会津の黒川を、ふるさと日野の「若松の森」にちなんで「若松」と改めたとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hino-ujisato"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "hino-ujisato"
+    },
+    {
+      "source": "wp-gamo-ujisato"
+    },
+    {
+      "source": "hino-nakano"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ohmi-tarobogu-mae",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "太郎坊宮前",
+  "kana": "たろうぼうぐうまえ",
+  "lines": [
+    "line:ohmi-yokaichi"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "東近江市",
+  "lat": 35.10854,
+  "lng": 136.183985,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "戦に巻き込まれた天狗の山"
+}

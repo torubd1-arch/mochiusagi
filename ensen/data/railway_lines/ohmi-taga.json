@@ -1,0 +1,18 @@
+{
+  "id": "ohmi-taga",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "多賀線",
+  "company": "近江鉄道",
+  "company_id": "ohmi",
+  "color": "#1f7a8c",
+  "prefectures": [
+    "滋賀県"
+  ],
+  "stations": [
+    "station:ohmi-takamiya",
+    "station:ohmi-screen",
+    "station:ohmi-taga-taisha-mae"
+  ],
+  "data_source": "近江鉄道 多賀線の高宮〜多賀大社前の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "shintetsu-ao",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "粟生線",
+  "company": "神戸電鉄",
+  "company_id": "shintetsu",
+  "color": "#8a5a2b",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:shintetsu-suzurandai",
+    "station:shintetsu-suzurandai-nishiguchi",
+    "station:shintetsu-nishi-suzurandai",
+    "station:shintetsu-aina",
+    "station:shintetsu-kizu",
+    "station:shintetsu-kobata",
+    "station:shintetsu-sakae",
+    "station:shintetsu-oshibedani",
+    "station:shintetsu-midorigaoka",
+    "station:shintetsu-hirono-golfjo-mae",
+    "station:shintetsu-shijimi",
+    "station:shintetsu-ebisu",
+    "station:shintetsu-miki-uenomaru",
+    "station:shintetsu-miki",
+    "station:shintetsu-omura",
+    "station:shintetsu-kashiyama",
+    "station:shintetsu-ichiba",
+    "station:shintetsu-ono",
+    "station:shintetsu-hata",
+    "station:shintetsu-ao"
+  ],
+  "data_source": "神戸電鉄 粟生線の鈴蘭台〜粟生の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

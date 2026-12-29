@@ -1,0 +1,38 @@
+{
+  "id": "sanyo-nishi-shikama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-nishi-shikama",
+  "catchcopy": "本願寺を支えた港町、英賀",
+  "body": [
+    {
+      "h": "蓮如の弟子が開いた道場",
+      "p": "駅の西の英賀は、戦国時代の大切な港でした。本願寺の蓮如は弟子の空善を播磨へ送り、ここに道場を開かせます。のちの英賀御堂（本徳寺）です。",
+      "sources": [
+        {
+          "source": "rekihaku-honganji"
+        }
+      ]
+    },
+    {
+      "h": "大坂へ送った米3,000俵",
+      "p": "石山合戦が始まると、{{castle:aga}}の{{warlord:miki-michiaki}}は、兵430人と米3,000俵を大坂の本願寺へ送りました。",
+      "sources": [
+        {
+          "source": "wp-miki-michiaki"
+        }
+      ]
+    },
+    {
+      "h": "碑だけが残る",
+      "p": "英賀が秀吉に攻め落とされると、寺は亀山へ移されました（{{spot:kameyama-hontokuji}}）。英賀西町の明蓮寺に、跡を示す碑があります。",
+      "sources": [
+        {
+          "source": "rekihaku-honganji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

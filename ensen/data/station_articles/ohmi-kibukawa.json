@@ -1,0 +1,41 @@
+{
+  "id": "ohmi-kibukawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-kibukawa",
+  "catchcopy": "甲賀の武士が集まった社",
+  "body": [
+    {
+      "h": "話し合いで治める",
+      "p": "駅の南約2kmに{{spot:yagawa-jinja}}があります。戦国時代の甲賀では、武士たちが話し合いで地域を治めました。「甲賀郡中惣」とよばれ、この神社が集まりの場でした。",
+      "sources": [
+        {
+          "source": "wp-yagawa-jinja"
+        }
+      ]
+    },
+    {
+      "h": "城に変わった寺",
+      "p": "しかし天正13年（1585）、秀吉は甲賀を直接治めるため、{{castle:mizukuchi-okayama}}を築かせます。矢川神社の寺だった矢川寺は、建物をこわされ、城の材料として運ばれました。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "shiga-course3"
+        }
+      ]
+    },
+    {
+      "h": "瓦が語る証拠",
+      "p": "城跡からは、矢川寺と同じ型の瓦が見つかっています。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

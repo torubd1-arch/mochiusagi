@@ -1,0 +1,46 @@
+{
+  "id": "kameyama-hontokuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "亀山本徳寺",
+  "kana": "かめやまほんとくじ",
+  "kind": "寺院",
+  "address": "兵庫県姫路市亀山324",
+  "lat": 34.81056,
+  "lng": 134.67778,
+  "background": [
+    {
+      "p": "もとは英賀にあった、播磨の浄土真宗の中心の寺。天正8年（1580）、{{warlord:toyotomi-hideyoshi}}が英賀を攻めたあと、その命令で亀山へ移された。",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        },
+        {
+          "source": "rekihaku-honganji"
+        }
+      ]
+    },
+    {
+      "p": "いまの建物の一部は、英賀から移したものという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kameyama-hontokuji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂・大広間・庫裏・経堂（兵庫県指定文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "himeji-kameyama"
+    },
+    {
+      "source": "rekihaku-honganji"
+    },
+    {
+      "source": "wp-kameyama-hontokuji"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sanyo-himeji",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "山陽姫路",
+  "kana": "さんようひめじ",
+  "lines": [
+    "line:sanyo-main"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "姫路市",
+  "lat": 34.828785,
+  "lng": 134.689335,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国"
+}

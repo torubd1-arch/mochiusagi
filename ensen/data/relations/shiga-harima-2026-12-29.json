@@ -1,0 +1,314 @@
+{
+  "id": "shiga-harima-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:ohmi-takamiya",
+      "to": "battle:kannonji-1568",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-taga-taisha-mae",
+      "to": "spot:taga-taisha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-kawabe-no-mori",
+      "to": "castle:mitsukuri",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-kawabe-no-mori",
+      "to": "battle:kannonji-1568",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-yokaichi",
+      "to": "castle:namazue",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-tarobogu-mae",
+      "to": "spot:tarobogu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-tarobogu-mae",
+      "to": "castle:mitsukuri",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-musa",
+      "to": "castle:chokoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-hino",
+      "to": "castle:hino-nakano",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-hino",
+      "to": "castle:otowa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-minakuchi",
+      "to": "castle:mizukuchi-okayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-minakuchi-jonan",
+      "to": "castle:mizukuchi-okayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:ohmi-kibukawa",
+      "to": "spot:yagawa-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-nishi-shimmachi",
+      "to": "castle:funage",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-nishi-eigashima",
+      "to": "castle:uozumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-takasago",
+      "to": "castle:takasago",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-mega",
+      "to": "castle:kouyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-kameyama",
+      "to": "spot:kameyama-hontokuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-yumesakigawa",
+      "to": "castle:aga",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-nishi-shikama",
+      "to": "castle:aga",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-arima-onsen",
+      "to": "spot:taiko-yudono",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-minotani",
+      "to": "castle:tanjosan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-ebisu",
+      "to": "castle:miki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-ebisu",
+      "to": "battle:miki-kassen",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-miki-uenomaru",
+      "to": "castle:miki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-miki-uenomaru",
+      "to": "battle:miki-kassen",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-omura",
+      "to": "castle:miki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-omura",
+      "to": "battle:miki-kassen",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-sandahommachi",
+      "to": "castle:sanda",
+      "type": "nearby"
+    },
+    {
+      "from": "battle:kannonji-1568",
+      "to": "castle:mitsukuri",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ],
+      "note": "永禄11年（1568）9月12日に攻められ、翌日の未明に落ちる"
+    },
+    {
+      "from": "battle:kannonji-1568",
+      "to": "spot:tarobogu",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ],
+      "note": "戦いに巻き込まれて焼けたという",
+      "certainty": "tradition"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:miki",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ],
+      "note": "1年10か月の兵糧攻め"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:tanjosan",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        }
+      ],
+      "note": "天正7年（1579）5月、羽柴秀長が攻める"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:ogo",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ],
+      "note": "天正7年（1579）、淡河弾正以下が撤退"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:takasago",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ],
+      "note": "毛利方の兵糧の陸揚げ地"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:aga",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        },
+        {
+          "source": "wp-miki-michiaki"
+        }
+      ],
+      "note": "海から別所方を助ける"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:taga-taisha",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-taga-taisha"
+        }
+      ],
+      "note": "母の延命を祈り、米1万石をおさめる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:taiko-yudono",
+      "type": "other",
+      "sources": [
+        {
+          "source": "kobe-arima"
+        }
+      ],
+      "note": "湯山御殿を建てる"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:kameyama-hontokuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        }
+      ],
+      "note": "英賀から亀山へ移させる"
+    },
+    {
+      "from": "castle:mizukuchi-okayama",
+      "to": "spot:yagawa-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        }
+      ],
+      "note": "矢川寺の建物をこわして運ぶ"
+    },
+    {
+      "from": "castle:aga",
+      "to": "spot:kameyama-hontokuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "himeji-kameyama"
+        },
+        {
+          "source": "rekihaku-honganji"
+        }
+      ],
+      "note": "英賀城下の御堂が亀山へ移る"
+    },
+    {
+      "from": "warlord:kuroda-mototaka",
+      "to": "castle:himeji",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wp-kuroda-mototaka"
+        }
+      ],
+      "note": "小寺氏に仕えて姫路城をあずかる"
+    },
+    {
+      "from": "warlord:kuroda-yoshitaka",
+      "to": "castle:aga",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-miki-michiaki"
+        }
+      ],
+      "note": "天正5年（1577）、英賀に上陸した毛利勢を破る"
+    }
+  ]
+}

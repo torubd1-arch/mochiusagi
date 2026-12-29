@@ -1,0 +1,38 @@
+{
+  "id": "sanyo-takasago",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:sanyo-takasago",
+  "catchcopy": "三木城へ兵糧を送った港",
+  "body": [
+    {
+      "h": "川がつなぐ三木と海",
+      "p": "加古川の河口の港町、高砂。三木合戦では、ここにあった{{castle:takasago}}が{{warlord:bessho-nagaharu}}に味方しました。毛利方の船から兵糧をおろし、川や山の道を通って三木城へ運びます。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "h": "神社を動かした輝政",
+      "p": "慶長6年（1601）、姫路城主の{{warlord:ikeda-terumasa}}は、高砂神社の場所に新しい城を築くことにしました。神社は近くの松林へ移されます。",
+      "sources": [
+        {
+          "source": "wp-takasago-jinja"
+        }
+      ]
+    },
+    {
+      "h": "もどってきた神社",
+      "p": "城は元和元年（1615）に廃城となり、神社は寛永2年（1625）に元の場所へもどりました。",
+      "sources": [
+        {
+          "source": "wp-takasago-jinja"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

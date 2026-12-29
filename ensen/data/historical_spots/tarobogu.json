@@ -1,0 +1,36 @@
+{
+  "id": "tarobogu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "太郎坊宮（阿賀神社）",
+  "kana": "たろうぼうぐう（あがじんじゃ）",
+  "kind": "神社",
+  "address": "滋賀県東近江市小脇町2247",
+  "lat": 35.11778,
+  "lng": 136.18167,
+  "background": [
+    {
+      "p": "赤神山の中腹にある、天狗の「太郎坊」が守ると伝わる神社。",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ]
+    },
+    {
+      "p": "永禄11年（1568）、織田信長と{{warlord:rokkaku-yoshikata}}の戦いに巻き込まれ、社殿と50あまりの僧の住まいがほとんど焼けたという。",
+      "sources": [
+        {
+          "source": "wp-tarobogu"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・夫婦岩（大きな岩の間の道）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-tarobogu"
+    }
+  ]
+}

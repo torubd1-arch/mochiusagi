@@ -1,0 +1,22 @@
+{
+  "id": "ohmi-yokaichi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "八日市線",
+  "company": "近江鉄道",
+  "company_id": "ohmi",
+  "color": "#d98a1f",
+  "prefectures": [
+    "滋賀県"
+  ],
+  "stations": [
+    "station:ohmi-omi-hachiman",
+    "station:ohmi-musa",
+    "station:ohmi-hirata",
+    "station:ohmi-ichinobe",
+    "station:ohmi-tarobogu-mae",
+    "station:ohmi-shin-yokaichi",
+    "station:ohmi-yokaichi"
+  ],
+  "data_source": "近江鉄道 八日市線の近江八幡〜八日市の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yagawa-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "矢川神社",
+  "kana": "やがわじんじゃ",
+  "kind": "神社",
+  "address": "滋賀県甲賀市甲南町森尻",
+  "lat": 34.935222,
+  "lng": 136.163222,
+  "background": [
+    {
+      "p": "戦国時代、甲賀の武士たちが話し合いで地域を治めた「甲賀郡中惣」の集まりの場だった。境内は国の史跡になっている。",
+      "sources": [
+        {
+          "source": "wp-yagawa-jinja"
+        }
+      ]
+    },
+    {
+      "p": "神社の寺だった矢川寺の建物は、天正13年（1585）ごろ、水口岡山城を築くためにこわされて運ばれた。",
+      "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "文明14年（1482）の楼門",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-yagawa-jinja"
+    },
+    {
+      "source": "bunka-mizukuchi"
+    }
+  ]
+}

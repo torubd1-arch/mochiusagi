@@ -1,0 +1,43 @@
+{
+  "id": "ohmi-musa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-musa",
+  "catchcopy": "柴田勝家と「瓶割」の城",
+  "body": [
+    {
+      "h": "勝家がまかされた城",
+      "p": "駅の南の山に、{{castle:chokoji}}がありました。もとは六角氏の支城です。信長が攻め落とし、{{warlord:shibata-katsuie}}を城主にしました。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "水がめを割る",
+      "p": "城を囲まれて水が足りなくなったとき、勝家は残りの水がめを割り、兵に覚悟を決めさせたといいます。この話から「瓶割山城」ともよばれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-chokoji-jo"
+        }
+      ]
+    },
+    {
+      "h": "氏郷、ふるさとをながめる",
+      "p": "武佐は中山道の宿場でもありました。文禄元年（1592）、九州へ向かう途中の{{warlord:gamo-ujisato}}は、ここからふるさとの日野をながめ、「思ひきや 人のゆくへぞ 定めなき わがふるさとを よそに見んとは」とよんだとされています。会津の大名になり、日野はもう自分の領地ではありませんでした。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "hino-ujisato"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

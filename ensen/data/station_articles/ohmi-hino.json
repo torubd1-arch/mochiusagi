@@ -1,0 +1,62 @@
+{
+  "id": "ohmi-hino",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-hino",
+  "catchcopy": "信長の妻子を守った城",
+  "body": [
+    {
+      "h": "主君が逃げても",
+      "p": "蒲生氏の本拠、{{castle:hino-nakano}}は駅の東約4kmにありました。永禄11年（1568）、主君の六角氏が逃げたあとも、{{warlord:gamo-katahide}}は約1,000人でこの城に立てこもります。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    },
+    {
+      "h": "人質から信長の婿へ",
+      "p": "妹の夫に説得されて降伏した賢秀は、子の鶴千代を信長に人質として出しました。のちの{{warlord:gamo-ujisato}}です。初陣で手がらを立てた鶴千代は、信長の娘の冬姫と結婚し、日野へ帰ってきました。",
+      "sources": [
+        {
+          "source": "wp-gamo-katahide"
+        },
+        {
+          "source": "hino-ujisato"
+        }
+      ]
+    },
+    {
+      "h": "近江半国を断る",
+      "p": "天正10年（1582）の本能寺の変のとき、賢秀は安土城の留守を守っていました。氏郷をよび寄せ、信長の妻子を日野城へ避難させます。{{warlord:akechi-mitsuhide}}から近江半国でさそわれても、断ったといいます。",
+      "sources": [
+        {
+          "source": "wp-gamo-katahide"
+        },
+        {
+          "source": "hino-nakano"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "もう一つ前の城",
+      "p": "さらに東の{{castle:otowa}}は、日野城より前の本拠です。大永2年（1522）、一族のあとつぎ争いから六角氏に攻められ、翌年に開城しました。",
+      "sources": [
+        {
+          "source": "hino-otowa"
+        },
+        {
+          "source": "wp-otowa-jo"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

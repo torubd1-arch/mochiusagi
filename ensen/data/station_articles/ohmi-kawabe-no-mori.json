@@ -1,0 +1,41 @@
+{
+  "id": "ohmi-kawabe-no-mori",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:ohmi-kawabe-no-mori",
+  "catchcopy": "一夜で落ちた箕作城",
+  "body": [
+    {
+      "h": "観音寺城の守り",
+      "p": "駅の西にある箕作山に、六角氏の{{castle:mitsukuri}}がありました。本拠の{{castle:kannonji}}の東をかためる城です。",
+      "sources": [
+        {
+          "source": "wp-mitsukuri-jo"
+        },
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    },
+    {
+      "h": "先にねらわれた城",
+      "p": "永禄11年（1568）9月12日、信長は観音寺城ではなく、先にこの城を攻めました。箕作城は、翌日の午前2時ごろまでに落ちてしまいます。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    },
+    {
+      "h": "夜のうちに消えた守護",
+      "p": "知らせを聞いた{{warlord:rokkaku-yoshikata}}（承禎）と子の義治は、夜のうちに甲賀へ逃げました。近江守護の六角氏の本拠は、ほとんど戦わずに信長のものになります（{{battle:kannonji-1568}}）。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

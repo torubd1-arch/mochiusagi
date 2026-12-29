@@ -1,0 +1,22 @@
+{
+  "id": "sanyo-aboshi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "山陽電鉄網干線",
+  "company": "山陽電気鉄道",
+  "company_id": "sanyo",
+  "color": "#2b6cb0",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:sanyo-shikama",
+    "station:sanyo-nishi-shikama",
+    "station:sanyo-yumesakigawa",
+    "station:sanyo-hirohata",
+    "station:sanyo-temma",
+    "station:sanyo-hiramatsu",
+    "station:sanyo-aboshi"
+  ],
+  "data_source": "山陽電気鉄道 網干線の飾磨〜山陽網干の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

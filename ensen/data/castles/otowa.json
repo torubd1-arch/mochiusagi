@@ -1,0 +1,57 @@
+{
+  "id": "otowa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "音羽城",
+  "kana": "おとわじょう",
+  "address": "滋賀県蒲生郡日野町音羽",
+  "lat": 34.999722,
+  "lng": 136.285972,
+  "castle_type": "山城",
+  "built": "応永22年（1415）と伝わる（諸説あり）",
+  "builder": "蒲生氏",
+  "abandoned": "大永3年（1523）",
+  "current_state": "音羽城跡公園になっている。",
+  "remains": "地形が大きく変わり、元の姿はよく分からない",
+  "remains_exist": "一部あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "日野城より前の、蒲生氏の本拠。応永22年（1415）に蒲生秀綱か秀糺が築いたと伝わるが、応仁・文明のころに蒲生貞秀が築いたとする説もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "hino-otowa"
+        },
+        {
+          "source": "wp-otowa-jo"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "大永2年（1522）7月から翌年3月まで、蒲生秀紀が立てこもった。叔父の高郷と、家のあとつぎをめぐって争い、六角定頼に攻められたためである。秀紀は降伏し、城は使われなくなった。",
+      "sources": [
+        {
+          "source": "hino-otowa"
+        },
+        {
+          "source": "wp-otowa-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "hino-otowa"
+    },
+    {
+      "source": "wp-otowa-jo"
+    },
+    {
+      "source": "shiga-100jo"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "kouyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "国府山城（妻鹿城）",
+  "kana": "こうやまじょう（めがじょう）",
+  "address": "兵庫県姫路市飾磨区妻鹿（甲山）",
+  "lat": 34.8011,
+  "lng": 134.6955,
+  "castle_type": "山城",
+  "current_state": "山中に城の跡が残り、山頂から姫路城が見える。",
+  "remains": "曲輪",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:kuroda-mototaka",
+      "from": 1580,
+      "to": 1585,
+      "period": "天正8年（1580）〜天正13年（1585）",
+      "sources": [
+        {
+          "source": "himeji-fc-mega"
+        },
+        {
+          "source": "himeji-mototaka"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "市川の東にある、標高約100mの甲山の城。元弘3年（1333）に妻鹿長宗が築いたのが始まりという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himeji-fc-mega"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）、{{warlord:kuroda-mototaka}}が新しく城を築いたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himeji-fc-mega"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）、{{warlord:kuroda-yoshitaka}}（官兵衛）は姫路城を羽柴秀吉に差し出し、父の職隆とともにこの城へ移った。",
+      "sources": [
+        {
+          "source": "rekihaku-himeji-nenpyo"
+        },
+        {
+          "source": "himeji-fc-mega"
+        }
+      ]
+    },
+    {
+      "p": "職隆はこの城で亡くなり、南のふもとに廟所がある。",
+      "sources": [
+        {
+          "source": "himeji-fc-mega"
+        },
+        {
+          "source": "himeji-mototaka"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は、資料の「妻鹿駅の北約1km」「廟所の北約800m」をもとにした、およその位置。",
+  "sources": [
+    {
+      "source": "himeji-fc-mega"
+    },
+    {
+      "source": "rekihaku-himeji-nenpyo"
+    },
+    {
+      "source": "himeji-mototaka"
+    }
+  ]
+}

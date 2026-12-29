@@ -1,0 +1,72 @@
+{
+  "id": "miki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三木城",
+  "kana": "みきじょう",
+  "address": "兵庫県三木市上の丸町",
+  "lat": 34.799871,
+  "lng": 134.987863,
+  "castle_type": "平山城",
+  "built": "15世紀の終わりごろ",
+  "builder": "別所則治",
+  "abandoned": "元和元年（1615）",
+  "current_state": "国の史跡。本丸の周りが上の丸公園になっている。",
+  "remains": "曲輪・空堀・井戸",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:bessho-nagaharu",
+      "to": 1580,
+      "period": "〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "東播磨を治めた別所氏の本拠。15世紀の終わりごろ、別所則治が築いたと考えられている。南北約700m、東西約600mの広い城だった。",
+      "sources": [
+        {
+          "source": "miki-koho-shiro"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）に{{warlord:bessho-nagaharu}}が織田信長から離れ、羽柴秀吉の兵糧攻めを受けた。1年10か月の籠城で食べ物が尽き、天正8年（1580）1月に城を開く。",
+      "sources": [
+        {
+          "source": "miki-tsukejiro"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代のはじめは池田氏の家臣が入り、元和元年（1615）の一国一城令でこわされた。部材は明石城に使われたという。",
+      "sources": [
+        {
+          "source": "wp-miki-jo"
+        },
+        {
+          "source": "bunka-akashi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "miki-koho-shiro"
+    },
+    {
+      "source": "miki-tsukejiro"
+    },
+    {
+      "source": "wp-miki-jo"
+    },
+    {
+      "source": "bunka-akashi-jo"
+    }
+  ]
+}

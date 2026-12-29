@@ -1,0 +1,18 @@
+{
+  "id": "ohmi-yokaichi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "八日市",
+  "kana": "ようかいち",
+  "lines": [
+    "line:ohmi-main",
+    "line:ohmi-yokaichi"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "東近江市",
+  "lat": 35.114175,
+  "lng": 136.19454,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "六角氏、最後の城へ"
+}

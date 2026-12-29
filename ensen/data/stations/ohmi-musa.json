@@ -1,0 +1,17 @@
+{
+  "id": "ohmi-musa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "武佐",
+  "kana": "むさ",
+  "lines": [
+    "line:ohmi-yokaichi"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "近江八幡市",
+  "lat": 35.11487,
+  "lng": 136.130645,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "柴田勝家と「瓶割」の城"
+}
