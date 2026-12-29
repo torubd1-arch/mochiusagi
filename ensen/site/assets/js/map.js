@@ -5,7 +5,7 @@
   if (!el) return;
   var root = window.SITE_ROOT || "";
   var info = document.getElementById("year-info");
-  var state = { year: null, layers: { station: true, castle: true, spot: true, territory: true, visited: false } };
+  var state = { year: null, layers: { station: true, castle: true, spot: true, territory: true } };
   var data, map, L, groups = {};
 
   function holderAt(c, year) {
@@ -19,8 +19,6 @@
   function render() {
     Object.keys(groups).forEach(function (k) { groups[k].clearLayers(); });
     var y = state.year;
-    var visits = window.VisitStore ? window.VisitStore.all() : {};
-    var onlyVisited = state.layers.visited;
     var present = {};
     if (state.layers.territory) {
       data.territories.filter(function (t) { return t.year === y; }).forEach(function (t) {
@@ -42,7 +40,6 @@
     }
     if (state.layers.castle) {
       data.castles.forEach(function (c) {
-        if (onlyVisited && !(visits["castle:" + c.id] && visits["castle:" + c.id].visited)) return;
         var h = holderAt(c, y);
         var f = h ? faction(h.faction) : null;
         if (h) present[h.faction] = true;
@@ -58,7 +55,6 @@
     }
     if (state.layers.spot) {
       data.spots.forEach(function (s) {
-        if (onlyVisited && !(visits["spot:" + s.id] && visits["spot:" + s.id].visited)) return;
         var m = L.marker([s.lat, s.lng], { icon: window.pinIcon(L, "spot"), title: s.name });
         var d = document.createElement("div"); d.appendChild(link(s.name, s.url)); d.appendChild(text("div", s.kind));
         m.bindPopup(d);

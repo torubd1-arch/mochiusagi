@@ -29,9 +29,9 @@ test("canonical・OGP・パンくずの構造化データが全ページで正�
   assert.ok(read("index.html").includes(`<link rel="canonical" href="${BASE}">`));
 });
 
-test("未調査の駅・検索・訪問記録は noindex で、sitemap に入らない", () => {
+test("未調査の駅・検索は noindex で、sitemap に入らない", () => {
   const read = build({}), map = read("sitemap.xml");
-  for (const p of ["station/mihon-c.html", "search.html", "visits.html"]) {
+  for (const p of ["station/mihon-c.html", "search.html"]) {
     assert.ok(read(p).includes('content="noindex,follow"'), p);
     assert.ok(!map.includes(p), p);
   }

@@ -112,7 +112,7 @@ export function nav(ctx) {
     ...(ctx.model.features().length ? [["features.html", "特集"]] : []),
     ["lines.html", "路線"], ["prefectures.html", "都道府県"], ["map.html", "勢力図・地図"],
     ["warlords.html", "武将"], ["castles.html", "城"], ["battles.html", "合戦"], ["spots.html", "史跡"],
-    ["facts.html", "意外な事実"], ["visits.html", "訪問記録"],
+    ["facts.html", "意外な事実"],
   ];
   return items.map(([h, t]) => `<a href="${r}${h}">${esc(t)}</a>`).join("");
 }

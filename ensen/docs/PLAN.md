@@ -20,7 +20,7 @@
 - 画面：HTML + CSS + 素の JavaScript（ES5 相当、古いスマホでも動く）
 - 地図：Leaflet 1.9.4（npm から取得して `assets/vendor/leaflet/` に同梱、BSD-2-Clause）＋ 地理院タイル（国土地理院、出典表示）
 - 検索：ビルド時に索引 JSON を作り、ブラウザで部分一致検索（ひらがな・カタカナ・全角半角を同一視）。データが増えたら索引を種類別に分割できる構造
-- 訪問記録：localStorage（端末内のみ）＋ JSON 書き出し・読み込み
+- 訪問記録：廃止（2026-12-29。サイトは閲覧専用）
 - テスト：`node --test`（検証・生成・公開範囲・無害化・リンク切れ・承認処理）
 
 ## フォルダ構成
@@ -52,7 +52,7 @@ ensen/
 | 8 | 合戦一覧・詳細（関連駅） | battles.html, battle/<id>.html |
 | 9 | 寺社・歴史スポット | spots.html, spot/<id>.html |
 | 10 | 戦国時代の勢力図 | map.html |
-| 11 | 歴史スポット訪問記録 | visits.html |
+| 11 | （廃止）歴史スポット訪問記録 | − |
 | 12 | 歴史の意外な事実 | facts.html |
 | 13 | 横断検索 | search.html |
 | ＋ | このサイトについて（編集方針）・404 | about.html, 404.html |

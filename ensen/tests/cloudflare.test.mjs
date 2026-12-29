@@ -29,7 +29,7 @@ test("独自ドメインでは、リンク・canonical・sitemap・データが�
   assert.ok(internal(html).every((u) => !/\.html/.test(u)));
   assert.ok(read("index.html").includes(`<link rel="canonical" href="${B}">`));
   assert.ok(!read("sitemap.xml").includes(".html") && read("sitemap.xml").includes(`<loc>${B}station/mihon-b</loc>`));
-  for (const f of ["search-index", "map", "visit-targets", "facts"]) assert.ok(!/"(?:u|url)":"[^"]*\.html/.test(read(`data/${f}.json`)), f);
+  for (const f of ["search-index", "map", "facts"]) assert.ok(!/"(?:u|url)":"[^"]*\.html/.test(read(`data/${f}.json`)), f);
   assert.deepEqual(checkLinks(out).broken, []);
   assert.ok(read("privacy.html").includes("Cloudflare Pages"));
 });
