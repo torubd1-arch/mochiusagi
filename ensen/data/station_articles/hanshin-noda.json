@@ -1,6 +1,6 @@
 {
   "id": "hanshin-noda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:hanshin-noda",
   "catchcopy": "駅の南東に、信長と戦った野田城があった",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

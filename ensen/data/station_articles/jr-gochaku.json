@@ -1,6 +1,6 @@
 {
   "id": "jr-gochaku",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-gochaku",
   "catchcopy": "黒田官兵衛の主君、小寺氏の城",
@@ -60,5 +60,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

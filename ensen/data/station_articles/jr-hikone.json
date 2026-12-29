@@ -1,6 +1,6 @@
 {
   "id": "jr-hikone",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-hikone",
   "catchcopy": "石田三成の佐和山城と、井伊家の彦根城",
@@ -62,5 +62,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

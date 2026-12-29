@@ -1,6 +1,6 @@
 {
   "id": "hanshin-uozaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:hanshin-uozaki",
   "catchcopy": "雀の松原に、信長の軍勢が陣を取った",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

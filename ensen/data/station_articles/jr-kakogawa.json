@@ -1,6 +1,6 @@
 {
   "id": "jr-kakogawa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kakogawa",
   "catchcopy": "播磨の運命を変えた「加古川評定」",
@@ -46,5 +46,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

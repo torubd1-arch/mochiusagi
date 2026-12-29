@@ -1,6 +1,6 @@
 {
   "id": "jr-nagahama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-nagahama",
   "catchcopy": "「今浜」から「長浜」へ、秀吉の出世城",
@@ -61,5 +61,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "hanshin-chibune",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:hanshin-chibune",
   "catchcopy": "父と祖父をあざむいて織田方に残った城主",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

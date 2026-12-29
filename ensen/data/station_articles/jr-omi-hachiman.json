@@ -1,6 +1,6 @@
 {
   "id": "jr-omi-hachiman",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-omi-hachiman",
   "catchcopy": "18歳の秀次がひらいた商人の町",
@@ -61,5 +61,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
