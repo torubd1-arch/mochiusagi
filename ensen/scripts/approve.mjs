@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// 人がレビューした項目を公開（status: published）にする。
+// 照合を終えた項目を公開（status: published）にする。
 // 使い方: node scripts/approve.mjs <参照> [<参照>...] --by レビューした人の名前
 //   例:   node scripts/approve.mjs article:nakayama-kannon warlord:araki-murashige --by 山田
-// ※ Claude Code は、利用者が「承認する」と明示したときだけこれを実行すること。
+// ※ 実行の条件は CLAUDE.md の「公開の方針」を参照。
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
