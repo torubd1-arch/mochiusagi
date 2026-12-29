@@ -1,0 +1,17 @@
+{
+  "id": "jr-iwade",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "岩出",
+  "kana": "いわで",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "岩出市",
+  "lat": 34.25502,
+  "lng": 135.321285,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国",
+  "catchcopy": "2700の坊が並んだ「都市」、根来寺"
+}

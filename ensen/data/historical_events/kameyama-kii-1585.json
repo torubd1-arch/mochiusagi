@@ -1,0 +1,19 @@
+{
+  "id": "kameyama-kii-1585",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）",
+  "title": "湯川氏の亀山城が落ちる",
+  "description": "日高を中心に力を広げていた湯川氏の城が、秀吉の紀州攻めで落ちた。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kishu-zeme-1585",
+    "castle:kameyama-kii"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-kenmin-202611"
+    }
+  ]
+}

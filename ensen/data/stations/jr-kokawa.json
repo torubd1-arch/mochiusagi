@@ -1,0 +1,17 @@
+{
+  "id": "jr-kokawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "粉河",
+  "kana": "こかわ",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "紀の川市",
+  "lat": 34.27072,
+  "lng": 135.404195,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国",
+  "catchcopy": "根来寺の翌日に焼かれた粉河寺"
+}

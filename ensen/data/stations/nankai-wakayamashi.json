@@ -5,7 +5,8 @@
   "name": "和歌山市",
   "kana": "わかやまし",
   "lines": [
-    "line:nankai-main"
+    "line:nankai-main",
+    "line:nankai-kada"
   ],
   "prefecture": "和歌山県",
   "municipality": "和歌山市",

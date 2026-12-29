@@ -1,0 +1,38 @@
+{
+  "id": "horiuchi-ujiyoshi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "堀内氏善",
+  "kana": "ほりうちうじよし",
+  "career": [
+    {
+      "p": "紀伊国新宮の領主。堀内氏は16世紀の中ごろ、氏重・氏善の代に新宮を中心とする勢力になり、氏善は織田信長から領地を認められた。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）の秀吉の紀州攻めでは降伏し、もとの領地を認められた。豊臣政権のもとで朝鮮へ兵を出し、京都や大坂の工事のために材木も調達した。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）の関ヶ原の戦いで西軍につき、敗れて力を失った。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shingu-shimohonmachi"
+    }
+  ]
+}

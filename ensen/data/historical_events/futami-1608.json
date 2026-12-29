@@ -1,0 +1,20 @@
+{
+  "id": "futami-1608",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1608,
+  "date_text": "慶長13年（1608）",
+  "title": "松倉重政が二見城に入る",
+  "description": "1万石余りの大名として入り、城下に五條新町をつくった。",
+  "certainty": "fact",
+  "refs": [
+    "castle:futami",
+    "spot:gojo-shinmachi",
+    "warlord:matsukura-shigemasa"
+  ],
+  "sources": [
+    {
+      "source": "gojo-nenpyo"
+    }
+  ]
+}

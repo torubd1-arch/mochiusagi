@@ -1,0 +1,29 @@
+{
+  "id": "jr-yuasa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-yuasa",
+  "catchcopy": "紀伊の武士団「湯浅党」の本拠",
+  "body": [
+    {
+      "h": "鎌倉時代からの城",
+      "p": "駅の北東約1.3kmの{{castle:yuasa}}は、武士団「湯浅党」の中心だった湯浅氏の城です。発掘調査で、鎌倉時代の13世紀に築かれたことが分かりました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    },
+    {
+      "h": "戦国時代の手直し",
+      "p": "湯浅氏が栄えたのは南北朝時代までですが、城には戦国時代に手を加えたあとがあります。{{castle:fujinami-yakata}}とともに、国の史跡になっています。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

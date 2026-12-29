@@ -1,0 +1,16 @@
+{
+  "id": "wakaden-tanakaguchi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "田中口",
+  "kana": "たなかぐち",
+  "lines": [
+    "line:wakaden-kishigawa"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "和歌山市",
+  "lat": 34.227215,
+  "lng": 135.192935,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kokawadera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "粉河寺",
+  "kana": "こかわでら",
+  "kind": "寺院",
+  "address": "和歌山県紀の川市粉河",
+  "lat": 34.28096,
+  "lng": 135.40591,
+  "background": [
+    {
+      "p": "宝亀元年（770）に開かれたと伝わる寺。鎌倉時代には五百五十もの僧の住まいがあり、広い寺領を持っていた。",
+      "sources": [
+        {
+          "source": "kokawadera-history"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）3月24日、根来寺を焼いた翌日の秀吉の軍に焼き討ちされ、堂塔と多くの宝を失った。",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        },
+        {
+          "source": "kokawadera-history"
+        }
+      ]
+    },
+    {
+      "p": "その後、紀州徳川家の保護と信者の寄付で復興し、江戸時代の中ごろから後期に今の堂がそろった。",
+      "sources": [
+        {
+          "source": "kokawadera-history"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂・大門・中門などの江戸時代の建物と庭園",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "kokawadera-history"
+    },
+    {
+      "source": "wakayama-museum-kishuzeme"
+    }
+  ]
+}

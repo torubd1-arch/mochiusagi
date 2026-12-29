@@ -1,0 +1,20 @@
+{
+  "id": "seigantoji-1590",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1590,
+  "date_text": "天正18年（1590）",
+  "title": "青岸渡寺の本堂が建つ",
+  "description": "豊臣秀吉が弟の秀長に命じて、那智山の本堂を建てさせた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:seigantoji",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:toyotomi-hidenaga"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-789"
+    }
+  ]
+}

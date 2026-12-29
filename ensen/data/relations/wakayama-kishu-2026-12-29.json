@@ -1,0 +1,518 @@
+{
+  "id": "wakayama-kishu-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:jr-gojo",
+      "to": "spot:gojo-shinmachi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-gojo",
+      "to": "castle:futami",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamato-futami",
+      "to": "castle:futami",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamato-futami",
+      "to": "spot:gojo-shinmachi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-suda",
+      "to": "spot:suda-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kaseda",
+      "to": "spot:horaisan-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kokawa",
+      "to": "spot:kokawadera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kokawa",
+      "to": "castle:saruokayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-iwade",
+      "to": "spot:negoroji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kimiidera",
+      "to": "spot:kimiidera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kimiidera",
+      "to": "spot:wakaura-tenmangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-fujinami",
+      "to": "castle:fujinami-yakata",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-fujinami",
+      "to": "castle:toyajo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yuasa",
+      "to": "castle:yuasa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yuasa",
+      "to": "spot:hiromura-teibo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hirogawa-beach",
+      "to": "spot:hiromura-teibo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hirogawa-beach",
+      "to": "spot:hiro-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kii-yura",
+      "to": "spot:kokokuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-gobo",
+      "to": "castle:kameyama-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-asso",
+      "to": "castle:ryushozan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kii-hiki",
+      "to": "castle:ataka-yakata",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nachi",
+      "to": "spot:seigantoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shingu",
+      "to": "castle:shingu-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-nichizengu",
+      "to": "spot:nichizengu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-nichizengu",
+      "to": "castle:ota-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-nichizengu",
+      "to": "spot:ota-tsutsumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-nakamatsue",
+      "to": "castle:nakano-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-nishinosho",
+      "to": "spot:kinomoto-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-kada",
+      "to": "spot:kada-kasuga",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hatakeda",
+      "to": "castle:kataoka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hatakeda",
+      "to": "spot:darumaji-oji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shizumi",
+      "to": "castle:kataoka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-takada",
+      "to": "castle:takada-yamato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hashimoto",
+      "to": "spot:ogoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shimohyogo",
+      "to": "spot:suda-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishi-kaseda",
+      "to": "spot:horaisan-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakayamashi",
+      "to": "spot:sagimori-betsuin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakayamashi",
+      "to": "castle:wakayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kiwa",
+      "to": "spot:sagimori-betsuin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kiwa",
+      "to": "castle:wakayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-miyamae",
+      "to": "castle:ota-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-wakayama",
+      "to": "castle:ota-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-wakayama",
+      "to": "castle:wakayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-tanakaguchi",
+      "to": "castle:ota-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:wakaden-tanakaguchi",
+      "to": "spot:nichizengu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-higashi-matsue",
+      "to": "castle:nakano-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-hachimanmae",
+      "to": "castle:nakano-kii",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-hachimanmae",
+      "to": "spot:kinomoto-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "battle:kishu-zeme-1585",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ],
+      "note": "天正13年（1585）3月21日に出陣"
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "battle:kishu-zeme-1585",
+      "type": "fought",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "軍を率いる"
+    },
+    {
+      "from": "warlord:horiuchi-ujiyoshi",
+      "to": "battle:kishu-zeme-1585",
+      "type": "other",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ],
+      "note": "降伏して、もとの領地を認められる"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:negoroji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        },
+        {
+          "source": "wakayama-bunkazai-490"
+        }
+      ],
+      "note": "天正13年（1585）3月23日"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:kokawadera",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ],
+      "note": "天正13年（1585）3月24日"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:wakaura-tenmangu",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-357"
+        }
+      ],
+      "note": "天正13年（1585）の兵火"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:kokokuji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-333"
+        }
+      ],
+      "note": "天正13年（1585）の兵火"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:horaisan-jinja",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-426"
+        }
+      ],
+      "note": "天正13年（1585）の兵火"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "spot:kinomoto-hachiman",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-392"
+        }
+      ],
+      "note": "天正13年（1585）の兵火"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "castle:kameyama-kii",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "wakayama-kenmin-202611"
+        }
+      ],
+      "note": "落城"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "battle:ota-mizuzeme",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ],
+      "note": "紀州攻めの中の戦い"
+    },
+    {
+      "from": "battle:kishu-zeme-1585",
+      "to": "castle:wakayama",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "平定の目途がついたころに築城"
+    },
+    {
+      "from": "warlord:todo-takatora",
+      "to": "castle:wakayama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "築城の指揮をとる"
+    },
+    {
+      "from": "warlord:todo-takatora",
+      "to": "castle:saruokayama",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "紀州攻めのあと"
+    },
+    {
+      "from": "warlord:matsukura-shigemasa",
+      "to": "castle:futami",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ],
+      "note": "慶長13年（1608）〜元和2年（1616）"
+    },
+    {
+      "from": "warlord:matsukura-shigemasa",
+      "to": "spot:gojo-shinmachi",
+      "type": "built",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        }
+      ],
+      "note": "慶長13年（1608）"
+    },
+    {
+      "from": "castle:futami",
+      "to": "spot:gojo-shinmachi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "gojo-shinmachi"
+        }
+      ],
+      "note": "二見城の城下町"
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "spot:seigantoji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-789"
+        }
+      ],
+      "note": "天正18年（1590）、秀吉の命で本堂を建てる"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:seigantoji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-789"
+        }
+      ],
+      "note": "天正18年（1590）、本堂を建てさせる"
+    },
+    {
+      "from": "warlord:asano-yoshinaga",
+      "to": "spot:wakaura-tenmangu",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-357"
+        },
+        {
+          "source": "wakayama-bunkazai-358"
+        }
+      ],
+      "note": "慶長10〜11年（1605〜1606）"
+    },
+    {
+      "from": "warlord:kuwayama-shigeharu",
+      "to": "spot:kada-kasuga",
+      "type": "built",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-396"
+        }
+      ],
+      "note": "慶長元年（1596）"
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "spot:kimiidera",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "「焼き討ち禁制」の書状の伝説",
+      "certainty": "tradition"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:nichizengu",
+      "type": "other",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        }
+      ],
+      "note": "領地を取り上げる"
+    },
+    {
+      "from": "castle:saruokayama",
+      "to": "spot:kokawadera",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ],
+      "note": "寺を守るための城"
+    }
+  ]
+}

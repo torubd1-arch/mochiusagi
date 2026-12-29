@@ -1,0 +1,55 @@
+{
+  "id": "ryushozan",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "龍松山城",
+  "kana": "りゅうしょうざんじょう",
+  "address": "和歌山県上富田町市ノ瀬",
+  "lat": 33.72658,
+  "lng": 135.46722,
+  "castle_type": "山城",
+  "remains": "土塁・石積みなど",
+  "remains_exist": "一部あり",
+  "current_state": "和歌山県指定の史跡。",
+  "lords": [
+    {
+      "name": "山本氏",
+      "period": "15世紀後半〜16世紀前半",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-946"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "室町幕府の奉公衆だった山本氏の本拠。標高約123mの山頂に、南北約250m・東西約160mに広がる。紀南で最大規模の中世の山城とされる。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-946"
+        },
+        {
+          "source": "wakayama-bunkazai-guide"
+        }
+      ]
+    },
+    {
+      "p": "発掘調査で、15世紀後半から16世紀前半に使われたことが分かった。いざという時に立てこもるだけでなく、暮らしの場でもあったと考えられている。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-946"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は地名「市ノ瀬」の代表点で、城跡の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-946"
+    },
+    {
+      "source": "wakayama-bunkazai-guide"
+    }
+  ]
+}

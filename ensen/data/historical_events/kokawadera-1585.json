@@ -1,0 +1,23 @@
+{
+  "id": "kokawadera-1585",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）3月24日",
+  "title": "粉河寺が焼ける",
+  "description": "根来寺の翌日、粉河寺も焼き討ちされ、堂塔と多くの宝を失った。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kishu-zeme-1585",
+    "spot:kokawadera",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-museum-kishuzeme"
+    },
+    {
+      "source": "kokawadera-history"
+    }
+  ]
+}

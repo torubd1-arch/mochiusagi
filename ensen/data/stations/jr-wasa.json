@@ -1,0 +1,16 @@
+{
+  "id": "jr-wasa",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "和佐",
+  "kana": "わさ",
+  "lines": [
+    "line:jr-kinokuni"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "日高川町",
+  "lat": 33.89712,
+  "lng": 135.206925,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

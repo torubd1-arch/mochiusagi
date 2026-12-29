@@ -1,0 +1,45 @@
+{
+  "id": "suda-hachiman",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "隅田八幡神社",
+  "kana": "すだはちまんじんじゃ",
+  "kind": "神社",
+  "address": "和歌山県橋本市隅田町垂井",
+  "lat": 34.33319,
+  "lng": 135.64556,
+  "background": [
+    {
+      "p": "隅田荘の中心になった神社。鎌倉時代の御家人にさかのぼる武士団「隅田党」の氏神で、隅田党の古文書が伝わっている。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1430"
+        },
+        {
+          "source": "wakayama-bunkazai-398"
+        }
+      ]
+    },
+    {
+      "p": "天文21年（1552）、畠山尚誠が、大和の宇智郡（今の五條市）の土地を神社に寄付した。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-1430"
+    },
+    {
+      "source": "wakayama-bunkazai-398"
+    },
+    {
+      "source": "gojo-nenpyo"
+    }
+  ]
+}

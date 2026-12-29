@@ -1,0 +1,32 @@
+{
+  "id": "jr-nachi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-nachi",
+  "catchcopy": "秀吉が弟に建てさせた那智山の本堂",
+  "body": [
+    {
+      "h": "西国巡りの一番目",
+      "p": "駅の北西約5kmの那智山に{{spot:seigantoji}}があります。西国三十三所の第一番札所で、明治時代までは熊野那智大社と一体でした。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-789"
+        }
+      ]
+    },
+    {
+      "h": "天正18年の本堂",
+      "p": "今の本堂は、天正18年（1590）、{{warlord:toyotomi-hideyoshi}}が弟の{{warlord:toyotomi-hidenaga}}に命じて建てさせたものです。{{battle:kishu-zeme-1585|紀州攻め}}から5年後のことでした。多くの参拝者が入れる、正面九間の大きなお堂です。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-789"
+        },
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

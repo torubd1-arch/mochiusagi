@@ -1,0 +1,17 @@
+{
+  "id": "jr-fujinami",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "藤並",
+  "kana": "ふじなみ",
+  "lines": [
+    "line:jr-kinokuni"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "有田川町",
+  "lat": 34.057675,
+  "lng": 135.19715,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国",
+  "catchcopy": "守護の畠山氏が拠点にした鳥屋城"
+}

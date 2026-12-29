@@ -1,0 +1,41 @@
+{
+  "id": "jr-gojo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-gojo",
+  "catchcopy": "百姓と武士が、力を合わせた町",
+  "body": [
+    {
+      "h": "郡をあげての約束",
+      "p": "駅のある五條のあたりは、むかしの宇智郡です。日照りの翌年の弘治4年（1558）、郡の百姓と武士が力を合わせ、「宇智郡惣郡一揆」という約束を結びました。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "信長と秀吉の時代へ",
+      "p": "その後は、大和を任された{{warlord:tsutsui-junkei}}、続いて{{warlord:toyotomi-hidenaga}}の時代になり、文禄4年（1595）には太閤検地が行われました。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "城下町から商人の町へ",
+      "p": "駅の南西約650mのあたりから、{{spot:gojo-shinmachi}}の町並みが続きます。慶長13年（1608）、{{castle:futami}}に入った{{warlord:matsukura-shigemasa}}が、五條村と二見村の間につくった町です。",
+      "sources": [
+        {
+          "source": "gojo-shinmachi"
+        },
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

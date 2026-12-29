@@ -1,0 +1,20 @@
+{
+  "id": "negoro-toshi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "根来寺は、2700の坊が並ぶ「都市」だった",
+  "body": "戦国時代の根来寺は、谷の平地も山あいも僧の住まいで埋めつくされ、門前には町屋が並んでいた。各坊はさまざまな商いで富をたくわえたという。",
+  "refs": [
+    "spot:negoroji",
+    "faction:negoro"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-487"
+    },
+    {
+      "source": "wakayama-bunkazai-490"
+    }
+  ]
+}

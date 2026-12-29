@@ -1,0 +1,42 @@
+{
+  "id": "jr-kii-yura",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kii-yura",
+  "catchcopy": "天狗が一夜で建て直した興国寺",
+  "body": [
+    {
+      "h": "源実朝を弔う寺",
+      "p": "駅の北約1kmに{{spot:kokokuji}}があります。鎌倉幕府三代将軍の源実朝を弔う寺に始まり、多くの末寺を持つ禅宗の寺として栄えました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-333"
+        },
+        {
+          "source": "wakayama-kenmin-202611"
+        }
+      ]
+    },
+    {
+      "h": "紀州攻めの火",
+      "p": "天正13年（1585）、{{warlord:toyotomi-hideyoshi}}の{{battle:kishu-zeme-1585|紀州攻め}}で堂塔が焼けました。その後、紀州藩の助けも受けて少しずつ復興し、寛政9年（1797）に今の法堂が建ちました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-333"
+        }
+      ]
+    },
+    {
+      "h": "天狗の伝説",
+      "p": "焼けた本堂を、赤城山の天狗が一夜で建て直したという伝説が残っています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-kenmin-202611"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

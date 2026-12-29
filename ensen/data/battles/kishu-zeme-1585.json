@@ -1,0 +1,138 @@
+{
+  "id": "kishu-zeme-1585",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "秀吉の紀州攻め",
+  "kana": "ひでよしのきしゅうぜめ",
+  "start": "天正13年（1585）3月",
+  "end": "天正13年（1585）4月",
+  "aliases": [
+    "紀州征伐"
+  ],
+  "place": "紀伊国 根来・粉河・太田など（和歌山県）",
+  "sides": [
+    {
+      "name": "羽柴秀吉",
+      "commanders": [
+        "warlord:toyotomi-hideyoshi",
+        "warlord:toyotomi-hidenaga"
+      ]
+    },
+    {
+      "name": "根来寺・粉河寺・雑賀の人びと",
+      "commanders": [
+        "warlord:ota-sakon"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "紀伊国には、一国を支配する大きな戦国大名がいなかった。守護や奉公衆、地侍、寺や神社がそれぞれの土地を守り、鉄砲を多く持つ雑賀衆・根来衆や高野山が大きな力を持っていた。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "p": "雑賀衆は、織田信長と戦った本願寺の門徒だった。全国統一を目指す秀吉にとっても、紀州は大きな脅威になりうる土地だった。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "秀吉は天正13年3月21日、数万の大軍を率いて大坂城を出た。23日に根来寺、翌日に粉河寺を焼き討ちした。",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ]
+    },
+    {
+      "p": "軍勢は10万から20万にのぼったともいわれる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "p": "4月の末までに、太田城に立てこもった雑賀一揆を降し、高野山も従わせた。",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ]
+    },
+    {
+      "p": "戦いは紀州の南にもおよび、日高では湯川氏の亀山城が落ちた。新宮の堀内氏は降伏し、もとの領地を認められた。",
+      "sources": [
+        {
+          "source": "wakayama-kenmin-202611"
+        },
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "秀吉は紀州を平定し、次の四国攻めの足場として和歌山城を築かせた。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "p": "根来寺や粉河寺をはじめ、紀州の多くの寺社がこの時に焼けた。江戸時代に、浅野氏や紀州徳川家の助けで建て直されたものが多い。",
+      "sources": [
+        {
+          "source": "kokawadera-history"
+        },
+        {
+          "source": "negoroji-history"
+        },
+        {
+          "source": "wakayama-bunkazai-357"
+        },
+        {
+          "source": "wakayama-bunkazai-333"
+        }
+      ]
+    }
+  ],
+  "notes": "軍勢の数は資料で大きくちがう。県立博物館の解説は「数万」、県の観光冊子は「10万から20万ともいわれる」とする。",
+  "sources": [
+    {
+      "source": "wakayama-toyotomi-ashiato"
+    },
+    {
+      "source": "wakayama-museum-kishuzeme"
+    },
+    {
+      "source": "wakayama-kenmin-202611"
+    },
+    {
+      "source": "shingu-shimohonmachi"
+    },
+    {
+      "source": "kokawadera-history"
+    },
+    {
+      "source": "negoroji-history"
+    },
+    {
+      "source": "wakayama-bunkazai-357"
+    },
+    {
+      "source": "wakayama-bunkazai-333"
+    }
+  ]
+}

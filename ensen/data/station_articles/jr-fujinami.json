@@ -1,0 +1,29 @@
+{
+  "id": "jr-fujinami",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-fujinami",
+  "catchcopy": "守護の畠山氏が拠点にした鳥屋城",
+  "body": [
+    {
+      "h": "湯浅党の館",
+      "p": "駅の北東約2.2kmに{{castle:fujinami-yakata}}の跡があります。中世に紀伊国で栄えた武士団「湯浅党」の一員、藤並氏の本拠です。戦国時代にかけて何度も手が加えられました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    },
+    {
+      "h": "守護の山城",
+      "p": "駅の東約7kmの山の上には{{castle:toyajo}}がありました。紀伊国守護の畠山氏の一族や、守護代の神保氏らが城主をつとめ、有田郡をおさえる拠点になりました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-620"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

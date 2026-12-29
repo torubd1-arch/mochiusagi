@@ -1,0 +1,16 @@
+{
+  "id": "jr-kuroe",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "黒江",
+  "kana": "くろえ",
+  "lines": [
+    "line:jr-kinokuni"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "海南市",
+  "lat": 34.1709,
+  "lng": 135.210075,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

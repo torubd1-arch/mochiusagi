@@ -1,0 +1,41 @@
+{
+  "id": "jr-suda",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-suda",
+  "catchcopy": "武士団「隅田党」のふるさと",
+  "body": [
+    {
+      "h": "隅田荘の武士たち",
+      "p": "このあたりは、中世に隅田荘という荘園でした。土地の武士たちは「隅田党」という武士団をつくりました。まとめ役の隅田家は、鎌倉幕府の御家人でした。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1430"
+        }
+      ]
+    },
+    {
+      "h": "隅田党の氏神",
+      "p": "駅の北西約1.1kmの{{spot:suda-hachiman}}は、隅田党の氏神です。隅田党の古文書が伝わり、中世の武士団を知る大切な資料になっています。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1430"
+        },
+        {
+          "source": "wakayama-bunkazai-398"
+        }
+      ]
+    },
+    {
+      "h": "国ざかいをこえた信仰",
+      "p": "天文21年（1552）、畠山尚誠が、となりの大和の宇智郡の土地をこの神社に寄付しました。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

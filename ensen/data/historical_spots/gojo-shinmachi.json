@@ -1,0 +1,43 @@
+{
+  "id": "gojo-shinmachi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "五條新町",
+  "kana": "ごじょうしんまち",
+  "kind": "集落",
+  "address": "奈良県五條市新町",
+  "lat": 34.35045,
+  "lng": 135.69579,
+  "background": [
+    {
+      "p": "慶長13年（1608）、二見城に入った松倉重政が、五條村と二見村をつなぐようにつくった町。税などの負担をなくして商人を集めた。",
+      "sources": [
+        {
+          "source": "gojo-shinmachi"
+        },
+        {
+          "source": "gojo-matsukura"
+        }
+      ]
+    },
+    {
+      "p": "町を通る道は紀州街道（伊勢街道）の一部で、城がなくなったあとも商人の町・宿場町として栄えた。",
+      "sources": [
+        {
+          "source": "gojo-shinmachi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "古い町家が並ぶ通り。国の重要伝統的建造物群保存地区。",
+  "visitable": true,
+  "notes": "座標は隣の五條の代表点。",
+  "sources": [
+    {
+      "source": "gojo-shinmachi"
+    },
+    {
+      "source": "gojo-matsukura"
+    }
+  ]
+}

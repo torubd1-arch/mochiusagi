@@ -1,0 +1,35 @@
+{
+  "id": "nichizengu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "日前神宮・國懸神宮（日前宮）",
+  "kana": "ひのくまじんぐう・くにかかすじんぐう",
+  "kind": "神社",
+  "address": "和歌山県和歌山市秋月",
+  "lat": 34.22882,
+  "lng": 135.20126,
+  "background": [
+    {
+      "p": "同じ境内にある二つの神宮を、合わせて「日前宮（にちぜんぐう）」と呼ぶ。",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉の天正の兵乱で境内は荒れ、神社の領地も取り上げられた。江戸時代に、紀州藩の初代藩主の徳川頼宣が社殿を建て直した。",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "sources": [
+    {
+      "source": "hinokuma-history"
+    }
+  ]
+}

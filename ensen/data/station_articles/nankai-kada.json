@@ -1,0 +1,32 @@
+{
+  "id": "nankai-kada",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-kada",
+  "catchcopy": "和歌山城代が建てた、海の町の社",
+  "body": [
+    {
+      "h": "桑山重晴が建てた本殿",
+      "p": "駅の西約600mに{{spot:kada-kasuga}}があります。今の本殿は、慶長元年（1596）11月に、和歌山城代の{{warlord:kuwayama-shigeharu}}が建てたものです。棟札から分かりました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-396"
+        },
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "h": "伊勢海老の彫刻",
+      "p": "虎や唐獅子、牡丹にまじって、貝や伊勢海老が彫られています。海とともに生きた、当時の加太の暮らしが伝わる桃山時代の建物です。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-396"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
