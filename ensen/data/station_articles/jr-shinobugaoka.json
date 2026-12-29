@@ -1,6 +1,6 @@
 {
   "id": "jr-shinobugaoka",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-shinobugaoka",
   "catchcopy": "将軍秀忠が陣を置いた、キリシタンの丘",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
