@@ -17,6 +17,12 @@
         },
         {
           "source": "wp-kitano-tenmangu"
+        },
+        {
+          "source": "kyoto-ishibumi-kitano"
+        },
+        {
+          "source": "kyotonavi-kitano-chakai"
         }
       ]
     },
@@ -25,6 +31,9 @@
       "sources": [
         {
           "source": "wp-kitano-tenmangu"
+        },
+        {
+          "source": "kyotonavi-kitano-tenmangu"
         }
       ]
     }
@@ -37,6 +46,15 @@
     },
     {
       "source": "wp-kitano-tenmangu"
+    },
+    {
+      "source": "kyoto-ishibumi-kitano"
+    },
+    {
+      "source": "kyotonavi-kitano-chakai"
+    },
+    {
+      "source": "kyotonavi-kitano-tenmangu"
     }
   ]
 }

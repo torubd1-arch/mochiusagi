@@ -14,6 +14,9 @@
       "sources": [
         {
           "source": "wp-daigoji"
+        },
+        {
+          "source": "kyotonavi-daigoji"
         }
       ]
     },
@@ -25,6 +28,9 @@
         },
         {
           "source": "wp-daigo-hanami"
+        },
+        {
+          "source": "kyotonavi-hanami-gyoretsu"
         }
       ]
     },
@@ -56,6 +62,12 @@
     },
     {
       "source": "kyoto-arc-leaflet326"
+    },
+    {
+      "source": "kyotonavi-daigoji"
+    },
+    {
+      "source": "kyotonavi-hanami-gyoretsu"
     }
   ]
 }

@@ -1,0 +1,351 @@
+{
+  "id": "hideyoshi-kyoto",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "秀吉の京都を歩く",
+  "lead": "堀に囲まれた聚楽第、巨大な大仏、町を囲む土塁。豊臣秀吉は、わずか十数年で京都の町を大きくつくり変えました。信長の葬儀から秀吉の墓所まで、駅から訪ねる16か所で、天下人の夢のあとをたどります。",
+  "subject": "warlord:toyotomi-hideyoshi",
+  "intro": [
+    {
+      "p": "大坂城のあるじとして知られる{{warlord:toyotomi-hideyoshi}}ですが、関白として政治の舞台にしたのは京都でした。城や大仏をつくり、寺を移し、町を土塁で囲み、橋を架け替えています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        },
+        {
+          "source": "kyotonavi-sanjo-ohashi"
+        }
+      ]
+    },
+    {
+      "p": "この特集では、{{battle:honnoji-no-hen}}のあとの天正10年（1582）から、秀吉が亡くなり、神としてまつられるまでを、なるべく年代の順に並べました。",
+      "sources": [
+        {
+          "source": "kyotonavi-sokenin"
+        },
+        {
+          "source": "kyotonavi-toyokunibyo"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "spot:daitokuji",
+      "station": "station:subway-kitaoji",
+      "note": "本能寺の変のあと、秀吉は{{warlord:oda-nobunaga}}の葬儀をここで盛大に行いました。菩提を弔うために建てたのが総見院です。葬儀では、香木でつくった信長の木像の一体を火葬にしたといいます。",
+      "sources": [
+        {
+          "source": "kyoto-daitokuji-map"
+        },
+        {
+          "source": "kyotonavi-sokenin"
+        }
+      ]
+    },
+    {
+      "ref": "castle:myokenji",
+      "station": "station:subway-nijojo-mae",
+      "note": "天正11年（1583）、寺を移した跡につくらせた、京都での最初の拠点です。ふだんは{{warlord:maeda-geni}}が住み、京都の政治にあたりました。いまは石碑が立っています。",
+      "sources": [
+        {
+          "source": "kyoto-myokenjijo-2024"
+        },
+        {
+          "source": "kyoto-ishibumi-myokenjijo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:jurakudai",
+      "station": "station:subway-imadegawa",
+      "approx": true,
+      "note": "関白になった秀吉が、天正14年（1586）から翌年にかけて築いた屋敷です。後陽成天皇を迎え、その場で大名たちに誓いの書を出させました。いまは町名や土地のくぼみに、なごりをとどめるだけです。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    },
+    {
+      "ref": "spot:hokoji",
+      "station": "station:keihan-shichijo",
+      "note": "奈良の大仏に負けない大仏をめざした寺です。高さ約19mの大仏を納めるお堂は、高さが約49mありました。巨大な石を並べた石塁が、いまも残ります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        },
+        {
+          "source": "bunka-hokoji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:kitano-tenmangu",
+      "station": "station:jr-emmachi",
+      "note": "天正15年（1587）10月1日、九州の平定と聚楽第の完成を祝って、北野大茶湯が開かれました。身分を問わず人びとを集め、秀吉みずから茶をふるまっています。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-kitano"
+        },
+        {
+          "source": "kyotonavi-kitano-chakai"
+        },
+        {
+          "source": "kyoto-bunka21-chanoyu"
+        }
+      ]
+    },
+    {
+      "ref": "spot:sanjo-ohashi",
+      "station": "station:keihan-sanjo",
+      "note": "天正18年（1590）、秀吉の命で{{warlord:masuda-nagamori}}が大改造し、本格的な橋になりました。いまの橋にも、当時の擬宝珠が使われているといわれます。西詰めでは、古い石の柱が見られます。",
+      "sources": [
+        {
+          "source": "kyotonavi-sanjo-ohashi"
+        },
+        {
+          "source": "kyoto-hashi-22"
+        }
+      ]
+    },
+    {
+      "ref": "spot:odoi-rozanji",
+      "station": "station:keihan-demachiyanagi",
+      "note": "天正19年（1591）、秀吉は京都の町を、全長約22.5kmの土塁「御土居」で囲みました。敵と洪水を防ぐためです。この寺の墓地の東側に、約50mが残っています。",
+      "sources": [
+        {
+          "source": "rozanji-odoi"
+        },
+        {
+          "source": "kyoto-odoi-map"
+        },
+        {
+          "source": "kyoto-suzaku4"
+        }
+      ]
+    },
+    {
+      "ref": "spot:honnoji",
+      "station": "station:subway-kyoto-shiyakusho-mae",
+      "note": "御土居と同じ天正19年、秀吉の命で、焼けた本能寺がこの場所へ移されました。信長が討たれた場所は、ここではなく、別の場所です。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    },
+    {
+      "ref": "castle:shigetsu",
+      "station": "station:jr-momoyama",
+      "approx": true,
+      "note": "文禄元年（1592）、宇治川をのぞむ丘につくった隠居所が始まりです。翌年に秀頼が生まれると、本格的な城に造り替えられました。慶長元年（1596）の大地震で倒れます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "ref": "spot:zuisenji-kyoto",
+      "station": "station:keihan-sanjo",
+      "note": "文禄4年（1595）、関白をゆずられたおいの{{warlord:toyotomi-hidetsugu}}が高野山で自害し、妻子ら30人あまりもこの地で処刑されました。寺は秀次と一族をとむらっています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "kyohaku-hidetsugu-2024"
+        }
+      ]
+    },
+    {
+      "ref": "castle:fushimi",
+      "station": "station:jr-momoyama",
+      "approx": true,
+      "note": "地震のあと、場所を木幡山に移して築き直した城です。慶長3年（1598）8月18日、秀吉はここで生涯を終えました。いまの天守は昭和につくられたもので、秀吉の城とは別のものです。",
+      "sources": [
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:mimizuka",
+      "station": "station:keihan-shichijo",
+      "note": "朝鮮への出兵で、戦功の証として切り取られた朝鮮の兵や民の鼻や耳を、慶長2年（1597）に埋めて供養した塚です。天下人のはなやかさの陰にあった、戦争の犠牲を伝えています。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-mimizuka"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        }
+      ]
+    },
+    {
+      "ref": "castle:kyoto-shinjo",
+      "station": "station:subway-marutamachi",
+      "approx": true,
+      "note": "慶長2年（1597）、御所の南東に約5か月でつくった、秀吉の最後の城です。長く「幻の城」とされてきましたが、2019年度の発掘で石垣と堀が見つかりました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet413"
+        }
+      ]
+    },
+    {
+      "ref": "spot:daigoji",
+      "station": "station:subway-daigo",
+      "note": "慶長3年（1598）の春に開いた「醍醐の花見」の寺です。三宝院の庭は秀吉がみずから形を決め、聚楽第から名石を運ばせました。金堂も、このとき紀伊から移したものです。亡くなったのは、その年の8月でした。",
+      "sources": [
+        {
+          "source": "kyotonavi-hanami-gyoretsu"
+        },
+        {
+          "source": "kyoto-arc-leaflet326"
+        },
+        {
+          "source": "kyotonavi-daigoji"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:toyokuni-byo",
+      "station": "station:keihan-shichijo",
+      "note": "遺言により、秀吉は阿弥陀ヶ峰に葬られました。翌年には「豊国大明神」という神の名を贈られ、さかんな祭りが開かれます。いまの五輪塔は、明治時代に建てられたものです。",
+      "sources": [
+        {
+          "source": "kyotonavi-toyokunibyo"
+        },
+        {
+          "source": "mlit-toyokunibyo"
+        }
+      ]
+    },
+    {
+      "ref": "spot:toyokuni-jinja",
+      "station": "station:keihan-shichijo",
+      "approx": true,
+      "note": "豊臣家が滅びると、秀吉をまつる社は荒れはてました。明治13年（1880）、かつての大仏殿の地によみがえったのが、この神社です。伏見城から来たと伝わる国宝の唐門が、旅のしめくくりを飾ります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        },
+        {
+          "source": "kyotonavi-toyokuni-jinja"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "関白の都づくり",
+      "p": "天正13年（1585）、秀吉は関白になりました。その翌年、聚楽第と大仏の計画が、ほぼ同時に動きだします。聚楽とは「長生きの楽しみを集める」という意味です。まわりには大名の屋敷が並び、如水町や浮田町という町名が、いまも残っています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        }
+      ]
+    },
+    {
+      "h": "803人か、千人以上か",
+      "p": "北野大茶湯に集まった人の数は、803人とする資料と、千人以上とする資料があります。正午で切り上げられたともいわれます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyoto-bunka21-chanoyu"
+        },
+        {
+          "source": "kyotonavi-kitano-chakai"
+        }
+      ]
+    },
+    {
+      "h": "秀吉と千利休",
+      "p": "{{spot:kitano-tenmangu|北野}}の大茶湯では、秀吉に茶で仕えた千利休も茶をたてました。けれども天正19年（1591）の春、利休は秀吉の命で自害します。大徳寺の三門がきっかけになったともいわれます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyoto-bunka21-chanoyu"
+        },
+        {
+          "source": "kyoto-daitokuji-map"
+        }
+      ]
+    },
+    {
+      "h": "町を囲み、寺を動かす",
+      "p": "天正19年（1591）、秀吉は御土居で「洛中」と「洛外」をはっきり分けました。土塁には堀がつき、上には竹を植えています。同じ年には、本願寺が大坂の天満から堀川七条へ移りました。いまの{{spot:nishi-honganji}}です。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "hongwanji-kousha"
+        },
+        {
+          "source": "higashihonganji-history"
+        }
+      ]
+    },
+    {
+      "h": "消えた聚楽第",
+      "p": "秀吉は聚楽第を秀次にゆずりましたが、文禄4年（1595）に秀次を自害に追いやると、建物を徹底的にこわしました。一部は、伏見の城へ移されたといいます。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    },
+    {
+      "h": "大仏をこわした地震",
+      "p": "慶長元年（1596）閏7月の大地震は、伏見の指月の城を倒し、開眼供養を待つ大仏もこわしました。秀吉は代わりに、信濃の善光寺の仏を大仏殿に迎えています。",
+      "sources": [
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "h": "伏見は城下町へ",
+      "p": "伏見城ができると、伏見は大きな城下町になりました。大手筋のあたりには、大名屋敷にちなむ町名が残ります。城が廃された跡には桃の木が植えられ、「桃山」の名が生まれました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    },
+    {
+      "h": "大仏のいない大仏殿",
+      "p": "秀吉が亡くなった4日後の8月22日、大仏殿では、大仏のないまま開眼供養が行われました。秀吉の死は、まだ伏せられたままでした。のちに秀頼が大仏と鐘をつくりますが、その鐘の文字が大坂の陣のきっかけになります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi19-daibutsu"
+        }
+      ]
+    }
+  ],
+  "access_note": "三つに分けると回りやすくなります。一つめは七条駅のまわりの方広寺・耳塚・豊国神社・豊国廟。二つめは、町なかの本能寺・瑞泉寺・三条大橋・廬山寺の御土居・妙顕寺城跡。三つめは、伏見の二つの城跡と醍醐寺です。大徳寺・北野天満宮・聚楽第跡は町の北西なので、別の日にどうぞ。豊国廟の五輪塔は山の上にあるので、歩きやすい靴でお出かけください。伏見城の中心部は陵墓地で、入れません。総見院など、ふだん公開されていない場所もあります。公開時間は、出かける前に各施設の案内でご確認ください。"
+}

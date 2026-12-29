@@ -15,6 +15,9 @@
   "sources": [
     {
       "source": "wp-kitano-ochanoyu"
+    },
+    {
+      "source": "kyoto-ishibumi-kitano"
     }
   ]
 }
