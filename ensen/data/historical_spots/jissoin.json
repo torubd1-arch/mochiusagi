@@ -1,0 +1,39 @@
+{
+  "id": "jissoin",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "実相院",
+  "kana": "じっそういん",
+  "kind": "寺院",
+  "address": "京都府京都市左京区岩倉上蔵町121",
+  "lat": 35.078964,
+  "lng": 135.781483,
+  "background": [
+    {
+      "p": "もとは京都の町なかにあったが、文明6年（1474）、{{battle:onin-no-ran}}をのがれて岩倉へ移った。",
+      "sources": [
+        {
+          "source": "wp-jissoin"
+        }
+      ]
+    },
+    {
+      "p": "寛永年間（1624〜1644）、{{warlord:ashikaga-yoshiaki}}の孫にあたる義尊が寺に入った。",
+      "sources": [
+        {
+          "source": "kyoto-kanko-jissoin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "客殿・庭園",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-jissoin"
+    },
+    {
+      "source": "kyoto-kanko-jissoin"
+    }
+  ]
+}

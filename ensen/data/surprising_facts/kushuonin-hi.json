@@ -1,0 +1,17 @@
+{
+  "id": "kushuonin-hi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "寺を焼いたのは、敵ではなく逃げこんだ味方の兵",
+  "body": "{{spot:kushuonin}}は、大坂夏の陣で焼けました。火をつけたのは攻めてきた徳川方ではなく、寺へ逃げこんだ豊臣方の兵だったと伝えられています。",
+  "refs": [
+    "spot:kushuonin",
+    "battle:osaka-natsu"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "hirakata-shukaku"
+    }
+  ]
+}

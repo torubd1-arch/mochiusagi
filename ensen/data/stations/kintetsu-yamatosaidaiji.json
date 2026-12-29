@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-yamatosaidaiji",
-  "status": "unresearched",
+  "status": "review",
   "updated": "2026-12-29",
   "name": "大和西大寺",
   "kana": "やまとさいだいじ",
@@ -13,5 +13,6 @@
   "lat": 34.69365,
   "lng": 135.78307,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "大和国"
+  "old_province": "大和国",
+  "catchcopy": "戦国の始まりに焼き討ちされた大寺"
 }

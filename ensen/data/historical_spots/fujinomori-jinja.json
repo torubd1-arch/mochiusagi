@@ -1,0 +1,42 @@
+{
+  "id": "fujinomori-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "藤森神社",
+  "kana": "ふじのもりじんじゃ",
+  "kind": "神社",
+  "address": "京都府京都市伏見区深草鳥居崎町609",
+  "lat": 34.951361,
+  "lng": 135.771694,
+  "background": [
+    {
+      "p": "平安京ができる前から続くと伝わる神社。境内の七宮社は、{{warlord:toyotomi-hideyoshi}}が{{castle:fushimi}}を築くとき、その場所にあった七つの社を移してまつったものという。",
+      "sources": [
+        {
+          "source": "kyoto-kanko-fujinomori"
+        },
+        {
+          "source": "wp-fujinomori-jinja"
+        }
+      ]
+    },
+    {
+      "p": "文明2年（1470）、早良親王をまつる神社がここへ移された。",
+      "sources": [
+        {
+          "source": "wp-fujinomori-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・七宮社・宝物殿",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "kyoto-kanko-fujinomori"
+    },
+    {
+      "source": "wp-fujinomori-jinja"
+    }
+  ]
+}

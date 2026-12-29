@@ -1,0 +1,37 @@
+{
+  "id": "saidaiji-nara",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "西大寺",
+  "kana": "さいだいじ",
+  "kind": "寺院",
+  "address": "奈良県奈良市西大寺芝町1丁目1-5",
+  "lat": 34.693611,
+  "lng": 135.7795,
+  "background": [
+    {
+      "p": "奈良時代に建てられた大寺。明応8年（1499）12月、大和へ攻めこんだ細川政元の家臣、赤沢朝経に焼き討ちされた。",
+      "sources": [
+        {
+          "source": "wp-saidaiji-nara"
+        }
+      ]
+    },
+    {
+      "p": "文亀2年（1502）には、火災で東塔も焼けた。いまの本堂は、文化5年（1808）ごろの再建。",
+      "sources": [
+        {
+          "source": "wp-saidaiji-nara"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂の前に、東塔跡の土台と礎石",
+  "visitable": true,
+  "notes": "戦国時代の被害は Wikipedia のみ。寺の公式サイトは、接続の証明書に不備があり読めていない。",
+  "sources": [
+    {
+      "source": "wp-saidaiji-nara"
+    }
+  ]
+}

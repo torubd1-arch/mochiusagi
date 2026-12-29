@@ -1,0 +1,49 @@
+{
+  "id": "kuwayama-motoharu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "桑山元晴",
+  "kana": "くわやまもとはる",
+  "born": "永禄6年（1563）",
+  "died": "元和6年（1620）",
+  "career": [
+    {
+      "p": "桑山重晴の次男。慶長5年（1600）の関ヶ原の戦いで東軍について戦い、手がらを立てて大和の葛上郡に領地をもらった。",
+      "sources": [
+        {
+          "source": "wp-kuwayama-motoharu"
+        }
+      ]
+    },
+    {
+      "p": "大和の御所に陣屋を置き、初代の御所藩主になった。御所の町場を整えたと伝わる。",
+      "sources": [
+        {
+          "source": "nara-goseshi-kenchi"
+        },
+        {
+          "source": "nara-tonosama"
+        }
+      ]
+    },
+    {
+      "p": "慶長20年（1615）の{{battle:osaka-natsu}}では、水野勝成の軍に加わって道明寺口で戦った。元和6年（1620）に亡くなった。",
+      "sources": [
+        {
+          "source": "wp-kuwayama-motoharu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kuwayama-motoharu"
+    },
+    {
+      "source": "nara-goseshi-kenchi"
+    },
+    {
+      "source": "nara-tonosama"
+    }
+  ]
+}

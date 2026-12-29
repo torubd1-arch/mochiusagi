@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-onji",
-  "status": "unresearched",
+  "status": "review",
   "updated": "2026-12-29",
   "name": "恩智",
   "kana": "おんぢ",
@@ -12,5 +12,6 @@
   "lat": 34.609875,
   "lng": 135.62628,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "河内国"
+  "old_province": "河内国",
+  "catchcopy": "信長のころに焼けたと伝わる、山すその古社"
 }

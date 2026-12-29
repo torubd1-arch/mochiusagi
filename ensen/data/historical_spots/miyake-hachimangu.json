@@ -1,0 +1,28 @@
+{
+  "id": "miyake-hachimangu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "三宅八幡宮",
+  "kana": "みやけはちまんぐう",
+  "kind": "神社",
+  "address": "京都府京都市左京区上高野三宅町22",
+  "lat": 35.068361,
+  "lng": 135.794083,
+  "background": [
+    {
+      "p": "{{battle:onin-no-ran}}で社殿がすべて焼けた。数十年後に、近くに住む人々の手で建て直された。",
+      "sources": [
+        {
+          "source": "wp-miyake-hachimangu"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-miyake-hachimangu"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "himekoso-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "比売許曽神社",
+  "kana": "ひめこそじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市東成区東小橋3丁目8-14",
+  "lat": 34.667031,
+  "lng": 135.534169,
+  "background": [
+    {
+      "p": "天正年間、{{warlord:oda-nobunaga}}が大坂の本願寺を攻めた{{battle:ishiyama-kassen}}で、社殿が焼けた。",
+      "sources": [
+        {
+          "source": "wp-himekoso"
+        }
+      ]
+    },
+    {
+      "p": "もとは、いまの産湯稲荷神社の場所にあったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-himekoso"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-himekoso"
+    }
+  ]
+}
