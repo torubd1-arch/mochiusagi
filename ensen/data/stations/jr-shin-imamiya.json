@@ -1,7 +1,7 @@
 {
   "id": "jr-shin-imamiya",
-  "status": "unresearched",
-  "updated": "2026-12-02",
+  "status": "published",
+  "updated": "2026-12-29",
   "name": "新今宮",
   "kana": "しんいまみや",
   "lines": [
@@ -13,5 +13,6 @@
   "lat": 34.649905,
   "lng": 135.50179,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "秀頼が建てた、えべっさんの社"
 }

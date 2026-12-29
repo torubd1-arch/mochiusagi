@@ -1,0 +1,38 @@
+{
+  "id": "jr-shin-imamiya",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-shin-imamiya",
+  "catchcopy": "秀頼が建てた、えべっさんの社",
+  "body": [
+    {
+      "h": "豊臣秀頼の寄進",
+      "p": "駅の北約600mの{{spot:imamiya-ebisu}}は、「えべっさん」で親しまれる神社です。慶長年間に、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}に命じて社殿を建てました。",
+      "sources": [
+        {
+          "source": "wp-imamiya-ebisu"
+        }
+      ]
+    },
+    {
+      "h": "城を去った且元",
+      "p": "その且元は、のちに徳川との内通を疑われ、大坂城を出ます。まもなく{{battle:osaka-fuyu}}が始まりました。",
+      "sources": [
+        {
+          "source": "wp-osaka-no-jin"
+        }
+      ]
+    },
+    {
+      "h": "夏の陣の戦場",
+      "p": "駅の北東約900mの{{spot:isshinji}}には、{{battle:osaka-natsu}}で討ち死にした徳川方の{{warlord:honda-tadatomo}}の墓があります。",
+      "sources": [
+        {
+          "source": "osaka-info-sanada-course"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

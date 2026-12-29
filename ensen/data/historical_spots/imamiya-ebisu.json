@@ -1,0 +1,28 @@
+{
+  "id": "imamiya-ebisu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "今宮戎神社",
+  "kana": "いまみやえびすじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市浪速区恵美須西1丁目6-10",
+  "lat": 34.655333,
+  "lng": 135.502472,
+  "background": [
+    {
+      "p": "十日戎で知られる神社。慶長年間（1596〜1615）に、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}を奉行として社殿を建て、領地を寄付した。",
+      "sources": [
+        {
+          "source": "wp-imamiya-ebisu"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "歴史は Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-imamiya-ebisu"
+    }
+  ]
+}

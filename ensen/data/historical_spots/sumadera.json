@@ -1,0 +1,37 @@
+{
+  "id": "sumadera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "須磨寺",
+  "kana": "すまでら",
+  "kind": "寺院",
+  "address": "兵庫県神戸市須磨区須磨寺町4丁目6-8",
+  "lat": 34.649722,
+  "lng": 135.111806,
+  "background": [
+    {
+      "p": "平敦盛の「青葉の笛」を伝える寺。文禄5年（1596）の慶長伏見地震で、本堂や三重塔が倒れた。",
+      "sources": [
+        {
+          "source": "wp-sumadera"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}を奉行として本堂を建て直した。",
+      "sources": [
+        {
+          "source": "wp-sumadera"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂",
+  "visitable": true,
+  "notes": "歴史は Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-sumadera"
+    }
+  ]
+}

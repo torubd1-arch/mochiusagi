@@ -1,7 +1,7 @@
 {
   "id": "keihan-yodoyabashi",
-  "status": "unresearched",
-  "updated": "2026-12-28",
+  "status": "published",
+  "updated": "2026-12-29",
   "name": "淀屋橋",
   "kana": "よどやばし",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.692212,
   "lng": 135.503185,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "大坂の陣で、徳川に味方した豪商"
 }

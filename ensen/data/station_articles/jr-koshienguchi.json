@@ -1,0 +1,39 @@
+{
+  "id": "jr-koshienguchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-koshienguchi",
+  "catchcopy": "越水城へ移った、瓦林氏のふるさと",
+  "body": [
+    {
+      "h": "越水城の支城",
+      "p": "駅の北西約1.1kmの日野神社に、{{castle:kawarabayashi}}の碑があります。瓦林氏の城とされ、{{warlord:kawarabayashi-masayori}}が{{castle:koshimizu}}を築いて移ったあとは、その支城になったといいます。",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    },
+    {
+      "h": "瓦林氏の最後",
+      "p": "元亀元年（1570）、三好方の篠原長房に襲われ、多くの兵が討ち死にしました。瓦林氏は、これで滅んだとされます。越水城での戦いだったとする説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kawarabayashi-jo"
+        }
+      ]
+    },
+    {
+      "h": "河原の林の町",
+      "p": "「瓦林」は、武庫川の洪水でできた、砂と石の「河原の林」が由来とされます。戦国の城の名は、いまも町の名に残ります。",
+      "sources": [
+        {
+          "source": "nishinomiya-kawaragi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

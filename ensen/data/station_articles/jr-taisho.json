@@ -1,0 +1,38 @@
+{
+  "id": "jr-taisho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-taisho",
+  "catchcopy": "毛利と織田の水軍がぶつかった河口",
+  "body": [
+    {
+      "h": "本願寺への海の道",
+      "p": "大正駅のそばを流れる木津川は、大坂の本願寺へ物を運ぶ、大事な海の入口でした。天正4年（1576）7月、この河口で{{battle:kizugawaguchi-1576}}が起こります。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1576"
+        }
+      ]
+    },
+    {
+      "h": "燃やされた織田の船",
+      "p": "毛利の水軍は、火薬を使った焙烙火矢で織田方の船を焼き、{{warlord:oda-nobunaga}}に囲まれた本願寺へ兵糧を届けました。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1576"
+        }
+      ]
+    },
+    {
+      "h": "大砲をのせた大船",
+      "p": "2年後の{{battle:kizugawaguchi-1578}}では、九鬼嘉隆が、大砲をのせた6隻の大船で待ち受けます。『信長公記』は、大砲を受けた毛利の水軍が逃げたと伝えています。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1578"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "keihan-kitahama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-kitahama",
+  "catchcopy": "秀吉がつくった、碁盤の目の町",
+  "body": [
+    {
+      "h": "城へ向かう東西の道",
+      "p": "天正11年（1583）、{{warlord:toyotomi-hideyoshi}}は{{castle:osaka}}とともに城下町をつくり始めました。北浜から南に広がる船場は、東西の道を軸にした碁盤の目の町になります。",
+      "sources": [
+        {
+          "source": "osaka-taiko-gesui"
+        },
+        {
+          "source": "osaka-castle-plan-ch2"
+        }
+      ]
+    },
+    {
+      "h": "いまも使う太閤下水",
+      "p": "低くしめった土地だったので、家の背中どうしの間に下水の溝を掘りました。「太閤下水」と呼ばれ、いまも使われています。農人橋の南大江小学校の西で、のぞき窓から見られます。",
+      "sources": [
+        {
+          "source": "osaka-taiko-gesui"
+        }
+      ]
+    },
+    {
+      "h": "移された港の神社",
+      "p": "川ぞいの渡辺津は、古くからの港でした。秀吉が城を築くとき、ここにあった坐摩神社は、西の船場へ移されます。",
+      "sources": [
+        {
+          "source": "wp-watanabe-no-tsu"
+        },
+        {
+          "source": "wp-ikasuri-jinja"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

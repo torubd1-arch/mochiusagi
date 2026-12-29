@@ -1,0 +1,38 @@
+{
+  "id": "nankai-ashiharacho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:nankai-ashiharacho",
+  "catchcopy": "大坂冬の陣は、木津川口から始まった",
+  "body": [
+    {
+      "h": "補給を守る砦",
+      "p": "駅の西を流れる木津川の河口に、豊臣方は砦を築いていました。大坂城へ、海から物を運び入れるためです。正確な場所は分かっていません。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    },
+    {
+      "h": "煙で見ぬかれた留守",
+      "p": "慶長19年（1614）11月の未明、徳川方の軍がこの砦を襲いました。炊事の煙が少ないのを見て、守りが手薄だと気づいたといいます。守将の明石全登は、軍議で大坂城へ行っていました。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    },
+    {
+      "h": "冬の陣の始まり",
+      "p": "{{battle:kizugawaguchi-1614}}は、{{battle:osaka-fuyu}}の最初の戦いになりました。豊臣方は、海への道を失います。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1614"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

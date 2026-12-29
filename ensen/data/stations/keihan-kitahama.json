@@ -1,7 +1,7 @@
 {
   "id": "keihan-kitahama",
-  "status": "unresearched",
-  "updated": "2026-12-28",
+  "status": "published",
+  "updated": "2026-12-29",
   "name": "北浜",
   "kana": "きたはま",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.691505,
   "lng": 135.50759,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "秀吉がつくった、碁盤の目の町"
 }

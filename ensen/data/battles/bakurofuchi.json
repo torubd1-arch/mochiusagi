@@ -1,0 +1,62 @@
+{
+  "id": "bakurofuchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "博労淵の戦い",
+  "kana": "ばくろうぶちのたたかい",
+  "start": "慶長19年（1614）11月29日",
+  "place": "摂津国 博労淵の砦（大阪市西区、西長堀駅の北側付近）",
+  "sides": [
+    {
+      "name": "徳川方",
+      "commanders": [
+        "蜂須賀至鎮",
+        "石川忠総",
+        "池田忠雄"
+      ]
+    },
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "warlord:susukida-kanesuke",
+        "平子正貞"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "{{battle:osaka-fuyu}}の戦いの一つ。豊臣方は木津川ぞいの博労淵に砦を築き、{{warlord:susukida-kanesuke}}が700人で守っていた。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "兼相が砦を離れて遊女屋へ行った夜、蜂須賀至鎮・池田忠雄・石川忠総らが、船と陸から攻めこんだ。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "砦は落ち、留守を守った平子正貞が討ち死にした。兼相は、見かけ倒しという意味の「橙武者」とあざけられた。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-bakurofuchi"
+    }
+  ]
+}

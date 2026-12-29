@@ -1,0 +1,39 @@
+{
+  "id": "hankyu-obayashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hankyu-obayashi",
+  "catchcopy": "村重の反乱で焼けた、武庫川ぞいの寺",
+  "body": [
+    {
+      "h": "聖徳太子の寺",
+      "p": "駅の北西約600mの{{spot:heirinji-takarazuka}}は、聖徳太子が建てたと伝わる古い寺です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-heirinji-takarazuka"
+        }
+      ]
+    },
+    {
+      "h": "巻きこまれた寺",
+      "p": "天正6年（1578）、有岡城の{{warlord:araki-murashige}}が{{warlord:oda-nobunaga}}にそむくと、この寺も戦いに巻きこまれて焼けました。再興は江戸時代になってからです。",
+      "sources": [
+        {
+          "source": "wp-heirinji-takarazuka"
+        }
+      ]
+    },
+    {
+      "h": "焼けなかった小浜",
+      "p": "武庫川の対岸の小浜は、同じ戦いで信長の側について、難をのがれた寺内町です。",
+      "sources": [
+        {
+          "source": "wp-kohama-juku"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

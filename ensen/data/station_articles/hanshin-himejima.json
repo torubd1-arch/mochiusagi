@@ -1,0 +1,38 @@
+{
+  "id": "hanshin-himejima",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-himejima",
+  "catchcopy": "本願寺の支城から、信長の城へ",
+  "body": [
+    {
+      "h": "本願寺の支城",
+      "p": "駅の北西約1.2kmに{{castle:owada}}がありました。{{battle:ishiyama-kassen}}で、大坂の本願寺が支城として築いた砦です。",
+      "sources": [
+        {
+          "source": "wp-owada-jo"
+        }
+      ]
+    },
+    {
+      "h": "荒木村重の改修",
+      "p": "天正3年（1575）に{{warlord:araki-murashige}}が落とし、翌年、{{warlord:oda-nobunaga}}の命で改修しました。城主には、家臣の安部仁右衛門を置いたといいます。",
+      "sources": [
+        {
+          "source": "wp-owada-jo"
+        }
+      ]
+    },
+    {
+      "h": "主君と分かれた城主",
+      "p": "天正6年（1578）、村重は信長にそむきます。ところが仁右衛門は、主君の村重ではなく、信長の側につきました。",
+      "sources": [
+        {
+          "source": "wp-owada-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

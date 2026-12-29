@@ -1,0 +1,38 @@
+{
+  "id": "jr-senrioka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-senrioka",
+  "catchcopy": "管領が身を寄せた三宅城",
+  "body": [
+    {
+      "h": "三宅氏の本拠",
+      "p": "駅の南東約600mの蔵垣内のあたりに、摂津の武士の三宅氏の{{castle:miyake}}があったとされます。応仁の乱では西軍につき、東軍に攻められました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        }
+      ]
+    },
+    {
+      "h": "二重の構えの城",
+      "p": "天文16年（1547）には細川晴元方に攻められ、城を明け渡しました。先に「外城」が落ち、のちに「本城」も渡しています。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        }
+      ]
+    },
+    {
+      "h": "晴元、近江へ",
+      "p": "2年後の{{battle:eguchi}}では、その晴元がこの城に入ります。しかし味方の{{warlord:miyoshi-masanaga}}が江口で討たれると、近江へ逃げていきました。",
+      "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

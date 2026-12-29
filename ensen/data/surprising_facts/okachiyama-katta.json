@@ -1,0 +1,20 @@
+{
+  "id": "okachiyama-katta",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "生野区の「勝山」は、徳川が勝った山",
+  "body": "{{spot:okachiyama}}は、もとは「岡山」という名前でした。大坂の陣で勝った徳川秀忠が、ここで祝いの宴を開いたことから「御勝山」になったといわれます。",
+  "refs": [
+    "spot:okachiyama",
+    "battle:osaka-natsu"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "osaka-ikuno-shiseki"
+    },
+    {
+      "source": "wp-okachiyama-kofun"
+    }
+  ]
+}
