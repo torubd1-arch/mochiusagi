@@ -1,0 +1,39 @@
+{
+  "id": "jr-shimokoma",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-shimokoma",
+  "catchcopy": "奪われて、西軍の拠点になった城",
+  "body": [
+    {
+      "h": "東軍の村の城",
+      "p": "駅の近くに{{castle:okita-shimokoma}}がありました。応仁の乱で東軍の細川勝元に仕えた、大北氏の城です。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "h": "西軍の拠点に",
+      "p": "文明2年（1470）から、西軍の大内氏が南山城に攻めこみました。城は奪われ、大内氏と、大和の古市氏の拠点になります。文明9年（1477）に両氏が引きあげ、戦いは終わりました。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "h": "一揆への道",
+      "p": "けれども、こんどは畠山氏の争いが村をおそいます。戦に疲れた人びとは、やがて山城国一揆を起こしました。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        },
+        {
+          "source": "seika-ikki"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jigenji-daito",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "慈眼寺（野崎観音）",
+  "kana": "じげんじ（のざきかんのん）",
+  "kind": "寺院",
+  "address": "大阪府大東市野崎2-7-1",
+  "lat": 34.719197,
+  "lng": 135.644675,
+  "background": [
+    {
+      "p": "「野崎観音」の名で親しまれる寺。すぐ裏の山に、飯盛城の支城の野崎城があった。",
+      "sources": [
+        {
+          "source": "wp-jigenji-daito"
+        },
+        {
+          "source": "daito-iimori-plan"
+        }
+      ]
+    },
+    {
+      "p": "永禄8年（1565）、三好三人衆と松永久秀の戦いで、本尊を残してすべて焼けたと伝わる。元和2年（1616）に建て直された。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-jigenji-daito"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂、永仁2年（1294）の銘がある石造九重層塔",
+  "visitable": true,
+  "notes": "飯盛山へ登るハイキングコースの入口でもある。寺の歴史は Wikipedia による。",
+  "sources": [
+    {
+      "source": "wp-jigenji-daito"
+    },
+    {
+      "source": "daito-iimori-plan"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "yasumi-1571",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1571,
+  "date_text": "元亀2年（1571）",
+  "title": "安見右近が松永久秀に自害させられる",
+  "description": "{{warlord:yasumi-ukon}}が奈良に呼び出されて自害し、{{warlord:matsunaga-hisahide}}がすぐに{{castle:katano}}を攻めた。城は持ちこたえた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:yasumi-ukon",
+    "warlord:matsunaga-hisahide",
+    "castle:katano"
+  ],
+  "sources": [
+    {
+      "source": "wp-katanojo"
+    }
+  ]
+}

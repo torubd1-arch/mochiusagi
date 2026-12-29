@@ -1,0 +1,17 @@
+{
+  "id": "jr-miyamaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "JR三山木",
+  "kana": "ジェイアールみやまき",
+  "lines": [
+    "line:jr-gakkentoshi"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京田辺市",
+  "lat": 34.79847,
+  "lng": 135.784505,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "二度の火事をくぐった、観音の寺"
+}

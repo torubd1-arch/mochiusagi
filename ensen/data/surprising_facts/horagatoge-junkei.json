@@ -1,0 +1,18 @@
+{
+  "id": "horagatoge-junkei",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "「洞ヶ峠」の筒井順慶は、そこにいなかった？",
+  "body": "有利な側につこうと、{{spot:horagatoge}}で様子を見ていたといわれる{{warlord:tsutsui-junkei}}。けれども、確かな史料には、ここに陣を置いた記録がありません。",
+  "refs": [
+    "spot:horagatoge",
+    "warlord:tsutsui-junkei",
+    "battle:yamazaki"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-horagatoge"
+    }
+  ]
+}

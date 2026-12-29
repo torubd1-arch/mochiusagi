@@ -1,0 +1,48 @@
+{
+  "id": "tsuda-kawachi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "津田城",
+  "kana": "つだじょう",
+  "address": "大阪府枚方市津田（国見山）",
+  "lat": 34.7965,
+  "lng": 135.71525,
+  "castle_type": "山城",
+  "remains": "土塁・曲輪",
+  "remains_exist": "一部あり",
+  "current_state": "国見山の山頂付近。津田駅から山頂まで歩いて約1時間。",
+  "lords": [],
+  "role": [
+    {
+      "p": "河内・大和・山城の境に近い、標高286mの国見山にあった山城。土塁や平らな場所が残る。",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    },
+    {
+      "p": "永禄11年（1568）1月、三好三人衆の側から{{warlord:matsunaga-hisahide}}の側へ寝返ったと、奈良の僧の日記にある。同じ月に{{warlord:miyoshi-yoshitsugu}}が入った。",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    },
+    {
+      "p": "津田氏が築いて代々の城にしたと伝わるが、同じ時代の記録に津田氏は出てこない。17世紀の末よりあとに作られた話だとする研究がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia の記事による。城主とされる津田氏は確かな史料で確認できないため、城主の欄には入れていない。",
+  "sources": [
+    {
+      "source": "wp-tsudajo"
+    }
+  ]
+}

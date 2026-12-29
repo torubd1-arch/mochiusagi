@@ -1,0 +1,38 @@
+{
+  "id": "jr-matsuiyamate",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-matsuiyamate",
+  "catchcopy": "「洞ヶ峠を決めこむ」の峠",
+  "body": [
+    {
+      "h": "二つの国の境の峠",
+      "p": "駅の北西約3kmに{{spot:horagatoge}}があります。山城と河内の境で、東高野街道が通っていました。",
+      "sources": [
+        {
+          "source": "wp-horagatoge"
+        }
+      ]
+    },
+    {
+      "h": "様子を見た順慶",
+      "p": "天正10年（1582）の{{battle:yamazaki}}で、大和の{{warlord:tsutsui-junkei}}は、ここで有利な側を見きわめていたといわれます。そこから「洞ヶ峠を決めこむ」という言葉が生まれました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-horagatoge"
+        }
+      ]
+    },
+    {
+      "h": "待っていたのは光秀？",
+      "p": "ところが、順慶がここに来たことを示す確かな史料はありません。陣を置いて順慶を待っていたのは、明智光秀の方だと書く本もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-horagatoge"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-suminodo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "住道",
+  "kana": "すみのどう",
+  "lines": [
+    "line:jr-gakkentoshi"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大東市",
+  "lat": 34.70629,
+  "lng": 135.621683,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "湖に浮かぶ、キリシタンの城"
+}

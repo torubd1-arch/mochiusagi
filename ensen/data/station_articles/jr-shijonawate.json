@@ -1,0 +1,61 @@
+{
+  "id": "jr-shijonawate",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-shijonawate",
+  "catchcopy": "三好長慶が天下を治めた、飯盛城のふもと",
+  "body": [
+    {
+      "h": "天下人の「首都」",
+      "p": "駅の南東にそびえる飯盛山に、{{warlord:miyoshi-nagayoshi}}の最後の本拠、{{castle:iimori}}がありました。四條畷市は、政権の置かれた「首都」といえる場所だったと紹介しています。",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        }
+      ]
+    },
+    {
+      "h": "安土城より早い石垣",
+      "p": "城の石垣は、信長の安土城より早い時期のものです。石を積んだ上に建物をのせるのではなく、盛った土をおさえ、城を立派に見せるためだったと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        }
+      ]
+    },
+    {
+      "h": "城の中の洗礼",
+      "p": "長慶は城下での布教を許し、城の中で73人の家臣が洗礼を受けました。河内にキリシタンが広まるきっかけです。",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        }
+      ]
+    },
+    {
+      "h": "日本最古のキリシタン墓碑",
+      "p": "城の東を守った{{castle:tawara-kawachi|田原城}}でも、城主がキリシタンになりました。寺の跡から見つかった天正9年（1581）の墓碑は、日本で最も古いキリシタンの墓碑です。",
+      "sources": [
+        {
+          "source": "shijonawate-momoyama"
+        },
+        {
+          "source": "daito-iimori-plan"
+        }
+      ]
+    },
+    {
+      "h": "町の名を広めた合戦",
+      "p": "町の名は、貞和4年（1348）の「四條畷の合戦」で知られます。南朝の楠木正行が、北朝の高師直と戦って敗れた場所です。",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-shijonawate-battle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tawara-kawachi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "田原城（河内国）",
+  "kana": "たわらじょう",
+  "address": "大阪府四條畷市上田原",
+  "lat": 34.719056,
+  "lng": 135.694556,
+  "castle_type": "山城",
+  "remains": "曲輪・堀切",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "田原対馬守",
+      "period": "永禄年間（1558〜70）",
+      "sources": [
+        {
+          "source": "shijonawate-tawara-walk"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "河内と大和の境に近い、天野川の上流の丘にあった城。{{castle:iimori|飯盛城}}の東を守る支城だった。永禄年間（1558〜70）に田原対馬守がいたという。",
+      "sources": [
+        {
+          "source": "shijonawate-tawara-walk"
+        },
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-tawarajo-kawachi"
+        }
+      ]
+    },
+    {
+      "p": "城主の一族の菩提寺だった千光寺の跡から、「天正九年」（1581）「礼幡」と刻まれたキリシタンの墓碑が見つかった。日本で最も古いキリシタンの墓碑で、宣教師の記録に出てくる城主「田原レイマン」の墓と考えられている。",
+      "sources": [
+        {
+          "source": "shijonawate-momoyama"
+        },
+        {
+          "source": "shijonawate-tawara-walk"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "shijonawate-tawara-walk"
+    },
+    {
+      "source": "daito-iimori-plan"
+    },
+    {
+      "source": "wp-tawarajo-kawachi"
+    },
+    {
+      "source": "shijonawate-momoyama"
+    }
+  ]
+}

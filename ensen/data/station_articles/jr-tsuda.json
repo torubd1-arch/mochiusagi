@@ -1,0 +1,47 @@
+{
+  "id": "jr-tsuda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-tsuda",
+  "catchcopy": "国ざかいの山城と、消えた津田氏",
+  "body": [
+    {
+      "h": "三つの国の境",
+      "p": "駅の南東にある国見山に、{{castle:tsuda-kawachi}}がありました。河内・大和・山城の三つの国が接する、大事な場所です。",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    },
+    {
+      "h": "久秀の足場",
+      "p": "永禄11年（1568）、城は三好三人衆から{{warlord:matsunaga-hisahide}}の側へ寝返りました。元亀4年（1573）には、信長と対立する久秀が入っています。",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    },
+    {
+      "h": "津田氏はいたのか",
+      "p": "城主として伝わる津田氏は、同じ時代の記録には出てきません。後の時代に作られた話だとする研究があり、城の歴史が見直されています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    },
+    {
+      "h": "住宅地になった城",
+      "p": "ふもとの本丸山城は、久秀が{{castle:katano|交野城}}を攻めるために築いた陣の跡とする説があります。いまは住宅地になりました。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ]
+    }
+  ]
+}
