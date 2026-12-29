@@ -1,0 +1,55 @@
+{
+  "id": "subway-keage",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:subway-keage",
+  "catchcopy": "応仁の戦場になった南禅寺と、家康をまつる塔頭",
+  "body": [
+    {
+      "h": "将軍が花見をした寺",
+      "p": "駅の北にある{{spot:nanzenji}}は、京都の禅寺の中でも特別に格の高い寺でした。寛正6年（1465）には、将軍の{{warlord:ashikaga-yoshimasa}}がこのあたりで花見の宴を開いています。",
+      "sources": [
+        {
+          "source": "kyotonavi-nanzenji"
+        },
+        {
+          "source": "kyoto-area-nanzenji"
+        }
+      ]
+    },
+    {
+      "h": "2年後には戦場に",
+      "p": "そのわずか2年後、{{battle:onin-no-ran}}が始まります。応仁元年（1467）の秋には南禅寺の付近でも大きな戦いがあり、寺は焼け落ちました。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyotonavi-nanzenji"
+        }
+      ]
+    },
+    {
+      "h": "「黒衣の宰相」の立て直し",
+      "p": "寺を立て直したのは、{{warlord:tokugawa-ieyasu}}の相談役として政治や外交で働いた僧、以心崇伝です。三門は、大坂夏の陣で死んだ家臣を弔うために、藤堂高虎が寄進したと伝わります。",
+      "sources": [
+        {
+          "source": "kyotonavi-nanzenji"
+        },
+        {
+          "source": "kyotonavi-konchiin"
+        }
+      ]
+    },
+    {
+      "p": "崇伝が住んだ塔頭の金地院には、家康をまつる東照宮があります。家康の遺髪と、いつも拝んでいた仏像が納められています。",
+      "sources": [
+        {
+          "source": "kyotonavi-konchiin2"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

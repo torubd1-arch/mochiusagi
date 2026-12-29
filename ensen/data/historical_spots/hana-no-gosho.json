@@ -1,0 +1,60 @@
+{
+  "id": "hana-no-gosho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "花の御所（室町殿）跡",
+  "kana": "はなのごしょあと",
+  "kind": "その他",
+  "address": "京都府京都市上京区室町通今出川東北角",
+  "lat": 35.028639,
+  "lng": 135.757639,
+  "background": [
+    {
+      "p": "足利義満が造った、室町幕府の将軍の屋敷の跡。南北約220m・東西約110m（2町×1町）ほどの広さで、花の木の多い庭から「花の御所」とよばれた。「室町幕府」の名は、この室町殿による。",
+      "sources": [
+        {
+          "source": "kyoto-toshi12-hananogosho"
+        },
+        {
+          "source": "kyoto-ishibumi-muromachi"
+        }
+      ]
+    },
+    {
+      "p": "応仁・文明の乱では東軍の本拠になり、まわりに土塁と堀の「御構」が築かれた。天皇や公家、町の人々も中へ避難した。文明8年（1476）、近くの火事が燃え移って全焼した。",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
+        {
+          "source": "kyoto-toshi12-hananogosho"
+        }
+      ]
+    },
+    {
+      "p": "2020年の発掘で、足利義政が造らせたとみられる庭の滝の石組みが見つかった。いちばん大きな石は約10トンと推測されている。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet383"
+        }
+      ]
+    }
+  ],
+  "visible_now": "「足利将軍室町第址」の石碑。",
+  "visitable": true,
+  "notes": "座標は石碑（京都のいしぶみデータベース KA041）の位置。石碑の解説は、御所が焼けた年を応仁元年（1467）としている。都市史12と都市史14に合わせて文明8年とした。",
+  "sources": [
+    {
+      "source": "kyoto-toshi12-hananogosho"
+    },
+    {
+      "source": "kyoto-ishibumi-muromachi"
+    },
+    {
+      "source": "kyoto-toshi14-onin"
+    },
+    {
+      "source": "kyoto-arc-leaflet383"
+    }
+  ]
+}

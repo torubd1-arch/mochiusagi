@@ -1,0 +1,19 @@
+{
+  "id": "kokai-senman",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "庭を壊して「後悔千万」",
+  "body": "醍醐寺の義演は18歳のとき、お堂を建てるために古い庭の池を埋めてしまい、「後悔千万」と書き残した。その庭のあとに、秀吉と義演がいまの三宝院の庭を造った。",
+  "refs": [
+    "spot:daigoji"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet327"
+    },
+    {
+      "source": "kyoto-arc-leaflet326"
+    }
+  ]
+}

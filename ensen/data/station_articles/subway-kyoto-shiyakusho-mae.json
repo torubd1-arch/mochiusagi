@@ -1,0 +1,51 @@
+{
+  "id": "subway-kyoto-shiyakusho-mae",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:subway-kyoto-shiyakusho-mae",
+  "catchcopy": "「本能寺の変」の寺が、ここに引っ越した",
+  "body": [
+    {
+      "h": "信長が死んだ場所ではない",
+      "p": "駅のすぐ近くに{{spot:honnoji}}があります。ただし、{{warlord:oda-nobunaga}}が討たれた場所ではありません。天正10年（1582）の{{battle:honnoji-no-hen}}で焼けた寺を、{{warlord:toyotomi-hideyoshi}}がここへ移させたものです。もとの場所は、ここから南西へ約1.5km離れています（{{spot:honnoji-ato}}）。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        }
+      ]
+    },
+    {
+      "p": "境内には信長の供養塔があります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    },
+    {
+      "h": "秀吉が集めた寺の町",
+      "p": "秀吉は京都を造りかえるとき、町の中にちらばっていた寺を一か所に集めました。こうしてできた寺の町が「寺町」です。町を囲む土塁の御土居も築き、京都は城下町のような姿に変わりました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet257"
+        }
+      ]
+    },
+    {
+      "p": "駅の南東の三条河原では、秀吉のおいの{{warlord:toyotomi-hidetsugu}}の妻子たちが処刑されました（{{spot:sanjo-ohashi}}）。",
+      "sources": [
+        {
+          "source": "kyohaku-hidetsugu-2024"
+        },
+        {
+          "source": "kyoto-toshi22-takase"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

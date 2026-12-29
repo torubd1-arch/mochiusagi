@@ -1,0 +1,35 @@
+{
+  "id": "yamana-sozen-tei",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "山名宗全邸跡",
+  "kana": "やまなそうぜんていあと",
+  "kind": "石碑",
+  "address": "京都府京都市上京区堀川通上立売下る",
+  "lat": 35.031472,
+  "lng": 135.750778,
+  "background": [
+    {
+      "p": "応仁・文明の乱で西軍を率いた山名宗全の屋敷の跡。西軍の本拠になり、このあたりが「西陣」とよばれるもとになった。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-yamana"
+        },
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑が2か所にある。",
+  "visitable": true,
+  "notes": "座標は「山名宗全旧蹟」の石碑（京都のいしぶみデータベース KA074）の位置。",
+  "sources": [
+    {
+      "source": "kyoto-ishibumi-yamana"
+    },
+    {
+      "source": "kyoto-arc-leaflet304"
+    }
+  ]
+}

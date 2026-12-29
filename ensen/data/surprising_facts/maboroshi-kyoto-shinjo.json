@@ -1,0 +1,17 @@
+{
+  "id": "maboroshi-kyoto-shinjo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "秀吉の最後の城は「幻の城」だった",
+  "body": "豊臣秀吉が最後に築いた京都新城は、くわしい場所も形も分からない城だった。2019年度の発掘で、初めて石垣と堀が見つかった。",
+  "refs": [
+    "castle:kyoto-shinjo",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet413"
+    }
+  ]
+}

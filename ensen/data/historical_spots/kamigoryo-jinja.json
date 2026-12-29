@@ -1,0 +1,43 @@
+{
+  "id": "kamigoryo-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "御霊神社（上御霊神社）",
+  "kana": "ごりょうじんじゃ",
+  "kind": "神社",
+  "address": "京都府京都市上京区上御霊前通烏丸東入",
+  "lat": 35.036444,
+  "lng": 135.760722,
+  "background": [
+    {
+      "p": "応仁の乱が始まった場所。応仁元年（1467）1月17日の夜、畠山政長がこの森に陣を置き、翌18日の早朝、家督を争う畠山義就が攻めかかった。",
+      "sources": [
+        {
+          "source": "kyotonavi-onin"
+        },
+        {
+          "source": "kyoto-ishibumi-onin"
+        }
+      ]
+    },
+    {
+      "p": "義就には山名宗全が味方したが、政長が頼りにした細川勝元は動かず、一日の戦いのあと政長が敗れた。",
+      "sources": [
+        {
+          "source": "kyotonavi-onin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "「応仁の乱勃発地」の石碑。",
+  "visitable": true,
+  "notes": "座標は石碑（京都のいしぶみデータベース KA030）の位置。",
+  "sources": [
+    {
+      "source": "kyotonavi-onin"
+    },
+    {
+      "source": "kyoto-ishibumi-onin"
+    }
+  ]
+}

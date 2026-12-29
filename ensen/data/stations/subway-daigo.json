@@ -1,0 +1,17 @@
+{
+  "id": "subway-daigo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "醍醐",
+  "kana": "だいご",
+  "lines": [
+    "line:subway-tozai"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "lat": 34.950323,
+  "lng": 135.810557,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "秀吉が40日で造らせた、花見の寺の庭"
+}

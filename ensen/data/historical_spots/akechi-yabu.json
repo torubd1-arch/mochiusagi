@@ -6,13 +6,16 @@
   "kana": "あけちやぶ",
   "kind": "その他",
   "address": "京都府京都市伏見区小栗栖小阪町5",
-  "lat": 34.9464,
-  "lng": 135.802109,
+  "lat": 34.947167,
+  "lng": 135.802194,
   "background": [
     {
-      "p": "山崎の戦いに敗れた明智光秀が、坂本城へ帰る途中で土地の人に襲われたと伝わる場所。いまは本経寺の寺領にある。",
+      "p": "山崎の戦いに敗れた明智光秀が、最期をむかえたと伝わる場所。十数人の家臣と夜の闇の中を坂本城へ向かう途中、小栗栖の竹やぶの道で、土地の飯田一党に襲われたという。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-akechiyabu"
+        },
         {
           "source": "kyotonavi-akechi"
         }
@@ -32,10 +35,14 @@
     }
   ],
   "visitable": true,
-  "notes": "位置は「小栗栖小阪町」の代表点。現地で何が見られるかは確認できていない。",
+  "notes": "座標は石碑（京都のいしぶみデータベース HU008）の位置。",
   "sources": [
     {
       "source": "kyotonavi-akechi"
+    },
+    {
+      "source": "kyoto-ishibumi-akechiyabu"
     }
-  ]
+  ],
+  "visible_now": "「明智藪」の石碑。"
 }

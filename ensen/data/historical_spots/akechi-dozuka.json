@@ -1,0 +1,36 @@
+{
+  "id": "akechi-dozuka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "明智光秀の胴塚",
+  "kana": "あけちみつひでのどうづか",
+  "kind": "墓所",
+  "address": "京都府京都市山科区勧修寺御所内町",
+  "lat": 34.956111,
+  "lng": 135.810056,
+  "background": [
+    {
+      "p": "山崎の戦いに敗れた明智光秀の、胴を埋めたと伝わる塚。小栗栖で襲われて自害し、首は家臣の溝尾庄兵衛尉が隠したという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-dozuka"
+        },
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑。",
+  "visitable": true,
+  "notes": "座標は石碑（京都のいしぶみデータベース YA063）の位置。",
+  "sources": [
+    {
+      "source": "kyoto-ishibumi-dozuka"
+    },
+    {
+      "source": "kyotonavi-akechi"
+    }
+  ]
+}

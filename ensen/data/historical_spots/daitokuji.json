@@ -1,0 +1,55 @@
+{
+  "id": "daitokuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "大徳寺",
+  "kana": "だいとくじ",
+  "kind": "寺院",
+  "address": "京都府京都市北区紫野大徳寺町53",
+  "lat": 35.044258,
+  "lng": 135.744919,
+  "background": [
+    {
+      "p": "鎌倉時代の末に開かれた禅寺。応仁の乱で焼けたが、一休宗純が堺の豪商の助けを得て立て直した。",
+      "sources": [
+        {
+          "source": "kyotonavi-daitokuji"
+        }
+      ]
+    },
+    {
+      "p": "本能寺の変のあと、羽柴秀吉がここで織田信長の葬儀を盛大に行い、菩提を弔う総見院を建てた。葬儀では、香木で作った信長の木像の一体を火葬にしたという。",
+      "sources": [
+        {
+          "source": "kyoto-daitokuji-map"
+        },
+        {
+          "source": "kyotonavi-sokenin"
+        }
+      ]
+    },
+    {
+      "p": "三門（金毛閣）は、千利休が切腹させられるきっかけになったともいわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-daitokuji-map"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三門などの建物。総見院には木造の信長像（重要文化財）がある。",
+  "visitable": true,
+  "notes": "位置は「大徳寺町53番地」の住所検索による。総見院はふだん公開されていない（特別公開の時期は寺や京都市の案内で確認）。",
+  "sources": [
+    {
+      "source": "kyotonavi-daitokuji"
+    },
+    {
+      "source": "kyoto-daitokuji-map"
+    },
+    {
+      "source": "kyotonavi-sokenin"
+    }
+  ]
+}

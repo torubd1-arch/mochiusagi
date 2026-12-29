@@ -1,0 +1,52 @@
+{
+  "id": "subway-karasuma-oike",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:subway-karasuma-oike",
+  "catchcopy": "信長がほれこんだ庭と、息子の最期",
+  "body": [
+    {
+      "h": "ビル街に眠る名園",
+      "p": "駅のすぐ北西に、公家の二条家が代々住んだ「二条殿」がありました。大きな池の庭が有名で、洛中洛外図にも描かれています。いまのビルの間から、発掘で庭の跡が見つかりました（{{castle:nijo-shingosho}}）。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet168"
+        },
+        {
+          "source": "maibun-oshikojidono"
+        }
+      ]
+    },
+    {
+      "h": "信長が手に入れた屋敷",
+      "p": "天正4年（1576）、この庭を気に入った{{warlord:oda-nobunaga}}は、二条家を別の屋敷へ移らせ、ここを京都での宿に造り直しました。奈良の多聞山城の建物まで運ばせています。2年ほど使ったあと、天皇の子の誠仁親王に譲りました。",
+      "sources": [
+        {
+          "source": "maibun-oshikojidono"
+        }
+      ]
+    },
+    {
+      "h": "もう一つの「本能寺の変」",
+      "p": "天正10年（1582）6月2日、{{battle:honnoji-no-hen}}の朝です。近くの妙覚寺に泊まっていた長男の{{warlord:oda-nobutada}}は、守りのよいこの御所に立てこもりました。親王の一家を先に逃がしたあと、{{warlord:akechi-mitsuhide}}の軍に囲まれて自害します。名園も、このとき焼けました。",
+      "sources": [
+        {
+          "source": "maibun-oshikojidono"
+        },
+        {
+          "source": "kyoto-ishibumi-nijodono"
+        }
+      ]
+    },
+    {
+      "p": "いまは「二条殿址」の石碑が、両替町通に立っています。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nijodono"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

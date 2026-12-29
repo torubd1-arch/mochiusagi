@@ -35,6 +35,14 @@
           "source": "wp-daigoji"
         }
       ]
+    },
+    {
+      "p": "慶長3年（1598）、豊臣秀吉は三宝院の庭の形を自分で決め、聚楽第から名石の藤戸石を運ばせて、40日ほどで造らせた。そのあと、僧の義演が26年をかけて庭を直し続けた。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet326"
+        }
+      ]
     }
   ],
   "visible_now": "五重塔・金堂（国宝）、三宝院。",
@@ -45,6 +53,9 @@
     },
     {
       "source": "wp-daigo-hanami"
+    },
+    {
+      "source": "kyoto-arc-leaflet326"
     }
   ]
 }

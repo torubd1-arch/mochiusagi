@@ -1,0 +1,22 @@
+{
+  "id": "shokokuji-1467",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1467,
+  "date_text": "応仁元年（1467）10月",
+  "title": "相国寺の戦い",
+  "description": "花の御所を囲もうとした西軍が相国寺に攻めこみ、東軍と戦った。寺の建物はほとんど焼けた。",
+  "certainty": "fact",
+  "refs": [
+    "battle:onin-no-ran",
+    "spot:shokokuji"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-arc-leaflet304"
+    },
+    {
+      "source": "kyoto-toshi14-onin"
+    }
+  ]
+}

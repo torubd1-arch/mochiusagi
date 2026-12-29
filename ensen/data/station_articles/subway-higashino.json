@@ -1,0 +1,55 @@
+{
+  "id": "subway-higashino",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:subway-higashino",
+  "catchcopy": "寺の町にあった、蓮如の石風呂と隠居所",
+  "body": [
+    {
+      "h": "駅の西は、寺の城",
+      "p": "駅の西に、本願寺の蓮如が文明10年（1478）から造った{{castle:yamashina-honganji}}がありました。土塁と堀で三重に守られた、城のような寺の町です。",
+      "sources": [
+        {
+          "source": "bunka-yamashina"
+        },
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ]
+    },
+    {
+      "h": "土の中から石の風呂",
+      "p": "発掘では石で造った風呂が見つかりました。蓮如の一族や重臣、大事な客だけが使えた風呂とみられ、蓮如も入った可能性が高いと考えられています。堀は何度も掘り直されていました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet293"
+        },
+        {
+          "source": "kyoto-arc-leaflet286"
+        }
+      ]
+    },
+    {
+      "h": "東にも、もう一つの屋敷",
+      "p": "駅の東約550mには、蓮如が築いたもう一つの屋敷の跡があります（{{spot:yamashina-nanden}}）。隠居所ともいわれます。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nanden"
+        }
+      ]
+    },
+    {
+      "p": "どちらも天文元年（1532）の焼き討ちで焼けました（{{battle:yamashina-honganji}}）。本願寺は大坂へ移り、のちに{{warlord:oda-nobunaga}}と戦うことになります。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nanden"
+        },
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

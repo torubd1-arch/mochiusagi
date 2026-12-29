@@ -1,0 +1,19 @@
+{
+  "id": "nijo-shingosho-1576",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1576,
+  "date_text": "天正4年（1576）",
+  "title": "信長が二条殿を自分の屋敷にする",
+  "description": "織田信長が二条家を別の場所へ移らせ、その屋敷を京都の宿として造り直した。翌年に移り住んだ。",
+  "certainty": "fact",
+  "refs": [
+    "castle:nijo-shingosho",
+    "warlord:oda-nobunaga"
+  ],
+  "sources": [
+    {
+      "source": "maibun-oshikojidono"
+    }
+  ]
+}

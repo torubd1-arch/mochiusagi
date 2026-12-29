@@ -1,0 +1,60 @@
+{
+  "id": "nanzenji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "南禅寺",
+  "kana": "なんぜんじ",
+  "kind": "寺院",
+  "address": "京都府京都市左京区南禅寺福地町86",
+  "lat": 35.010761,
+  "lng": 135.789108,
+  "background": [
+    {
+      "p": "五山の上に置かれた、格の高い禅寺。応仁の乱では、応仁元年（1467）に付近で大きな戦いがあり、建物を失った。",
+      "sources": [
+        {
+          "source": "kyotonavi-nanzenji"
+        },
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代の初め、徳川家康の政治や外交の相談役だった僧、以心崇伝が立て直した。三門は、大坂夏の陣で死んだ家臣を弔うために藤堂高虎が寄進したと伝わる。",
+      "sources": [
+        {
+          "source": "kyotonavi-nanzenji"
+        },
+        {
+          "source": "kyotonavi-konchiin"
+        }
+      ]
+    },
+    {
+      "p": "崇伝が住んだ塔頭の金地院には、寛永5年（1628）に造られた東照宮があり、家康の遺髪と念持仏をまつる。",
+      "sources": [
+        {
+          "source": "kyotonavi-konchiin2"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三門・方丈など。塔頭の金地院に東照宮。",
+  "visitable": true,
+  "notes": "位置は「南禅寺福地町86番地」の住所検索による。",
+  "sources": [
+    {
+      "source": "kyotonavi-nanzenji"
+    },
+    {
+      "source": "kyoto-toshi14-onin"
+    },
+    {
+      "source": "kyotonavi-konchiin"
+    },
+    {
+      "source": "kyotonavi-konchiin2"
+    }
+  ]
+}

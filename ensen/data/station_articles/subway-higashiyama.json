@@ -1,0 +1,39 @@
+{
+  "id": "subway-higashiyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:subway-higashiyama",
+  "catchcopy": "光秀の首塚と、信長が陣を置いた知恩院",
+  "body": [
+    {
+      "h": "路地の奥の首塚",
+      "p": "駅のすぐ南、白川のほとりに{{spot:akechi-kubizuka}}があります。{{battle:yamazaki}}のあと、{{warlord:akechi-mitsuhide}}の首は粟田口のあたりに埋められたと伝わります。その塚に建てられた五重の石塔が、のちにここへ移されたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-kubizuka"
+        }
+      ]
+    },
+    {
+      "h": "信長の本陣になった寺",
+      "p": "駅の南約400mの{{spot:chionin}}は、浄土宗の総本山です。天正元年（1573）には、{{warlord:oda-nobunaga}}の本陣が置かれました。",
+      "sources": [
+        {
+          "source": "kyoto-area-chionin"
+        }
+      ]
+    },
+    {
+      "h": "家康が大きくした寺",
+      "p": "慶長8年（1603）、{{warlord:tokugawa-ieyasu}}がこの寺の土地を大きく広げ、建物を建てさせました。いまの大きな寺の姿は、ここから始まります。",
+      "sources": [
+        {
+          "source": "kyoto-area-chionin"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
