@@ -5,8 +5,8 @@
   var input = document.getElementById("q");
   var out = document.getElementById("results");
   if (!input || !out) return;
-  var LABEL = { station: "駅", line: "路線", pref: "都道府県", warlord: "武将", castle: "城・城跡", battle: "合戦", spot: "寺社・史跡", fact: "意外な事実" };
-  var ORDER = ["station", "line", "pref", "warlord", "castle", "battle", "spot", "fact"];
+  var LABEL = { station: "駅", line: "路線", pref: "都道府県", warlord: "武将", castle: "城・城跡", battle: "合戦", spot: "寺社・史跡", fact: "意外な事実", feature: "特集" };
+  var ORDER = ["station", "line", "feature", "pref", "warlord", "castle", "battle", "spot", "fact"];
   function norm(s) {
     return String(s || "").normalize("NFKC").toLowerCase()
       .replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); })

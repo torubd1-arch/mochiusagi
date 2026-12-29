@@ -32,7 +32,8 @@ for (const ref of refs) {
   const obj = JSON.parse(raw);
   obj.status = "published";
   obj.updated = today;
-  if (rec.__collection === "station_articles") { obj.reviewed_by = by; obj.reviewed_on = today; }
+  if (rec.__collection === "features" && !obj.published_on) obj.published_on = today;
+  if (["station_articles", "features"].includes(rec.__collection)) { obj.reviewed_by = by; obj.reviewed_on = today; }
   fs.writeFileSync(file, JSON.stringify(obj, null, 2) + "\n");
 }
 const { errors } = validate(loadData(dataDir));

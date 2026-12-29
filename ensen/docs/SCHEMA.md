@@ -41,6 +41,7 @@
 | `factions` | 勢力 | name, kana, color, leaders[], description, sources[] |
 | `territories` | 年代別の勢力範囲 | faction, year, certainty（sourced/estimated/disputed）, geometry（GeoJSON）, label, sources[] |
 | `surprising_facts` | 歴史の意外な事実 | title, body, refs[], certainty, sources[] |
+| `features` | 特集記事 | title, lead, subject（題材の武将など）, intro[], stops[]（巡る場所。ref=城か史跡, station, note, sources, certainty?, approx?=位置が町の代表点のとき true）, body[], access_note, published_on |
 | `station_articles` | 駅別歴史記事 | station, catchcopy, body[], reviewed_by, reviewed_on |
 | `game_parameters` | ゲーム内の武将能力値 | warlord, game_title, version, values{統率:…}, source_title, source_url, permission_confirmed, permission_note |
 | `relations` | データ間の関係 | edges[{from, to, type, note?, certainty?, sources[]}] |

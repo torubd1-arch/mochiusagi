@@ -39,6 +39,7 @@ function searchIndex(model) {
   for (const c of model.list("castles")) add("castle", c, { s: c.castle_type + "・" + c.address, k: [c.address], b: plain(c.role) + (c.current_state || "") + (c.remains || "") });
   for (const b of model.list("battles")) add("battle", b, { s: b.start + "・" + b.place, k: [b.place], b: plain(b.background) + plain(b.course) + plain(b.result) + plain(b.aftermath) });
   for (const s of model.list("historical_spots")) add("spot", s, { s: s.kind + "・" + s.address, k: [s.address, s.kind], b: plain(s.background) + (s.visible_now || "") });
+  for (const f of model.features()) add("feature", f, { n: "特集：" + f.title, s: "", b: f.lead + plain(f.intro) + plain(f.body) + (f.stops || []).map((s) => (model.get(s.ref)?.name || "") + s.note).join("") });
   for (const f of model.list("surprising_facts")) add("fact", f, { n: f.title, b: f.body });
   for (const p of model.db.meta.prefectures || []) {
     if (model.list("stations").some((s) => s.prefecture === p.name)) items.push({ t: "pref", n: p.name, u: `pref/${p.id}.html`, s: (p.old_provinces || []).join("・"), k: normalize(p.name + (p.old_provinces || []).join("")), b: "" });
@@ -78,7 +79,7 @@ function visitTargets(model) {
 
 // 個別ページの更新日（データの updated）。駅は記事の更新日も見る
 function lastUpdated(model, file) {
-  const m = file.match(/^(station|line|warlord|castle|battle|spot)\/(.+)\.html$/);
+  const m = file.match(/^(station|line|warlord|castle|battle|spot|feature)\/(.+)\.html$/);
   if (!m) return "";
   const ref = `${m[1]}:${m[2]}`;
   return [model.get(ref)?.updated, m[1] === "station" ? model.articleOf(ref)?.updated : ""].filter(Boolean).sort().pop() || "";
@@ -106,6 +107,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, quiet = fals
     P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), ...P.pagesLine(model),
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
+    ...P.pageFeatures(model), ...P.pagesFeature(model),
     P.pageMap(model), P.pageVisits(model), P.pageSearch(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
   ];
   fs.rmSync(outDir, { recursive: true, force: true });

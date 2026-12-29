@@ -49,7 +49,7 @@
 | コマンド | 内容 |
 |---|---|
 | `npm run status` | 調査・公開の進み具合（`--line ID` `--next N` `--review` `--unchecked`） |
-| `npm run new -- <種類> <id> <名前>` | ひな形を作る（warlord castle battle spot event fact faction territory article source relation game image） |
+| `npm run new -- <種類> <id> <名前>` | ひな形を作る（feature warlord castle battle spot event fact faction territory article source relation game image） |
 | `npm run check-sites` | 出典サイトの安全点検（月1回） |
 | `npm run check-sources` | Wikipedia 以外の出典を全件ひらき、リンク切れを調べる（約1分） |
 | `npm run check-history` | 和暦と西暦のずれ、没後の出来事などの矛盾さがし |
@@ -76,6 +76,7 @@
 | 「登録済み駅について歴史の意外な事実を追加して」 | 出典で裏付けられる意外な事実だけを `surprising_facts` に追加 |
 | 「1580年の摂津国の勢力図を充実させて」 | 城主（`castles.lords` の faction・from・to）と、出典のある範囲だけ `territories` に追加 |
 | 「未調査の城データを10件追加して」 | 出典のある城だけ追加（見つからなければ件数に満たなくてよい） |
+| 「〇〇の特集を作って」 | `npm run new -- feature <id> <題名>` → 登録済みの城・史跡を `stops` に並べ、段落ごとに出典を付けて review で保存。足りない場所は先に調べて登録する |
 | 「出典が不足している記事をチェックして」 | `npm run validate`、`status --unchecked`、本文と出典の照合 |
 
 カスタムコマンド：リポジトリ直下の `.claude/commands/ensen-*.md`（`/ensen-research` など）。

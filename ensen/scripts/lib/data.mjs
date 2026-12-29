@@ -5,7 +5,7 @@ import path from "node:path";
 export const COLLECTIONS = [
   "stations", "railway_lines", "warlords", "castles", "battles", "historical_spots",
   "historical_events", "factions", "territories", "surprising_facts", "station_articles",
-  "game_parameters", "relations", "sources", "images",
+  "game_parameters", "relations", "sources", "images", "features",
 ];
 
 // 参照の書き方 "warlord:araki-murashige" の型名 → コレクション名
@@ -24,6 +24,7 @@ export const REF_TYPES = {
   game: "game_parameters",
   source: "sources",
   image: "images",
+  feature: "features",
   relation: "relations", // 承認（approve relation:<id>）に使う
 };
 export const COLLECTION_TO_TYPE = Object.fromEntries(Object.entries(REF_TYPES).map(([k, v]) => [v, k]));

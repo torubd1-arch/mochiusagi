@@ -153,6 +153,21 @@ export const SCHEMAS = {
     reviewed_on: "date?",
     sources: "array?",
   },
+  // 特集記事。stops は「巡る場所」の順番つき一覧：{ ref, station, note, sources }
+  features: {
+    ...common,
+    title: "string",
+    lead: "string",
+    published_on: "date?",
+    subject: "ref?",
+    intro: "array",
+    stops: "array",
+    body: "array?",
+    access_note: "string?",
+    reviewed_by: "string?",
+    reviewed_on: "date?",
+    sources: "array?",
+  },
   game_parameters: {
     ...common,
     warlord: "ref",

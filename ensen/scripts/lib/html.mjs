@@ -11,7 +11,7 @@ export function esc(s) {
     .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
-const DIRS = { station: "station", line: "line", warlord: "warlord", castle: "castle", battle: "battle", spot: "spot", pref: "pref" };
+const DIRS = { station: "station", line: "line", warlord: "warlord", castle: "castle", battle: "battle", spot: "spot", feature: "feature", pref: "pref" };
 
 // ページの場所（サイトのルートからの相対パス）
 export function pathOf(ref) {
@@ -25,7 +25,7 @@ export function pathOf(ref) {
 
 export const TYPE_LABEL = {
   station: "駅", line: "路線", warlord: "武将", castle: "城", battle: "合戦", spot: "史跡", event: "出来事",
-  fact: "意外な事実", faction: "勢力", pref: "都道府県",
+  fact: "意外な事実", faction: "勢力", feature: "特集", pref: "都道府県",
 };
 
 export const CERTAINTY_LABEL = { tradition: "伝承", theory: "諸説あり", inference: "推測" };
@@ -108,6 +108,7 @@ export function makeCtx(model, depth) {
 export function nav(ctx) {
   const r = ctx.root;
   const items = [
+    ...(ctx.model.features().length ? [["features.html", "特集"]] : []),
     ["lines.html", "路線"], ["prefectures.html", "都道府県"], ["map.html", "勢力図・地図"],
     ["warlords.html", "武将"], ["castles.html", "城"], ["battles.html", "合戦"], ["spots.html", "史跡"],
     ["facts.html", "意外な事実"], ["visits.html", "訪問記録"],
