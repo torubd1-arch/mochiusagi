@@ -1,0 +1,51 @@
+{
+  "id": "jukoin",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "聚光院",
+  "kana": "じゅこういん",
+  "kind": "寺院",
+  "address": "京都府京都市北区紫野大徳寺町",
+  "lat": 35.044011,
+  "lng": 135.745336,
+  "background": [
+    {
+      "p": "永禄9年（1566）、{{warlord:miyoshi-yoshitsugu}}が、養父の{{warlord:miyoshi-nagayoshi}}の菩提を弔うために建てた{{spot:daitokuji|大徳寺}}の塔頭。寺の名は、長慶の戒名「聚光院殿」と同じ。",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        },
+        {
+          "source": "wp-miyoshi-nagayoshi"
+        }
+      ]
+    },
+    {
+      "p": "三好家三代や、三好実休、安宅冬康ら一族の位牌がある。長慶の肖像画（重要文化財）も伝わる。",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        }
+      ]
+    },
+    {
+      "p": "千利休が、寺を開いた笑嶺宗訢に参禅していた縁で、利休と三千家の墓所にもなっている。",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "山門、本堂（重要文化財）",
+  "visitable": true,
+  "notes": "中を拝観できる日は、お出かけ前に確認が必要。Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-jukoin"
+    },
+    {
+      "source": "wp-miyoshi-nagayoshi"
+    }
+  ]
+}

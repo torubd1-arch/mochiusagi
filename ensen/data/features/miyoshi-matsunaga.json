@@ -1,0 +1,331 @@
+{
+  "id": "miyoshi-matsunaga",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "三好長慶と松永久秀の足あと",
+  "lead": "織田信長より前に京都と畿内を治め、近ごろは「天下人」とも呼ばれる三好長慶。その重臣から大和の主へとのし上がった松永久秀。堺から摂津、奈良、京都、河内へ、二人の栄えと滅びを15か所でたどります。",
+  "subject": "warlord:miyoshi-nagayoshi",
+  "intro": [
+    {
+      "p": "{{warlord:miyoshi-nagayoshi}}は、父を死に追いやった主君、細川晴元に仕えながら力をたくわえ、やがて晴元を追って畿内を治めました。{{warlord:matsunaga-hisahide}}は、その長慶に取り立てられた家臣です。",
+      "sources": [
+        {
+          "source": "wp-miyoshi-motonaga"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        },
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    },
+    {
+      "p": "久秀は長いあいだ「主君を裏切った悪人」と語られてきました。けれども近年の研究は、少しちがう姿を伝えています。この特集では、できごとの起きた順に場所を並べました。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "spot:aguchi-jinja",
+      "station": "station:nankai-sakai",
+      "note": "物語は、父の死から始まります。享禄5年（1532）、{{warlord:miyoshi-motonaga}}は主君の細川晴元に見捨てられ、この近くの顕本寺で自害しました。境内に元長をしのぶ碑が立ちます。",
+      "sources": [
+        {
+          "source": "wp-aguchi-jinja"
+        },
+        {
+          "source": "sakai-kangotoshi"
+        },
+        {
+          "source": "wp-miyoshi-motonaga"
+        }
+      ]
+    },
+    {
+      "ref": "castle:koshimizu",
+      "station": "station:hankyu-shukugawa",
+      "note": "父の死から7年後の天文8年（1539）、長慶は晴元の家臣としてこの城に入りました。西宮の町を含む阪神間を治めた13年間が、天下人への土台になります。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    },
+    {
+      "ref": "castle:kunijima",
+      "station": "station:hankyu-kunijima",
+      "note": "天文18年（1549）3月、長慶は晴元の側近だった一族の{{warlord:miyoshi-masanaga}}と戦うため、まずこの城を落としました。6月の{{battle:eguchi}}で政長を討ち、晴元は京都を追われます。",
+      "sources": [
+        {
+          "source": "wp-kunijima-jo"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        },
+        {
+          "source": "wp-akutagawasanjo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:akutagawasan",
+      "station": "station:jr-takatsuki",
+      "note": "天文22年（1553）から約7年間の本拠です。山の上に、畿内の政治の中心がありました。駅の北のりばから市バスで「塚脇」へ、そこから坂道を歩いて約30分です。",
+      "sources": [
+        {
+          "source": "takatsuki-akutagawajo"
+        },
+        {
+          "source": "bunka-akutagawajo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:takiyama",
+      "station": "station:jr-sannomiya",
+      "note": "長慶が久秀に任せた、西摂津の拠点です。弘治2年（1556）、久秀は主君をここに迎え、千句連歌と能でもてなしました。城の名が史料に現れるのは、このときが初めてです。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        },
+        {
+          "source": "kobe-chuoku-ayumi"
+        },
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    },
+    {
+      "ref": "spot:nanshuji-sakai",
+      "station": "station:nankai-minato",
+      "note": "弘治3年（1557）、長慶が父の菩提を弔うために開いた寺です。大坂夏の陣で焼けたあと、今の場所に建て直されました。三好一族の墓所と、長慶の肖像画が伝わります。",
+      "sources": [
+        {
+          "source": "sakai-tcb-nanshuji"
+        },
+        {
+          "source": "sakai-museum-miyoshi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:tamon",
+      "station": "station:kintetsu-nara",
+      "note": "永禄2年（1559）から翌年にかけて、久秀が奈良に築いた城です。東大寺や興福寺を見下ろし、京都への街道をおさえる場所にあります。",
+      "sources": [
+        {
+          "source": "pref-nara-tamon"
+        }
+      ]
+    },
+    {
+      "ref": "spot:kumedadera",
+      "station": "station:jr-kumeda",
+      "note": "永禄5年（1562）3月、長慶の弟の{{warlord:miyoshi-jikkyu}}が本陣を置き、討ち死にした場所です。前の年には、その弟の{{warlord:sogo-kazumasa}}も急死していました。支え合ってきた兄弟が、欠けはじめます。",
+      "sources": [
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "kishiwada-jikkyu-hi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:nijo-gosho",
+      "station": "station:subway-marutamachi",
+      "note": "長慶の死の翌年、永禄8年（1565）5月、跡継ぎの{{warlord:miyoshi-yoshitsugu}}らが将軍の{{warlord:ashikaga-yoshiteru}}をここで討ちました（{{battle:eiroku-no-hen}}）。久秀はこの場におらず、加わったのは息子の久通です。",
+      "sources": [
+        {
+          "source": "wp-nijo-gosho"
+        },
+        {
+          "source": "wp-eiroku-no-hen"
+        }
+      ]
+    },
+    {
+      "ref": "spot:shinkanji-yao",
+      "station": "station:jr-kyuhoji",
+      "note": "隠されていた長慶の死が、永禄9年（1566）6月にようやく明かされ、葬儀が行われた寺です。長慶と義継の墓が並んでいます。",
+      "sources": [
+        {
+          "source": "wp-shinkanji"
+        },
+        {
+          "source": "wp-daibutsuden-battle"
+        },
+        {
+          "source": "yao-haka"
+        }
+      ]
+    },
+    {
+      "ref": "spot:jukoin",
+      "station": "station:subway-kitaoji",
+      "note": "同じ年、義継が養父の長慶のために建てた、大徳寺の塔頭です。長慶の肖像画が伝わり、千利休の墓もここにあります。",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        }
+      ]
+    },
+    {
+      "ref": "spot:todaiji-daibutsuden",
+      "station": "station:kintetsu-nara",
+      "note": "永禄10年（1567）10月10日の夜、久秀は東大寺に陣取る三好三人衆を襲いました。戦いのなかで火が出て、大仏殿が焼け落ちます（{{battle:daibutsuden}}）。",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        },
+        {
+          "source": "todaiji-edo"
+        }
+      ]
+    },
+    {
+      "ref": "castle:wakae",
+      "station": "station:kintetsu-wakaeiwata",
+      "note": "信長の上洛のあと、義継が入った城です。天正元年（1573）、京都を追われた将軍{{warlord:ashikaga-yoshiaki}}をかくまったため攻められ、義継は自害しました。三好氏の本家はここで絶えます。",
+      "sources": [
+        {
+          "source": "higashiosaka-imamukashi"
+        },
+        {
+          "source": "wp-wakae-jo"
+        },
+        {
+          "source": "wp-miyoshi-yoshitsugu"
+        },
+        {
+          "source": "yao-haka"
+        }
+      ]
+    },
+    {
+      "ref": "castle:shigisan",
+      "station": "station:jr-sango",
+      "note": "久秀が最後に立てこもった山の城です。天正5年（1577）10月10日、織田信忠らの大軍に攻められ、自害しました。大仏殿が焼けてから、ちょうど10年後の同じ日です。",
+      "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
+        {
+          "source": "koriyama-junkei"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "ref": "spot:darumaji-oji",
+      "station": "station:jr-oji",
+      "certainty": "tradition",
+      "approx": true,
+      "note": "長年の敵だった{{warlord:tsutsui-junkei}}が、久秀の遺体を葬ったと伝わる寺です。境内に久秀の墓があります。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "長慶が「天下人」と呼ばれるわけ",
+      "p": "江口の戦いのあと、長慶は晴元だけでなく、将軍の足利義輝とも争い、京都の外へ追いやりました。将軍のいない京都と畿内を、自分の力で治めたのです。信長が京都に入る15年ほど前のことで、近年は長慶を信長より前の「天下人」とみる人が増えています。",
+      "sources": [
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        },
+        {
+          "source": "wp-eiroku-no-hen"
+        },
+        {
+          "source": "wp-miyoshi-nagayoshi"
+        }
+      ]
+    },
+    {
+      "h": "四兄弟で支えた三好の力",
+      "p": "長慶には、頼れる弟たちがいました。{{warlord:miyoshi-jikkyu|実休}}は本拠の阿波を、安宅冬康は淡路の軍勢を、{{warlord:sogo-kazumasa|十河一存}}は岸和田城で和泉を受けもちます。海をはさんだ兄弟の結びつきが、長慶の力になりました。",
+      "sources": [
+        {
+          "source": "kishiwada-jikkyu-hi"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
+          "source": "wp-miyoshi-nagayoshi"
+        }
+      ]
+    },
+    {
+      "h": "最後の本拠、飯盛城",
+      "p": "永禄3年（1560）、長慶は{{castle:iimori}}へ移りました。河内と大和の境に近い山の上で、城の全体に石垣が使われています。永禄5年（1562）に畠山高政に囲まれますが、{{battle:kyokoji}}で大勝し、河内と大和の支配を固めました。",
+      "sources": [
+        {
+          "source": "bunka-iimorijo"
+        },
+        {
+          "source": "wp-iimoriyama-jo"
+        },
+        {
+          "source": "wp-kyokoji-battle"
+        }
+      ]
+    },
+    {
+      "h": "相次ぐ別れと、長慶の死",
+      "p": "ところが、一存、実休に続いて、永禄6年（1563）には一人息子の義興が22歳で亡くなります。翌年、長慶は弟の冬康を飯盛城に呼んで殺し、自分もまもなく病で世を去りました。43歳でした。冬康を殺したわけは、久秀の告げ口のせいとも、跡継ぎの義継のじゃまになると考えたためともいわれます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-miyoshi-nagayoshi"
+        }
+      ]
+    },
+    {
+      "h": "久秀は「悪人」だったのか",
+      "p": "主君の一族を次々に暗殺した、という久秀の悪い評判は、多くが後の時代の軍記物によるものです。長慶が生きているあいだ、久秀が目立ったそむき方をした記録は、当時の史料には見られません。息子の義興が病に倒れたときには、心を痛め、三好家への忠誠を誓う手紙を書いています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    },
+    {
+      "h": "大仏殿を焼いたのはだれか",
+      "p": "久秀が大仏殿を焼いた、という話も有名です。けれども近年は、戦いのさなかの思わぬ失火だったという見方が有力とされます。三好方の兵が火をつけた、とする宣教師フロイスの記録もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    },
+    {
+      "h": "平蜘蛛の茶釜と最期の伝説",
+      "p": "久秀は茶の湯でも知られました。信貴山城を囲んだ織田方が、名高い「平蜘蛛」の釜を差し出すよう求めると、久秀は「釜も自分の首も信長には見せない」と断り、釜を打ち砕いたと語られます。釜とともに爆死したという話は、のちに作られたものです。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    }
+  ],
+  "access_note": "場所が大阪・兵庫・奈良・京都に広がるので、何日かに分けて歩くのがおすすめです。堺（開口神社・南宗寺）、奈良市内（多聞城・東大寺）、王寺から三郷（達磨寺・信貴山城）は、それぞれ一日で回りやすい組み合わせです。芥川山城・滝山城・信貴山城は山城なので、歩きやすい靴で出かけてください。飯盛城は、このサイトでまだ紹介していないJR学研都市線の四条畷駅・野崎駅が登り口です。聚光院は、中を拝観できる日を事前に確かめてください。"
+}

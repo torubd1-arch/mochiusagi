@@ -1,0 +1,91 @@
+{
+  "id": "iimori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "飯盛城",
+  "kana": "いいもりじょう",
+  "address": "大阪府大東市・四條畷市（飯盛山）",
+  "lat": 34.726408,
+  "lng": 135.650667,
+  "castle_type": "山城",
+  "remains": "石垣・堀切・竪堀・曲輪",
+  "remains_exist": "一部あり",
+  "current_state": "国の史跡（2021年指定）。",
+  "lords": [
+    {
+      "name": "木沢長政",
+      "period": "天文年間",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        }
+      ]
+    },
+    {
+      "name": "安見宗房",
+      "period": "〜永禄3年（1560）",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:miyoshi-nagayoshi",
+      "faction": "faction:miyoshi",
+      "from": 1560,
+      "to": 1564,
+      "period": "永禄3年（1560）〜永禄7年（1564）",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        },
+        {
+          "source": "bunka-iimorijo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "河内と大和の境に近い、標高314mの飯盛山に築かれた山城。東西約400m・南北約700mで、西日本でも指折りの大きさ。城の全体に石垣が多く使われていた。",
+      "sources": [
+        {
+          "source": "bunka-iimorijo"
+        }
+      ]
+    },
+    {
+      "p": "永禄3年（1560）、{{warlord:miyoshi-nagayoshi}}が畠山高政と安見宗房を破って入り、最後の本拠とした。永禄5年（1562）には畠山方に囲まれたが、{{battle:kyokoji}}で勝って守りぬいた。",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        },
+        {
+          "source": "wp-kyokoji-battle"
+        }
+      ]
+    },
+    {
+      "p": "長慶は永禄7年（1564）にこの城で亡くなった。その死は隠され、城の中の「御体塚」と呼ばれる曲輪に仮に葬られたといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia の記事による山頂付近。最寄りはJR学研都市線の四条畷駅・野崎駅で、このサイトではまだ紹介していない路線。",
+  "sources": [
+    {
+      "source": "bunka-iimorijo"
+    },
+    {
+      "source": "wp-iimoriyama-jo"
+    },
+    {
+      "source": "wp-kyokoji-battle"
+    }
+  ]
+}

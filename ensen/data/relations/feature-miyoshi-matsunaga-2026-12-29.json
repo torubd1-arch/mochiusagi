@@ -1,0 +1,59 @@
+{
+  "id": "feature-miyoshi-matsunaga-2026-12-29",
+  "status": "review",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:jr-takatsuki",
+      "to": "castle:akutagawasan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-kitaoji",
+      "to": "spot:jukoin",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "castle:akutagawasan",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "takatsuki-akutagawajo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "castle:iimori",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wp-iimoriyama-jo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:miyoshi-yoshitsugu",
+      "to": "spot:jukoin",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        }
+      ],
+      "note": "養父の長慶のために建てた"
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "spot:jukoin",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-jukoin"
+        }
+      ],
+      "note": "菩提を弔う寺。肖像画が伝わる"
+    }
+  ]
+}
