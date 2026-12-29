@@ -1,7 +1,7 @@
 {
   "id": "toyotomi-hidetsugu",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "豊臣秀次",
   "kana": "とよとみひでつぐ",
   "factions": [
@@ -11,28 +11,34 @@
   "died": "文禄4年（1595）7月15日",
   "career": [
     {
-      "p": "豊臣秀吉の姉の長男で、関白になった。",
+      "p": "豊臣秀吉の甥。秀吉の後継者として関白になった。",
       "sources": [
         {
-          "source": "wp-toyotomi-hidetsugu"
+          "source": "kyohaku-hidetsugu-2024"
         }
       ]
     },
     {
-      "p": "文禄4年（1595）7月、謀反を疑われて高野山に追放され、切腹した。首は京都の三条河原でさらされ、8月2日に妻子ら39人が処刑された。",
+      "p": "秀吉に実の子が生まれると、しだいに仲が悪くなった。文禄4年（1595）7月、高野山で自害に追い込まれ、8月には妻子ら30人あまりが京都の三条河原で処刑された。",
       "sources": [
         {
-          "source": "wp-zuisenji"
+          "source": "kyohaku-hidetsugu-2024"
+        },
+        {
+          "source": "kyoto-toshi22-takase"
         }
       ]
     }
   ],
   "sources": [
     {
-      "source": "wp-toyotomi-hidetsugu"
+      "source": "kyohaku-hidetsugu-2024"
     },
     {
-      "source": "wp-zuisenji"
+      "source": "kyoto-toshi22-takase"
+    },
+    {
+      "source": "wp-toyotomi-hidetsugu"
     }
   ]
 }

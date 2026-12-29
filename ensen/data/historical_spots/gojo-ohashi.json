@@ -1,0 +1,30 @@
+{
+  "id": "gojo-ohashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "五条大橋",
+  "kana": "ごじょうおおはし",
+  "kind": "旧街道",
+  "address": "京都府京都市東山区・下京区",
+  "lat": 34.995731,
+  "lng": 135.767886,
+  "background": [
+    {
+      "p": "もとの五条の橋は、今の松原通にあった。豊臣秀吉が方広寺の大仏殿を建てるとき、今の場所に架け替えさせ、こちらを五条の橋と呼ぶようになった。",
+      "sources": [
+        {
+          "source": "kyotonavi-gojo-ohashi"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia は移した年を天正18年（1590）とするが、京都市の資料では確かめられなかったので年は書いていない。座標は同記事による。",
+  "sources": [
+    {
+      "source": "kyotonavi-gojo-ohashi"
+    },
+    {
+      "source": "wp-gojo-ohashi"
+    }
+  ]
+}

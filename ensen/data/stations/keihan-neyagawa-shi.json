@@ -1,0 +1,16 @@
+{
+  "id": "keihan-neyagawa-shi",
+  "status": "unresearched",
+  "updated": "2026-12-28",
+  "name": "寝屋川市",
+  "kana": "ねやがわし",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "寝屋川市",
+  "lat": 34.764004,
+  "lng": 135.620788,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

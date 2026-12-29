@@ -1,0 +1,20 @@
+{
+  "id": "yodo-1589",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1589,
+  "date_text": "天正17年（1589）",
+  "title": "茶々が淀の城で鶴松を産む",
+  "description": "{{warlord:toyotomi-hideyoshi}}が{{castle:yodo-ko}}を直させ、産所として茶々に与えた。茶々は「淀」の名で呼ばれるようになった。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yodo-ko",
+    "warlord:yodo-dono",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-yodo-map"
+    }
+  ]
+}

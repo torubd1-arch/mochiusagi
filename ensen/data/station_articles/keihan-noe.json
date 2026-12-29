@@ -1,0 +1,48 @@
+{
+  "id": "keihan-noe",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-noe",
+  "catchcopy": "三好政長の榎並城と、大坂冬の陣の今福",
+  "body": [
+    {
+      "h": "三好政長の榎並城",
+      "p": "駅の北西約400mの野江水神社のあたりに、{{warlord:miyoshi-masanaga}}の{{castle:enami}}があったと考えられています。神社は、政長が城を水害から守るために建てた祠が始まりと伝えられ、近くに城跡の伝承地を示す碑があります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-joto-noe"
+        },
+        {
+          "source": "wp-enami-jo"
+        }
+      ]
+    },
+    {
+      "h": "父の死で捨てられた城",
+      "p": "政長は同族の{{warlord:miyoshi-nagayoshi}}と対立しました。榎並城は長慶方に囲まれても持ちこたえましたが、天文18年（1549）の{{battle:eguchi}}で政長が討ち死にすると、守っていた子の政勝は城を捨てました。",
+      "sources": [
+        {
+          "source": "wp-enami-jo"
+        },
+        {
+          "source": "wp-eguchi-battle"
+        }
+      ]
+    },
+    {
+      "h": "大坂冬の陣の激戦地",
+      "p": "駅の南東約1kmの今福では、慶長19年（1614）の{{battle:osaka-fuyu}}で{{battle:imafuku}}がありました。豊臣方が堤の上に築いた柵を佐竹義宣の軍が奪い、木村重成と後藤基次が反撃しました。",
+      "sources": [
+        {
+          "source": "osaka-joto-fuyunojin"
+        },
+        {
+          "source": "osaka-joto-shigino"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

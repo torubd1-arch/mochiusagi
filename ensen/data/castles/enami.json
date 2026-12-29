@@ -1,0 +1,58 @@
+{
+  "id": "enami",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "榎並城",
+  "kana": "えなみじょう",
+  "aliases": [
+    "十七箇所城"
+  ],
+  "address": "大阪府大阪市城東区野江4丁目付近（推定地）",
+  "lat": 34.709099,
+  "lng": 135.539526,
+  "castle_type": "平城",
+  "builder": "三好政長",
+  "abandoned": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:miyoshi-masanaga",
+      "period": "天文年間",
+      "sources": [
+        {
+          "source": "osaka-joto-noe"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "三好政長の城。大阪市城東区の広報は、政長が天文2年（1533）に築き、水害から守るために建てた小さな祠が野江水神社の始まりだとしている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "osaka-joto-noe"
+        }
+      ]
+    },
+    {
+      "p": "江口の戦いでは、政長の子の政勝が立てこもり、三好長慶方に囲まれた。政長が討ち死にすると、政勝は城を捨てて逃げた。",
+      "sources": [
+        {
+          "source": "wp-enami-jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構は残らず、正確な場所は分かっていない。野江水神社のあたりとする説が有力で、「榎並城跡伝承地」の碑がある。",
+  "remains": "なし（石碑のみ）",
+  "remains_exist": "なし",
+  "notes": "座標は Wikipedia の記事（野江水神社付近の推定地）による。",
+  "sources": [
+    {
+      "source": "osaka-joto-noe"
+    },
+    {
+      "source": "wp-enami-jo"
+    }
+  ]
+}

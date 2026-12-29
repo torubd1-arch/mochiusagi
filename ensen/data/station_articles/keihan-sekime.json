@@ -1,0 +1,31 @@
+{
+  "id": "keihan-sekime",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-sekime",
+  "catchcopy": "秀吉がわざと曲げたと伝わる街道",
+  "body": [
+    {
+      "h": "わざと曲げた街道",
+      "p": "駅の北西約300mに{{spot:sekime-jinja}}があります。{{warlord:toyotomi-hideyoshi}}が大坂城を築くとき、攻めてくる敵の数や様子を見張れるように街道をわざと折れ曲げた「関目の七曲り」を造り、あわせて神をまつったのが始まりと伝えます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sekime-jinja-yuisho"
+        }
+      ]
+    },
+    {
+      "h": "大坂城の鬼門封じ",
+      "p": "この神社は、{{castle:osaka}}の北の守りと、鬼門を鎮める役目を持っていたと伝えます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sekime-jinja-yuisho"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sanjo-ohashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三条大橋・三条河原",
+  "kana": "さんじょうおおはし",
+  "kind": "旧街道",
+  "address": "京都府京都市東山区・中京区",
+  "lat": 35.009072,
+  "lng": 135.771736,
+  "background": [
+    {
+      "p": "天正18年（1590）、豊臣秀吉の命令で増田長盛が大改造し、本格的な橋になった。今の橋にも、当時の擬宝珠や石柱が使われているといわれる。",
+      "sources": [
+        {
+          "source": "kyotonavi-sanjo-ohashi"
+        },
+        {
+          "source": "kyoto-hashi-22"
+        }
+      ]
+    },
+    {
+      "p": "橋の下の三条河原は処刑やさらし首の場所だった。文禄4年（1595）に豊臣秀次の妻子らが処刑され、慶長5年（1600）には石田三成の首がさらされた。",
+      "sources": [
+        {
+          "source": "kyohaku-hidetsugu-2024"
+        },
+        {
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "wp-sanjo-ohashi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "西詰めに、天正の改修で使われた石の柱が残る",
+  "notes": "改修の年は、京都市の資料の天正18年を採った（Wikipedia は天正17年）。三成の話は Wikipedia だけによる。座標も同記事による。",
+  "sources": [
+    {
+      "source": "kyotonavi-sanjo-ohashi"
+    },
+    {
+      "source": "kyoto-hashi-22"
+    },
+    {
+      "source": "kyohaku-hidetsugu-2024"
+    },
+    {
+      "source": "kyoto-toshi22-takase"
+    },
+    {
+      "source": "wp-sanjo-ohashi"
+    }
+  ]
+}

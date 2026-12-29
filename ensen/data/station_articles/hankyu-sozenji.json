@@ -1,7 +1,7 @@
 {
   "id": "hankyu-sozenji",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:hankyu-sozenji",
   "catchcopy": "将軍の首塚とガラシャの墓、三好長慶が落とした城",
   "body": [
@@ -29,6 +29,9 @@
       "h": "三好長慶が落とした柴島城",
       "p": "駅の南東約400mの柴島には{{castle:kunijima}}がありました。天文18年（1549）3月、{{warlord:miyoshi-nagayoshi}}の軍が、対立する{{warlord:miyoshi-masanaga}}方のこの城を攻め落とします。3か月後、長慶は上流の江口で政長を討ち、畿内の実力者になりました（{{battle:eguchi}}）。遺構はなく、石碑が立っています。",
       "sources": [
+        {
+          "source": "osaka-kunijima-jo"
+        },
         {
           "source": "wp-kunijima-jo"
         },

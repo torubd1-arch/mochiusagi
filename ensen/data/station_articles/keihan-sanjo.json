@@ -1,0 +1,38 @@
+{
+  "id": "keihan-sanjo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-sanjo",
+  "catchcopy": "秀吉の橋と、三成の首がさらされた河原",
+  "body": [
+    {
+      "h": "秀吉の大改造",
+      "p": "駅の西の{{spot:sanjo-ohashi}}は、天正18年（1590）、{{warlord:toyotomi-hideyoshi}}の命令で増田長盛が大改造した橋です。このとき本格的な橋になりました。今の橋にも、当時の擬宝珠や石柱が使われているといわれます。",
+      "sources": [
+        {
+          "source": "kyotonavi-sanjo-ohashi"
+        },
+        {
+          "source": "kyoto-hashi-22"
+        }
+      ]
+    },
+    {
+      "h": "三条河原の悲劇",
+      "p": "橋の下の三条河原は、処刑やさらし首の場所でもありました。文禄4年（1595）には{{warlord:toyotomi-hidetsugu}}の妻子ら30人あまりが処刑され、慶長5年（1600）には関ヶ原で敗れた石田三成の首がさらされました。橋の西に、秀次一族をとむらう{{spot:zuisenji-kyoto}}があります。",
+      "sources": [
+        {
+          "source": "kyohaku-hidetsugu-2024"
+        },
+        {
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "wp-sanjo-ohashi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

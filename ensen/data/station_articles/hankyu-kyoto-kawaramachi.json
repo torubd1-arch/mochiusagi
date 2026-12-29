@@ -1,7 +1,7 @@
 {
   "id": "hankyu-kyoto-kawaramachi",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:hankyu-kyoto-kawaramachi",
   "catchcopy": "秀吉が移した本能寺と、秀次一族の悲劇",
   "body": [
@@ -28,10 +28,13 @@
     },
     {
       "h": "秀次一族の悲劇",
-      "p": "駅の北東約600m、木屋町の{{spot:zuisenji-kyoto}}は、{{warlord:toyotomi-hidetsugu}}と一族をとむらう寺です。文禄4年（1595）、秀次は謀反を疑われて切腹し、妻子ら39人が三条河原で処刑されました。のちに高瀬川を開いた角倉了以が、流されていた塚の石櫃を見つけて寺を建てました。",
+      "p": "駅の北東約600m、木屋町の{{spot:zuisenji-kyoto}}は、{{warlord:toyotomi-hidetsugu}}と一族をとむらう寺です。文禄4年（1595）、秀次は{{warlord:toyotomi-hideyoshi}}と仲が悪くなって自害に追い込まれ、妻子ら30人あまりが三条河原で処刑されました。寺伝では、のちに高瀬川を開いた角倉了以が塚を直し、寺を建てたといいます。",
       "sources": [
         {
-          "source": "wp-zuisenji"
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "kyohaku-hidetsugu-2024"
         }
       ]
     }

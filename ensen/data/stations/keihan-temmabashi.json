@@ -1,0 +1,17 @@
+{
+  "id": "keihan-temmabashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "天満橋",
+  "kana": "てんまばし",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大阪市中央区",
+  "lat": 34.690395,
+  "lng": 135.516295,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "摂津国",
+  "catchcopy": "秀吉の大坂城と、川向こうの天満本願寺"
+}

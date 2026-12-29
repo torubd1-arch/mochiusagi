@@ -1,0 +1,21 @@
+{
+  "id": "iwashimizu-gold-gutter",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "信長が神社に贈ったのは、黄金の雨樋",
+  "body": "{{spot:iwashimizu}}の本殿の二つの屋根の間には、{{warlord:oda-nobunaga}}が天正8年（1580）に寄進した黄金の雨樋がかかっています。ふだんは公開されていません。",
+  "refs": [
+    "spot:iwashimizu",
+    "warlord:oda-nobunaga",
+    "station:keihan-iwashimizu-hachimangu"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "iwashimizu-about"
+    },
+    {
+      "source": "wp-iwashimizu"
+    }
+  ]
+}

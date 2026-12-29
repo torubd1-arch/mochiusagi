@@ -1,0 +1,41 @@
+{
+  "id": "keihan-kozenji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-kozenji",
+  "catchcopy": "蓮如が畿内布教の足がかりにした寺",
+  "body": [
+    {
+      "h": "蓮如の出口御坊",
+      "p": "駅の北西約700mに、駅名のもとになった{{spot:kozenji-hirakata}}があります。文明7年（1475）、北陸の吉崎を出た蓮如がこの地に移り、京都方面へ教えを広める足がかりにしました。",
+      "sources": [
+        {
+          "source": "hirakata-nakaburi"
+        },
+        {
+          "source": "wp-kozenji-hirakata"
+        }
+      ]
+    },
+    {
+      "h": "駅前で見つかった中世の町",
+      "p": "駅前の発掘調査では、蓮如が来る前から街道沿いに町があったことが分かりました。蓮如は、この町のにぎわいに目を付けたと考えられています。",
+      "sources": [
+        {
+          "source": "hirakata-nakaburi"
+        }
+      ]
+    },
+    {
+      "h": "移り続けた寺",
+      "p": "寺は天文3年（1534）の火災のあと、淀川の対岸の鳥飼や、河内の大場などに移っていました。慶長年間に出口へ戻り、再建されました。",
+      "sources": [
+        {
+          "source": "kozenji-enkaku"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "keihan-yodo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-yodo",
+  "catchcopy": "淀殿が鶴松を産んだ、もう一つの淀城",
+  "body": [
+    {
+      "h": "「淀殿」が生まれた城",
+      "p": "駅の北西約400mの納所に{{castle:yodo-ko}}がありました。天正17年（1589）、{{warlord:toyotomi-hideyoshi}}が弟の秀長に城を直させ、側室の茶々に産所として与えました。茶々はここで鶴松を産み、「淀」の名で呼ばれるようになります（{{warlord:yodo-dono}}）。",
+      "sources": [
+        {
+          "source": "kyoto-yodo-map"
+        }
+      ]
+    },
+    {
+      "h": "三つの川が集まる要地",
+      "p": "それより前にも、淀は何度も戦の場になりました。天正元年（1573）には三好三人衆の{{warlord:ishinari-tomomichi}}が立てこもって討ち死にし、天正10年（1582）の{{battle:yamazaki}}では{{warlord:akechi-mitsuhide}}方の砦になりました。",
+      "sources": [
+        {
+          "source": "kyoto-yodo-map"
+        },
+        {
+          "source": "wp-yodo-kojo"
+        }
+      ]
+    },
+    {
+      "h": "駅前の淀城は別の城",
+      "p": "駅のすぐ西に石垣が残る{{castle:yodo}}は、元和9年（1623）から江戸幕府が築いた別の城です。淀殿の城は石碑と地名だけが残ります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        },
+        {
+          "source": "kyoto-yodo-map"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

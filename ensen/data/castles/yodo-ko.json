@@ -1,0 +1,91 @@
+{
+  "id": "yodo-ko",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "淀古城",
+  "kana": "よどこじょう",
+  "address": "京都府京都市伏見区納所北城堀",
+  "lat": 34.910061,
+  "lng": 135.719114,
+  "castle_type": "平城",
+  "abandoned": "文禄3年（1594）または文禄4年（1595）",
+  "lords": [
+    {
+      "warlord": "warlord:yodo-dono",
+      "from": 1589,
+      "period": "天正17年（1589）、産所として与えられた",
+      "sources": [
+        {
+          "source": "kyoto-yodo-map"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "桂川・宇治川・木津川が集まる港町、淀の納所にあった城。室町時代には守護所などの役割も担った。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        }
+      ]
+    },
+    {
+      "p": "永禄2年（1559）、三好長慶の命で管領の細川氏綱が入った。天正10年（1582）の山崎の戦いでは、明智光秀方の砦になった。",
+      "sources": [
+        {
+          "source": "kyoto-yodo-map"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）には、将軍足利義昭に応じた石成友通が立てこもり、織田方の羽柴秀吉・細川藤孝らに攻められて討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-yodo-kojo"
+        },
+        {
+          "source": "wp-ishinari-tomomichi"
+        }
+      ]
+    },
+    {
+      "p": "天正17年（1589）、豊臣秀吉が弟の秀長に城を直させ、側室の茶々（淀殿）に産所として与えた。茶々はここで鶴松を産んだ。京都市埋蔵文化財研究所の資料は、造営を天正16年（1588）としている。",
+      "sources": [
+        {
+          "source": "kyoto-yodo-map"
+        },
+        {
+          "source": "kyoto-arc-kouza247"
+        }
+      ]
+    },
+    {
+      "p": "伏見城が築かれると廃城になった。年は文禄3年（1594）とする資料と、文禄4年（1595）とする資料がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza247"
+        },
+        {
+          "source": "wp-yodo-kojo"
+        }
+      ]
+    }
+  ],
+  "current_state": "遺構は見えない。妙教寺に「淀古城址」の石碑があり、「北城堀」の地名が残る。発掘調査では城の姿は明らかになっていない。",
+  "remains": "なし（石碑・地名）",
+  "remains_exist": "なし",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "kyoto-yodo-map"
+    },
+    {
+      "source": "kyoto-arc-kouza247"
+    },
+    {
+      "source": "wp-yodo-kojo"
+    }
+  ]
+}

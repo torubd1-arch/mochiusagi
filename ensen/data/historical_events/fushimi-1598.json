@@ -1,0 +1,23 @@
+{
+  "id": "fushimi-1598",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1598,
+  "date_text": "慶長3年（1598）8月18日",
+  "title": "豊臣秀吉が伏見城で亡くなる",
+  "description": "{{warlord:toyotomi-hideyoshi}}が{{castle:fushimi}}で亡くなり、翌年、阿弥陀ヶ峰に葬られた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:fushimi",
+    "warlord:toyotomi-hideyoshi",
+    "spot:toyokuni-jinja"
+  ],
+  "sources": [
+    {
+      "source": "wp-fushimi-jo"
+    },
+    {
+      "source": "wp-toyokuni-jinja"
+    }
+  ]
+}

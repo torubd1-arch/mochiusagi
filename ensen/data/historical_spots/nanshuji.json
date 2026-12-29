@@ -1,0 +1,36 @@
+{
+  "id": "nanshuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "難宗寺",
+  "kana": "なんしゅうじ",
+  "kind": "寺院",
+  "address": "大阪府守口市竜田通1丁目",
+  "lat": 34.73925,
+  "lng": 135.56618,
+  "background": [
+    {
+      "p": "文明9年（1477）に蓮如が開いた守口御坊が始まりと伝えられる。慶長16年（1611）に本願寺掛所となり、西御坊と呼ばれた。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "moriguchi-bunkazai-guide"
+        }
+      ]
+    },
+    {
+      "p": "元和元年（1615）、大坂の陣の年の兵火で焼け、寛永13年（1636）に再建された。",
+      "sources": [
+        {
+          "source": "moriguchi-bunkazai-guide"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（竜田通一丁目）による代表点。",
+  "sources": [
+    {
+      "source": "moriguchi-bunkazai-guide"
+    }
+  ]
+}

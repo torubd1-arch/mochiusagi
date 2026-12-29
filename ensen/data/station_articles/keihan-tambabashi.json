@@ -1,0 +1,56 @@
+{
+  "id": "keihan-tambabashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-tambabashi",
+  "catchcopy": "秀吉が世を去り、鳥居元忠が散った伏見城",
+  "body": [
+    {
+      "h": "秀吉が最期を迎えた城",
+      "p": "駅の東約1.4kmの木幡山に{{castle:fushimi}}がありました。慶長元年（1596）の地震のあとに{{warlord:toyotomi-hideyoshi}}が築いた城で、秀吉は2年後にここで亡くなりました。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    },
+    {
+      "h": "鳥居元忠の籠城",
+      "p": "慶長5年（1600）、{{warlord:tokugawa-ieyasu}}が会津へ出陣したあと、城は{{warlord:torii-mototada}}が守りました。石田三成らが挙兵すると西軍の大軍が押し寄せ、元忠らは13日ほど戦って命を落とします（{{battle:fushimi-castle}}）。京都の養源院には、元忠らが自害した廊下の板と伝わる「血天井」があります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza354"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
+          "source": "kyotonavi-yogenin"
+        },
+        {
+          "source": "wp-torii-mototada"
+        }
+      ]
+    },
+    {
+      "h": "30年で消えた天下人の城",
+      "p": "城は焼け、家康が建て直しましたが、元和9年（1623）に廃城となりました。跡地の中心は今、陵墓になっていて入れません。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "kyoto-arc-kouza247"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

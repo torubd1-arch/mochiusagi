@@ -1,0 +1,45 @@
+{
+  "id": "iwashimizu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "石清水八幡宮",
+  "kana": "いわしみずはちまんぐう",
+  "kind": "神社",
+  "address": "京都府八幡市八幡高坊30",
+  "lat": 34.879667,
+  "lng": 135.700056,
+  "background": [
+    {
+      "p": "織田信長が天正8年（1580）に寄進した「黄金の雨樋」が、本殿の二つの屋根の間にかかる。社殿を囲む土塀は「信長塀」と呼ばれる。",
+      "sources": [
+        {
+          "source": "iwashimizu-about"
+        },
+        {
+          "source": "wp-iwashimizu"
+        }
+      ]
+    },
+    {
+      "p": "慶長年間には豊臣秀頼が社殿の修理や、大塔・阿弥陀堂などの再建を行った。今の社殿は徳川家光が造り替えたもの。",
+      "sources": [
+        {
+          "source": "wp-iwashimizu"
+        },
+        {
+          "source": "iwashimizu-about"
+        }
+      ]
+    }
+  ],
+  "visible_now": "信長塀（雨樋は通常非公開）",
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "iwashimizu-about"
+    },
+    {
+      "source": "wp-iwashimizu"
+    }
+  ]
+}

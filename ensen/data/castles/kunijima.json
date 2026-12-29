@@ -1,7 +1,7 @@
 {
   "id": "kunijima",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "柴島城",
   "kana": "くにじまじょう",
   "address": "大阪府大阪市東淀川区柴島",
@@ -9,6 +9,14 @@
   "lng": 135.513898,
   "castle_type": "平城",
   "role": [
+    {
+      "p": "西国から京都へ向かう道の要所にあり、細川晴賢や三好政長らが拠った城として知られる。",
+      "sources": [
+        {
+          "source": "osaka-kunijima-jo"
+        }
+      ]
+    },
     {
       "p": "神崎川と中津川に囲まれた中州「中島」にあった城。天文18年（1549）3月、三好長慶の軍が、三好政長方の細川晴賢がいたこの城を攻め落とした。続く江口の戦いの前哨戦にあたる。",
       "sources": [
@@ -35,6 +43,9 @@
   "remains_exist": "なし",
   "notes": "座標は Wikipedia の記事による石碑付近。城跡の中心はやや南との指摘がある。",
   "sources": [
+    {
+      "source": "osaka-kunijima-jo"
+    },
     {
       "source": "wp-kunijima-jo"
     },

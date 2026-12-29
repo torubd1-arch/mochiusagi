@@ -1,0 +1,44 @@
+{
+  "id": "toyokuni-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "豊国神社",
+  "kana": "とよくにじんじゃ",
+  "kind": "神社",
+  "address": "京都府京都市東山区大和大路正面茶屋町530",
+  "lat": 34.99087,
+  "lng": 135.77225,
+  "background": [
+    {
+      "p": "慶長4年（1599）、豊臣秀吉をまつる社が阿弥陀ヶ峰のふもとにつくられた。元和元年（1615）、徳川家康が社の破却を命じた。",
+      "sources": [
+        {
+          "source": "wp-toyokuni-jinja"
+        },
+        {
+          "source": "bunka-hokoji"
+        }
+      ]
+    },
+    {
+      "p": "明治になって再興され、方広寺の大仏殿の跡地に今の社殿が建った。",
+      "sources": [
+        {
+          "source": "bunka-hokoji"
+        },
+        {
+          "source": "wp-toyokuni-jinja"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は国土地理院の住所検索（茶屋町）による代表点。",
+  "sources": [
+    {
+      "source": "bunka-hokoji"
+    },
+    {
+      "source": "wp-toyokuni-jinja"
+    }
+  ]
+}

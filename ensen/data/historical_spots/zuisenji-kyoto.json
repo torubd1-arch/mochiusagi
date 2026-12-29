@@ -1,7 +1,7 @@
 {
   "id": "zuisenji-kyoto",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "瑞泉寺",
   "kana": "ずいせんじ",
   "kind": "寺院",
@@ -10,16 +10,23 @@
   "lng": 135.770889,
   "background": [
     {
-      "p": "豊臣秀次と一族の菩提を弔う寺。文禄4年（1595）、この地の三条河原で秀次の妻子ら39人が処刑され、秀次の首とともに埋められて塚が築かれた。",
+      "p": "豊臣秀次と一族の菩提を弔う寺。文禄4年（1595）、もと鴨川の河原だったこの地で、秀次の妻子ら30人あまりが処刑され、高野山で自害した秀次とあわせて埋められて塚が築かれた。",
       "sources": [
         {
-          "source": "wp-zuisenji"
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "kyohaku-hidetsugu-2024"
         }
       ]
     },
     {
-      "p": "慶長16年（1611）、高瀬川を開いていた角倉了以が、洪水で流されていた塚の石櫃を見つけ、寺を建てた。",
+      "p": "寺伝によれば、高瀬川を開くときに角倉了以が荒れた塚を直し、寺を建てて供養した。慶長16年（1611）のこととされる。",
+      "certainty": "tradition",
       "sources": [
+        {
+          "source": "kyoto-toshi22-takase"
+        },
         {
           "source": "wp-zuisenji"
         }
@@ -27,8 +34,14 @@
     }
   ],
   "visible_now": "秀次の墓、一族と家臣の五輪塔49基",
-  "notes": "出典が Wikipedia だけなので、寺の公式サイトなどでの裏付けが必要。座標も同記事による。",
+  "notes": "処刑された人数は、京都市の資料は「三十余人」、Wikipedia は39人。建立の年と五輪塔の数は Wikipedia による。座標も同記事による。",
   "sources": [
+    {
+      "source": "kyoto-toshi22-takase"
+    },
+    {
+      "source": "kyohaku-hidetsugu-2024"
+    },
     {
       "source": "wp-zuisenji"
     }

@@ -1,0 +1,57 @@
+{
+  "id": "shigetsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "指月城",
+  "kana": "しげつじょう",
+  "aliases": [
+    "指月伏見城"
+  ],
+  "address": "京都府京都市伏見区桃山町泰長老",
+  "lat": 34.92989,
+  "lng": 135.77106,
+  "castle_type": "平山城",
+  "built": "文禄元年（1592）屋敷、翌年に城へ改修",
+  "builder": "豊臣秀吉",
+  "abandoned": "慶長元年（1596）地震で倒壊",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "from": 1592,
+      "to": 1596,
+      "period": "文禄元年〜慶長元年（1592〜1596）",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "豊臣秀吉が文禄元年（1592）に隠居所として築いた屋敷を、翌年に城へ造り替えたもの。4つの時期に分かれる伏見城の、はじめの2つにあたる。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "p": "慶長元年（1596）の大地震で倒れ、北東の木幡山に新しい伏見城が築かれた。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    }
+  ],
+  "current_state": "団地などの敷地になっている。京都市の発掘調査で石垣や建物の跡が見つかり、大きな堀の存在も推定されている。",
+  "remains": "発掘で石垣・建物跡を確認",
+  "remains_exist": "不明",
+  "notes": "座標は国土地理院の住所検索（桃山町泰長老）による代表点。",
+  "sources": [
+    {
+      "source": "kyoto-shigetsu-011"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "keihan-gion-shijo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "祇園四条",
+  "kana": "ぎおんしじょう",
+  "lines": [
+    "line:keihan-main"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市東山区",
+  "lat": 35.003322,
+  "lng": 135.771926,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "安国寺恵瓊が復興させた禅寺"
+}

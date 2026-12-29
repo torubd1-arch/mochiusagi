@@ -1,0 +1,44 @@
+{
+  "id": "kozenji-hirakata",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "光善寺（出口御坊）",
+  "kana": "こうぜんじ",
+  "kind": "寺院",
+  "address": "大阪府枚方市出口2丁目8-13",
+  "lat": 34.801978,
+  "lng": 135.625,
+  "background": [
+    {
+      "p": "文明7年（1475）、越前の吉崎を出た蓮如が出口村に移り、畿内に教えを広める足がかりとして建てた坊舎が始まり。",
+      "sources": [
+        {
+          "source": "hirakata-nakaburi"
+        },
+        {
+          "source": "wp-kozenji-hirakata"
+        }
+      ]
+    },
+    {
+      "p": "天文3年（1534）の火災のあと、一時は淀川の対岸の鳥飼や、河内の大場などに移っていた。慶長年間に出口へ戻り、再建された。",
+      "sources": [
+        {
+          "source": "kozenji-enkaku"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia の記事による。",
+  "sources": [
+    {
+      "source": "hirakata-nakaburi"
+    },
+    {
+      "source": "kozenji-enkaku"
+    },
+    {
+      "source": "wp-kozenji-hirakata"
+    }
+  ]
+}

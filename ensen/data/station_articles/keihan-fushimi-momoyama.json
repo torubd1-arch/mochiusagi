@@ -1,0 +1,42 @@
+{
+  "id": "keihan-fushimi-momoyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-fushimi-momoyama",
+  "catchcopy": "地震で倒れた、秀吉の最初の伏見城",
+  "body": [
+    {
+      "h": "秀吉の最初の伏見城",
+      "p": "駅の東約700mの桃山町泰長老に{{castle:shigetsu}}がありました。{{warlord:toyotomi-hideyoshi}}が文禄元年（1592）に隠居所として築き、翌年に城へ造り替えたものです。京都市の発掘調査で石垣や建物の跡が見つかっています。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "h": "地震で倒れた城",
+      "p": "慶長元年（1596）の大地震で、城は倒れました。秀吉はすぐに北東の木幡山へ{{castle:fushimi}}を築きます。指月の跡地は、大名などの屋敷になりました。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        }
+      ]
+    },
+    {
+      "h": "伏見城の門が残る神社",
+      "p": "駅の北東約400mの{{spot:gokonomiya}}は、秀吉が城の鬼門を守る神として移し、{{warlord:tokugawa-ieyasu}}が元の場所に戻した神社です。表門は伏見城の大手門と伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

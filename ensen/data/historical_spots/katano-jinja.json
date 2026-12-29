@@ -1,0 +1,52 @@
+{
+  "id": "katano-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "片埜神社",
+  "kana": "かたのじんじゃ",
+  "kind": "神社",
+  "address": "大阪府枚方市牧野阪2丁目21-15",
+  "lat": 34.841806,
+  "lng": 135.667639,
+  "background": [
+    {
+      "p": "天正11年（1583）、豊臣秀吉が大坂城の鬼門を守る社に定めたと伝える。その前に、三好三人衆と松永久秀の戦いで荒れていたとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "katano-jinja-yuisho"
+        },
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）、豊臣秀頼が本殿などを再建した。奉行は片桐且元だったとされる。",
+      "sources": [
+        {
+          "source": "hirakata-saka"
+        },
+        {
+          "source": "katano-jinja-yuisho"
+        },
+        {
+          "source": "wp-katano-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（慶長7年、重要文化財）、東門・南門・石造灯籠（大阪府指定）",
+  "notes": "片桐且元の名と、戦いで荒れた話は Wikipedia による。座標も同記事による。",
+  "sources": [
+    {
+      "source": "hirakata-saka"
+    },
+    {
+      "source": "katano-jinja-yuisho"
+    },
+    {
+      "source": "wp-katano-jinja"
+    }
+  ]
+}

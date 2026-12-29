@@ -1,0 +1,18 @@
+{
+  "id": "hirakata-1559",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1559,
+  "date_text": "永禄2年（1559）",
+  "title": "実従が枚方の順興寺に入る",
+  "description": "蓮如の子の実従が住職となり、{{spot:hirakata-jinaimachi}}の暮らしを日記に残した。",
+  "certainty": "fact",
+  "refs": [
+    "spot:hirakata-jinaimachi"
+  ],
+  "sources": [
+    {
+      "source": "hirakata-koho-2207"
+    }
+  ]
+}
