@@ -1,0 +1,48 @@
+{
+  "id": "jr-iwade",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-iwade",
+  "catchcopy": "2700の坊が並んだ「都市」、根来寺",
+  "body": [
+    {
+      "h": "谷を埋めた寺の町",
+      "p": "駅の北約3.6kmに{{spot:negoroji}}があります。戦国時代には2700余りの僧の住まいが谷を埋め、門前には町屋が並んでいました。「根来衆」という僧兵の集団も持つ、一つの都市のような寺でした。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-487"
+        },
+        {
+          "source": "wakayama-bunkazai-490"
+        }
+      ]
+    },
+    {
+      "h": "3月23日",
+      "p": "天正13年（1585）3月21日に大坂城を出た{{warlord:toyotomi-hideyoshi}}の軍は、23日に根来寺を焼き討ちし、寺の大半が焼けました（{{battle:kishu-zeme-1585}}）。火は根来衆が退く時に出たという説もあります。",
+      "sources": [
+        {
+          "source": "wakayama-museum-kishuzeme"
+        },
+        {
+          "source": "wakayama-bunkazai-490"
+        },
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "h": "弾の跡が残る大塔",
+      "p": "焼け残った大塔は、天文16年（1547）に完成したものです。戦乱の弾の跡が今も残り、国宝になっています。",
+      "sources": [
+        {
+          "source": "iwade-negoroji"
+        },
+        {
+          "source": "wakayama-bunkazai-487"
+        }
+      ]
+    }
+  ]
+}

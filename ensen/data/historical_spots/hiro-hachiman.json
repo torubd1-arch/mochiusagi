@@ -1,0 +1,36 @@
+{
+  "id": "hiro-hachiman",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "広八幡神社",
+  "kana": "ひろはちまんじんじゃ",
+  "kind": "神社",
+  "address": "和歌山県広川町",
+  "lat": 34.01769,
+  "lng": 135.17543,
+  "background": [
+    {
+      "p": "荘園の中心になった神社で、土地の有力な武士たちが寄付をして支えてきた。のちには浅野幸長や紀州徳川家も寄付をした。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-599"
+        }
+      ]
+    },
+    {
+      "p": "本殿は、応永20年（1413）ごろに建てられたとみられる。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-599"
+        }
+      ]
+    }
+  ],
+  "visible_now": "室町時代の本殿",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-599"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fujinami-yakata",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "藤並館",
+  "kana": "ふじなみやかた",
+  "address": "和歌山県有田川町",
+  "lat": 34.0642,
+  "lng": 135.21958,
+  "castle_type": "館",
+  "remains": "土塁",
+  "remains_exist": "一部あり",
+  "current_state": "国の史跡「湯浅党城館跡」の一つ。",
+  "lords": [
+    {
+      "name": "藤並氏",
+      "period": "鎌倉時代〜",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "平安時代の終わりから南北朝時代に紀伊国で栄えた武士団「湯浅党」のうち、藤並氏の本拠だった館。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    },
+    {
+      "p": "発掘調査で、今ある土塁の下から13世紀後半にさかのぼる土塁が見つかった。戦国時代にかけて、何度も手が加えられている。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-950"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は国土地理院の地名情報「湯浅党城館跡藤並館跡」。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-950"
+    }
+  ]
+}

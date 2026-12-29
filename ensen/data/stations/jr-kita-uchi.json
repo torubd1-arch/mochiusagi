@@ -1,0 +1,16 @@
+{
+  "id": "jr-kita-uchi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "北宇智",
+  "kana": "きたうち",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "五條市",
+  "lat": 34.382286,
+  "lng": 135.714467,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

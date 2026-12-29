@@ -1,0 +1,29 @@
+{
+  "id": "wakaden-kishigawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "貴志川線",
+  "company": "和歌山電鐵",
+  "company_id": "wakaden",
+  "color": "#b23a48",
+  "prefectures": [
+    "和歌山県"
+  ],
+  "stations": [
+    "station:wakaden-wakayama",
+    "station:wakaden-tanakaguchi",
+    "station:wakaden-nichizengu",
+    "station:wakaden-kozaki",
+    "station:wakaden-kamayama",
+    "station:wakaden-kotsu-center-mae",
+    "station:wakaden-okazakimae",
+    "station:wakaden-kire",
+    "station:wakaden-idakiso",
+    "station:wakaden-sando",
+    "station:wakaden-oike-yuen",
+    "station:wakaden-nishiyamaguchi",
+    "station:wakaden-kanrojimae",
+    "station:wakaden-kishi"
+  ],
+  "data_source": "和歌山電鐵 貴志川線の和歌山〜貴志の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

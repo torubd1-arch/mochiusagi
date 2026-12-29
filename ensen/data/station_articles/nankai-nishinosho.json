@@ -1,0 +1,30 @@
+{
+  "id": "nankai-nishinosho",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:nankai-nishinosho",
+  "catchcopy": "兵火から33年後によみがえった八幡宮",
+  "body": [
+    {
+      "h": "西庄の氏神",
+      "p": "駅の北東約1.5kmに{{spot:kinomoto-hachiman}}があります。旧西庄村の氏神として、古くから村の人びとに守られてきました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-392"
+        }
+      ]
+    },
+    {
+      "h": "元和4年の本殿",
+      "p": "天正13年（1585）の兵火で社殿が焼けました。{{warlord:toyotomi-hideyoshi}}が{{battle:kishu-zeme-1585|紀州を攻めた}}年です。今の本殿は、元和4年（1618）に再建されました。桃山時代の様式を受けついだ建物です。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-392"
+        },
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ]
+    }
+  ]
+}

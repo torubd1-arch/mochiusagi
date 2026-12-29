@@ -1,0 +1,17 @@
+{
+  "id": "jr-yuasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "湯浅",
+  "kana": "ゆあさ",
+  "lines": [
+    "line:jr-kinokuni"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "湯浅町",
+  "lat": 34.032185,
+  "lng": 135.18018,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国",
+  "catchcopy": "紀伊の武士団「湯浅党」の本拠"
+}

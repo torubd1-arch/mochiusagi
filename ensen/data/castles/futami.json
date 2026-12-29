@@ -1,0 +1,62 @@
+{
+  "id": "futami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "二見城",
+  "kana": "ふたみじょう",
+  "address": "奈良県五條市二見",
+  "lat": 34.34687,
+  "lng": 135.68689,
+  "castle_type": "不明",
+  "remains": "くわしい記録を確認できず",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:matsukura-shigemasa",
+      "from": 1608,
+      "to": 1616,
+      "period": "慶長13年（1608）〜元和2年（1616）",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長13年（1608）、松倉重政が1万石余りの大名として入った城。五條新町は、この城の城下町として生まれた。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        },
+        {
+          "source": "gojo-shinmachi"
+        },
+        {
+          "source": "gojo-matsukura"
+        }
+      ]
+    },
+    {
+      "p": "重政は元和2年（1616）に肥前の日野江城へ移った。",
+      "sources": [
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は地名「二見」の代表点で、城跡の正確な位置ではない。築いた人と年は資料で書き方がちがう。市の保存地区の説明は「重政が築いた」、年表などは「入城した」とする。",
+  "sources": [
+    {
+      "source": "gojo-nenpyo"
+    },
+    {
+      "source": "gojo-shinmachi"
+    },
+    {
+      "source": "gojo-matsukura"
+    }
+  ]
+}

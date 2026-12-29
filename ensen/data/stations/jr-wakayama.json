@@ -5,7 +5,9 @@
   "name": "和歌山",
   "kana": "わかやま",
   "lines": [
-    "line:jr-hanwa"
+    "line:jr-hanwa",
+    "line:jr-wakayama-line",
+    "line:jr-kinokuni"
   ],
   "prefecture": "和歌山県",
   "municipality": "和歌山市",

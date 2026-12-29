@@ -1,0 +1,19 @@
+{
+  "id": "kishu-zeme-start-1585",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）3月21日",
+  "title": "秀吉が紀州攻めに出陣する",
+  "description": "羽柴秀吉が数万の軍を率いて大坂城を出た。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kishu-zeme-1585",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-museum-kishuzeme"
+    }
+  ]
+}

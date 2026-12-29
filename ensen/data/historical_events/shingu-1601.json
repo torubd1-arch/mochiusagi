@@ -1,0 +1,21 @@
+{
+  "id": "shingu-1601",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1601,
+  "date_text": "慶長6年（1601）ごろ",
+  "title": "新宮城を築き始める",
+  "description": "紀伊国に入った浅野氏の一族、浅野忠吉が新宮城の工事を始めた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:shingu-kii"
+  ],
+  "sources": [
+    {
+      "source": "shingu-rekishi"
+    },
+    {
+      "source": "shingu-shimohonmachi"
+    }
+  ]
+}

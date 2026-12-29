@@ -1,0 +1,17 @@
+{
+  "id": "kimiidera-kitsune",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "白い狐が、秀吉の軍から寺を守った",
+  "body": "紀三井寺には、観音堂に仕える娘の春子が白い狐の姿になり、豊臣秀長から「焼き討ち禁制」の書状を得て寺を守ったという伝説が残る。",
+  "refs": [
+    "spot:kimiidera",
+    "warlord:toyotomi-hidenaga"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "wakayama-toyotomi-ashiato"
+    }
+  ]
+}

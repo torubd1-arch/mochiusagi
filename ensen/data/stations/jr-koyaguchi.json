@@ -1,0 +1,16 @@
+{
+  "id": "jr-koyaguchi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "高野口",
+  "kana": "こうやぐち",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "橋本市",
+  "lat": 34.30762,
+  "lng": 135.556925,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

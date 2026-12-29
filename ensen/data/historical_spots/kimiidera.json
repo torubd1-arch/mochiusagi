@@ -1,0 +1,37 @@
+{
+  "id": "kimiidera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "紀三井寺",
+  "kana": "きみいでら",
+  "kind": "寺院",
+  "address": "和歌山県和歌山市紀三井寺1201",
+  "lat": 34.186176,
+  "lng": 135.190765,
+  "background": [
+    {
+      "p": "770年に開かれたとされ、西国三十三所の第二番札所になっている寺。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "p": "秀吉の軍が迫った時、観音堂に仕える娘の春子が白い狐の姿になって寺を守り、豊臣秀長から「焼き討ち禁制」の書状を得たという伝説が残る。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    }
+  ],
+  "visible_now": "春子をまつる春子稲荷。楼門から本堂まで231段の石段が続く。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wakayama-toyotomi-ashiato"
+    }
+  ]
+}

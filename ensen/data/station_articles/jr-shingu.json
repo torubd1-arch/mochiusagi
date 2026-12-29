@@ -1,0 +1,36 @@
+{
+  "id": "jr-shingu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-shingu",
+  "catchcopy": "新宮をまとめた堀内氏善と、海をのぞむ新宮城",
+  "body": [
+    {
+      "h": "新宮の領主、堀内氏",
+      "p": "16世紀の中ごろ、新宮では堀内氏が力をのばしました。{{warlord:horiuchi-ujiyoshi}}は{{warlord:oda-nobunaga}}から領地を認められ、天正13年（1585）の{{battle:kishu-zeme-1585|紀州攻め}}では{{warlord:toyotomi-hideyoshi}}に降伏して、もとの領地を守りました。屋敷は今の全龍寺にあったとされます。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原で力を失う",
+      "p": "氏善は朝鮮へ兵を出し、京都や大坂の工事に使う材木も集めて豊臣政権を支えました。しかし慶長5年（1600）の関ヶ原の戦いで西軍につき、力を失います。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "h": "熊野川の河口の城",
+      "p": "駅の北約1kmの{{castle:shingu-kii}}は、そのあとに入った浅野忠吉が築き始めた城です。元和5年（1619）からは、紀州徳川家の付家老の水野氏が城主になりました。",
+      "sources": [
+        {
+          "source": "shingu-rekishi"
+        }
+      ]
+    }
+  ]
+}

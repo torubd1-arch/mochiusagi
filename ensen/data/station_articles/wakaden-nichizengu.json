@@ -1,0 +1,39 @@
+{
+  "id": "wakaden-nichizengu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:wakaden-nichizengu",
+  "catchcopy": "秀吉に領地を取り上げられた日前宮",
+  "body": [
+    {
+      "h": "二つの神宮",
+      "p": "駅の北約300mに{{spot:nichizengu}}があります。二つの神宮が同じ境内にならぶ、古くからの神社です。",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        }
+      ]
+    },
+    {
+      "h": "水攻めの城のとなり",
+      "p": "{{warlord:toyotomi-hideyoshi}}の天正の兵乱で境内は荒れ、神社の領地も取り上げられました。駅の北西約700mの{{castle:ota-kii}}は、天正13年（1585）に秀吉が水攻めにした城です（{{battle:ota-mizuzeme}}）。",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        },
+        {
+          "source": "wakayama-pref-ota-tsutsumi"
+        }
+      ]
+    },
+    {
+      "h": "徳川頼宣が再興",
+      "p": "江戸時代に入り、紀州藩の初代藩主の徳川頼宣が社殿を建て直しました。",
+      "sources": [
+        {
+          "source": "hinokuma-history"
+        }
+      ]
+    }
+  ]
+}

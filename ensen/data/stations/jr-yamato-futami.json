@@ -1,0 +1,17 @@
+{
+  "id": "jr-yamato-futami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "大和二見",
+  "kana": "やまとふたみ",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "五條市",
+  "lat": 34.34612,
+  "lng": 135.68444,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国",
+  "catchcopy": "五條では名君とよばれた松倉重政"
+}

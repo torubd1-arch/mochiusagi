@@ -1,0 +1,27 @@
+{
+  "id": "jr-kaseda",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kaseda",
+  "catchcopy": "秀吉の兵火で焼けた宝来山神社",
+  "body": [
+    {
+      "h": "荘園の絵図に描かれた神社",
+      "p": "駅の西約1kmに{{spot:horaisan-jinja}}があります。平安時代の終わりの「かせ田荘絵図」にも描かれた、荘園の時代からの神社です。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-426"
+        }
+      ]
+    },
+    {
+      "h": "焼けて、よみがえる",
+      "p": "天正13年（1585）、羽柴秀吉（のちの{{warlord:toyotomi-hideyoshi|豊臣秀吉}}）の{{battle:kishu-zeme-1585|紀州攻め}}のころの兵火で、社殿が焼けました。今の社殿は、慶長19年（1614）に建て直されたものです。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-426"
+        }
+      ]
+    }
+  ]
+}

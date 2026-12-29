@@ -1,0 +1,21 @@
+{
+  "id": "kishu-no-daimyo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "紀州には、戦国大名がいなかった",
+  "body": "紀伊国には一国を支配する戦国大名が現れず、寺社や地侍がそれぞれの土地を守っていた。宣教師フロイスは、共和国のようなものが四つ五つあると書いた。",
+  "refs": [
+    "battle:kishu-zeme-1585",
+    "faction:saika",
+    "faction:negoro"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wakayama-toyotomi-ashiato"
+    },
+    {
+      "source": "kinokawa-keikaku"
+    }
+  ]
+}

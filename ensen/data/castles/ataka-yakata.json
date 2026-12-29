@@ -1,0 +1,61 @@
+{
+  "id": "ataka-yakata",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "安宅氏居館",
+  "kana": "あたぎしきょかん",
+  "address": "和歌山県白浜町安宅",
+  "lat": 33.57968,
+  "lng": 135.47343,
+  "castle_type": "館",
+  "remains": "地下の遺構と、周りの山城跡",
+  "remains_exist": "不明",
+  "aliases": [
+    "安宅氏城館跡"
+  ],
+  "current_state": "周りの城跡とともに国の史跡「安宅氏城館跡」になっている。",
+  "lords": [
+    {
+      "name": "安宅氏",
+      "period": "鎌倉時代末期〜戦国時代",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-957"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "熊野水軍の安宅氏が本拠にした館。安宅氏は日置川の下流に、この館と八幡山城・中山城・土井城・要害山城などを築き、海と川の道をおさえた。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-957"
+        },
+        {
+          "source": "wakayama-bunkazai-guide"
+        }
+      ]
+    },
+    {
+      "p": "館の北約300mにある八幡山城は、いざという時に立てこもる城と考えられている。16世紀の初めごろに改修され、その後まもなく火災にあって使われなくなったとみられる。",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は地名「安宅」の代表点。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-957"
+    },
+    {
+      "source": "wakayama-bunkazai-guide"
+    },
+    {
+      "source": "shirahama-ataka"
+    }
+  ]
+}

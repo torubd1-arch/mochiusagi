@@ -1,0 +1,24 @@
+{
+  "id": "nankai-kada",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "南海加太線",
+  "company": "南海電気鉄道",
+  "company_id": "nankai",
+  "color": "#d1527f",
+  "prefectures": [
+    "和歌山県"
+  ],
+  "stations": [
+    "station:nankai-wakayamashi",
+    "station:nankai-kinokawa",
+    "station:nankai-higashi-matsue",
+    "station:nankai-nakamatsue",
+    "station:nankai-hachimanmae",
+    "station:nankai-nishinosho",
+    "station:nankai-nirigahama",
+    "station:nankai-isonoura",
+    "station:nankai-kada"
+  ],
+  "data_source": "南海電気鉄道 南海加太線の和歌山市〜加太の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

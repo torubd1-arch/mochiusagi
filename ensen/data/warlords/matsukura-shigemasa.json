@@ -1,0 +1,50 @@
+{
+  "id": "matsukura-shigemasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "松倉重政",
+  "kana": "まつくらしげまさ",
+  "residences": [
+    "castle:futami"
+  ],
+  "career": [
+    {
+      "p": "関ヶ原の戦いでの功績を認められ、慶長13年（1608）に1万石余りの大名として大和の二見城に入ったといわれる。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        },
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    },
+    {
+      "p": "城下をにぎやかにするため新町村をつくり、税などの負担をなくして商人を集めた。五條が南大和の中心として栄えるもとになった。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        }
+      ]
+    },
+    {
+      "p": "元和2年（1616）、肥前の日野江城へ移った。のちの島原での厳しい政治は島原の乱につながったが、五條では名君としてうやまわれ、西方寺に徳をたたえる碑が建つ。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        },
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gojo-matsukura"
+    },
+    {
+      "source": "gojo-nenpyo"
+    }
+  ]
+}

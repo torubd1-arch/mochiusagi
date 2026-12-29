@@ -1,0 +1,82 @@
+{
+  "id": "shingu-kii",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "新宮城",
+  "kana": "しんぐうじょう",
+  "address": "和歌山県新宮市新宮",
+  "lat": 33.73281,
+  "lng": 135.9921,
+  "castle_type": "平山城",
+  "remains": "石垣",
+  "remains_exist": "一部あり",
+  "aliases": [
+    "丹鶴城"
+  ],
+  "builder": "浅野忠吉",
+  "built": "慶長6年（1601）ごろ着手",
+  "current_state": "丹鶴城公園になっている。国の史跡。",
+  "lords": [
+    {
+      "name": "浅野忠吉",
+      "from": 1601,
+      "to": 1619,
+      "period": "慶長6年（1601）ごろ〜元和5年（1619）",
+      "sources": [
+        {
+          "source": "shingu-rekishi"
+        },
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "name": "水野重仲",
+      "from": 1619,
+      "period": "元和5年（1619）〜",
+      "sources": [
+        {
+          "source": "shingu-rekishi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "関ヶ原の戦いのあと、浅野幸長に従って新宮に入った浅野忠吉が築き始めた。元和元年（1615）の一国一城令で一度廃城になったが、南の要の城として再建を許された。",
+      "sources": [
+        {
+          "source": "shingu-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "元和5年（1619）、徳川頼宣が紀州に入ると、付家老の水野重仲が新宮に入って工事を続けた。寛永10年（1633）、次の城主の重良の時に完成した。",
+      "sources": [
+        {
+          "source": "shingu-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "熊野川の河口を見下ろす高さ約60mの丘にあり、川と海の両方の交通をおさえた。川ぞいの水ノ手郭には船着場と炭の倉庫があった。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-766"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shingu-rekishi"
+    },
+    {
+      "source": "wakayama-bunkazai-766"
+    },
+    {
+      "source": "shingu-shimohonmachi"
+    }
+  ]
+}

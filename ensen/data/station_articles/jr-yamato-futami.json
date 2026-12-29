@@ -1,0 +1,45 @@
+{
+  "id": "jr-yamato-futami",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-yamato-futami",
+  "catchcopy": "五條では名君とよばれた松倉重政",
+  "body": [
+    {
+      "h": "1万石の城",
+      "p": "駅のあたりの二見に{{castle:futami}}がありました。慶長13年（1608）、関ヶ原の戦いの功績を認められた{{warlord:matsukura-shigemasa}}が、1万石余りの大名として入ったといわれます。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        },
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    },
+    {
+      "h": "商人を集めた町づくり",
+      "p": "重政は城下に新町村をつくり、税などの負担をなくして商人を集めました。これが今も古い町家の残る{{spot:gojo-shinmachi}}です。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        },
+        {
+          "source": "gojo-shinmachi"
+        }
+      ]
+    },
+    {
+      "h": "二つの顔",
+      "p": "元和2年（1616）、重政は肥前へ移ります。島原での厳しい政治は、のちの島原の乱につながりました。けれども五條では名君としてうやまわれ、西方寺に徳をたたえる碑が建っています。",
+      "sources": [
+        {
+          "source": "gojo-matsukura"
+        },
+        {
+          "source": "gojo-nenpyo"
+        }
+      ]
+    }
+  ]
+}

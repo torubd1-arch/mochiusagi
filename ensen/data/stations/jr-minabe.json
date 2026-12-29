@@ -1,0 +1,16 @@
+{
+  "id": "jr-minabe",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "南部",
+  "kana": "みなべ",
+  "lines": [
+    "line:jr-kinokuni"
+  ],
+  "prefecture": "和歌山県",
+  "municipality": "みなべ町",
+  "lat": 33.767545,
+  "lng": 135.32437,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "紀伊国"
+}

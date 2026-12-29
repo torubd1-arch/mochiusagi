@@ -1,0 +1,16 @@
+{
+  "id": "jr-kashiba",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "香芝",
+  "kana": "かしば",
+  "lines": [
+    "line:jr-wakayama-line"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "香芝市",
+  "lat": 34.543765,
+  "lng": 135.70532,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

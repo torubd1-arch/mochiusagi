@@ -1,0 +1,43 @@
+{
+  "id": "wakaura-tenmangu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "和歌浦天満宮",
+  "kana": "わかうらてんまんぐう",
+  "kind": "神社",
+  "address": "和歌山県和歌山市和歌浦西",
+  "lat": 34.19168,
+  "lng": 135.16433,
+  "background": [
+    {
+      "p": "和歌浦の天神山の中腹にあり、菅原道真をまつる。天正13年（1585）の羽柴秀吉の兵火で焼けた。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-357"
+        }
+      ]
+    },
+    {
+      "p": "浅野幸長が、慶長10年（1605）に楼門、翌年に本殿を建て直した。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-357"
+        },
+        {
+          "source": "wakayama-bunkazai-358"
+        }
+      ]
+    }
+  ],
+  "visible_now": "浅野幸長が再建した本殿と楼門",
+  "visitable": true,
+  "notes": "文化財の名前は「天満神社」。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-357"
+    },
+    {
+      "source": "wakayama-bunkazai-358"
+    }
+  ]
+}

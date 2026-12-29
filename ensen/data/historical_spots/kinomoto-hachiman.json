@@ -1,0 +1,37 @@
+{
+  "id": "kinomoto-hachiman",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "木本八幡宮",
+  "kana": "きのもとはちまんぐう",
+  "kind": "神社",
+  "address": "和歌山県和歌山市西庄",
+  "lat": 34.26578,
+  "lng": 135.1209,
+  "background": [
+    {
+      "p": "旧西庄村の氏神。社殿は天正13年（1585）の兵火で焼けた。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-392"
+        }
+      ]
+    },
+    {
+      "p": "今の本殿は、元和4年（1618）に再建されたもの。桃山時代の様式を受けついでいる。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-392"
+        }
+      ]
+    }
+  ],
+  "visible_now": "元和4年（1618）再建の本殿",
+  "visitable": true,
+  "notes": "文化財の名前は「木ノ本八幡神社」。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-392"
+    }
+  ]
+}

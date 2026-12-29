@@ -1,0 +1,19 @@
+{
+  "id": "kada-kasuga-1596",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1596,
+  "date_text": "慶長元年（1596）11月",
+  "title": "加太春日神社の本殿が建つ",
+  "description": "桑山重晴が今も残る本殿を建てた。",
+  "certainty": "fact",
+  "refs": [
+    "spot:kada-kasuga",
+    "warlord:kuwayama-shigeharu"
+  ],
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-396"
+    }
+  ]
+}

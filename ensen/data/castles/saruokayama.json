@@ -1,0 +1,54 @@
+{
+  "id": "saruokayama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "猿岡山城",
+  "kana": "さるおかやまじょう",
+  "address": "和歌山県紀の川市粉河（秋葉山公園）",
+  "lat": 34.28096,
+  "lng": 135.40591,
+  "castle_type": "山城",
+  "remains": "秋葉山公園として整備",
+  "remains_exist": "不明",
+  "aliases": [
+    "猿岡城"
+  ],
+  "current_state": "秋葉山公園になっていて、粉河寺の境内から山道を歩いて登れる。",
+  "lords": [
+    {
+      "warlord": "warlord:todo-takatora",
+      "faction": "faction:toyotomi",
+      "from": 1585,
+      "period": "天正13年（1585）以後",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "粉河寺を守るために、寺の近くの山に築かれた城。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）の紀州攻めのあと、豊臣秀長の家臣の藤堂高虎が、まわりににらみをきかせるために入って住んだ。",
+      "sources": [
+        {
+          "source": "wakayama-toyotomi-ashiato"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は隣の粉河寺の位置で、城跡の正確な位置ではない。資料では「猿岡城」と書く。",
+  "sources": [
+    {
+      "source": "wakayama-toyotomi-ashiato"
+    }
+  ]
+}

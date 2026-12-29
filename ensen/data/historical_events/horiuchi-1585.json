@@ -1,0 +1,19 @@
+{
+  "id": "horiuchi-1585",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）",
+  "title": "堀内氏善が秀吉に降伏する",
+  "description": "新宮の堀内氏は紀州攻めで降伏し、もとの領地を認められた。",
+  "certainty": "fact",
+  "refs": [
+    "battle:kishu-zeme-1585",
+    "warlord:horiuchi-ujiyoshi"
+  ],
+  "sources": [
+    {
+      "source": "shingu-shimohonmachi"
+    }
+  ]
+}

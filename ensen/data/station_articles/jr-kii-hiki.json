@@ -1,0 +1,39 @@
+{
+  "id": "jr-kii-hiki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kii-hiki",
+  "catchcopy": "熊野水軍、安宅氏の城の群れ",
+  "body": [
+    {
+      "h": "海の武士の本拠",
+      "p": "駅の北約1.5kmの安宅は、熊野水軍の安宅氏の本拠です。{{castle:ataka-yakata}}を中心に、八幡山城・中山城・土井城などを築き、日置川の下流を治めました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-957"
+        }
+      ]
+    },
+    {
+      "h": "焼けた山城",
+      "p": "八幡山城は、館の北約300mの山にある、いざという時の城です。16世紀の初めごろに大きく直されましたが、その後まもなく火災にあい、使われなくなったとみられます。",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    },
+    {
+      "h": "街道をおさえる城",
+      "p": "街道のおさえには、土井城と要害山城が置かれました。まわりの勢力と争いながら、一族で自分たちの土地を守った様子がうかがえます。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-2"
+        },
+        {
+          "source": "wakayama-bunkazai-957"
+        }
+      ]
+    }
+  ]
+}
