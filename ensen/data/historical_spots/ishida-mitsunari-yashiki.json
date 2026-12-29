@@ -1,0 +1,29 @@
+{
+  "id": "ishida-mitsunari-yashiki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "石田三成の屋敷跡",
+  "kana": "いしだみつなりのやしきあと",
+  "kind": "その他",
+  "address": "滋賀県長浜市石田町",
+  "lat": 35.3865,
+  "lng": 136.32794,
+  "background": [
+    {
+      "p": "石田三成が生まれ育った石田町にある。屋敷跡や一族の供養塔が残り、石田会館では三成の生涯が紹介されている。",
+      "sources": [
+        {
+          "source": "shiga-mitsunari-meguri"
+        }
+      ]
+    }
+  ],
+  "visible_now": "供養塔・石田会館",
+  "visitable": true,
+  "notes": "座標は石田町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-mitsunari-meguri"
+    }
+  ]
+}

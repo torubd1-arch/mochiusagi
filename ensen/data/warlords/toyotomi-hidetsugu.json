@@ -28,6 +28,17 @@
           "source": "kyoto-toshi22-takase"
         }
       ]
+    },
+    {
+      "p": "天正13年（1585）、近江43万石（宿老の分を含む）を与えられ、八幡山城と城下町（いまの近江八幡）を築き始めた。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +50,12 @@
     },
     {
       "source": "wp-toyotomi-hidetsugu"
+    },
+    {
+      "source": "omihachiman-hidetsugu"
+    },
+    {
+      "source": "wp-hachimanyama-jo"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "id": "daimotsu-1531",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1531,
+  "date_text": "享禄4年（1531）6月",
+  "title": "大物崩れで細川高国が自害する",
+  "description": "{{battle:daimotsu-kuzure}}で敗れた{{warlord:hosokawa-takakuni}}が、尼崎の大物で捕らえられて自害した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:hosokawa-takakuni",
+    "battle:daimotsu-kuzure",
+    "spot:kotokuji-amagasaki"
+  ],
+  "sources": [
+    {
+      "source": "amagasaki-daimotsu"
+    },
+    {
+      "source": "amagasaki-kita-tosho-2022"
+    }
+  ]
+}

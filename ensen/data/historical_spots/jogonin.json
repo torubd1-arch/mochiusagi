@@ -1,0 +1,28 @@
+{
+  "id": "jogonin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "浄厳院",
+  "kana": "じょうごんいん",
+  "kind": "寺院",
+  "address": "滋賀県近江八幡市安土町慈恩寺",
+  "lat": 35.137861,
+  "lng": 136.128694,
+  "background": [
+    {
+      "p": "織田信長が安土の城下町に建てた寺。天正7年（1579）、浄土宗と法華宗の僧が教えを争った「安土宗論」の舞台になった。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂・楼門（重要文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

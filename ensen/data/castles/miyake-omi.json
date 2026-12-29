@@ -1,0 +1,49 @@
+{
+  "id": "miyake-omi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三宅城（近江）",
+  "kana": "みやけじょう",
+  "address": "滋賀県守山市三宅町（蓮生寺）",
+  "lat": 35.06184,
+  "lng": 135.97401,
+  "castle_type": "城郭寺院",
+  "current_state": "蓮生寺に土塁が残る。",
+  "remains": "土塁",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "一向一揆",
+      "faction": "faction:honganji",
+      "to": 1572,
+      "period": "〜元亀3年（1572）",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "金森とともに、織田信長に対抗して一向宗徒が立てこもった城。元亀3年（1572）7月に開城した。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は三宅町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

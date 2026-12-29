@@ -1,0 +1,41 @@
+{
+  "id": "jr-minami-hikone",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-minami-hikone",
+  "catchcopy": "信長が上洛の陣を置いた高宮",
+  "body": [
+    {
+      "h": "4万をこえる大軍",
+      "p": "南彦根駅の南東の高宮は、のちに中山道の宿場町となる町です。永禄11年（1568）9月8日、足利義昭を奉じて京都へ向かう{{warlord:oda-nobunaga}}が、ここに陣を置きました。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    },
+    {
+      "h": "六角氏への呼びかけ",
+      "p": "軍勢は尾張・美濃・伊勢の兵に、{{warlord:azai-nagamasa}}の兵3,000や徳川の援軍も加わり、4万から6万にふくらんだといいます。信長は{{warlord:rokkaku-yoshikata}}に味方になるよう呼びかけましたが、断られました。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        }
+      ]
+    },
+    {
+      "h": "六角氏の没落へ",
+      "p": "高宮を出た信長軍は、9月12日に箕作城を攻めて落とします。六角氏は戦わずに{{castle:kannonji}}を捨てました（{{battle:kannonji-1568}}）。",
+      "sources": [
+        {
+          "source": "wp-kannonji-battle"
+        },
+        {
+          "source": "shiga-kannonji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

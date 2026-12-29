@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "miyoshi-nagayoshi",
   "name": "三好長慶",
   "kana": "みよしながよし",
@@ -32,6 +32,14 @@
           "source": "ashiya-museum-sengoku-2022"
         }
       ]
+    },
+    {
+      "p": "天文23年（1554）から翌年にかけて、播磨の枝吉城（神戸市西区）を攻めた。籠城していた明石氏と和睦し、東播磨へ勢力を伸ばした。",
+      "sources": [
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ]
     }
   ],
   "residences": [
@@ -43,6 +51,9 @@
     },
     {
       "source": "nishinomiya-tekuteku-koshimizu"
+    },
+    {
+      "source": "wp-edayoshi-jo"
     }
   ]
 }

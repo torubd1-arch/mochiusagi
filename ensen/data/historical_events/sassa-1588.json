@@ -1,0 +1,19 @@
+{
+  "id": "sassa-1588",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1588,
+  "date_text": "天正16年（1588）",
+  "title": "佐々成政が尼崎で切腹する",
+  "description": "{{warlord:sassa-narimasa}}が、肥後の反乱の責任を問われて尼崎で切腹させられた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:sassa-narimasa",
+    "spot:hoonji-amagasaki"
+  ],
+  "sources": [
+    {
+      "source": "amagasaki-hoonji"
+    }
+  ]
+}

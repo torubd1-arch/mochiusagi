@@ -1,0 +1,40 @@
+{
+  "id": "uragami-muramune",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "浦上村宗",
+  "kana": "うらがみむらむね",
+  "died": "享禄4年（1531）6月",
+  "career": [
+    {
+      "p": "播磨・備前で勢力を伸ばした武将。主君の赤松義村を死に追いやり、享禄3年（1530）に播磨を統一した。",
+      "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        },
+        {
+          "source": "wp-daimotsu-kuzure"
+        }
+      ]
+    },
+    {
+      "p": "細川高国と結んで摂津へ攻め込んだが、享禄4年（1531）、義村の子の赤松政村（政祐）に背後を突かれ、大物崩れの戦いで戦死した。",
+      "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        },
+        {
+          "source": "wp-daimotsu-kuzure"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "amagasaki-kita-tosho-2022"
+    },
+    {
+      "source": "wp-daimotsu-kuzure"
+    }
+  ]
+}

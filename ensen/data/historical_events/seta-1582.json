@@ -1,0 +1,23 @@
+{
+  "id": "seta-1582",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月",
+  "title": "山岡景隆が瀬田の橋を落とす",
+  "description": "本能寺の変の後、{{warlord:yamaoka-kagetaka}}が{{spot:seta-karahashi}}を落とし、{{warlord:akechi-mitsuhide}}の軍をはばんだ。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:yamaoka-kagetaka",
+    "warlord:akechi-mitsuhide",
+    "spot:seta-karahashi"
+  ],
+  "sources": [
+    {
+      "source": "wp-seta-karahashi"
+    },
+    {
+      "source": "wp-yamaoka-kagetaka"
+    }
+  ]
+}

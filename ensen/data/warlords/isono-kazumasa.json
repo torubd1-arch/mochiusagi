@@ -1,0 +1,39 @@
+{
+  "id": "isono-kazumasa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "磯野員昌",
+  "kana": "いそのかずまさ",
+  "factions": [
+    "faction:azai"
+  ],
+  "residences": [
+    "castle:sawayama"
+  ],
+  "career": [
+    {
+      "p": "浅井氏の家臣で佐和山城主。姉川の戦いの後、佐和山城に籠城し、8か月にわたって織田方の攻撃に耐えた。",
+      "sources": [
+        {
+          "source": "hikone-sawayama"
+        }
+      ]
+    },
+    {
+      "p": "元亀2年（1571）2月に降伏して城を明け渡し、信長に仕えた。",
+      "sources": [
+        {
+          "source": "wp-isono-kazumasa"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "hikone-sawayama"
+    },
+    {
+      "source": "wp-isono-kazumasa"
+    }
+  ]
+}

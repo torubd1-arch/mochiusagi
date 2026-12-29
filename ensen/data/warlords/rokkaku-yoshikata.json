@@ -1,0 +1,60 @@
+{
+  "id": "rokkaku-yoshikata",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "六角義賢（承禎）",
+  "kana": "ろっかくよしかた（じょうてい）",
+  "aliases": [
+    "六角承禎"
+  ],
+  "born": "大永元年（1521）",
+  "factions": [
+    "faction:rokkaku"
+  ],
+  "residences": [
+    "castle:kannonji"
+  ],
+  "career": [
+    {
+      "p": "近江守護で観音寺城主。出家して承禎と名乗った。",
+      "sources": [
+        {
+          "source": "wp-rokkaku-yoshikata"
+        }
+      ]
+    },
+    {
+      "p": "肥田城の高野瀬氏が浅井方へ寝返ったことに怒り、城を水攻めにしたが、堤が切れて失敗。続く野良田の戦いで浅井長政に敗れた。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        },
+        {
+          "source": "wp-norada-battle"
+        }
+      ]
+    },
+    {
+      "p": "永禄11年（1568）、足利義昭を奉じて上洛する織田信長の道案内の求めを断った。信長が攻め寄せると、戦わずに観音寺城を出て甲賀へ逃れた。",
+      "sources": [
+        {
+          "source": "shiga-kannonji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-rokkaku-yoshikata"
+    },
+    {
+      "source": "shiga-course4"
+    },
+    {
+      "source": "wp-norada-battle"
+    },
+    {
+      "source": "shiga-kannonji"
+    }
+  ]
+}

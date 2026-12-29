@@ -1,0 +1,41 @@
+{
+  "id": "shimosaka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "下坂氏館",
+  "kana": "しもさかしやかた",
+  "address": "滋賀県長浜市下坂中町",
+  "lat": 35.36667,
+  "lng": 136.29002,
+  "castle_type": "館",
+  "current_state": "国の史跡。",
+  "remains": "堀・土塁",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "下坂氏",
+      "period": "中世〜",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "京極氏・浅井氏に仕えた下坂氏の屋敷。下坂氏は下坂庄の地頭だった。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は下坂中町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jr-inae",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-inae",
+  "catchcopy": "日本でも早い、城の水攻めの舞台",
+  "body": [
+    {
+      "h": "境目の城",
+      "p": "稲枝駅の東に{{castle:hida}}がありました。大永年間（1521〜1528）、六角氏の命で高野瀬隆重が築いたといわれる城です。六角氏の領地の北の端にあり、北の浅井氏とにらみ合っていました。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "六角義賢の水攻め",
+      "p": "城主の高野瀬氏が{{warlord:azai-nagamasa}}の誘いを受けて寝返ると、{{warlord:rokkaku-yoshikata}}は激しく怒ります。永禄2年（1559）、2万5千の兵で城の周りに土塁を築き、宇曽川と愛知川の水を引き入れました。秀吉の水攻めより20年以上も前のことです。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        }
+      ]
+    },
+    {
+      "p": "ところが大雨で、自分たちの築いた土塁が切れてしまいます。水攻めは失敗でした。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        }
+      ]
+    },
+    {
+      "h": "野良田の戦い",
+      "p": "続いて両軍は野良田でぶつかりました（{{battle:noryoda}}）。若い長政が、数で勝る六角軍を破ります。北近江の大名として名を上げ、六角氏が衰えていくきっかけになった戦いでした。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        },
+        {
+          "source": "wp-norada-battle"
+        }
+      ]
+    },
+    {
+      "h": "田んぼに残る土塁",
+      "p": "城の跡ははっきりしませんが、田んぼの中に水攻めの土塁の跡がたどれ、石碑も立っています。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

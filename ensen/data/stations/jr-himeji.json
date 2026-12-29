@@ -1,0 +1,17 @@
+{
+  "id": "jr-himeji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "姫路",
+  "kana": "ひめじ",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "姫路市",
+  "lat": 34.826737,
+  "lng": 134.690754,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "官兵衛が秀吉に譲った城が、白鷺の城になるまで"
+}

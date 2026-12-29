@@ -1,0 +1,17 @@
+{
+  "id": "jr-sone",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "曽根",
+  "kana": "そね",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "高砂市",
+  "lat": 34.79325,
+  "lng": 134.769923,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "戦乱の後に建て直された天満宮"
+}

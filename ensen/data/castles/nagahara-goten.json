@@ -1,0 +1,73 @@
+{
+  "id": "nagahara-goten",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "永原御殿",
+  "kana": "ながはらごてん",
+  "address": "滋賀県野洲市永原",
+  "lat": 35.08942,
+  "lng": 136.03706,
+  "castle_type": "館",
+  "built": "慶長6年（1601）ごろ",
+  "abandoned": "江戸時代前期",
+  "current_state": "国の史跡。土塁と堀がよく残る。御殿の門と伝わる門が浄専寺にある。",
+  "remains": "土塁・堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:tokugawa-ieyasu",
+      "faction": "faction:tokugawa",
+      "from": 1601,
+      "period": "慶長6年（1601）ごろ整備",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "徳川家康・秀忠・家光が、江戸と京都を行き来するときに泊まった将軍専用の宿。堀と土塁で囲まれた城のような造りだった。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "天正19年（1591）、家康は秀吉から近江の領地を与えられ、その中に永原が含まれていた。大坂の陣のときにも、出陣や帰り道で使われた。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        }
+      ]
+    },
+    {
+      "p": "寛永11年（1634）の家光の上洛を最後に使われなくなった。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は永原の住所から求めた代表点。宿泊の回数の内訳は県の資料どうしで違う（家康7・秀忠3・家光2／家康6・秀忠4・家光2）。",
+  "sources": [
+    {
+      "source": "yasu-nagahara-booklet"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

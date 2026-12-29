@@ -1,0 +1,37 @@
+{
+  "id": "kunitomo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "国友（鉄砲鍛冶の村）",
+  "kana": "くにとも",
+  "kind": "集落",
+  "address": "滋賀県長浜市国友町",
+  "lat": 35.409096,
+  "lng": 136.280373,
+  "background": [
+    {
+      "p": "堺・根来とならぶ鉄砲の産地。『國友鉄砲記』は、天文13年（1544）に将軍から見本の銃を示されて作り始めたと伝える。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kunitomo"
+        }
+      ]
+    },
+    {
+      "p": "姉川の戦いの後に村を手に入れた信長は、秀吉に命じて鉄砲づくりを伸ばした。大坂夏の陣のころには73軒の鉄砲鍛冶がいたという。",
+      "sources": [
+        {
+          "source": "wp-kunitomo"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-kunitomo"
+    }
+  ]
+}

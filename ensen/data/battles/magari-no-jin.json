@@ -1,0 +1,73 @@
+{
+  "id": "magari-no-jin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "鈎の陣（六角征伐）",
+  "kana": "まがりのじん",
+  "start": "長享元年（1487）9月",
+  "end": "長享3年（1489）3月",
+  "aliases": [
+    "長享の乱"
+  ],
+  "place": "近江国 栗太郡の鈎（滋賀県栗東市）",
+  "sides": [
+    {
+      "name": "室町幕府",
+      "commanders": [
+        "warlord:ashikaga-yoshihisa"
+      ]
+    },
+    {
+      "name": "六角氏",
+      "commanders": [
+        "warlord:rokkaku-takayori",
+        "伊庭貞隆"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "近江守護の六角高頼は、延暦寺など寺社の荘園を押さえて力を強めていた。寺社の訴えを受け、9代将軍足利義尚は将軍の権威を取り戻そうと、みずから近江へ出陣した。",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "義尚は坂本から鈎の安養寺へ移り、さらに「下鈎真宝館」に陣を置いた。高頼は甲賀へ逃れ、重臣の伊庭貞隆らが国人を率いて戦った。",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        },
+        {
+          "source": "wp-iba-sadataka"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "長享3年（1489）3月、義尚が陣中で亡くなり、征伐は終わった。高頼は守護に戻った。",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        },
+        {
+          "source": "wp-iba-sadataka"
+        }
+      ]
+    }
+  ],
+  "notes": "義尚の在陣の期間を、県のガイドブックは「およそ2年半」と書くが、出陣（1487年9月）と死去（1489年3月）の日付から数えると約1年半になる。",
+  "sources": [
+    {
+      "source": "shiga-guide1"
+    },
+    {
+      "source": "wp-iba-sadataka"
+    }
+  ]
+}

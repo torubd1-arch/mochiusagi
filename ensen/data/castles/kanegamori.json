@@ -1,0 +1,71 @@
+{
+  "id": "kanegamori",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "金森城",
+  "kana": "かねがもりじょう",
+  "address": "滋賀県守山市金森町",
+  "lat": 35.05961,
+  "lng": 135.98065,
+  "castle_type": "城郭寺院",
+  "aliases": [
+    "金ヶ森城"
+  ],
+  "abandoned": "元亀3年（1572）開城",
+  "current_state": "善立寺・因宗寺・金森懸所のあたりが寺内町の中心だったと考えられている。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "一向一揆（金森の門徒）",
+      "faction": "faction:honganji",
+      "to": 1572,
+      "period": "〜元亀3年（1572）",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "浄土真宗の寺内町が、織田信長に対抗して城のように固められたもの。東山道と志那港を結ぶ街道の途中にあった。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "shiga-course2"
+        }
+      ]
+    },
+    {
+      "p": "元亀2年（1571）9月、信長に囲まれて人質を出し降参した。翌年にもう一度立てこもったが、7月に三宅城とともに城を開いた。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "p": "元亀3年（1572）、信長は金森にあてて楽市楽座の掟を出した。",
+      "sources": [
+        {
+          "source": "shiga-course2"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は金森町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "shiga-course2"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

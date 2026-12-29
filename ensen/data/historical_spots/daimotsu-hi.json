@@ -1,0 +1,34 @@
+{
+  "id": "daimotsu-hi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "大物くずれの戦跡碑",
+  "kana": "だいもつくずれのせんせきひ",
+  "kind": "石碑",
+  "address": "兵庫県尼崎市東大物町1丁目4",
+  "lat": 34.71693,
+  "lng": 135.42502,
+  "background": [
+    {
+      "p": "享禄4年（1531）の大物崩れを伝える碑。昭和3年（1928）に建てられた。大物駅の西約200mにある。",
+      "sources": [
+        {
+          "source": "amagasaki-daimotsu"
+        },
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "amagasaki-daimotsu"
+    },
+    {
+      "source": "amagasaki-kita-tosho-2022"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "tokugawa-ieyasu",
   "name": "徳川家康",
   "kana": "とくがわいえやす",
@@ -23,6 +23,17 @@
           "source": "osaka-shitennoji-monjo"
         }
       ]
+    },
+    {
+      "p": "慶長6年（1601）、関ヶ原の戦いの後始末を終えて江戸へ下る途中、近江の永原（滋賀県野洲市）に泊まった。永原御殿は、のちに秀忠・家光も使う将軍家の宿となった。",
+      "sources": [
+        {
+          "source": "shiga-course5"
+        },
+        {
+          "source": "yasu-nagahara-booklet"
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +42,12 @@
     },
     {
       "source": "osaka-shitennoji-monjo"
+    },
+    {
+      "source": "shiga-course5"
+    },
+    {
+      "source": "yasu-nagahara-booklet"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "jr-ritto",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "栗東",
+  "kana": "りっとう",
+  "lines": [
+    "line:jr-biwako"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "栗東市",
+  "lat": 35.037485,
+  "lng": 135.980105,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "将軍が陣を置き、そのまま亡くなった「鈎」"
+}

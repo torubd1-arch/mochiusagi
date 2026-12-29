@@ -1,0 +1,22 @@
+{
+  "id": "yamashina-1532",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1532,
+  "date_text": "天文元年（1532）8月24日",
+  "title": "山科本願寺が焼け落ちる",
+  "description": "六角定頼や法華宗徒らの連合軍に攻められ、{{castle:yamashina-honganji}}が焼け落ちた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yamashina-honganji",
+    "battle:yamashina-honganji"
+  ],
+  "sources": [
+    {
+      "source": "kyoto-yamashina-2014"
+    },
+    {
+      "source": "wp-yamashina-battle"
+    }
+  ]
+}

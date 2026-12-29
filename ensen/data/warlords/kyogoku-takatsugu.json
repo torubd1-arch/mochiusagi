@@ -1,0 +1,61 @@
+{
+  "id": "kyogoku-takatsugu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "京極高次",
+  "kana": "きょうごくたかつぐ",
+  "born": "永禄6年（1563）",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:otsu",
+    "castle:hachimanyama"
+  ],
+  "career": [
+    {
+      "p": "北近江の守護だった京極氏の生まれ。母は浅井久政の娘。本能寺の変の後に明智光秀に味方したが、のちに許されて豊臣秀吉に仕えた。",
+      "sources": [
+        {
+          "source": "wp-kyogoku-takatsugu"
+        }
+      ]
+    },
+    {
+      "p": "天正18年（1590）に八幡山城、文禄4年（1595）に大津城の城主となった。妻は浅井長政の娘の初。",
+      "sources": [
+        {
+          "source": "wp-kyogoku-takatsugu"
+        },
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）、関ヶ原の戦いの直前に大津城に籠城し、西軍1万5000の軍勢を引きつけた。城は開いたが、戦後に家康から若狭を与えられた。",
+      "sources": [
+        {
+          "source": "wp-otsu-jo"
+        },
+        {
+          "source": "wp-otsu-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kyogoku-takatsugu"
+    },
+    {
+      "source": "omihachiman-hidetsugu"
+    },
+    {
+      "source": "wp-otsu-jo"
+    },
+    {
+      "source": "wp-otsu-battle"
+    }
+  ]
+}

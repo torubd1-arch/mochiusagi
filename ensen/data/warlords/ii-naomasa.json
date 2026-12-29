@@ -1,0 +1,46 @@
+{
+  "id": "ii-naomasa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "井伊直政",
+  "kana": "いいなおまさ",
+  "died": "慶長7年（1602）",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "career": [
+    {
+      "p": "徳川家康の重臣。関ヶ原の戦いの後、佐和山城に入った。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-sawayama-battle"
+        }
+      ]
+    },
+    {
+      "p": "佐和山に代わる新しい城を計画したが、築城に取りかかる前の慶長7年（1602）に亡くなった。計画は子の直継が引き継ぎ、彦根城となった。",
+      "sources": [
+        {
+          "source": "wp-hikone-jo"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-sawayama-battle"
+    },
+    {
+      "source": "wp-hikone-jo"
+    }
+  ]
+}

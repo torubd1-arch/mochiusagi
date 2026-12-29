@@ -1,0 +1,41 @@
+{
+  "id": "jr-kusatsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kusatsu",
+  "catchcopy": "関ヶ原の2日後に、東軍が押さえた街道の町",
+  "body": [
+    {
+      "h": "京都への入口",
+      "p": "草津は、のちに東海道と中山道が分かれる宿場町として栄えた交通の要所です。戦国時代から、東国の軍勢が京都へ入るための大切な場所でした。",
+      "sources": [
+        {
+          "source": "kusatsu-keikaku"
+        }
+      ]
+    },
+    {
+      "h": "福島正則の禁制",
+      "p": "慶長5年（1600）9月17日、関ヶ原の戦いのわずか2日後に、東軍の先鋒をつとめた{{warlord:fukushima-masanori}}が、草津村に禁制を出しました。兵の乱暴を禁じ、村を守ると約束する書き付けです。いまも残り、草津市の文化財に指定されています。",
+      "sources": [
+        {
+          "source": "kusatsu-keikaku"
+        }
+      ]
+    },
+    {
+      "h": "湖の船を取りしきった寺",
+      "p": "市の北、琵琶湖に近い{{spot:ashiura-kannonji}}は、織田信長や豊臣秀吉に重んじられ、船奉行として湖の交通を取りしきった寺です。寺でありながら、堀と土塁に囲まれた城のような姿をしています。",
+      "sources": [
+        {
+          "source": "kusatsu-keikaku"
+        },
+        {
+          "source": "wp-ashiura-kannonji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

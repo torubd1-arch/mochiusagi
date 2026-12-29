@@ -1,0 +1,61 @@
+{
+  "id": "akashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "明石城",
+  "kana": "あかしじょう",
+  "address": "兵庫県明石市明石公園",
+  "lat": 34.652797,
+  "lng": 134.991797,
+  "castle_type": "平山城",
+  "built": "元和5年（1619）〜元和6年（1620）",
+  "abandoned": "明治6年（1873）",
+  "current_state": "国の史跡。明石公園として公開されている。",
+  "remains": "櫓・石垣・堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "小笠原忠政（忠真）",
+      "from": 1620,
+      "period": "元和6年（1620）〜",
+      "sources": [
+        {
+          "source": "akashi-funage"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元和5年（1619）に普請が始まり、翌年に完成した城。天守台は築かれたが、天守は建てられなかった。船上城に代わる明石の城となった。",
+      "sources": [
+        {
+          "source": "akashi-jo"
+        },
+        {
+          "source": "akashi-funage"
+        }
+      ]
+    },
+    {
+      "p": "巽櫓は船上城から移したものと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-funage-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "akashi-jo"
+    },
+    {
+      "source": "akashi-funage"
+    },
+    {
+      "source": "wp-funage-jo"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "jr-kobe",
   "status": "published",
-  "updated": "2026-12-06",
+  "updated": "2026-12-29",
   "name": "JR神戸線",
   "company": "JR西日本",
   "company_id": "jr-west",
@@ -27,7 +27,29 @@
     "station:jr-nada",
     "station:jr-sannomiya",
     "station:jr-motomachi",
-    "station:jr-kobe"
+    "station:jr-kobe",
+    "station:jr-hyogo",
+    "station:jr-shin-nagata",
+    "station:jr-takatori",
+    "station:jr-suma-kaihin-koen",
+    "station:jr-suma",
+    "station:jr-shioya",
+    "station:jr-tarumi",
+    "station:jr-maiko",
+    "station:jr-asagiri",
+    "station:jr-akashi",
+    "station:jr-nishi-akashi",
+    "station:jr-okubo",
+    "station:jr-uozumi",
+    "station:jr-tsuchiyama",
+    "station:jr-higashi-kakogawa",
+    "station:jr-kakogawa",
+    "station:jr-hoden",
+    "station:jr-sone",
+    "station:jr-himeji-bessho",
+    "station:jr-gochaku",
+    "station:jr-higashi-himeji",
+    "station:jr-himeji"
   ],
-  "data_source": "JR西日本 JR神戸線（東海道本線）の大阪〜神戸間の駅順"
+  "data_source": "JR西日本 JR神戸線（東海道本線・山陽本線）の大阪〜姫路間の駅順"
 }

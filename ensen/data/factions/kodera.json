@@ -1,0 +1,14 @@
+{
+  "id": "kodera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "小寺氏",
+  "kana": "こでらし",
+  "color": "#3f7f7a",
+  "description": "播磨の赤松氏の家臣で、御着城を居城とした。",
+  "sources": [
+    {
+      "source": "himeji-gochaku"
+    }
+  ]
+}

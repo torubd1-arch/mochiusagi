@@ -1,0 +1,20 @@
+{
+  "id": "seta-1575",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1575,
+  "date_text": "天正3年（1575）7月",
+  "title": "信長が瀬田の橋を架け替える",
+  "description": "{{warlord:oda-nobunaga}}の命で、{{warlord:yamaoka-kagetaka}}らが{{spot:seta-karahashi}}を欄干のある立派な橋に架け替えた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "warlord:yamaoka-kagetaka",
+    "spot:seta-karahashi"
+  ],
+  "sources": [
+    {
+      "source": "wp-seta-karahashi"
+    }
+  ]
+}

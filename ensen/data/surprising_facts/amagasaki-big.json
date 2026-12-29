@@ -1,0 +1,17 @@
+{
+  "id": "amagasaki-big",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "尼崎城は、5万石には大きすぎる城だった",
+  "body": "{{castle:amagasaki}}は甲子園球場の約3.4倍の敷地に三重の堀をめぐらせていました。幕府が大坂城の西の守りを期待して、あえて大きく造らせたとされます。",
+  "refs": [
+    "castle:amagasaki",
+    "station:hanshin-amagasaki"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "amagasaki-jo"
+    }
+  ]
+}

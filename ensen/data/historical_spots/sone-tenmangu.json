@@ -1,0 +1,48 @@
+{
+  "id": "sone-tenmangu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "曽根天満宮",
+  "kana": "そねてんまんぐう",
+  "kind": "神社",
+  "address": "兵庫県高砂市曽根町",
+  "lat": 34.777611,
+  "lng": 134.773222,
+  "background": [
+    {
+      "p": "大宰府へ向かう菅原道真が立ち寄ったと伝わる地の天満宮。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "mlit-sone"
+        }
+      ]
+    },
+    {
+      "p": "戦乱や災害でたびたび傷んだ。本殿は明治3年（1870）の再建だが、天正18年（1590）の部材が一部に残る。",
+      "sources": [
+        {
+          "source": "mlit-sone"
+        }
+      ]
+    },
+    {
+      "p": "別所重棟が出した制札（禁止事項などを書いた札）が伝わり、高砂市の文化財に指定されている。",
+      "sources": [
+        {
+          "source": "wp-sone-tenmangu"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・拝殿・枯れた「曽根の松」の幹",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "mlit-sone"
+    },
+    {
+      "source": "wp-sone-tenmangu"
+    }
+  ]
+}

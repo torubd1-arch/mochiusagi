@@ -1,0 +1,18 @@
+{
+  "id": "azuchi-shuron-1579",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1579,
+  "date_text": "天正7年（1579）",
+  "title": "浄厳院で安土宗論が行われる",
+  "description": "浄土宗と法華宗の僧が、{{spot:jogonin}}で教えを争った。",
+  "certainty": "fact",
+  "refs": [
+    "spot:jogonin"
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

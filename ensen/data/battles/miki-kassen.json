@@ -1,0 +1,103 @@
+{
+  "id": "miki-kassen",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三木合戦",
+  "kana": "みきかっせん",
+  "start": "天正6年（1578）2月〜3月",
+  "end": "天正8年（1580）1月17日",
+  "aliases": [
+    "三木の干し殺し"
+  ],
+  "place": "播磨国 三木城と東播磨の支城",
+  "sides": [
+    {
+      "name": "織田信長（羽柴秀吉ほか）",
+      "commanders": [
+        "warlord:toyotomi-hideyoshi",
+        "warlord:toyotomi-hidenaga",
+        "織田信忠"
+      ]
+    },
+    {
+      "name": "別所長治・毛利氏",
+      "commanders": [
+        "warlord:bessho-nagaharu",
+        "毛利氏"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "天正5年（1577）、羽柴秀吉は信長の命で播磨へ入った。翌年、三木城の別所長治が織田方から離れ、毛利氏に応じた。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "離反の理由は、周りの勢力との関係や織田政権への警戒などとされてきた。近年見つかった「羽柴家文書写」によると、秀吉方が別所方の八つの城を先に攻撃したことが要因とみられる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "秀吉は三木城を直接攻めず、兵糧攻めを選んだ。野口・神吉・志方など、周りの支城を次々に落としていった。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        },
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "海沿いの高砂城や魚住城などが、毛利方の兵糧の陸揚げ地になった。荒木村重が信長にそむくと、花隈から丹生山・淡河を越えて三木へ運ぶ道も使われたが、羽柴秀長がこれを断った。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        },
+        {
+          "source": "kobe-yamajiro"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "約1年10か月の包囲の末、天正8年（1580）1月に別所長治らが自害し、城は開いた。「三木の干し殺し」と呼ばれる。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "城兵は助命されたとされるが、秀吉方の書状などから、開城後に城内で殺害があったとする見方もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "miki-kassen"
+    },
+    {
+      "source": "wp-miki-kassen"
+    },
+    {
+      "source": "kobe-yamajiro"
+    }
+  ]
+}

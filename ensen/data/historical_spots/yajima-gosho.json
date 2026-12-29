@@ -1,0 +1,34 @@
+{
+  "id": "yajima-gosho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "矢島御所跡",
+  "kana": "やじまごしょあと",
+  "kind": "城跡",
+  "address": "滋賀県守山市矢島町",
+  "lat": 35.08478,
+  "lng": 135.96927,
+  "background": [
+    {
+      "p": "永禄8年（1565）から翌年にかけて、のちに15代将軍となる足利義昭が暮らした場所。兄の将軍義輝が殺された後、奈良から逃れて来ていた。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-rokkaku-yoshikata"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は矢島町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-rokkaku-yoshikata"
+    }
+  ]
+}

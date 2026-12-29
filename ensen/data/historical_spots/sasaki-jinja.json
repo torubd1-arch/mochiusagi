@@ -1,0 +1,36 @@
+{
+  "id": "sasaki-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "沙沙貴神社",
+  "kana": "ささきじんじゃ",
+  "kind": "神社",
+  "address": "滋賀県近江八幡市安土町常楽寺",
+  "lat": 35.136806,
+  "lng": 136.134389,
+  "background": [
+    {
+      "p": "六角氏・京極氏の祖である近江源氏佐々木氏の氏神。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "p": "天正9年（1581）、信長から雁や鶴をもらった安土の町人たちが、お礼にここで能を催したと『信長公記』にある。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・楼門など（滋賀県指定文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

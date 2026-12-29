@@ -1,0 +1,19 @@
+{
+  "id": "funage-1585",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）",
+  "title": "高山右近が明石へ移る",
+  "description": "{{warlord:takayama-ukon}}が高槻から明石へ移され、{{castle:funage}}の築城に取りかかった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:takayama-ukon",
+    "castle:funage"
+  ],
+  "sources": [
+    {
+      "source": "akashi-funage"
+    }
+  ]
+}

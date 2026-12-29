@@ -1,0 +1,18 @@
+{
+  "id": "azuchi-1582",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月",
+  "title": "安土城の天主が焼ける",
+  "description": "本能寺の変の後、{{warlord:akechi-mitsuhide}}が敗れてまもなく、{{castle:azuchi}}の天主と本丸が焼け落ちた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:azuchi"
+  ],
+  "sources": [
+    {
+      "source": "shiga-azuchi450"
+    }
+  ]
+}

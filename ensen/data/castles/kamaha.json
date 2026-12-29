@@ -1,0 +1,58 @@
+{
+  "id": "kamaha",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "鎌刃城",
+  "kana": "かまはじょう",
+  "address": "滋賀県米原市番場",
+  "lat": 35.297056,
+  "lng": 136.315444,
+  "castle_type": "山城",
+  "abandoned": "天正2年（1574）以降",
+  "current_state": "国の史跡。",
+  "remains": "石垣・竪堀群・堀切",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "堀氏",
+      "to": 1574,
+      "period": "天文年間〜天正2年（1574）",
+      "sources": [
+        {
+          "source": "bunka-kamaha"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "標高384mの尾根に築かれた山城。京極氏と六角氏の領地の境にあり、文明4年（1472）には攻防の記事がみえる。",
+      "sources": [
+        {
+          "source": "bunka-kamaha"
+        }
+      ]
+    },
+    {
+      "p": "城を守る堀氏は、六角方についたり浅井方についたりしたが、元亀元年（1570）に織田信長に内応して浅井氏と戦った。",
+      "sources": [
+        {
+          "source": "bunka-kamaha"
+        }
+      ]
+    },
+    {
+      "p": "天正2年（1574）、堀氏は信長に領地を取り上げられた。城にたくわえられていた米2,000俵は徳川家康に与えられた。",
+      "sources": [
+        {
+          "source": "bunka-kamaha"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "bunka-kamaha"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bessho-nagaharu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "別所長治",
+  "kana": "べっしょながはる",
+  "died": "天正8年（1580）1月",
+  "factions": [
+    "faction:bessho"
+  ],
+  "career": [
+    {
+      "p": "播磨の三木城主。若くして家をつぎ、信長の「長」の字を受けて長治と名乗った。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）に織田方から離れて毛利氏に応じ、羽柴秀吉の兵糧攻めを受けた。約1年10か月の籠城の末、天正8年（1580）、城兵と領民の命を救うために自害した。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "「今はただ うらみもあらじ 諸人の 命にかわる 我身と思へば」という辞世の歌が伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "miki-kassen"
+    }
+  ]
+}

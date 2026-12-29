@@ -1,0 +1,68 @@
+{
+  "id": "hanshin-daimotsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-daimotsu",
+  "catchcopy": "管領・細川高国、最期の地",
+  "body": [
+    {
+      "h": "駅前の石碑",
+      "p": "大物駅の西200mほどに、「大物くずれ」の碑が立っています（{{spot:daimotsu-hi}}）。享禄4年（1531）、室町幕府の実権を争う2つの軍が、天王寺から尼崎にかけての一帯でぶつかった{{battle:daimotsu-kuzure}}を伝える碑です。",
+      "sources": [
+        {
+          "source": "amagasaki-daimotsu"
+        },
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        }
+      ]
+    },
+    {
+      "h": "援軍の裏切り",
+      "p": "管領をつとめた{{warlord:hosokawa-takakuni}}は{{warlord:uragami-muramune}}と、対する細川晴元は{{warlord:miyoshi-motonaga}}と手を結んでいました。2か月のにらみ合いの末、高国の援軍として来た赤松政村が、突然、晴元方に寝返ります。村宗は政村の父のかたきだったのです。",
+      "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        }
+      ]
+    },
+    {
+      "h": "大物での最期",
+      "p": "総崩れとなった高国は尼崎へ逃げ込みましたが、追っ手に捕まり、大物の広徳寺で自害しました。寺はのちに寺町へ移っています（{{spot:kotokuji-amagasaki}}）。",
+      "sources": [
+        {
+          "source": "amagasaki-daimotsu"
+        },
+        {
+          "source": "amagasaki-kotokuji"
+        }
+      ]
+    },
+    {
+      "p": "高国は藍染め屋のかめに隠れていたのに、近所の子どもたちに瓜をやって居場所を聞き出した三好方に見つかった、という話も伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-daimotsu-kuzure"
+        }
+      ]
+    },
+    {
+      "h": "尼崎城と大物",
+      "p": "駅の南西には、江戸時代のはじめに築かれた{{castle:amagasaki}}もあります。広徳寺や法園寺などが寺町へ移ったのは、この城を築くためでした。",
+      "sources": [
+        {
+          "source": "amagasaki-jo"
+        },
+        {
+          "source": "amagasaki-kotokuji"
+        },
+        {
+          "source": "amagasaki-hoonji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

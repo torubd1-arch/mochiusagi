@@ -1,0 +1,101 @@
+{
+  "id": "himeji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "姫路城",
+  "kana": "ひめじじょう",
+  "address": "兵庫県姫路市本町",
+  "lat": 34.839378,
+  "lng": 134.694097,
+  "castle_type": "平山城",
+  "current_state": "天守群が残り、国宝・世界文化遺産として公開されている。",
+  "remains": "天守・櫓・門・石垣・堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "黒田氏（小寺氏の重臣）",
+      "faction": "faction:kodera",
+      "to": 1580,
+      "period": "〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:toyotomi",
+      "from": 1580,
+      "to": 1585,
+      "period": "天正8年（1580）〜",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "name": "木下家定",
+      "faction": "faction:toyotomi",
+      "from": 1585,
+      "to": 1600,
+      "period": "天正13年（1585）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:ikeda-terumasa",
+      "faction": "faction:tokugawa",
+      "from": 1600,
+      "to": 1613,
+      "period": "慶長5年（1600）〜",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "姫路市の公式年表は、元弘3年（1333）に赤松則村が姫山に砦を築き、正平元年（1346）に赤松貞範が本格的な城を築いたとする。戦国時代に黒田氏が築いたとする説もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        },
+        {
+          "source": "himeji-michi2"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代には小寺氏、その重臣の黒田氏が城を預かった。天正8年（1580）、黒田孝高が城を羽柴秀吉に譲り、秀吉は翌年までに3層の天守を築いた。",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いの後、池田輝政が慶長6年（1601）から大改築し、慶長14年（1609）に5重7階の連立式天守が完成した。",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "himeji-rekishi"
+    },
+    {
+      "source": "himeji-michi2"
+    }
+  ]
+}

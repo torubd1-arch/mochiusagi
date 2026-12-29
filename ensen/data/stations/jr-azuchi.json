@@ -1,0 +1,17 @@
+{
+  "id": "jr-azuchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "安土",
+  "kana": "あづち",
+  "lines": [
+    "line:jr-biwako"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "近江八幡市",
+  "lat": 35.142573,
+  "lng": 136.133797,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "信長の夢の城と、名門六角氏の山城"
+}

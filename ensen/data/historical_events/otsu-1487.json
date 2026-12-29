@@ -1,0 +1,21 @@
+{
+  "id": "otsu-1487",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1487,
+  "date_text": "長享元年（1487）9月",
+  "title": "足利義尚が近江へ出陣する",
+  "description": "{{warlord:ashikaga-yoshihisa}}が{{warlord:rokkaku-takayori}}を討つため近江へ出陣し、鈎に陣を置いた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:ashikaga-yoshihisa",
+    "warlord:rokkaku-takayori",
+    "battle:magari-no-jin",
+    "spot:magari-jinsho"
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide1"
+    }
+  ]
+}

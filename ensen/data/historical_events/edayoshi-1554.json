@@ -1,0 +1,19 @@
+{
+  "id": "edayoshi-1554",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1554,
+  "date_text": "天文23年（1554）11月",
+  "title": "三好長慶が枝吉城を攻める",
+  "description": "{{warlord:miyoshi-nagayoshi}}の軍が播磨の{{castle:edayoshi}}を囲み、翌年1月に明石氏と和睦した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:miyoshi-nagayoshi",
+    "castle:edayoshi"
+  ],
+  "sources": [
+    {
+      "source": "wp-edayoshi-jo"
+    }
+  ]
+}

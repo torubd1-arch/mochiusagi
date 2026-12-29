@@ -5,7 +5,8 @@
   "name": "京都",
   "kana": "きょうと",
   "lines": [
-    "line:jr-kyoto"
+    "line:jr-kyoto",
+    "line:jr-biwako"
   ],
   "prefecture": "京都府",
   "municipality": "京都市下京区",

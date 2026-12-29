@@ -1,0 +1,66 @@
+{
+  "id": "jr-gochaku",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-gochaku",
+  "catchcopy": "黒田官兵衛の主君、小寺氏の城",
+  "body": [
+    {
+      "h": "館から城へ",
+      "p": "御着駅の北東に{{castle:gochaku}}がありました。播磨の守護・赤松氏の家臣だった小寺氏の居城です。発掘調査によって、柵で囲んだ小さな館が、やがて大きな堀と石垣をもつ城へと育っていったことが分かっています。",
+      "sources": [
+        {
+          "source": "himeji-gochaku"
+        }
+      ]
+    },
+    {
+      "h": "政職と官兵衛",
+      "p": "城主の{{warlord:kodera-masamoto}}に仕えたのが、姫路城を預かる黒田氏でした。{{warlord:kuroda-yoshitaka}}は織田信長につくよう進言し、政職もこれを受け入れます。",
+      "sources": [
+        {
+          "source": "wp-kodera-masamoto"
+        },
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "主君の寝返り",
+      "p": "ところが天正6年（1578）、摂津の{{warlord:araki-murashige}}が信長にそむくと、政職も毛利方へ寝返りました。説得に向かった官兵衛は、村重の有岡城に捕らえられてしまいます。",
+      "sources": [
+        {
+          "source": "wp-kodera-masamoto"
+        },
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "h": "御着城の最期",
+      "p": "やがて秀吉の軍が迫り、政職は城を捨てて備後の鞆へ逃れました。落城の年は、天正7年（1579）とも8年（1580）ともいわれます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-gochaku-jo"
+        },
+        {
+          "source": "wp-kodera-masamoto"
+        }
+      ]
+    },
+    {
+      "h": "いまの御着城跡",
+      "p": "城跡の公園の近くには、官兵衛の祖父と母をまつる黒田家の廟所があります。",
+      "sources": [
+        {
+          "source": "wp-gochaku-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

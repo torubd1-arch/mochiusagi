@@ -1,0 +1,14 @@
+{
+  "id": "azai",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "浅井氏",
+  "kana": "あざいし",
+  "color": "#8a4b9c",
+  "description": "北近江の戦国大名。もとは守護京極氏の家臣で、小谷城を本拠に主家をしのぐ勢力になった。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    }
+  ]
+}

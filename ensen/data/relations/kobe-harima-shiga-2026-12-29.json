@@ -1,0 +1,699 @@
+{
+  "id": "kobe-harima-shiga-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:hanshin-fukushima",
+      "to": "castle:noda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-noda",
+      "to": "castle:noda",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-chibune",
+      "to": "castle:owada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-daimotsu",
+      "to": "spot:daimotsu-hi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-daimotsu",
+      "to": "castle:amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-daimotsu",
+      "to": "spot:kotokuji-amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-amagasaki",
+      "to": "spot:hoonji-amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-amagasaki",
+      "to": "spot:kotokuji-amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-amagasaki",
+      "to": "spot:daikakuji-amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-amagasaki",
+      "to": "castle:amagasaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-amagasaki",
+      "to": "spot:daimotsu-hi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-nishinomiya",
+      "to": "spot:nishinomiya-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-nishinomiya",
+      "to": "castle:koshimizu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-ashiya",
+      "to": "castle:takao",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-uozaki",
+      "to": "spot:suzume-no-matsubara",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-mikage",
+      "to": "spot:suzume-no-matsubara",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-kobe-sannomiya",
+      "to": "spot:ikuta-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-kobe-sannomiya",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-kobe-sannomiya",
+      "to": "castle:takiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-motomachi",
+      "to": "castle:hanakuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hanshin-motomachi",
+      "to": "castle:takiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hyogo",
+      "to": "castle:hyogo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-akashi",
+      "to": "castle:akashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-akashi",
+      "to": "castle:funage",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-akashi",
+      "to": "castle:edayoshi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishi-akashi",
+      "to": "castle:edayoshi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishi-akashi",
+      "to": "castle:funage",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-uozumi",
+      "to": "castle:uozumi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-higashi-kakogawa",
+      "to": "castle:noguchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kakogawa",
+      "to": "castle:kakogawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kakogawa",
+      "to": "castle:kanki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hoden",
+      "to": "castle:kanki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hoden",
+      "to": "spot:oshiko-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hoden",
+      "to": "castle:kakogawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-sone",
+      "to": "spot:sone-tenmangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-gochaku",
+      "to": "castle:gochaku",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-himeji",
+      "to": "castle:himeji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamashina",
+      "to": "castle:yamashina-honganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-otsu",
+      "to": "castle:otsu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-otsu",
+      "to": "castle:zeze",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-zeze",
+      "to": "castle:zeze",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-zeze",
+      "to": "castle:otsu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ishiyama",
+      "to": "spot:seta-karahashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ishiyama",
+      "to": "castle:zeze",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-minami-kusatsu",
+      "to": "castle:aochi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kusatsu",
+      "to": "spot:ashiura-kannonji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kusatsu",
+      "to": "castle:aochi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ritto",
+      "to": "spot:magari-jinsho",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-moriyama",
+      "to": "castle:kanegamori",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-moriyama",
+      "to": "castle:miyake-omi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-moriyama",
+      "to": "spot:yajima-gosho",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yasu",
+      "to": "castle:nagahara",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yasu",
+      "to": "castle:nagahara-goten",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-omi-hachiman",
+      "to": "castle:hachimanyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-omi-hachiman",
+      "to": "castle:chokoji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-azuchi",
+      "to": "castle:azuchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-azuchi",
+      "to": "castle:kannonji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-azuchi",
+      "to": "spot:sasaki-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-azuchi",
+      "to": "spot:jogonin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-notogawa",
+      "to": "castle:saso",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-notogawa",
+      "to": "castle:kannonji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-inae",
+      "to": "castle:hida",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawase",
+      "to": "castle:yamazaki-omi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawase",
+      "to": "castle:hida",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-minami-hikone",
+      "to": "castle:sawayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hikone",
+      "to": "castle:sawayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hikone",
+      "to": "castle:hikone",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-maibara",
+      "to": "castle:kamaha",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-maibara",
+      "to": "spot:rengeji-maibara",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tamura",
+      "to": "castle:shimosaka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tamura",
+      "to": "castle:nagahama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nagahama",
+      "to": "castle:nagahama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nagahama",
+      "to": "spot:kunitomo",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nagahama",
+      "to": "castle:shimosaka",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:hosokawa-takakuni",
+      "to": "spot:kotokuji-amagasaki",
+      "type": "died",
+      "sources": [
+        {
+          "source": "amagasaki-daimotsu"
+        }
+      ],
+      "note": "大物崩れに敗れて自害"
+    },
+    {
+      "from": "warlord:sassa-narimasa",
+      "to": "spot:hoonji-amagasaki",
+      "type": "grave",
+      "sources": [
+        {
+          "source": "amagasaki-hoonji"
+        }
+      ],
+      "note": "墓碑がある"
+    },
+    {
+      "from": "warlord:araki-murashige",
+      "to": "castle:owada",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "wp-owada-jo"
+        }
+      ],
+      "note": "天正4年（1576）に改修"
+    },
+    {
+      "from": "warlord:takayama-ukon",
+      "to": "castle:funage",
+      "type": "built",
+      "sources": [
+        {
+          "source": "akashi-funage"
+        }
+      ],
+      "note": "天正13年（1585）に築城を始める"
+    },
+    {
+      "from": "warlord:miyoshi-nagayoshi",
+      "to": "castle:edayoshi",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ],
+      "note": "天文23年（1554）〜翌年"
+    },
+    {
+      "from": "warlord:kasuya-takenori",
+      "to": "castle:kakogawa",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wp-kasuya-takenori"
+        }
+      ],
+      "note": "加古川城主"
+    },
+    {
+      "from": "warlord:kodera-masamoto",
+      "to": "castle:gochaku",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "wp-kodera-masamoto"
+        }
+      ],
+      "note": "御着城主"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:noguchi",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ],
+      "note": "別所方の支城"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:kanki",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ],
+      "note": "別所方の支城"
+    },
+    {
+      "from": "battle:miki-kassen",
+      "to": "castle:uozumi",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ],
+      "note": "別所方の支城"
+    },
+    {
+      "from": "warlord:kuroda-yoshitaka",
+      "to": "castle:himeji",
+      "type": "ruled",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ],
+      "note": "天正8年（1580）に秀吉へ譲る"
+    },
+    {
+      "from": "warlord:ikeda-terumasa",
+      "to": "castle:himeji",
+      "type": "rebuilt",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ],
+      "note": "慶長6〜14年に大改築"
+    },
+    {
+      "from": "battle:yamashina-honganji",
+      "to": "castle:yamashina-honganji",
+      "type": "burned",
+      "sources": [
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ],
+      "note": "天文元年（1532）に焼亡"
+    },
+    {
+      "from": "warlord:kyogoku-takatsugu",
+      "to": "castle:otsu",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "wp-otsu-battle"
+        }
+      ],
+      "note": "慶長5年（1600）に籠城"
+    },
+    {
+      "from": "warlord:tokugawa-ieyasu",
+      "to": "castle:zeze",
+      "type": "built",
+      "sources": [
+        {
+          "source": "shiga-course3"
+        }
+      ],
+      "note": "慶長6年（1601）、天下普請"
+    },
+    {
+      "from": "warlord:yamaoka-kagetaka",
+      "to": "spot:seta-karahashi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ],
+      "note": "信長の命で架け替え、本能寺の変の後に落とした"
+    },
+    {
+      "from": "warlord:ashikaga-yoshihisa",
+      "to": "spot:magari-jinsho",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "shiga-guide1"
+        }
+      ],
+      "note": "長享元年（1487）〜長享3年（1489）"
+    },
+    {
+      "from": "warlord:sakuma-nobumori",
+      "to": "castle:nagahara",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "元亀年間に在城"
+    },
+    {
+      "from": "warlord:sakuma-nobumori",
+      "to": "castle:kanegamori",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ],
+      "note": "元亀3年（1572）"
+    },
+    {
+      "from": "warlord:toyotomi-hidetsugu",
+      "to": "castle:hachimanyama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ],
+      "note": "天正13年（1585）"
+    },
+    {
+      "from": "warlord:shibata-katsuie",
+      "to": "castle:chokoji",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ],
+      "note": "信長の攻略後に城主となる"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "castle:azuchi",
+      "type": "built",
+      "sources": [
+        {
+          "source": "shiga-azuchi450"
+        }
+      ],
+      "note": "天正4年（1576）〜"
+    },
+    {
+      "from": "warlord:rokkaku-yoshikata",
+      "to": "castle:kannonji",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "shiga-kannonji"
+        }
+      ],
+      "note": "永禄11年（1568）に退去"
+    },
+    {
+      "from": "warlord:rokkaku-yoshikata",
+      "to": "castle:hida",
+      "type": "besieged",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        }
+      ],
+      "note": "永禄2年（1559）の水攻め"
+    },
+    {
+      "from": "warlord:isono-kazumasa",
+      "to": "castle:sawayama",
+      "type": "defended",
+      "sources": [
+        {
+          "source": "hikone-sawayama"
+        }
+      ],
+      "note": "元亀元年（1570）から8か月籠城"
+    },
+    {
+      "from": "warlord:ishida-mitsunari",
+      "to": "castle:sawayama",
+      "type": "resided",
+      "sources": [
+        {
+          "source": "hikone-sawayama"
+        }
+      ],
+      "note": "佐和山惣構を普請"
+    },
+    {
+      "from": "warlord:ishida-mitsunari",
+      "to": "spot:ishida-mitsunari-yashiki",
+      "type": "born",
+      "sources": [
+        {
+          "source": "shiga-mitsunari-meguri"
+        }
+      ],
+      "note": "石田町に生まれる"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:nagahama",
+      "type": "built",
+      "sources": [
+        {
+          "source": "nagahama-jo"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ],
+      "note": "今浜を長浜と改める"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:yokoyama",
+      "type": "garrisoned",
+      "sources": [
+        {
+          "source": "shiga-course6"
+        }
+      ],
+      "note": "姉川の戦いの後、城番となる"
+    }
+  ]
+}

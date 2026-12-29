@@ -1,7 +1,7 @@
 {
   "id": "oda-nobunaga",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "織田信長",
   "kana": "おだのぶなが",
   "factions": [
@@ -33,6 +33,17 @@
           "source": "kyoto-arc-kouza204"
         }
       ]
+    },
+    {
+      "p": "天正4年（1576）、近江の安土山で築城を始め、天正7年（1579）に完成した天主に移り住んだ。城下町には13か条の掟を出し、楽市楽座などで人を集めた。",
+      "sources": [
+        {
+          "source": "shiga-azuchi450"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
     }
   ],
   "sources": [
@@ -44,6 +55,12 @@
     },
     {
       "source": "wp-oda-nobunaga"
+    },
+    {
+      "source": "shiga-azuchi450"
+    },
+    {
+      "source": "shiga-guide2"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "jr-hikone",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "彦根",
+  "kana": "ひこね",
+  "lines": [
+    "line:jr-biwako"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "彦根市",
+  "lat": 35.272485,
+  "lng": 136.2634,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "石田三成の佐和山城と、井伊家の彦根城"
+}

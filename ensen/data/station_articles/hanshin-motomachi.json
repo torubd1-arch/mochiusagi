@@ -1,0 +1,50 @@
+{
+  "id": "hanshin-motomachi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-motomachi",
+  "catchcopy": "花隈城は、三木城への命綱の出発点だった",
+  "body": [
+    {
+      "h": "駅の西の花隈城",
+      "p": "元町駅の西に{{castle:hanakuma}}がありました。{{warlord:araki-murashige}}方の城で、築いた人や時期には、信長が村重に命じたとする説などがあります。",
+      "sources": [
+        {
+          "source": "wp-hanakuma-jo"
+        },
+        {
+          "source": "kobe-chuoku-ayumi"
+        }
+      ]
+    },
+    {
+      "h": "兵糧の道",
+      "p": "天正6年（1578）に村重が信長にそむくと、花隈城は播磨の三木城を助ける拠点に変わります。秀吉に囲まれた{{warlord:bessho-nagaharu}}のもとへ、花隈から丹生山・淡河を通る山道で兵糧が運ばれました（{{battle:miki-kassen}}）。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        },
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "h": "断たれた補給",
+      "p": "天正7年（1579）5月、{{warlord:toyotomi-hidenaga}}が丹生山と淡河を攻めて道を断ちます。三木城は翌年1月に開城し、花隈城も同じ年に落ちました。",
+      "sources": [
+        {
+          "source": "kobe-yamajiro"
+        },
+        {
+          "source": "miki-kassen"
+        },
+        {
+          "source": "kobe-chuoku-ayumi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

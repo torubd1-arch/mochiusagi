@@ -1,0 +1,44 @@
+{
+  "id": "saso",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "佐生城",
+  "kana": "さそじょう",
+  "address": "滋賀県東近江市佐生町",
+  "lat": 35.17455,
+  "lng": 136.17931,
+  "castle_type": "山城",
+  "aliases": [
+    "佐生日吉城"
+  ],
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "後藤但馬守",
+      "faction": "faction:rokkaku",
+      "to": 1568,
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "六角氏の重臣・後藤但馬守の居城。観音寺城と運命をともにした。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は佐生町の住所から求めた町の代表点で、山上の城の位置ではない。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jr-yasu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-yasu",
+  "catchcopy": "六角の重臣の城から、将軍の御殿へ",
+  "body": [
+    {
+      "h": "永原氏の城下町",
+      "p": "野洲駅の北東、いまの祇王小学校のあたりに{{castle:nagahara}}がありました。六角氏の家臣の中でもとくに力のあった永原氏の居城です。約100m四方の曲輪が並ぶ大きな城で、周りには屋敷や寺、町が広がっていました。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        }
+      ]
+    },
+    {
+      "h": "佐久間信盛の拠点",
+      "p": "永禄11年（1568）に信長が上洛すると、永原氏は信長に従います。城には信長の重臣の{{warlord:sakuma-nobumori}}が入り、一向一揆をおさえる拠点になりました。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "家康と永原",
+      "p": "天正19年（1591）、このあたりは{{warlord:tokugawa-ieyasu}}の領地になりました。関ヶ原の戦いの後、家康は城の近くに宿を整えます。江戸と京都を行き来する将軍のための{{castle:nagahara-goten}}です。大坂の陣のときにも使われました。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        }
+      ]
+    },
+    {
+      "h": "国史跡の御殿跡",
+      "p": "秀忠・家光もここに泊まりましたが、寛永11年（1634）の家光を最後に使われなくなりました。堀と土塁に囲まれた跡は、国の史跡として調査と整備が進められています。",
+      "sources": [
+        {
+          "source": "yasu-nagahara-booklet"
+        },
+        {
+          "source": "shiga-course5"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
