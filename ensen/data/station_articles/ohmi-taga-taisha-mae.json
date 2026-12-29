@@ -1,6 +1,6 @@
 {
   "id": "ohmi-taga-taisha-mae",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:ohmi-taga-taisha-mae",
   "catchcopy": "秀吉が母の長生きを願った社",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

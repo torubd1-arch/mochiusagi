@@ -1,6 +1,6 @@
 {
   "id": "sanyo-kameyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:sanyo-kameyama",
   "catchcopy": "英賀から引っ越してきた御坊",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

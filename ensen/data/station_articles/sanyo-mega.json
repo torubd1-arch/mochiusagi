@@ -1,6 +1,6 @@
 {
   "id": "sanyo-mega",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:sanyo-mega",
   "catchcopy": "官兵衛の父が眠る町",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "shintetsu-sandahommachi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:shintetsu-sandahommachi",
   "catchcopy": "有馬氏、三田へ帰る",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

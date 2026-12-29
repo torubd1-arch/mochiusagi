@@ -1,6 +1,6 @@
 {
   "id": "ohmi-hino",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:ohmi-hino",
   "catchcopy": "信長の妻子を守った城",
@@ -56,5 +56,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

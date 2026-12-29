@@ -1,6 +1,6 @@
 {
   "id": "ohmi-kawabe-no-mori",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:ohmi-kawabe-no-mori",
   "catchcopy": "一夜で落ちた箕作城",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
