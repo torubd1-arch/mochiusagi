@@ -17,6 +17,9 @@
         },
         {
           "source": "bunka-hokoji"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
         }
       ]
     },
@@ -28,6 +31,9 @@
         },
         {
           "source": "wp-toyokuni-jinja"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
         }
       ]
     }
@@ -39,6 +45,9 @@
     },
     {
       "source": "wp-toyokuni-jinja"
+    },
+    {
+      "source": "kyoto-toshi19-daibutsu"
     }
   ]
 }
