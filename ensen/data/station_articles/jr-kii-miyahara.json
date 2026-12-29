@@ -1,0 +1,30 @@
+{
+  "id": "jr-kii-miyahara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kii-miyahara",
+  "catchcopy": "天正の苗木から広がった紀州みかん",
+  "body": [
+    {
+      "h": "戦国の世の苗木",
+      "p": "有田川をはさんだ糸我町の中番には、{{spot:kishu-mikan}}があります。天正2年（1574）、伊藤孫右衛門が肥後の八代から苗木を持ち帰り、ここに植えたと伝えられています。織田信長が各地で戦っていたころの話です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-841"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の時代の人気商品",
+      "p": "みかんは周りの村へ広がり、慶長元年（1596）ごろには大坂・堺・伏見で高く売られました。{{castle:fushimi}}の城下町でも、有田のみかんが味わわれていたことになります。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-841"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

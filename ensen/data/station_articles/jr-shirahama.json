@@ -1,0 +1,39 @@
+{
+  "id": "jr-shirahama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-shirahama",
+  "catchcopy": "畠山氏の争いに巻きこまれた里",
+  "body": [
+    {
+      "h": "堅田を与えられた武士",
+      "p": "駅のまわりの堅田は、戦国時代の記録に出てくる地名です。永正4年（1507）、畠山義英は、このあたりの土地を、熊野の田井氏に与えています。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "二つに割れた畠山氏",
+      "p": "紀伊国の守護の畠山氏は、一族が二つに分かれて争っていました。どちらの味方を増やすか。土地を与えたのは、熊野の武士を引き入れる手立てだったとみられます。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "安宅氏の家来へ",
+      "p": "田井氏は、のちに{{castle:ataka-yakata|安宅氏}}の家来になりました。白浜町の日置川の下流には、その安宅氏の館と城の跡が残っています。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

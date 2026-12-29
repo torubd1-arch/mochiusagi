@@ -1,0 +1,44 @@
+{
+  "id": "jr-shimotsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-shimotsu",
+  "catchcopy": "国宝が三つ並ぶ、山あいの寺",
+  "body": [
+    {
+      "h": "戦国をくぐり抜けた伽藍",
+      "p": "駅の東約1.8kmに{{spot:chohoji-kii}}があります。鎌倉時代から南北朝時代に建てられた本堂・多宝塔・大門が、三つとも国宝です。",
+      "sources": [
+        {
+          "source": "kainan-chohoji"
+        },
+        {
+          "source": "wakayama-bunkazai-550"
+        }
+      ]
+    },
+    {
+      "h": "浅野氏から徳川氏へ",
+      "p": "関ヶ原のあとに和歌山城主となった{{warlord:asano-yoshinaga}}は、この寺に領地を寄付しました。寛文6年（1666）には、徳川頼宣がここを紀州徳川家の墓所に定めています。",
+      "sources": [
+        {
+          "source": "kainan-chohoji"
+        },
+        {
+          "source": "wakayamajo-history"
+        }
+      ]
+    },
+    {
+      "h": "訪ねる前に",
+      "p": "令和5年（2023）の豪雨で裏山がくずれ、復旧工事のために拝観できないと、海南市が案内しています（2026年12月時点）。出かける前に、寺の案内をご確認ください。",
+      "sources": [
+        {
+          "source": "kainan-chohoji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "dojoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "道成寺",
+  "kana": "どうじょうじ",
+  "kind": "寺院",
+  "address": "和歌山県日高郡日高川町鐘巻1738",
+  "lat": 33.918652,
+  "lng": 135.176102,
+  "background": [
+    {
+      "p": "大宝元年（701）に開かれたと伝わる、県内で最も古い歴史を持つ寺。いまの本堂は正平12年（1357）に再建された。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-872"
+        }
+      ]
+    },
+    {
+      "p": "正平14年（1359）に逸見万寿丸が寄付した二代目の釣鐘は、戦国時代の紀州攻めで持ち去られ、寺から再び鐘がなくなった。",
+      "sources": [
+        {
+          "source": "wakayama-nagomi-dojoji"
+        }
+      ]
+    },
+    {
+      "p": "寺の「道成寺縁起」には{{warlord:ashikaga-yoshiaki}}の花押があり、天正元年（1573）に義昭が見たと書かれている。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1330"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂・仁王門・三重塔",
+  "visitable": true,
+  "notes": "座標は地名「鐘巻」の代表点。鐘を持ち去った紀州攻めが、いつの戦いかは資料に書かれていない。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-872"
+    },
+    {
+      "source": "wakayama-nagomi-dojoji"
+    },
+    {
+      "source": "wakayama-bunkazai-1330"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kishu-mikan",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "「紀州みかん」最初の地",
+  "kana": "きしゅうみかんさいしょのち",
+  "kind": "その他",
+  "address": "和歌山県有田市糸我町中番",
+  "lat": 34.064964,
+  "lng": 135.180679,
+  "background": [
+    {
+      "p": "天正2年（1574）、伊藤孫右衛門が肥後の八代から苗木を持ち帰り、ふるさとの山田に植えたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-841"
+        }
+      ]
+    },
+    {
+      "p": "慶長元年（1596）ごろには周りの村にも広がり、大坂・堺・伏見へ高い値で売られていた。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-841"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は地名「中番」の代表点。みかんが伝わった時期には、ほかの説もある。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-841"
+    }
+  ]
+}

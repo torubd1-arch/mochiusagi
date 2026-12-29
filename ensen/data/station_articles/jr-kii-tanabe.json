@@ -1,0 +1,42 @@
+{
+  "id": "jr-kii-tanabe",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kii-tanabe",
+  "catchcopy": "川の河口にあった、浅野家老の城",
+  "body": [
+    {
+      "h": "錦水城とも呼ばれた城",
+      "p": "駅の南西約1kmの会津川のそばに、{{castle:tanabe-kii}}がありました。慶長11年（1606）、浅野家の家老の浅野知近が築いた城です。いまは水門の跡が残ります。",
+      "sources": [
+        {
+          "source": "wakayama-pref-tanabejo"
+        }
+      ]
+    },
+    {
+      "h": "浅野氏が建てた寺",
+      "p": "町なかの{{spot:kaizoji-tanabe}}も、慶長年間に、領主の浅野左衛門佐が建てた寺です。関ヶ原のあと、この地方は浅野氏の支配に変わりました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1532"
+        },
+        {
+          "source": "minabe-ayumi"
+        }
+      ]
+    },
+    {
+      "h": "鶏が決めた味方",
+      "p": "駅の南約500mには{{spot:tokei-jinja}}があります。源氏と平氏のどちらにつくか、鶏を戦わせて決めたという話が、社の名の由来といわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-850"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

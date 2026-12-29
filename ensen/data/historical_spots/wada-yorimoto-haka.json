@@ -1,0 +1,37 @@
+{
+  "id": "wada-yorimoto-haka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "和田頼元の墓",
+  "kana": "わだよりもとのはか",
+  "kind": "墓所",
+  "address": "和歌山県東牟婁郡太地町太地3185",
+  "lat": 33.591114,
+  "lng": 135.95784,
+  "background": [
+    {
+      "p": "慶長11年（1606）、和田忠兵衛頼元が銛で鯨をとる組をつくり、組織的な捕鯨を始めた。和田家は鎌倉時代から続く、この地方の名族だった。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-805"
+        }
+      ]
+    },
+    {
+      "p": "墓は順心寺の、和田家の墓地のまん中にある。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-805"
+        }
+      ]
+    }
+  ],
+  "visible_now": "墓石（県指定史跡）",
+  "visitable": true,
+  "notes": "座標は地名「太地」の代表点。",
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-805"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "zenpukuin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "善福院",
+  "kana": "ぜんぷくいん",
+  "kind": "寺院",
+  "address": "和歌山県海南市下津町梅田271",
+  "lat": 34.130707,
+  "lng": 135.176468,
+  "background": [
+    {
+      "p": "広福寺という大きな寺の、五つの院のうちの一つ。寺を支えた加茂氏が力を失うと荒れたが、のちに高野山を頼って建物を直した。",
+      "sources": [
+        {
+          "source": "kainan-zenpukuin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "釈迦堂（国宝・鎌倉時代後期）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "kainan-zenpukuin"
+    }
+  ]
+}
