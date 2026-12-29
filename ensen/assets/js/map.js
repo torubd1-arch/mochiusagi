@@ -127,7 +127,7 @@
     var pts = data.stations.map(function (s) { return [s.lat, s.lng]; });
     if (pts.length) map.fitBounds(pts, { padding: [20, 20] }); else map.setView([34.8, 135.4], 11);
     Array.prototype.forEach.call(document.querySelectorAll(".year-switch button"), function (b) {
-      b.addEventListener("click", function () { setYear(Number(b.getAttribute("data-year"))); });
+      b.addEventListener("click", function () { setYear(Number(b.getAttribute("data-year"))); window.track("map_year", { year: b.getAttribute("data-year") }); });
     });
     Array.prototype.forEach.call(document.querySelectorAll(".map-layers input"), function (c) {
       c.addEventListener("change", function () { state.layers[c.getAttribute("data-layer")] = c.checked; render(); });

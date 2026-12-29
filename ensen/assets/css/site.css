@@ -294,3 +294,6 @@ mark { background: #ffe39a; color: inherit; padding: 0 1px; }
   .toc { top: 92px; }
 }
 @media print { .site-header, .site-footer, .toc, .visit-btn { display: none; } body { background: #fff; } }
+
+.fold summary { cursor: pointer; padding: 10px 0; color: var(--red); font-weight: 700; min-height: 44px; }
+.report { margin-top: 28px; text-align: right; font-size: .9rem; }

@@ -1,4 +1,5 @@
 // HTML の部品。すべての文字列は esc() を通してから出す。
+import { headTags, reportUrl, siteConfig } from "./seo.mjs";
 import { parseRef } from "./data.mjs";
 
 export const SITE_NAME = "ぶらり沿線戦国史";
@@ -114,9 +115,12 @@ export function nav(ctx) {
   return items.map(([h, t]) => `<a href="${r}${h}">${esc(t)}</a>`).join("");
 }
 
-export function layout(ctx, { title, description, body, breadcrumbs = [], scripts = [], styles = [], bodyClass = "", canonical }) {
+export function layout(ctx, { title, description, body, breadcrumbs = [], scripts = [], styles = [], bodyClass = "", path = "", noindex = false, article = false }) {
   const r = ctx.root;
   const fullTitle = title ? `${title}｜${SITE_NAME}` : `${SITE_NAME}｜${CATCHCOPY}`;
+  const desc = description || CATCHCOPY;
+  const cfg = siteConfig(ctx.model);
+  const report = article ? reportUrl(ctx, { path, title: fullTitle }) : "";
   const crumbs = breadcrumbs.length
     ? `<nav class="crumbs" aria-label="パンくず"><a href="${r}index.html">トップ</a>${breadcrumbs.map(([h, t]) => h ? ` › <a href="${esc(h)}">${esc(t)}</a>` : ` › <span>${esc(t)}</span>`).join("")}</nav>`
     : "";
@@ -128,16 +132,12 @@ export function layout(ctx, { title, description, body, breadcrumbs = [], script
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
-<meta name="description" content="${esc(description || CATCHCOPY)}">
-<meta property="og:title" content="${esc(fullTitle)}">
-<meta property="og:description" content="${esc(description || CATCHCOPY)}">
-<meta property="og:type" content="website">
-${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ""}
+<meta name="description" content="${esc(desc)}">
+${headTags(ctx, { path, fullTitle, description: desc, breadcrumbs, noindex, article })}
 <meta name="theme-color" content="#2b2622">
 <link rel="icon" href="${r}assets/img/icon.svg" type="image/svg+xml">
 ${styles.map((s) => `<link rel="stylesheet" href="${esc(s)}">`).join("\n")}
 <link rel="stylesheet" href="${r}assets/css/site.css">
-${ctx.preview ? `<meta name="robots" content="noindex">` : ""}
 </head>
 <body class="${esc(bodyClass)}" data-root="${esc(r)}">
 ${previewBar}
@@ -155,13 +155,14 @@ ${previewBar}
 <main class="wrap main">
 ${crumbs}
 ${body}
+${report ? `<p class="report"><a class="ext" href="${esc(report)}" target="_blank" rel="noopener">このページの誤りを知らせる</a></p>` : ""}
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <p class="footer-title">${esc(SITE_NAME)}</p>
     <p>${esc(CATCHCOPY)}</p>
-    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。誤りに気づいたらお知らせください。</p>
-    <p><a href="${r}about.html">このサイトについて・編集方針</a>　<a href="${r}search.html">検索</a></p>
+    <p class="note">掲載内容は公開資料をもとに整理したものです。出典を各ページに記載しています。伝承・諸説・推測はその旨を表示しています。${cfg.contact_form_url || cfg.report_form_url ? "誤りに気づいたらお知らせください。" : ""}</p>
+    <p><a href="${r}about.html">このサイトについて・編集方針</a>　<a href="${r}privacy.html">プライバシーポリシー</a>　${cfg.contact_form_url ? `<a href="${esc(cfg.contact_form_url)}" target="_blank" rel="noopener">お問い合わせ</a>　` : ""}<a href="${r}search.html">検索</a></p>
   </div>
 </footer>
 <script src="${r}assets/js/common.js"></script>

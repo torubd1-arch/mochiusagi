@@ -6,6 +6,7 @@ import { validate } from "./validate.mjs";
 import { buildModel } from "./model.mjs";
 import { pathOf } from "./html.mjs";
 import * as P from "./pages.mjs";
+import { sitemap } from "./seo.mjs";
 
 export function normalize(s) {
   return String(s ?? "")
@@ -75,6 +76,14 @@ function visitTargets(model) {
   return { targets: out, lines: model.list("railway_lines").map((l) => ({ id: "line:" + l.id, name: l.company + " " + l.name })) };
 }
 
+// 個別ページの更新日（データの updated）。駅は記事の更新日も見る
+function lastUpdated(model, file) {
+  const m = file.match(/^(station|line|warlord|castle|battle|spot)\/(.+)\.html$/);
+  if (!m) return "";
+  const ref = `${m[1]}:${m[2]}`;
+  return [model.get(ref)?.updated, m[1] === "station" ? model.articleOf(ref)?.updated : ""].filter(Boolean).sort().pop() || "";
+}
+
 function copyDir(src, dst) {
   fs.mkdirSync(dst, { recursive: true });
   for (const e of fs.readdirSync(src, { withFileTypes: true })) {
@@ -97,7 +106,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, quiet = fals
     P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), ...P.pagesLine(model),
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
-    P.pageMap(model), P.pageVisits(model), P.pageSearch(model), P.pageAbout(model), P.page404(model),
+    P.pageMap(model), P.pageVisits(model), P.pageSearch(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
   ];
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
@@ -120,8 +129,13 @@ export function buildSite({ root, dataDir, outDir, preview = false, quiet = fals
   // サイトマップ（公開版だけ）
   const site = db.meta.site || {};
   if (!preview && site.base_url) {
-    const urls = pages.filter((p) => p.path !== "404.html").map((p) => `<url><loc>${site.base_url}${p.path.replace(/index\.html$/, "")}</loc></url>`);
-    fs.writeFileSync(path.join(outDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
+    for (const p of pages) {
+      p.noindex = /<meta name="robots" content="noindex/.test(p.html);
+      p.updated = lastUpdated(model, p.path);
+    }
+    fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap(site.base_url, pages));
+    // robots.txt は、独自ドメインの直下に置いたときだけ検索エンジンに読まれる
+    fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.base_url}sitemap.xml\n`);
   }
   fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
   if (!quiet) {

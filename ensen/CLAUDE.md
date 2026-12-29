@@ -31,6 +31,10 @@
 - 月1回 `npm run check-sites` で、登録済みの出典のうち、だれでも取れる名前と `.or.jp` のサイトを点検する（別サイトへの転送・証明書・表示できない・題名や内容の激変）。見た目に出ない改ざんは見つけられない。
 - 異常が出たら中身を確かめ、問題があれば出典の差し替えを利用者に相談する。正しい変更なら `npm run check-sites -- --update-baseline` で基準 `research/site-check.json` を作り直す。
 
+## 開発方針と、書いてはいけないもの
+
+開発方針・外部サービスの設定・残りの作業は [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)。ここは公開リポジトリなので、**事業・収入・集客・取引の計画や数字は、ファイル・コミットメッセージ・PR の文のどこにも書かない**（2026-12-29 利用者の指示。非公開の場所で管理する）。
+
 ## 作業の始め方（トークンを節約する）
 
 - まず `npm run status`（全体）、`npm run status -- --line <路線ID>`、`npm run status -- --next 5 --line <路線ID>` で状態を確認する。
@@ -47,6 +51,8 @@
 | `npm run status` | 調査・公開の進み具合（`--line ID` `--next N` `--review` `--unchecked`） |
 | `npm run new -- <種類> <id> <名前>` | ひな形を作る（warlord castle battle spot event fact faction territory article source relation game image） |
 | `npm run check-sites` | 出典サイトの安全点検（月1回） |
+| `npm run check-sources` | Wikipedia 以外の出典を全件ひらき、リンク切れを調べる（約1分） |
+| `npm run check-history` | 和暦と西暦のずれ、没後の出来事などの矛盾さがし |
 | `npm run validate` | 形式・参照・出典・重複の検証 |
 | `npm test` | 自動テスト |
 | `npm run preview` | レビュー待ちも含めて `.preview/` に作る（公開しない） |

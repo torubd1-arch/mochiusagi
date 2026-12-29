@@ -10,6 +10,14 @@
     });
   }
 
+  // アクセス解析（site.json に ga4_id があるときだけ動く）。訪問記録の中身やメモは送らない
+  window.track = function (name, params) { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); };
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href^='https://maps.gsi.go.jp/#']");
+    if (a) window.track("map_link");
+  });
+
   // ===== 訪問記録の保存 =====
   // 形式: { version: 1, items: { "spot:xxx": { visited: bool, date: "YYYY-MM-DD", memo: "", fav: bool, updated: "..." } } }
   var KEY = "burari-ensen-sengoku.visits.v1";
