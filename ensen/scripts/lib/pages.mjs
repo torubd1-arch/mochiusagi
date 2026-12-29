@@ -157,13 +157,7 @@ ${section("recent", "最近追加された歴史コンテンツ", recent.length 
     const ref = refOf(r); const label = r.__collection === "station_articles" ? (model.get(r.station)?.name + "の戦国史") : (r.name || r.title);
     const h = r.__collection === "station_articles" ? ctx.href(r.station) : ctx.href(ref);
     return `<li><span class="date">${esc(r.updated)}</span> ${h ? `<a href="${esc(h)}">${esc(label)}</a>` : esc(label)}</li>`;
-  }).join("")}</ul>` : emptyNote("まだありません。"))}
-
-<section class="block visits-teaser">
-  <h2>歴史スポット訪問記録</h2>
-  <p>訪ねた城跡や寺社を記録して、路線ごとの達成率を集めましょう。記録はこの端末の中だけに保存されます。</p>
-  <p><a class="btn" href="visits.html">訪問記録をひらく</a></p>
-</section>`;
+  }).join("")}</ul>` : emptyNote("まだありません。"))}`;
   return { path: "index.html", html: layout(ctx, { path: "index.html", title: "", description: `${model.list("railway_lines").length}路線・${model.list("stations").length}駅から、駅のまわりの城跡・合戦・寺社・武将など戦国時代の歴史を探せるサイト。出典つきで紹介します。`, body, scripts: ["assets/js/facts.js"], bodyClass: "home" }) };
 }
 
@@ -318,7 +312,7 @@ ${featureSection(ctx, sref)}${ctx.sourcesSection(article ? model.collectSources(
       html: layout(ctx, { path: `station/${st.id}.html`,
         title: `${stationTitle(model, st)}の戦国史`, description: stationDescription(model, st, { copy, researched, lines, castles, spots, warlords }), noindex: !researched, article: true, body,
         breadcrumbs: lines[0] ? [[ctx.root + "lines.html", "路線"], [ctx.href("line:" + lines[0].id), lines[0].name], [null, st.name]] : [[null, st.name]],
-        scripts: [ctx.root + "assets/js/minimap.js", ctx.root + "assets/js/visits-button.js"],
+        scripts: [ctx.root + "assets/js/minimap.js"],
       }),
       allRefs,
     };
@@ -345,8 +339,7 @@ ${c.current_state ? `<p>${esc(c.current_state)}</p>` : ""}</article>`;
 function spotCard(ctx, s, km) {
   return `<article class="card spot-card"><h3>${ctx.link("spot:" + s.id, s.name)}${statusBadge(s, ctx)}</h3>
 <p class="meta"><span class="tag">${esc(s.kind)}</span>${km != null ? `<span class="tag">駅から${esc(fmtKm(km))}</span>` : ""}</p>
-${s.visible_now ? `<p>${esc(s.visible_now)}</p>` : ""}
-${s.visitable !== false ? `<p><button type="button" class="visit-btn" data-visit-id="spot:${esc(s.id)}" data-visit-name="${esc(s.name)}">訪問済みにする</button></p>` : ""}</article>`;
+${s.visible_now ? `<p>${esc(s.visible_now)}</p>` : ""}</article>`;
 }
 
 function factList(ctx, facts) {
@@ -487,7 +480,7 @@ export function pagesCastle(model) {
     ]);
     const body = `
 <header class="page-head"><p class="kicker">城・城跡</p><h1>${esc(c.name)}${statusBadge(c, ctx)}</h1></header>
-<section class="block">${info}${mapBox(ctx, "castle-map", [{ lat: c.lat, lng: c.lng, name: c.name, kind: "castle" }, ...nearest.map((n) => ({ lat: n.station.lat, lng: n.station.lng, name: n.station.name + "駅", kind: "station", url: ctx.href("station:" + n.station.id) }))])}<p>${gsiLink(c)} <button type="button" class="visit-btn" data-visit-id="castle:${esc(c.id)}" data-visit-name="${esc(c.name)}">訪問済みにする</button></p></section>
+<section class="block">${info}${mapBox(ctx, "castle-map", [{ lat: c.lat, lng: c.lng, name: c.name, kind: "castle" }, ...nearest.map((n) => ({ lat: n.station.lat, lng: n.station.lng, name: n.station.name + "駅", kind: "station", url: ctx.href("station:" + n.station.id) }))])}<p>${gsiLink(c)}</p></section>
 ${section("role", "戦国時代に果たした役割", ctx.paras(c.role))}
 ${section("warlords", "関連する武将", warlords.length ? `<ul class="list">${warlords.map((x) => `<li>${ctx.link("warlord:" + x.rec.id)}<span class="why">（${esc(x.edge.note || (x.dir === "in" ? ctx.model.relLabel(x.edge).replace(/^の/, "") : ""))}）</span>${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
 ${section("battles", "関連する合戦", battles.length ? `<ul class="list">${battles.map((x) => `<li>${ctx.link("battle:" + x.rec.id)}${x.edge.note ? `<span class="why">（${ctx.text(x.edge.note)}）</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
@@ -495,7 +488,7 @@ ${section("stations", "関連する駅", direct.length ? `<ul class="list">${dir
 ${section("timeline", "年表", events.length ? `<ol class="timeline">${events.map((e) => `<li><span class="yr">${esc(e.date_text)}</span><div><p class="ev">${esc(e.title)}${certaintyBadge(e.certainty)}${ctx.cite(e.sources)}</p></div></li>`).join("")}</ol>` : "")}
 ${section("facts", "意外な事実", facts.length ? factList(ctx, facts) : "")}
 ${featureSection(ctx, "castle:" + c.id)}${ctx.sourcesSection(model.collectSources(c).map((s) => s.id))}`;
-    return { path: `castle/${c.id}.html`, html: layout(ctx, { path: `castle/${c.id}.html`, title: `${c.name}の歴史と最寄り駅`, description: summary(model, `${c.name}（${c.address}）の歴史と最寄り駅。`, c.role), article: true, body, breadcrumbs: [[ctx.root + "castles.html", "城"], [null, c.name]], scripts: [ctx.root + "assets/js/minimap.js", ctx.root + "assets/js/visits-button.js"] }) };
+    return { path: `castle/${c.id}.html`, html: layout(ctx, { path: `castle/${c.id}.html`, title: `${c.name}の歴史と最寄り駅`, description: summary(model, `${c.name}（${c.address}）の歴史と最寄り駅。`, c.role), article: true, body, breadcrumbs: [[ctx.root + "castles.html", "城"], [null, c.name]], scripts: [ctx.root + "assets/js/minimap.js"] }) };
   });
 }
 
@@ -544,7 +537,7 @@ export function pageSpots(model) {
   const list = model.list("historical_spots").sort(byKana);
   const body = `<h1>寺社・歴史スポット一覧</h1>
 ${list.length ? `<div class="cards">${list.map((s) => spotCard(ctx, s, null)).join("")}</div>` : emptyNote("出典を確認した史跡の情報を準備中です。")}`;
-  return { path: "spots.html", html: layout(ctx, { path: "spots.html", title: "歴史スポット一覧", description: `駅から訪ねられる戦国時代ゆかりの寺社・石碑・墓所・古戦場${model.list("historical_spots").length}か所を紹介します。`, body, breadcrumbs: [[null, "史跡"]], scripts: ["assets/js/visits-button.js"] }) };
+  return { path: "spots.html", html: layout(ctx, { path: "spots.html", title: "歴史スポット一覧", description: `駅から訪ねられる戦国時代ゆかりの寺社・石碑・墓所・古戦場${model.list("historical_spots").length}か所を紹介します。`, body, breadcrumbs: [[null, "史跡"]] }) };
 }
 
 export function pagesSpot(model) {
@@ -564,7 +557,7 @@ export function pagesSpot(model) {
     ]);
     const body = `
 <header class="page-head"><p class="kicker">${esc(s.kind)}</p><h1>${esc(s.name)}${statusBadge(s, ctx)}</h1></header>
-<section class="block">${info}${mapBox(ctx, "spot-map", [{ lat: s.lat, lng: s.lng, name: s.name, kind: "spot" }])}<p>${gsiLink(s)} <button type="button" class="visit-btn" data-visit-id="${esc(ref)}" data-visit-name="${esc(s.name)}">訪問済みにする</button></p></section>
+<section class="block">${info}${mapBox(ctx, "spot-map", [{ lat: s.lat, lng: s.lng, name: s.name, kind: "spot" }])}<p>${gsiLink(s)}</p></section>
 ${section("background", "歴史的背景", ctx.paras(s.background))}
 ${section("battles", "関連する合戦", battles.length ? `<ul class="list">${battles.map((x) => `<li>${ctx.link("battle:" + x.rec.id)}<span class="tag">${esc(model.relLabel(x.edge).replace(/^[のをに]/, ""))}</span>${x.edge.note ? `<span class="why">${ctx.text(x.edge.note)}</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
 ${section("warlords", "関連する武将", warlords.length ? `<ul class="list">${warlords.map((x) => `<li>${ctx.link("warlord:" + x.rec.id)}${x.edge.note ? `<span class="why">（${ctx.text(x.edge.note)}）</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
@@ -572,7 +565,7 @@ ${section("stations", "関連する駅", stations.length ? `<ul class="list">${s
 ${section("timeline", "年表", events.length ? `<ol class="timeline">${events.map((e) => `<li><span class="yr">${esc(e.date_text)}</span><div><p class="ev">${esc(e.title)}${certaintyBadge(e.certainty)}${ctx.cite(e.sources)}</p></div></li>`).join("")}</ol>` : "")}
 ${section("facts", "意外な事実", facts.length ? factList(ctx, facts) : "")}
 ${featureSection(ctx, "spot:" + s.id)}${ctx.sourcesSection(model.collectSources(s).map((x) => x.id))}`;
-    return { path: `spot/${s.id}.html`, html: layout(ctx, { path: `spot/${s.id}.html`, title: `${s.name}と戦国時代`, description: summary(model, `${s.name}（${s.address}）と戦国時代の関わり。`, s.background), article: true, body, breadcrumbs: [[ctx.root + "spots.html", "史跡"], [null, s.name]], scripts: [ctx.root + "assets/js/minimap.js", ctx.root + "assets/js/visits-button.js"] }) };
+    return { path: `spot/${s.id}.html`, html: layout(ctx, { path: `spot/${s.id}.html`, title: `${s.name}と戦国時代`, description: summary(model, `${s.name}（${s.address}）と戦国時代の関わり。`, s.background), article: true, body, breadcrumbs: [[ctx.root + "spots.html", "史跡"], [null, s.name]], scripts: [ctx.root + "assets/js/minimap.js"] }) };
   });
 }
 
@@ -609,8 +602,7 @@ export function pagesFeature(model) {
 <ol class="stops">${stops.map((s) => `<li><span class="stop-no" aria-hidden="true">${s.n}</span><div><h3>${ctx.link(s.ref)}</h3>
 <p class="meta">降りる駅：${ctx.link(s.station, s.st.name + "駅")}${s.approx ? "（位置はおおよそ）" : `（直線距離で${esc(fmtKm(distanceKm(s.st, s.place)))}）`}　${gsiLink(s.place)}</p>
 <p>${certaintyBadge(s.certainty)}${ctx.text(s.note)}${ctx.cite(s.sources)}</p>
-${s.place.visible_now || s.place.current_state ? `<p class="now"><b>いま見られるもの</b>　${esc(s.place.visible_now || s.place.current_state)}</p>` : ""}
-${s.place.visitable !== false ? `<p><button type="button" class="visit-btn" data-visit-id="${esc(s.ref)}" data-visit-name="${esc(s.place.name)}">訪問済みにする</button></p>` : ""}</div></li>`).join("")}</ol>
+${s.place.visible_now || s.place.current_state ? `<p class="now"><b>いま見られるもの</b>　${esc(s.place.visible_now || s.place.current_state)}</p>` : ""}</div></li>`).join("")}</ol>
 ${f.access_note ? `<p class="note">${esc(f.access_note)}</p>` : ""}`;
     const subject = f.subject && model.get(f.subject);
     const others = model.features().filter((x) => x.id !== f.id).slice(0, 4);
@@ -624,7 +616,7 @@ ${section("stops", "巡る場所", stopHtml)}
 ${groups.map((g, i) => section(`part-${i + 1}`, g.h, ctx.paras(g.ps))).join("\n")}
 ${section("other-features", "ほかの特集", others.length ? `<div class="cards">${others.map((x) => featureCard(ctx, x)).join("")}</div>` : "")}
 ${ctx.sourcesSection(model.collectSources(f).map((s) => s.id))}`;
-    return { path, html: layout(ctx, { path, title: f.title, description: clip(f.lead), article: true, body, breadcrumbs: [[ctx.root + "features.html", "特集"], [null, f.title]], scripts: [ctx.root + "assets/js/minimap.js", ctx.root + "assets/js/visits-button.js"] }) };
+    return { path, html: layout(ctx, { path, title: f.title, description: clip(f.lead), article: true, body, breadcrumbs: [[ctx.root + "features.html", "特集"], [null, f.title]], scripts: [ctx.root + "assets/js/minimap.js"] }) };
   });
 }
 
@@ -649,7 +641,6 @@ export function pageMap(model) {
   <label><input type="checkbox" data-layer="castle" checked> 城</label>
   <label><input type="checkbox" data-layer="spot" checked> 史跡</label>
   <label><input type="checkbox" data-layer="territory" checked> 勢力範囲</label>
-  <label><input type="checkbox" data-layer="visited"> 訪問済みだけ</label>
 </div>
 <div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div>
 <p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
@@ -659,25 +650,6 @@ export function pageMap(model) {
 <li>城の色：その年の城主の勢力（調査済みのものだけ）。灰色は不明</li>
 <li>市町村の境界を戦国時代の境界としては使いません</li></ul></section>`;
   return { path: "map.html", html: layout(ctx, { path: "map.html", title: "戦国時代の勢力図", description: "1467年から1615年まで、年代を切り替えて城主の勢力を見られる地図。駅・城・史跡の場所も表示します。", body, breadcrumbs: [[null, "勢力図"]], scripts: ["assets/js/leaflet-loader.js", "assets/js/map.js"], bodyClass: "map-page" }) };
-}
-
-// ===== 訪問記録 =====
-export function pageVisits(model) {
-  const ctx = makeCtx(model, 0);
-  const body = `<h1>歴史スポット訪問記録</h1>
-<p class="lead">訪ねた城跡・寺社・古戦場などを記録できます。記録はこの端末のブラウザの中（localStorage）だけに保存され、どこにも送信されません。</p>
-<div id="visit-summary" class="visit-summary"></div>
-<section class="block"><h2>路線別の達成率</h2><div id="visit-lines"></div></section>
-<section class="block"><h2>都道府県別の達成率</h2><div id="visit-prefs"></div></section>
-<section class="block"><h2>スポット一覧</h2>
-<div class="filter" role="group" aria-label="絞り込み"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="visited" aria-pressed="false">訪問済み</button><button type="button" data-filter="todo" aria-pressed="false">未訪問</button><button type="button" data-filter="fav" aria-pressed="false">行きたい</button></div>
-<ul id="visit-list" class="visit-list"></ul></section>
-<section class="block"><h2>バックアップ</h2>
-<p>ブラウザのデータを消したり、機種を変えたりすると記録が消えます。ファイルに書き出して保存しておけます。</p>
-<p><button type="button" id="export-btn" class="btn">記録を書き出す（JSON）</button>
-<label class="btn file-btn">記録を読み込む<input type="file" id="import-file" accept="application/json,.json"></label></p>
-<p id="io-msg" class="note" aria-live="polite"></p></section>`;
-  return { path: "visits.html", html: layout(ctx, { path: "visits.html", title: "歴史スポット訪問記録", noindex: true, body, breadcrumbs: [[null, "訪問記録"]], scripts: ["assets/js/visits.js"] }) };
 }
 
 // ===== 検索 =====
@@ -724,11 +696,10 @@ export function pagePrivacy(model) {
   const cfg = siteConfig(model);
   const host = cfg.host_name || (/github\.io/.test(cfg.base_url || "") ? "GitHub Pages（GitHub, Inc.）" : "ホスティング事業者");
   const body = `<h1>プライバシーポリシー</h1>
-<section class="block"><h2>訪問記録</h2><p>訪問済みの印・日付・メモ・「行きたい」は、お使いの端末のブラウザの中（localStorage）だけに保存されます。運営者や外部のサーバーへ送ることはありません。ブラウザのデータを消すと記録も消えます。</p></section>
 <section class="block"><h2>外部サービスへの通信</h2><p>ページを表示すると、次のサービスへ IP アドレス・ブラウザの種類・見ているページなどの情報が送られます。</p><ul>
 <li>サイトの配信：${esc(host)}。配信と安全のために、アクセスの記録が残ることがあります。</li>
 <li>地図の画像：国土地理院（地図のあるページだけ）。地図を表示するために使います。</li>
-${cfg.ga4_id ? `<li>アクセス解析：Google アナリティクス（Google LLC）。見られたページ・流入元・端末の種類・「訪問済み」ボタンや地図を使ったかどうかを、サイトの改善のために調べます。Cookie を使います。訪問記録のメモ・日付や、個人を特定する情報は送りません。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google による情報の利用</a>／<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">計測を止める方法</a></li>` : ""}
+${cfg.ga4_id ? `<li>アクセス解析：Google アナリティクス（Google LLC）。見られたページ・流入元・端末の種類・地図を使ったかどうかを、サイトの改善のために調べます。Cookie を使います。個人を特定する情報は送りません。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google による情報の利用</a>／<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">計測を止める方法</a></li>` : ""}
 </ul>${cfg.ga4_id ? "" : "<p>アクセス解析と広告は、いまは使っていません。使い始めるときは、このページを更新します。</p>"}</section>
 ${cfg.contact_form_url || cfg.report_form_url ? `<section class="block"><h2>お問い合わせ</h2><p>お問い合わせと誤りの報告は、外部のフォームで受け付けます。送られた内容は、返信と記事の修正のためだけに使います。</p>${cfg.contact_form_url ? `<p><a class="ext" href="${esc(cfg.contact_form_url)}" target="_blank" rel="noopener">お問い合わせフォーム</a></p>` : ""}</section>` : ""}
 <p class="note">最終更新：${esc(cfg.privacy_updated || "")}</p>`;

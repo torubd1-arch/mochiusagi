@@ -97,7 +97,7 @@ test("能力値のレーダーチャート（複数作品を重ねる）と外�
   assert.ok(h2.includes('id="game"'));
 });
 
-test("検索・地図・訪問記録のデータ", () => {
+test("検索・地図のデータ", () => {
   const dir = out();
   buildSite({ root: ROOT, dataDir: FIXTURE, outDir: dir, quiet: true });
   const idx = JSON.parse(read(dir, "data/search-index.json"));
@@ -107,10 +107,7 @@ test("検索・地図・訪問記録のデータ", () => {
   const map = JSON.parse(read(dir, "data/map.json"));
   assert.equal(map.castles[0].holders[0].faction, "mihon-ke");
   assert.equal(map.territories[0].certainty, "estimated");
-  const vt = JSON.parse(read(dir, "data/visit-targets.json"));
-  const jo = vt.targets.find((t) => t.id === "castle:mihon-jo");
-  assert.deepEqual(jo.lines, ["line:mihon"]);
-  assert.equal(jo.pref, "兵庫県");
+  assert.ok(!fs.existsSync(path.join(dir, "visits.html")) && !read(dir, "index.html").includes("訪問"), "閲覧専用：訪問記録は置かない");
   assert.ok(fs.existsSync(path.join(dir, "sitemap.xml")));
 });
 

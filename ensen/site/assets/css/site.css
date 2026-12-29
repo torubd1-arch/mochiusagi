@@ -118,9 +118,6 @@ button { font: inherit; }
 .crest { flex-shrink: 0; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--serif); font-size: 1.3rem; border: 2px solid var(--gold); }
 .castle-card { border-top: 3px solid var(--green); }
 .spot-card { border-top: 3px solid var(--gold); }
-.visit-btn { background: #fff; border: 1px solid var(--green); color: var(--green); border-radius: 18px; padding: 6px 12px; min-height: 36px; cursor: pointer; font-size: .85rem; }
-.visit-btn.is-visited { background: var(--green); color: #fff; }
-.visit-btn.is-visited::before { content: "✓ "; }
 
 /* 情報表 */
 .info { margin: 0 0 12px; border-top: 1px solid var(--line); }
@@ -149,7 +146,6 @@ button { font: inherit; }
 .line-card .nm { font-family: var(--serif); font-size: 1.15rem; font-weight: 700; }
 .line-card .ct { font-size: .85rem; color: var(--ink-2); align-self: end; }
 .fact-slot .fact { background: var(--card); }
-.visits-teaser { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
 
 /* ===== 路線図 ===== */
 .line-title { border-left: 10px solid var(--lc, var(--red)); padding-left: 10px; }
@@ -244,30 +240,6 @@ button { font: inherit; }
 .pin-num { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 700; font-size: 12px; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .4); }
 .leaflet-popup-content { font-family: var(--sans); }
 
-/* ===== 訪問記録 ===== */
-.visit-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.visit-summary .vs { background: var(--card); border: 1px solid var(--line); border-radius: 6px; text-align: center; padding: 10px 4px; }
-.vs .num { display: block; font-family: var(--serif); font-size: 1.6rem; font-weight: 700; color: var(--green); }
-.vs .lbl { font-size: .78rem; }
-.rate { margin: 8px 0; }
-.rate .bar { height: 12px; background: var(--paper-2); border-radius: 6px; overflow: hidden; }
-.rate .bar span { display: block; height: 100%; background: var(--green); }
-.rate p { margin: 0 0 2px; display: flex; justify-content: space-between; font-size: .9rem; }
-.filter { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
-.filter button { padding: 6px 12px; min-height: 38px; border: 1px solid var(--ink); background: var(--card); border-radius: 18px; cursor: pointer; }
-.filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-.visit-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-.visit-item { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
-.visit-item.is-visited { border-left: 6px solid var(--green); }
-.visit-item .vi-head { display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap; }
-.visit-item .vi-name { font-weight: 700; font-family: var(--serif); }
-.visit-item .vi-controls { display: grid; gap: 6px; margin-top: 6px; grid-template-columns: 1fr; }
-@media (min-width: 600px) { .visit-item .vi-controls { grid-template-columns: auto auto 1fr; align-items: center; } }
-.visit-item input[type=date], .visit-item textarea { font: inherit; font-size: 16px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; background: #fff; width: 100%; }
-.visit-item textarea { min-height: 2.6em; resize: vertical; }
-.fav-btn { background: #fff; border: 1px solid var(--gold); color: var(--gold); border-radius: 18px; padding: 6px 12px; min-height: 36px; cursor: pointer; font-size: .85rem; }
-.fav-btn.is-fav { background: var(--gold); color: #fff; }
-
 /* ===== 検索 ===== */
 .result-group { margin: 18px 0; }
 .result-group h2 { font-size: 1.1rem; }
@@ -293,7 +265,7 @@ mark { background: #ffe39a; color: inherit; padding: 0 1px; }
   .route-stop .dot { left: 9px; }
   .toc { top: 92px; }
 }
-@media print { .site-header, .site-footer, .toc, .visit-btn { display: none; } body { background: #fff; } }
+@media print { .site-header, .site-footer, .toc { display: none; } body { background: #fff; } }
 
 .fold summary { cursor: pointer; padding: 10px 0; color: var(--red); font-weight: 700; min-height: 44px; }
 .report { margin-top: 28px; text-align: right; font-size: .9rem; }

@@ -62,22 +62,6 @@ function mapData(model) {
   };
 }
 
-function visitTargets(model) {
-  const prefs = (model.db.meta.prefectures || []).map((p) => p.name);
-  const out = [];
-  const lineOfPlace = (ref) => {
-    const set = new Set();
-    for (const x of model.stationsDirect(ref)) for (const l of model.get(x.other).lines) set.add(l);
-    return [...set];
-  };
-  for (const c of model.list("castles")) out.push({ id: "castle:" + c.id, name: c.name, kind: "城", url: pathOf("castle:" + c.id), lat: c.lat, lng: c.lng, lines: lineOfPlace("castle:" + c.id), pref: prefs.find((p) => c.address.startsWith(p)) || "" });
-  for (const s of model.list("historical_spots")) {
-    if (s.visitable === false) continue;
-    out.push({ id: "spot:" + s.id, name: s.name, kind: s.kind, url: pathOf("spot:" + s.id), lat: s.lat, lng: s.lng, lines: lineOfPlace("spot:" + s.id), pref: prefs.find((p) => s.address.startsWith(p)) || "" });
-  }
-  return { targets: out, lines: model.list("railway_lines").map((l) => ({ id: "line:" + l.id, name: l.company + " " + l.name })) };
-}
-
 // 個別ページの更新日（データの updated）。駅は記事の更新日も見る
 function lastUpdated(model, file) {
   const m = file.match(/^(station|line|warlord|castle|battle|spot|feature)\/(.+)\.html$/);
@@ -111,7 +95,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
     ...P.pageFeatures(model), ...P.pagesFeature(model),
-    P.pageMap(model), P.pageVisits(model), P.pageSearch(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
+    P.pageMap(model), P.pageSearch(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
   ];
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
@@ -128,7 +112,6 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   };
   json("search-index.json", searchIndex(model));
   json("map.json", mapData(model));
-  json("visit-targets.json", visitTargets(model));
   json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: f.body.replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1").replace(/\{\{[^}]*\}\}/g, ""), url: `facts.html#fact-${f.id}` })));
 
   // サイトマップ（公開版だけ）
