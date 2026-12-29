@@ -1,7 +1,7 @@
 {
   "id": "keihan-kozenji",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-kozenji",
   "catchcopy": "蓮如が畿内布教の足がかりにした寺",
   "body": [
@@ -28,10 +28,10 @@
     },
     {
       "h": "移り続けた寺",
-      "p": "寺は天文3年（1534）の火災で焼け、慶長年間に戻るまで各地を移ったとされます。",
+      "p": "寺は天文3年（1534）の火災のあと、淀川の対岸の鳥飼や、河内の大場などに移っていました。慶長年間に出口へ戻り、再建されました。",
       "sources": [
         {
-          "source": "wp-kozenji-hirakata"
+          "source": "kozenji-enkaku"
         }
       ]
     }

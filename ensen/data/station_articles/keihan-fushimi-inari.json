@@ -1,14 +1,17 @@
 {
   "id": "keihan-fushimi-inari",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-fushimi-inari",
   "catchcopy": "応仁の乱で焼け、秀吉が楼門を建てた",
   "body": [
     {
       "h": "足軽大将の6日間",
-      "p": "応仁の乱では、稲荷山のあたりも戦場になりました。足軽の大将{{warlord:honekawa-doken}}は東軍につき、稲荷の社を拠点に京都をかき乱しました。しかし応仁2年（1468）3月、大軍に囲まれて討たれます。日記に残る活躍は、わずか6日ほどです。",
+      "p": "応仁の乱では、稲荷山も戦場になりました。応仁2年（1468）3月15日、足軽の大将{{warlord:honekawa-doken}}が東軍として山に陣を置き、西軍の食料を運ぶ道を断ちます。しかし6日後の21日、西軍に攻められ、山科へ逃れるところを討たれました。",
       "sources": [
+        {
+          "source": "inari-onin"
+        },
         {
           "source": "wp-honekawa-doken"
         }
@@ -18,6 +21,9 @@
       "h": "すべて焼けた社殿",
       "p": "{{spot:fushimi-inari}}の社殿はこの乱ですべて焼け、明応8年（1499）にようやく再建されました。",
       "sources": [
+        {
+          "source": "inari-onin"
+        },
         {
           "source": "wp-fushimi-inari"
         }

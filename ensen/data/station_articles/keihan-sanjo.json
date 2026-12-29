@@ -1,28 +1,34 @@
 {
   "id": "keihan-sanjo",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-sanjo",
   "catchcopy": "秀吉の橋と、三成の首がさらされた河原",
   "body": [
     {
-      "h": "秀吉の石柱の橋",
-      "p": "駅の西の{{spot:sanjo-ohashi}}は、天正17年（1589）、{{warlord:toyotomi-hideyoshi}}が石の柱を使って造り替えた橋です。小田原の北条氏を攻めると決めた直後のこととされます。当時の石の柱が西詰めに残っています。",
+      "h": "秀吉の大改造",
+      "p": "駅の西の{{spot:sanjo-ohashi}}は、天正18年（1590）、{{warlord:toyotomi-hideyoshi}}の命令で増田長盛が大改造した橋です。このとき本格的な橋になりました。今の橋にも、当時の擬宝珠や石柱が使われているといわれます。",
       "sources": [
         {
-          "source": "wp-sanjo-ohashi"
+          "source": "kyotonavi-sanjo-ohashi"
+        },
+        {
+          "source": "kyoto-hashi-22"
         }
       ]
     },
     {
       "h": "三条河原の悲劇",
-      "p": "橋の下の三条河原は、処刑やさらし首の場所でもありました。文禄4年（1595）には{{warlord:toyotomi-hidetsugu}}の妻子ら39人が処刑され、慶長5年（1600）には関ヶ原で敗れた石田三成の首がさらされました。橋の西に、秀次一族をとむらう{{spot:zuisenji-kyoto}}があります。",
+      "p": "橋の下の三条河原は、処刑やさらし首の場所でもありました。文禄4年（1595）には{{warlord:toyotomi-hidetsugu}}の妻子ら30人あまりが処刑され、慶長5年（1600）には関ヶ原で敗れた石田三成の首がさらされました。橋の西に、秀次一族をとむらう{{spot:zuisenji-kyoto}}があります。",
       "sources": [
         {
-          "source": "wp-sanjo-ohashi"
+          "source": "kyohaku-hidetsugu-2024"
         },
         {
-          "source": "wp-zuisenji"
+          "source": "kyoto-toshi22-takase"
+        },
+        {
+          "source": "wp-sanjo-ohashi"
         }
       ]
     }

@@ -1,14 +1,17 @@
 {
   "id": "keihan-tofukuji",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-tofukuji",
   "catchcopy": "毛利の外交僧・安国寺恵瓊の寺",
   "body": [
     {
       "h": "安国寺恵瓊の寺",
-      "p": "駅の南東約600mに{{spot:tofukuji}}があります。毛利氏の外交を担った僧{{warlord:ankokuji-ekei}}は、若いころこの寺で学び、のちに住持にもなりました。慶長4年（1599）には塔頭の退耕庵を再興しています。",
+      "p": "駅の南東約600mに{{spot:tofukuji}}があります。毛利氏の外交を担った僧{{warlord:ankokuji-ekei}}は、若いころこの寺で学び、のちに住持にもなりました。応仁の乱で荒れた塔頭の退耕庵を、慶長年間に再興しています。",
       "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        },
         {
           "source": "wp-ankokuji-ekei"
         },
@@ -18,8 +21,18 @@
       ]
     },
     {
+      "h": "関ヶ原の密談が伝わる茶室",
+      "p": "退耕庵には、恵瓊が石田三成や宇喜多秀家らと関ヶ原の戦いのはかりごとをしたと伝わる茶室「作夢軒」があります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        }
+      ]
+    },
+    {
       "h": "関ヶ原で敗れた僧",
-      "p": "翌年の関ヶ原の戦いで恵瓊は西軍につき、敗れて六条河原で処刑されました。",
+      "p": "慶長5年（1600）の関ヶ原の戦いで恵瓊は西軍につき、敗れて六条河原で処刑されました。",
       "sources": [
         {
           "source": "wp-ankokuji-ekei"

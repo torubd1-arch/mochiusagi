@@ -1,7 +1,7 @@
 {
   "id": "kenninji",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "建仁寺",
   "kana": "けんにんじ",
   "kind": "寺院",
@@ -13,14 +13,23 @@
       "p": "応仁の乱などでたびたび焼け、天文年間の大火でも塔頭や法堂を失った。慶長4年（1599）、安国寺恵瓊が安芸の安国寺から方丈を移し、復興が始まった。",
       "sources": [
         {
-          "source": "wp-kenninji"
+          "source": "kenninji-know"
+        },
+        {
+          "source": "kenninji-around"
         }
       ]
     }
   ],
   "visible_now": "方丈（重要文化財）",
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "notes": "座標は Wikipedia の記事による。",
   "sources": [
+    {
+      "source": "kenninji-know"
+    },
+    {
+      "source": "kenninji-around"
+    },
     {
       "source": "wp-kenninji"
     }

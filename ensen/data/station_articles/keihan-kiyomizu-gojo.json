@@ -1,28 +1,28 @@
 {
   "id": "keihan-kiyomizu-gojo",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-kiyomizu-gojo",
   "catchcopy": "秀吉が大仏のために動かした橋",
   "body": [
     {
       "h": "秀吉が動かした橋",
-      "p": "駅のそばの{{spot:gojo-ohashi}}は、天正18年（1590）に{{warlord:toyotomi-hideyoshi}}が今の場所へ移した橋です。もとの橋は、北の松原橋の位置にありました。大仏へお参りしやすくするためだったとされます。",
+      "p": "駅のそばの{{spot:gojo-ohashi}}は、{{warlord:toyotomi-hideyoshi}}が大仏殿を建てるときに、今の場所へ架け替えさせた橋です。もとの五条の橋は、北の松原通にありました。",
       "sources": [
         {
-          "source": "wp-gojo-ohashi"
+          "source": "kyotonavi-gojo-ohashi"
         }
       ]
     },
     {
       "h": "大仏への道",
-      "p": "その大仏があった{{spot:hokoji}}は、駅の南東約600mです。橋を移す4年前の天正14年（1586）に、秀吉が計画した寺です。",
+      "p": "その大仏があった{{spot:hokoji}}は、駅の南東約600mです。天正14年（1586）に、秀吉が奈良の大仏に負けない大仏をめざして計画した寺です。",
       "sources": [
         {
           "source": "bunka-hokoji"
         },
         {
-          "source": "wp-gojo-ohashi"
+          "source": "kyoto-toshi19-daibutsu"
         }
       ]
     }

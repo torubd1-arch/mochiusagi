@@ -1,7 +1,7 @@
 {
   "id": "fushimi-inari",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "伏見稲荷大社",
   "kana": "ふしみいなりたいしゃ",
   "kind": "神社",
@@ -12,6 +12,9 @@
     {
       "p": "応仁の乱で社殿がすべて焼け、明応8年（1499）に再建された。",
       "sources": [
+        {
+          "source": "inari-onin"
+        },
         {
           "source": "wp-fushimi-inari"
         }
@@ -33,6 +36,9 @@
   "visible_now": "楼門（豊臣秀吉の寄進と伝わる、重要文化財）",
   "notes": "座標は Wikipedia の記事による。",
   "sources": [
+    {
+      "source": "inari-onin"
+    },
     {
       "source": "kyoto-inari-map"
     },

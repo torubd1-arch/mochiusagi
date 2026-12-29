@@ -1,7 +1,7 @@
 {
   "id": "keihan-noe",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-noe",
   "catchcopy": "三好政長の榎並城と、大坂冬の陣の今福",
   "body": [
@@ -35,7 +35,10 @@
       "p": "駅の南東約1kmの今福では、慶長19年（1614）の{{battle:osaka-fuyu}}で{{battle:imafuku}}がありました。豊臣方が堤の上に築いた柵を佐竹義宣の軍が奪い、木村重成と後藤基次が反撃しました。",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
+        },
+        {
+          "source": "osaka-joto-shigino"
         }
       ]
     }

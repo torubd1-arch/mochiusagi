@@ -1,7 +1,7 @@
 {
   "id": "odoi-rozanji",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "御土居（廬山寺）",
   "kana": "おどい",
   "kind": "その他",
@@ -21,8 +21,11 @@
       ]
     },
     {
-      "p": "御土居は全長約22.5km。外側の堀とあわせ、街道が通る「口」を設けた。",
+      "p": "御土居は天正19年（1591）に、敵を防ぐ土塁と、鴨川の水を防ぐ堤を兼ねて築かれた。全長は約22.5km。",
       "sources": [
+        {
+          "source": "rozanji-odoi"
+        },
         {
           "source": "wp-odoi"
         }
@@ -34,6 +37,9 @@
   "sources": [
     {
       "source": "kyoto-odoi-map"
+    },
+    {
+      "source": "rozanji-odoi"
     },
     {
       "source": "wp-rozanji"

@@ -1,27 +1,30 @@
 {
   "id": "keihan-jingu-marutamachi",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-jingu-marutamachi",
   "catchcopy": "秀吉が京都を囲んだ土塁の跡",
   "body": [
     {
       "h": "京都を囲んだ土塁",
-      "p": "駅の北西約800m、鴨川の向こうの廬山寺に、{{spot:odoi-rozanji}}が残ります。{{warlord:toyotomi-hideyoshi}}が京都のまちを囲むように築いた、全長約22.5kmの土塁の一部です。",
+      "p": "駅の北西約800m、鴨川の向こうの廬山寺に、{{spot:odoi-rozanji}}が残ります。天正19年（1591）、{{warlord:toyotomi-hideyoshi}}が京都のまちを囲むように築いた、全長約22.5kmの土塁の一部です。敵を防ぐだけでなく、鴨川の水を防ぐ堤の役目もありました。",
       "sources": [
         {
           "source": "kyoto-odoi-map"
         },
         {
-          "source": "wp-odoi"
+          "source": "rozanji-odoi"
         }
       ]
     },
     {
-      "h": "光秀が守った寺",
-      "p": "廬山寺はもと別の場所にあり、秀吉が寺を集めて寺町をつくったときに今の場所へ移りました。元亀2年（1571）の信長の比叡山焼き討ちのときには、{{warlord:akechi-mitsuhide}}のはからいで被害を免れたと伝えられます。",
+      "h": "焼き討ちを免れた寺",
+      "p": "廬山寺はもと別の場所にあり、天正年間に今の場所へ移りました。元亀2年（1571）の信長の比叡山焼き討ちのときは、正親町天皇が出した文書（女房奉書）によって被害を免れたと寺は伝えます。{{warlord:akechi-mitsuhide}}のはからいがあったともいわれます。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "rozanji-ryakushi"
+        },
         {
           "source": "wp-rozanji"
         }

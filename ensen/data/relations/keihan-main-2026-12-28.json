@@ -199,7 +199,7 @@
       "type": "fought",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
         }
       ],
       "note": "駅の南東約1kmの今福で戦いがあった"
@@ -210,7 +210,7 @@
       "type": "other",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
         }
       ],
       "note": "大坂冬の陣の戦いの一つ"
@@ -255,10 +255,10 @@
       "type": "rebuilt",
       "sources": [
         {
-          "source": "wp-katano-jinja"
+          "source": "katano-jinja-yuisho"
         }
       ],
-      "note": "大坂城の鬼門を守る社として復興したとされる"
+      "note": "大坂城の鬼門を守る社に定めたと伝える"
     },
     {
       "from": "warlord:toyotomi-hideyori",
@@ -266,7 +266,7 @@
       "type": "rebuilt",
       "sources": [
         {
-          "source": "wp-katano-jinja"
+          "source": "katano-jinja-yuisho"
         }
       ],
       "note": "慶長7年（1602）に本殿などを再建"
@@ -398,10 +398,10 @@
       "type": "defended",
       "sources": [
         {
-          "source": "wp-torii-mototada"
+          "source": "kyoto-arc-kouza354"
         }
       ],
-      "note": "慶長5年（1600）に籠城し討ち死に"
+      "note": "慶長5年（1600）に守ったが落城し、命を落とした"
     },
     {
       "from": "battle:fushimi-castle",
@@ -412,7 +412,7 @@
           "source": "kyoto-shigetsu-011"
         },
         {
-          "source": "wp-fushimi-battle"
+          "source": "kyoto-arc-kouza354"
         }
       ],
       "note": "慶長5年（1600）8月1日に落城"
@@ -423,7 +423,7 @@
       "type": "rebuilt",
       "sources": [
         {
-          "source": "wp-gokonomiya"
+          "source": "kyotonavi-gokonomiya"
         }
       ],
       "note": "慶長10年（1605）に元の場所へ戻し、本殿を建てた"
@@ -434,7 +434,7 @@
       "type": "other",
       "sources": [
         {
-          "source": "wp-honekawa-doken"
+          "source": "inari-onin"
         }
       ],
       "note": "応仁2年（1468）、稲荷山の一帯を拠点にした"
@@ -468,7 +468,7 @@
       "type": "rebuilt",
       "sources": [
         {
-          "source": "wp-kenninji"
+          "source": "kenninji-know"
         }
       ],
       "note": "慶長4年（1599）に方丈を移した"
@@ -512,7 +512,7 @@
       "type": "built",
       "sources": [
         {
-          "source": "wp-mimizuka"
+          "source": "kyoto-ishibumi-mimizuka"
         }
       ],
       "note": "慶長2年（1597）に築かせた"
@@ -534,10 +534,10 @@
       "type": "other",
       "sources": [
         {
-          "source": "wp-gojo-ohashi"
+          "source": "kyotonavi-gojo-ohashi"
         }
       ],
-      "note": "天正18年（1590）、今の位置へ移して造り替えた"
+      "note": "大仏殿を建てるとき、今の位置へ架け替えさせた"
     },
     {
       "from": "warlord:toyotomi-hideyoshi",
@@ -545,10 +545,10 @@
       "type": "other",
       "sources": [
         {
-          "source": "wp-sanjo-ohashi"
+          "source": "kyotonavi-sanjo-ohashi"
         }
       ],
-      "note": "石柱の橋に造り替えた"
+      "note": "天正18年（1590）に大改造させた"
     },
     {
       "from": "warlord:toyotomi-hidetsugu",
@@ -556,10 +556,10 @@
       "type": "other",
       "sources": [
         {
-          "source": "wp-sanjo-ohashi"
+          "source": "kyohaku-hidetsugu-2024"
         }
       ],
-      "note": "首がさらされ、妻子らが処刑された"
+      "note": "妻子らが三条河原で処刑された"
     },
     {
       "from": "warlord:toyotomi-hideyoshi",

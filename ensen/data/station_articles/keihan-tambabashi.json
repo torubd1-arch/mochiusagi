@@ -1,7 +1,7 @@
 {
   "id": "keihan-tambabashi",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-tambabashi",
   "catchcopy": "秀吉が世を去り、鳥居元忠が散った伏見城",
   "body": [
@@ -13,19 +13,25 @@
           "source": "kyoto-shigetsu-011"
         },
         {
-          "source": "wp-fushimi-jo"
+          "source": "kyoto-toshi20-fushimi"
         }
       ]
     },
     {
       "h": "鳥居元忠の籠城",
-      "p": "慶長5年（1600）、{{warlord:tokugawa-ieyasu}}は会津へ出陣するとき、城を{{warlord:torii-mototada}}に預けました。石田三成らが挙兵すると西軍の大軍が押し寄せ、元忠らは13日ほど戦って討ち死にしました（{{battle:fushimi-castle}}）。",
+      "p": "慶長5年（1600）、{{warlord:tokugawa-ieyasu}}が会津へ出陣したあと、城は{{warlord:torii-mototada}}が守りました。石田三成らが挙兵すると西軍の大軍が押し寄せ、元忠らは13日ほど戦って命を落とします（{{battle:fushimi-castle}}）。京都の養源院には、元忠らが自害した廊下の板と伝わる「血天井」があります。",
       "sources": [
         {
-          "source": "wp-torii-mototada"
+          "source": "kyoto-arc-kouza354"
         },
         {
-          "source": "wp-fushimi-battle"
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
+          "source": "kyotonavi-yogenin"
+        },
+        {
+          "source": "wp-torii-mototada"
         }
       ]
     },
@@ -40,7 +46,7 @@
           "source": "kyoto-arc-kouza247"
         },
         {
-          "source": "wp-fushimi-jo"
+          "source": "kyoto-toshi20-fushimi"
         }
       ]
     }

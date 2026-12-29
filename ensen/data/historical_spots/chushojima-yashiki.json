@@ -1,7 +1,7 @@
 {
   "id": "chushojima-yashiki",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "中書島（脇坂安治の屋敷跡）",
   "kana": "ちゅうしょじま",
   "kind": "その他",
@@ -15,10 +15,11 @@
         {
           "source": "wp-chushojima"
         }
-      ]
+      ],
+      "certainty": "tradition"
     }
   ],
-  "notes": "出典が Wikipedia だけ。座標は国土地理院の住所検索（東柳町）による代表点。",
+  "notes": "地名の由来を裏付ける公的な資料は見つからず、出典は Wikipedia だけ。伝承として扱う。座標は国土地理院の住所検索（東柳町）による代表点。",
   "sources": [
     {
       "source": "wp-chushojima"

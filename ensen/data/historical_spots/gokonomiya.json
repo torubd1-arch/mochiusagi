@@ -1,7 +1,7 @@
 {
   "id": "gokonomiya",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "御香宮神社",
   "kana": "ごこうのみやじんじゃ",
   "kind": "神社",
@@ -10,26 +10,38 @@
   "lng": 135.7675,
   "background": [
     {
-      "p": "豊臣秀吉が伏見城を築くとき、城の鬼門を守る神として大亀谷に移した。慶長10年（1605）、徳川家康が元の場所に戻し、本殿を建てた。",
+      "p": "文禄年間、豊臣秀吉が伏見城に移し、鬼門を守る神とした。慶長10年（1605）、徳川家康が元の場所に戻し、今の本殿を建てた。",
       "sources": [
         {
-          "source": "wp-gokonomiya"
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
         }
       ]
     },
     {
-      "p": "表門は、元和8年（1622）に徳川頼房が寄進した伏見城の大手門と伝えられる。",
+      "p": "表門は、伏見城の大手門を移したものと伝えられる。",
       "certainty": "tradition",
       "sources": [
         {
-          "source": "wp-gokonomiya"
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
         }
       ]
     }
   ],
   "visible_now": "本殿・表門（どちらも重要文化財）",
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "notes": "表門は元和8年（1622）に徳川頼房が寄進したともいう（Wikipedia）。座標も同記事による。",
   "sources": [
+    {
+      "source": "kyotonavi-gokonomiya"
+    },
+    {
+      "source": "bunka-gokonomiya"
+    },
     {
       "source": "wp-gokonomiya"
     }

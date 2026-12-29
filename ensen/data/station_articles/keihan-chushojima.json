@@ -1,23 +1,27 @@
 {
   "id": "keihan-chushojima",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-chushojima",
   "catchcopy": "武将・脇坂安治の屋敷が、地名になった島",
   "body": [
     {
       "h": "武将の役職が地名に",
-      "p": "川に囲まれたこの島に、文禄年間、{{warlord:toyotomi-hideyoshi}}の家臣の脇坂安治が屋敷を建てました（{{spot:chushojima-yashiki}}）。安治の役職「中務少輔」を中国風に呼ぶと「中書」になるため、中書島の名が生まれたとされます。",
+      "p": "川に囲まれたこの島に、文禄年間、{{warlord:toyotomi-hideyoshi}}の家臣の脇坂安治が屋敷を建てたと伝えます（{{spot:chushojima-yashiki}}）。安治の役職「中務少輔」を中国風に呼ぶと「中書」になるため、中書島の名が生まれたとされます。",
       "sources": [
         {
           "source": "wp-chushojima"
         }
-      ]
+      ],
+      "certainty": "tradition"
     },
     {
       "h": "秀吉が変えた川の流れ",
       "p": "秀吉は伏見に城を築くと、宇治川の流れを変えて城下に引き入れ、大坂と結ぶ港を造りました。はじめの伏見城である{{castle:shigetsu}}は、駅の東約1kmの丘にありました。",
       "sources": [
+        {
+          "source": "kyoto-toshi20-fushimi"
+        },
         {
           "source": "wp-fushimi-jo"
         }

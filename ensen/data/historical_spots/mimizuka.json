@@ -1,7 +1,7 @@
 {
   "id": "mimizuka",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "耳塚（鼻塚）",
   "kana": "みみづか",
   "kind": "墓所",
@@ -10,10 +10,13 @@
   "lng": 135.770317,
   "background": [
     {
-      "p": "慶長2年（1597）、豊臣秀吉の朝鮮出兵で討たれた朝鮮・明の人びとの、そぎ取られた鼻や耳を埋めた塚。大仏の門前に築かれた。",
+      "p": "豊臣秀吉の朝鮮出兵で、武将たちは戦功の証として朝鮮の兵や民の鼻や耳を切り取り、日本へ送った。それを慶長2年（1597）に大仏の門前に埋めて供養した塚。はじめは「鼻塚」と呼ばれた。",
       "sources": [
         {
-          "source": "wp-mimizuka"
+          "source": "kyoto-ishibumi-mimizuka"
+        },
+        {
+          "source": "kyoto-toshi19-daibutsu"
         }
       ]
     },
@@ -29,6 +32,12 @@
   "visible_now": "塚と五輪塔",
   "notes": "座標は Wikipedia の記事による。",
   "sources": [
+    {
+      "source": "kyoto-ishibumi-mimizuka"
+    },
+    {
+      "source": "kyoto-toshi19-daibutsu"
+    },
     {
       "source": "bunka-hokoji"
     },

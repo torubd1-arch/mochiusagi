@@ -1,7 +1,7 @@
 {
   "id": "imafuku",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "今福の戦い",
   "kana": "いまふくのたたかい",
   "start": "慶長19年（1614）11月26日",
@@ -26,36 +26,45 @@
   ],
   "background": [
     {
-      "p": "大坂冬の陣の戦いの一つ。大和川の北の今福村で、豊臣方は堤の上に4重の柵を築いて守っていた。徳川家康は今福と、川の南の鴫野の柵を奪うよう命じた。",
+      "p": "大坂冬の陣の戦いの一つ。今福や鴫野のあたりは川と水田の多い湿地で、戦いの場は旧大和川の堤の上にかぎられた。豊臣方は堤に柵を設けて守っていた。",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
+        },
+        {
+          "source": "osaka-joto-shigino"
         }
       ]
     }
   ],
   "course": [
     {
-      "p": "夜明けに佐竹義宣の軍が攻め、柵をすべて奪った。豊臣方は木村重成が反撃し、秀頼の命令で後藤基次も駆けつけて佐竹軍を押し戻した。",
+      "p": "夜明け前に佐竹義宣が1,500人を率いて攻め、柵をすべて奪った。豊臣方は木村重成が反撃し、後藤基次も大坂城から駆けつけて佐竹軍を押し戻した。",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
         }
       ]
     }
   ],
   "result": [
     {
-      "p": "佐竹義宣が対岸の上杉景勝に助けを求め、上杉軍などが川の中州から銃撃したため、豊臣方は引き上げた。",
+      "p": "上杉景勝が佐竹軍を助けに来て激しい銃撃戦となり、後藤基次らは大坂城へ引き上げた。",
       "sources": [
         {
-          "source": "wp-imafuku-battle"
+          "source": "osaka-joto-fuyunojin"
         }
       ]
     }
   ],
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。同じ日に南岸で鴫野の戦いがあった。",
+  "notes": "同じ日に川の南の鴫野でも戦いがあった。矢野正倫・飯田家貞の名は Wikipedia による。",
   "sources": [
+    {
+      "source": "osaka-joto-fuyunojin"
+    },
+    {
+      "source": "osaka-joto-shigino"
+    },
     {
       "source": "wp-imafuku-battle"
     }

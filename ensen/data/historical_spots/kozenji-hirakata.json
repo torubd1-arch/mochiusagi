@@ -1,7 +1,7 @@
 {
   "id": "kozenji-hirakata",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "光善寺（出口御坊）",
   "kana": "こうぜんじ",
   "kind": "寺院",
@@ -21,10 +21,10 @@
       ]
     },
     {
-      "p": "天文3年（1534）に火災で焼け、慶長年間に再建されるまで各地を移ったとされる。",
+      "p": "天文3年（1534）の火災のあと、一時は淀川の対岸の鳥飼や、河内の大場などに移っていた。慶長年間に出口へ戻り、再建された。",
       "sources": [
         {
-          "source": "wp-kozenji-hirakata"
+          "source": "kozenji-enkaku"
         }
       ]
     }
@@ -33,6 +33,9 @@
   "sources": [
     {
       "source": "hirakata-nakaburi"
+    },
+    {
+      "source": "kozenji-enkaku"
     },
     {
       "source": "wp-kozenji-hirakata"

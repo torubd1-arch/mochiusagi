@@ -1,7 +1,7 @@
 {
   "id": "ankokuji-ekei",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "安国寺恵瓊",
   "kana": "あんこくじえけい",
   "died": "慶長5年（1600）10月1日",
@@ -15,13 +15,13 @@
       ]
     },
     {
-      "p": "慶長4年（1599）、東福寺の退耕庵を再興し、安芸の安国寺から方丈を移して建仁寺の復興も始めた。",
+      "p": "慶長年間に東福寺の退耕庵を再興し、慶長4年（1599）には安芸の安国寺から方丈を移して建仁寺の復興を始めた。",
       "sources": [
         {
-          "source": "wp-tofukuji"
+          "source": "kyotonavi-taikoan"
         },
         {
-          "source": "wp-kenninji"
+          "source": "kenninji-know"
         }
       ]
     },
@@ -36,13 +36,13 @@
   ],
   "sources": [
     {
+      "source": "kyotonavi-taikoan"
+    },
+    {
+      "source": "kenninji-know"
+    },
+    {
       "source": "wp-ankokuji-ekei"
-    },
-    {
-      "source": "wp-tofukuji"
-    },
-    {
-      "source": "wp-kenninji"
     }
   ]
 }

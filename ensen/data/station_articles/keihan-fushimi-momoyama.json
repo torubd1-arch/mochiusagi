@@ -1,7 +1,7 @@
 {
   "id": "keihan-fushimi-momoyama",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-fushimi-momoyama",
   "catchcopy": "地震で倒れた、秀吉の最初の伏見城",
   "body": [
@@ -29,7 +29,10 @@
       "certainty": "tradition",
       "sources": [
         {
-          "source": "wp-gokonomiya"
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
         }
       ]
     }

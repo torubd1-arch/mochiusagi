@@ -1,7 +1,7 @@
 {
   "id": "tofukuji",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "東福寺",
   "kana": "とうふくじ",
   "kind": "寺院",
@@ -18,7 +18,27 @@
       ]
     },
     {
-      "p": "塔頭の退耕庵は、慶長4年（1599）に安国寺恵瓊が再興した。南明院は、秀吉の妹で徳川家康の正室になった朝日姫の菩提寺。",
+      "p": "塔頭の退耕庵は、応仁の乱で荒れたあと、慶長年間に安国寺恵瓊が再興した。",
+      "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        },
+        {
+          "source": "wp-tofukuji"
+        }
+      ]
+    },
+    {
+      "p": "退耕庵の茶室「作夢軒」では、恵瓊・石田三成・宇喜多秀家らが関ヶ原の戦いのはかりごとをしたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        }
+      ]
+    },
+    {
+      "p": "塔頭の南明院は、秀吉の妹で徳川家康の正室になった朝日姫の菩提寺。",
       "sources": [
         {
           "source": "wp-tofukuji"
@@ -27,8 +47,11 @@
     }
   ],
   "visible_now": "三門（室町時代、国宝）",
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "notes": "秀吉の再興と南明院の話は Wikipedia だけによる。座標も同記事による。",
   "sources": [
+    {
+      "source": "kyotonavi-taikoan"
+    },
     {
       "source": "wp-tofukuji"
     }

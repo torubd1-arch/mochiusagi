@@ -1,7 +1,7 @@
 {
   "id": "fushimi-castle",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "伏見城の戦い",
   "kana": "ふしみじょうのたたかい",
   "start": "慶長5年（1600）7月18日",
@@ -26,8 +26,11 @@
   ],
   "background": [
     {
-      "p": "徳川家康は会津の上杉景勝を討つために出陣し、伏見城を鳥居元忠に預けた。その留守に石田三成らが挙兵した。",
+      "p": "慶長5年（1600）6月、徳川家康は上杉氏を攻めるため会津へ向かい、伏見城を鳥居元忠が守った。そのすきに石田三成らの西軍が挙兵した。",
       "sources": [
+        {
+          "source": "kyoto-arc-kouza354"
+        },
         {
           "source": "wp-torii-mototada"
         }
@@ -46,13 +49,16 @@
   ],
   "result": [
     {
-      "p": "8月1日に城は焼け落ち、元忠は討ち死にした。",
+      "p": "8月1日に城は落ち、元忠らは命を落とした。元忠は城内や近くの武家屋敷に火をつけ、西軍が攻め込んだときにも城や城下町が焼けたとされる。",
       "sources": [
         {
-          "source": "wp-fushimi-battle"
+          "source": "kyoto-arc-kouza354"
         },
         {
-          "source": "wp-torii-mototada"
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
+          "source": "wp-fushimi-battle"
         }
       ]
     }
@@ -66,9 +72,30 @@
           "source": "wp-fushimi-battle"
         }
       ]
+    },
+    {
+      "p": "元忠らが自害した廊下の板は、京都の養源院の天井（血天井）に使われたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-yogenin"
+        },
+        {
+          "source": "kyoto-toshi20-fushimi"
+        }
+      ]
     }
   ],
   "sources": [
+    {
+      "source": "kyoto-arc-kouza354"
+    },
+    {
+      "source": "kyoto-toshi20-fushimi"
+    },
+    {
+      "source": "kyotonavi-yogenin"
+    },
     {
       "source": "kyoto-shigetsu-011"
     },
@@ -78,5 +105,6 @@
     {
       "source": "wp-torii-mototada"
     }
-  ]
+  ],
+  "notes": "兵数と日数、参加した武将の名は Wikipedia による。元忠の最期は、討ち死にとする資料と自害とする資料がある。"
 }

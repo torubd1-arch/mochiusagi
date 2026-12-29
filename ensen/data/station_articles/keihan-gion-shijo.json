@@ -1,7 +1,7 @@
 {
   "id": "keihan-gion-shijo",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "station": "station:keihan-gion-shijo",
   "catchcopy": "安国寺恵瓊が復興させた禅寺",
   "body": [
@@ -10,7 +10,10 @@
       "p": "駅の南東約300mの{{spot:kenninji}}は、応仁の乱や天文年間の大火などで、たびたび焼けた禅寺です。",
       "sources": [
         {
-          "source": "wp-kenninji"
+          "source": "kenninji-know"
+        },
+        {
+          "source": "kenninji-around"
         }
       ]
     },
@@ -19,7 +22,10 @@
       "p": "慶長4年（1599）、{{warlord:ankokuji-ekei}}が安芸（広島県）の安国寺から方丈を移し、寺の復興が始まりました。方丈は今も本堂として使われる重要文化財です。恵瓊は翌年、関ヶ原の戦いで敗れて処刑されました。",
       "sources": [
         {
-          "source": "wp-kenninji"
+          "source": "kenninji-know"
+        },
+        {
+          "source": "kenninji-around"
         },
         {
           "source": "wp-ankokuji-ekei"

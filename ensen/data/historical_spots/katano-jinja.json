@@ -1,7 +1,7 @@
 {
   "id": "katano-jinja",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "片埜神社",
   "kana": "かたのじんじゃ",
   "kind": "神社",
@@ -10,25 +10,41 @@
   "lng": 135.667639,
   "background": [
     {
-      "p": "三好三人衆と松永久秀の戦いで荒れたが、豊臣秀吉が大坂城を築くとき、城の鬼門を守る社として復興したとされる。",
+      "p": "天正11年（1583）、豊臣秀吉が大坂城の鬼門を守る社に定めたと伝える。その前に、三好三人衆と松永久秀の戦いで荒れていたとされる。",
+      "certainty": "tradition",
       "sources": [
+        {
+          "source": "katano-jinja-yuisho"
+        },
         {
           "source": "wp-katano-jinja"
         }
       ]
     },
     {
-      "p": "慶長7年（1602）、豊臣秀頼が片桐且元を奉行として、本殿・拝殿・南門などを再建した。",
+      "p": "慶長7年（1602）、豊臣秀頼が本殿などを再建した。奉行は片桐且元だったとされる。",
       "sources": [
+        {
+          "source": "hirakata-saka"
+        },
+        {
+          "source": "katano-jinja-yuisho"
+        },
         {
           "source": "wp-katano-jinja"
         }
       ]
     }
   ],
-  "visible_now": "本殿（慶長7年、重要文化財）、南門（大阪府指定）",
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "visible_now": "本殿（慶長7年、重要文化財）、東門・南門・石造灯籠（大阪府指定）",
+  "notes": "片桐且元の名と、戦いで荒れた話は Wikipedia による。座標も同記事による。",
   "sources": [
+    {
+      "source": "hirakata-saka"
+    },
+    {
+      "source": "katano-jinja-yuisho"
+    },
     {
       "source": "wp-katano-jinja"
     }

@@ -1,7 +1,7 @@
 {
   "id": "gojo-ohashi",
   "status": "review",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "五条大橋",
   "kana": "ごじょうおおはし",
   "kind": "旧街道",
@@ -10,16 +10,19 @@
   "lng": 135.767886,
   "background": [
     {
-      "p": "天正18年（1590）、豊臣秀吉が増田長盛に命じて石柱の橋に造り替えた。このとき大仏への参詣の便をはかり、今の松原橋の位置から南へ移した。",
+      "p": "もとの五条の橋は、今の松原通にあった。豊臣秀吉が方広寺の大仏殿を建てるとき、今の場所に架け替えさせ、こちらを五条の橋と呼ぶようになった。",
       "sources": [
         {
-          "source": "wp-gojo-ohashi"
+          "source": "kyotonavi-gojo-ohashi"
         }
       ]
     }
   ],
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。座標も同記事による。",
+  "notes": "Wikipedia は移した年を天正18年（1590）とするが、京都市の資料では確かめられなかったので年は書いていない。座標は同記事による。",
   "sources": [
+    {
+      "source": "kyotonavi-gojo-ohashi"
+    },
     {
       "source": "wp-gojo-ohashi"
     }
