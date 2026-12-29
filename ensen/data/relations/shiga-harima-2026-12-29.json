@@ -84,6 +84,11 @@
       "type": "nearby"
     },
     {
+      "from": "station:sanyo-mega",
+      "to": "castle:kouyama",
+      "type": "nearby"
+    },
+    {
       "from": "station:sanyo-kameyama",
       "to": "spot:kameyama-hontokuji",
       "type": "nearby"

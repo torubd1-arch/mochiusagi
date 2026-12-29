@@ -25,6 +25,18 @@
           "source": "wp-taga-taisha"
         }
       ]
+    },
+    {
+      "p": "奥書院の庭園は国の名勝。秀吉の寄付をもとに造られたともいわれるが、造られた年代ははっきりせず、石組みには室町時代の特徴がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "bunka-taga-teien"
+        },
+        {
+          "source": "wp-taga-taisha"
+        }
+      ]
     }
   ],
   "visible_now": "奥書院の庭園（国の名勝）・太閤橋（寛永15年〈1638〉）・天文24年（1555）の銘がある鐘",
@@ -32,6 +44,9 @@
   "sources": [
     {
       "source": "wp-taga-taisha"
+    },
+    {
+      "source": "bunka-taga-teien"
     }
   ]
 }

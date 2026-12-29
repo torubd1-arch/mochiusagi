@@ -7,7 +7,7 @@
   "body": [
     {
       "h": "父の城、父の墓",
-      "p": "妻鹿には、{{warlord:kuroda-yoshitaka}}（官兵衛）の父、{{warlord:kuroda-mototaka}}の廟所があります。その北約800mの山が、職隆が晩年にいたとされる国府山城の跡です。",
+      "p": "妻鹿には、{{warlord:kuroda-yoshitaka}}（官兵衛）の父、{{warlord:kuroda-mototaka}}の廟所があります。その北約800mの山が、職隆が晩年にいたとされる{{castle:kouyama}}の跡です。",
       "sources": [
         {
           "source": "himeji-mototaka"
@@ -16,10 +16,13 @@
     },
     {
       "h": "姫路城をゆずる",
-      "p": "天正8年（1580）、官兵衛は姫路城を{{warlord:toyotomi-hideyoshi}}に差し出し、自分は国府山城へ移りました。翌年、秀吉は姫路城に三重の天守を築きます。",
+      "p": "天正8年（1580）、官兵衛は姫路城を{{warlord:toyotomi-hideyoshi}}に差し出し、自分は父と国府山城へ移りました。秀吉が三木城を中国攻めの本拠にしようとしたとき、「海と陸の要の姫路城こそふさわしい」と勧めたといいます。翌年、秀吉は姫路城に三重の天守を築きました。",
       "sources": [
         {
           "source": "rekihaku-himeji-nenpyo"
+        },
+        {
+          "source": "himeji-fc-mega"
         }
       ]
     },

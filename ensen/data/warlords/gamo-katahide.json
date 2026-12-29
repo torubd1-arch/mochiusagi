@@ -15,6 +15,9 @@
         },
         {
           "source": "wp-kannonji-battle"
+        },
+        {
+          "source": "hino-ujisato"
         }
       ]
     },
@@ -23,6 +26,9 @@
       "sources": [
         {
           "source": "wp-gamo-katahide"
+        },
+        {
+          "source": "hino-nakano"
         }
       ]
     }
@@ -33,6 +39,12 @@
     },
     {
       "source": "wp-kannonji-battle"
+    },
+    {
+      "source": "hino-ujisato"
+    },
+    {
+      "source": "hino-nakano"
     }
   ]
 }

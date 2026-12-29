@@ -10,14 +10,20 @@
       "p": "駅の北に{{castle:aga}}がありました。川と海に囲まれ、三木城・御着城とならぶ「播磨三大城」に数えられます。",
       "sources": [
         {
+          "source": "himeji-fc-aga"
+        },
+        {
           "source": "wp-aga-jo"
         }
       ]
     },
     {
       "h": "官兵衛、大軍を破る",
-      "p": "天正5年（1577）、毛利の軍勢5,000が英賀に上陸し、織田方の{{warlord:kuroda-yoshitaka}}（官兵衛）を攻めました。官兵衛は策を使い、これを追い返します。",
+      "p": "天正5年（1577）、毛利の軍勢5,000が英賀に上陸し、織田方の{{warlord:kuroda-yoshitaka}}（官兵衛）を攻めました。官兵衛は、はるかに少ない兵でこれを追い返します。",
       "sources": [
+        {
+          "source": "himeji-fc-aga"
+        },
         {
           "source": "wp-miki-michiaki"
         }

@@ -16,13 +16,13 @@
     },
     {
       "h": "人質から信長の婿へ",
-      "p": "妹の夫に説得されて降伏した賢秀は、子の鶴千代を信長に人質として出しました。のちの{{warlord:gamo-ujisato}}です。信長は鶴千代を気に入り、娘の婿にしました。",
+      "p": "妹の夫に説得されて降伏した賢秀は、子の鶴千代を信長に人質として出しました。のちの{{warlord:gamo-ujisato}}です。初陣で手がらを立てた鶴千代は、信長の娘の冬姫と結婚し、日野へ帰ってきました。",
       "sources": [
         {
           "source": "wp-gamo-katahide"
         },
         {
-          "source": "wp-gamo-ujisato"
+          "source": "hino-ujisato"
         }
       ]
     },
@@ -34,14 +34,20 @@
           "source": "wp-gamo-katahide"
         },
         {
+          "source": "hino-nakano"
+        },
+        {
           "source": "shiga-100jo"
         }
       ]
     },
     {
       "h": "もう一つ前の城",
-      "p": "さらに東の{{castle:otowa}}は、日野城より前の本拠です。大永2年（1522）から翌年にかけて六角氏に攻められ、こわされました。",
+      "p": "さらに東の{{castle:otowa}}は、日野城より前の本拠です。大永2年（1522）、一族のあとつぎ争いから六角氏に攻められ、翌年に開城しました。",
       "sources": [
+        {
+          "source": "hino-otowa"
+        },
         {
           "source": "wp-otowa-jo"
         },
