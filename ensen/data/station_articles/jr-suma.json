@@ -1,6 +1,6 @@
 {
   "id": "jr-suma",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-suma",
   "catchcopy": "秀頼が建て直した須磨寺",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

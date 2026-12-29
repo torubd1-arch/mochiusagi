@@ -1,6 +1,6 @@
 {
   "id": "keihan-kitahama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:keihan-kitahama",
   "catchcopy": "秀吉がつくった、碁盤の目の町",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

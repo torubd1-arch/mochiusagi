@@ -1,6 +1,6 @@
 {
   "id": "jr-shin-osaka",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-shin-osaka",
   "catchcopy": "将軍の首塚と、ガラシャの墓",
@@ -42,5 +42,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
