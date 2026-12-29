@@ -1,0 +1,63 @@
+{
+  "id": "aochi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "青地城",
+  "kana": "あおちじょう",
+  "address": "滋賀県草津市青地町（志津小学校・小槻神社）",
+  "lat": 35.00322,
+  "lng": 135.9733,
+  "castle_type": "不明",
+  "current_state": "城跡の大部分は小学校と神社の敷地になっている。",
+  "remains": "土塁・堀（池）",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "青地氏",
+      "period": "鎌倉時代〜天正11年（1583）ごろ",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-aochi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "鎌倉時代からこの地を治めた青地氏の居城。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "永正4年（1507）、都の争いに敗れた細川澄元を迎え入れ、甲賀へ送り届けた。",
+      "sources": [
+        {
+          "source": "wp-aochi-jo"
+        }
+      ]
+    },
+    {
+      "p": "当主の青地茂綱は信長に従い、元亀元年（1570）、宇佐山城をめぐる戦いで浅井・朝倉軍と戦って討死した。",
+      "sources": [
+        {
+          "source": "wp-aochi-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は青地町の住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-aochi-jo"
+    }
+  ]
+}

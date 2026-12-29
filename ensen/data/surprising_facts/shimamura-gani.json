@@ -1,0 +1,17 @@
+{
+  "id": "shimamura-gani",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "負けた武将が、カニになったという川があった",
+  "body": "{{battle:daimotsu-kuzure}}で敵を道連れに川へ飛び込んだ浦上方の島村貴則。その川では鬼のような顔の甲羅のカニがとれるようになり、「島村蟹」と呼ばれたと伝わります。",
+  "refs": [
+    "battle:daimotsu-kuzure",
+    "station:hanshin-daimotsu"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "amagasaki-kita-tosho-2022"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hikone-1604",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1604,
+  "date_text": "慶長9年（1604）",
+  "title": "彦根城の築城が始まる",
+  "description": "幕府の命で諸大名が手伝い、井伊家の{{castle:hikone}}が築かれ始めた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:hikone"
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    }
+  ]
+}

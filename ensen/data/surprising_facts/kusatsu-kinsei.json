@@ -1,0 +1,17 @@
+{
+  "id": "kusatsu-kinsei",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "関ヶ原の2日後には、草津に東軍の命令書が出ていた",
+  "body": "{{warlord:fukushima-masanori}}が草津村に出した慶長5年9月17日付の禁制が残っています。京都への入口を、東軍がすばやく押さえたことが分かります。",
+  "refs": [
+    "warlord:fukushima-masanori",
+    "station:jr-kusatsu"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kusatsu-keikaku"
+    }
+  ]
+}

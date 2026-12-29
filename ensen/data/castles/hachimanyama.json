@@ -1,0 +1,83 @@
+{
+  "id": "hachimanyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "八幡山城",
+  "kana": "はちまんやまじょう",
+  "address": "滋賀県近江八幡市宮内町",
+  "lat": 35.144319,
+  "lng": 136.082292,
+  "castle_type": "山城",
+  "built": "天正13年（1585）",
+  "builder": "羽柴秀次",
+  "abandoned": "文禄4年（1595）",
+  "current_state": "ロープウェーで山頂へ上がれる。",
+  "remains": "石垣・八幡堀・城下町の町割",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hidetsugu",
+      "faction": "faction:toyotomi",
+      "from": 1585,
+      "to": 1590,
+      "period": "天正13年（1585）〜天正18年（1590）",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:kyogoku-takatsugu",
+      "faction": "faction:toyotomi",
+      "from": 1590,
+      "to": 1595,
+      "period": "天正18年（1590）〜文禄4年（1595）",
+      "sources": [
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正13年（1585）、羽柴秀次が近江を治めるために築き始めた城。山頂に本丸・二の丸など、ふもとの谷に秀次の居館を置いた。居館の跡とみられる場所からは金箔瓦が見つかっている。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ]
+    },
+    {
+      "p": "ふもとの八幡堀は琵琶湖とつながり、水運に使われた。城下町は安土の町を移して造られたと伝えられる。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ]
+    },
+    {
+      "p": "秀次の後は京極高次が入ったが、文禄4年（1595）に秀次が切腹した後、廃城になった。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "omihachiman-hidetsugu"
+    },
+    {
+      "source": "wp-hachimanyama-jo"
+    }
+  ]
+}

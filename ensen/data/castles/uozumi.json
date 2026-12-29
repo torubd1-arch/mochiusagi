@@ -1,0 +1,65 @@
+{
+  "id": "uozumi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "魚住城",
+  "kana": "うおずみじょう",
+  "address": "兵庫県明石市大久保町西島",
+  "lat": 34.680042,
+  "lng": 134.907631,
+  "castle_type": "平城",
+  "builder": "魚住長範",
+  "abandoned": "天正8年（1580）以降",
+  "current_state": "小さな公園に城跡の碑が建つ。発掘調査で遺構の一部が見つかっている。",
+  "remains": "石碑",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "魚住頼治",
+      "faction": "faction:bessho",
+      "from": 1578,
+      "to": 1580,
+      "period": "三木合戦のころ",
+      "sources": [
+        {
+          "source": "wp-uozumi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "14世紀の中ごろに魚住氏が築いた城。三木合戦のとき、魚住頼治が毛利・別所方について、魚住町中尾付近から西島へ城を移した。",
+      "sources": [
+        {
+          "source": "wp-uozumi-jo"
+        }
+      ]
+    },
+    {
+      "p": "毛利方が海から運んだ兵糧を陸揚げし、三木城へ送る拠点の一つだった。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）に三木城が落ちた後、廃城になった。",
+      "sources": [
+        {
+          "source": "wp-uozumi-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-uozumi-jo"
+    },
+    {
+      "source": "wp-miki-kassen"
+    }
+  ]
+}

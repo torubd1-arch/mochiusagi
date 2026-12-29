@@ -1,0 +1,67 @@
+{
+  "id": "amagasaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "尼崎城",
+  "kana": "あまがさきじょう",
+  "address": "兵庫県尼崎市北城内・南城内",
+  "lat": 34.714377,
+  "lng": 135.420557,
+  "castle_type": "平城",
+  "builder": "戸田氏鉄",
+  "built": "元和3年（1617）",
+  "abandoned": "明治6年（1873）",
+  "aliases": [
+    "琴浦城"
+  ],
+  "current_state": "建物は明治に失われ、堀も埋められた。明城小学校に説明板と石碑がある。",
+  "remains": "石碑・説明板（発掘調査で遺構が見つかっている）",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "戸田氏鉄",
+      "from": 1617,
+      "period": "元和3年（1617）〜",
+      "sources": [
+        {
+          "source": "amagasaki-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元和3年（1617）に5万石の大名として入った戸田氏鉄が築いた城。約300m四方に三重の堀をめぐらせ、4層の天守があった。",
+      "sources": [
+        {
+          "source": "amagasaki-jo"
+        }
+      ]
+    },
+    {
+      "p": "5万石の大名の城としては大きすぎる城で、幕府が大坂城の西を守る役割を期待したためとされる。海に浮かんで見えたことから「琴浦城」とも呼ばれた。",
+      "sources": [
+        {
+          "source": "amagasaki-jo"
+        }
+      ]
+    },
+    {
+      "p": "荒木村重が有岡城から移った戦国時代の「尼崎城」は大物城（尼崎古城）のことで、この城とは場所が違う。",
+      "sources": [
+        {
+          "source": "wp-amagasaki-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia の記事による。戦国時代の大物城は、場所を確かめられる資料が無く登録していない。",
+  "sources": [
+    {
+      "source": "amagasaki-jo"
+    },
+    {
+      "source": "wp-amagasaki-jo"
+    }
+  ]
+}

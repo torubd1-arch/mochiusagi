@@ -1,0 +1,19 @@
+{
+  "id": "miki-1580",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1580,
+  "date_text": "天正8年（1580）1月",
+  "title": "三木城が開城する",
+  "description": "{{warlord:bessho-nagaharu}}らが自害し、約1年10か月に及んだ{{battle:miki-kassen}}が終わった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:bessho-nagaharu",
+    "battle:miki-kassen"
+  ],
+  "sources": [
+    {
+      "source": "miki-kassen"
+    }
+  ]
+}

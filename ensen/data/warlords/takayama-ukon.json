@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-29",
   "id": "takayama-ukon",
   "name": "高山右近",
   "kana": "たかやまうこん",
@@ -42,6 +42,14 @@
           "source": "takatsuki-castle-history"
         }
       ]
+    },
+    {
+      "p": "明石では船上城の築城に取りかかり、城下町と港を整えて約2年間治めた。",
+      "sources": [
+        {
+          "source": "akashi-funage"
+        }
+      ]
     }
   ],
   "sources": [
@@ -50,6 +58,9 @@
     },
     {
       "source": "wp-takayama-ukon"
+    },
+    {
+      "source": "akashi-funage"
     }
   ]
 }

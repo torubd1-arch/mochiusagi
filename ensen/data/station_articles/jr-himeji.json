@@ -1,0 +1,49 @@
+{
+  "id": "jr-himeji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-himeji",
+  "catchcopy": "官兵衛が秀吉に譲った城が、白鷺の城になるまで",
+  "body": [
+    {
+      "h": "だれが築いたのか",
+      "p": "姫路駅の北にそびえる{{castle:himeji}}。姫路市の公式年表は、元弘3年（1333）に赤松則村が砦を築いたのが始まりとします。ただし、戦国時代に黒田氏が築いたとする説もあり、市の研究室は両方を紹介しています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        },
+        {
+          "source": "himeji-michi2"
+        }
+      ]
+    },
+    {
+      "h": "官兵衛から秀吉へ",
+      "p": "戦国時代の姫路城は、御着城の小寺氏の支城で、重臣の黒田氏が預かっていました。天正8年（1580）、{{warlord:kuroda-yoshitaka}}は中国攻めの拠点としてこの城を{{warlord:toyotomi-hideyoshi}}に譲ります。秀吉は3層の天守を築きました。",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "父・職隆の廟所",
+      "p": "官兵衛の父の黒田職隆は、晩年、南の妻鹿にある国府山城で暮らしたとされます。妻鹿には職隆の五輪塔をまつる廟所が残っています。",
+      "sources": [
+        {
+          "source": "himeji-mototaka"
+        }
+      ]
+    },
+    {
+      "h": "池田輝政の大改築",
+      "p": "関ヶ原の戦いの後、城主となった{{warlord:ikeda-terumasa}}は慶長6年（1601）から大改築を始め、慶長14年（1609）に5重7階の連立式天守を完成させました。元和3年（1617）に入った本多忠政が西の丸などを加え、いまの姿が整います。",
+      "sources": [
+        {
+          "source": "himeji-rekishi"
+        }
+      ]
+    }
+  ]
+}

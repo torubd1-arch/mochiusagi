@@ -1,0 +1,18 @@
+{
+  "id": "hida-mizuzeme",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "秀吉より20年以上も前に、近江で城の水攻めがあった",
+  "body": "永禄2年（1559）、{{warlord:rokkaku-yoshikata}}は{{castle:hida}}を土塁で囲み、川の水を引き入れました。しかし大雨で自分の築いた土塁が切れてしまいます。",
+  "refs": [
+    "warlord:rokkaku-yoshikata",
+    "castle:hida",
+    "station:jr-inae"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "shiga-course4"
+    }
+  ]
+}

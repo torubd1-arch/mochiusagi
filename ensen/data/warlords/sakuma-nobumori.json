@@ -1,0 +1,33 @@
+{
+  "id": "sakuma-nobumori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "佐久間信盛",
+  "kana": "さくまのぶもり",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "織田信長の重臣。元亀年間に永原城に入り、金森・三宅の一向一揆を孤立させるため、周りの村々から一揆に味方しないという誓約書を取った。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）8月まで野洲郡一帯を治めたが、突然、信長に子とともに高野山へ追放された。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

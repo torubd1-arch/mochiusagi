@@ -1,0 +1,63 @@
+{
+  "id": "hanshin-amagasaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-amagasaki",
+  "catchcopy": "佐々成政の墓と、秀吉の伝説が残る寺の町",
+  "body": [
+    {
+      "h": "佐々成政の墓",
+      "p": "尼崎駅の南西には、寺が集まる「寺町」があります。その一つ{{spot:hoonji-amagasaki}}には、{{warlord:sassa-narimasa}}の墓碑があります。秀吉から肥後（熊本県）を任された成政は、領内で起きた反乱の責任を問われ、天正16年（1588）、尼崎で切腹させられました。",
+      "sources": [
+        {
+          "source": "amagasaki-hoonji"
+        }
+      ]
+    },
+    {
+      "h": "広徳寺の2つの物語",
+      "p": "{{spot:kotokuji-amagasaki}}は、{{battle:daimotsu-kuzure}}で敗れた{{warlord:hosokawa-takakuni}}が自害した寺です。当時は東の大物町にありました。",
+      "sources": [
+        {
+          "source": "amagasaki-kotokuji"
+        },
+        {
+          "source": "amagasaki-daimotsu"
+        }
+      ]
+    },
+    {
+      "p": "『絵本太閤記』などには、本能寺の変を知って京都へ急ぐ{{warlord:toyotomi-hideyoshi}}が、敵に追われてこの寺に逃げ込み、難を逃れたという話も載っています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "amagasaki-kotokuji"
+        }
+      ]
+    },
+    {
+      "h": "三好氏と尼崎",
+      "p": "{{spot:daikakuji-amagasaki}}は尼崎に残る最も古い寺です。{{warlord:miyoshi-nagayoshi}}の弟・{{warlord:miyoshi-jikkyu}}が出した禁制が伝わり、三好一族がこの港町を大切にしていたことがうかがえます。",
+      "sources": [
+        {
+          "source": "amagasaki-daikakuji"
+        },
+        {
+          "source": "amagasaki-kikaku8"
+        }
+      ]
+    },
+    {
+      "h": "大坂の西を守る城",
+      "p": "元和3年（1617）、戸田氏鉄が駅の南東に{{castle:amagasaki}}を築きました。大坂の西を守る、5万石には大きすぎるほどの城です。寺町は、この築城のときに寺を集めてできました。",
+      "sources": [
+        {
+          "source": "amagasaki-jo"
+        },
+        {
+          "source": "amagasaki-hoonji"
+        }
+      ]
+    }
+  ]
+}

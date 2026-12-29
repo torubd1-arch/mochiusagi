@@ -1,0 +1,42 @@
+{
+  "id": "yamaoka-kagetaka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "山岡景隆",
+  "kana": "やまおかかげたか",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "瀬田城（勢多城）を中心に近江南部を治めた武将。はじめ六角氏に属し、のちに織田信長に仕えた。天正3年（1575）には瀬田橋の架け替えの奉行をつとめた。",
+      "sources": [
+        {
+          "source": "wp-yamaoka-kagetaka"
+        },
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の本能寺の変の後、明智光秀の誘いを断り、瀬田の橋を落として光秀の軍の進路をはばんだ。",
+      "sources": [
+        {
+          "source": "wp-yamaoka-kagetaka"
+        },
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-yamaoka-kagetaka"
+    },
+    {
+      "source": "wp-seta-karahashi"
+    }
+  ]
+}

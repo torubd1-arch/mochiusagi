@@ -1,0 +1,19 @@
+{
+  "id": "himeji-1609",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1609,
+  "date_text": "慶長14年（1609）",
+  "title": "姫路城の大天守が完成する",
+  "description": "{{warlord:ikeda-terumasa}}が大改築した{{castle:himeji}}に、5重7階の連立式天守が完成した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:ikeda-terumasa",
+    "castle:himeji"
+  ],
+  "sources": [
+    {
+      "source": "himeji-rekishi"
+    }
+  ]
+}

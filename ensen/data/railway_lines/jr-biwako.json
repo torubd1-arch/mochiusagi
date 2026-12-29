@@ -1,0 +1,39 @@
+{
+  "id": "jr-biwako",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "JR琵琶湖線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#0072bc",
+  "prefectures": [
+    "京都府",
+    "滋賀県"
+  ],
+  "stations": [
+    "station:jr-kyoto",
+    "station:jr-yamashina",
+    "station:jr-otsu",
+    "station:jr-zeze",
+    "station:jr-ishiyama",
+    "station:jr-seta",
+    "station:jr-minami-kusatsu",
+    "station:jr-kusatsu",
+    "station:jr-ritto",
+    "station:jr-moriyama",
+    "station:jr-yasu",
+    "station:jr-shinohara",
+    "station:jr-omi-hachiman",
+    "station:jr-azuchi",
+    "station:jr-notogawa",
+    "station:jr-inae",
+    "station:jr-kawase",
+    "station:jr-minami-hikone",
+    "station:jr-hikone",
+    "station:jr-maibara",
+    "station:jr-sakata",
+    "station:jr-tamura",
+    "station:jr-nagahama"
+  ],
+  "data_source": "JR西日本 JR琵琶湖線（東海道本線・北陸本線）の京都〜長浜の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "jr-higashi-kakogawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-higashi-kakogawa",
+  "catchcopy": "三木合戦で、最初に落ちた支城",
+  "body": [
+    {
+      "h": "別所方の野口城",
+      "p": "東加古川駅の北西、野口町のあたりに{{castle:noguchi}}がありました。守っていたのは、三木城の{{warlord:bessho-nagaharu}}に味方する長井政重です。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の作戦",
+      "p": "天正6年（1578）、羽柴秀吉は堅い三木城を直接攻めず、周りの支城から落とす作戦をとりました。その最初のねらいが野口城です。4月のはじめ、数日の戦いで城は落ちました。",
+      "sources": [
+        {
+          "source": "wp-miki-kassen"
+        },
+        {
+          "source": "wp-kanki-jo"
+        }
+      ]
+    },
+    {
+      "h": "孤立していく三木城",
+      "p": "支城を失った三木城は、しだいに孤立していきます。開城までには、この後2年近い包囲が続きました（{{battle:miki-kassen}}）。",
+      "sources": [
+        {
+          "source": "miki-kassen"
+        },
+        {
+          "source": "wp-miki-kassen"
+        }
+      ]
+    }
+  ]
+}

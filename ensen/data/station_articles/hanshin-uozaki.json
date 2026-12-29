@@ -1,0 +1,36 @@
+{
+  "id": "hanshin-uozaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-uozaki",
+  "catchcopy": "雀の松原に、信長の軍勢が陣を取った",
+  "body": [
+    {
+      "h": "街道の名所",
+      "p": "魚崎駅の西200mほどの公園に、「雀松原遺址」などの2つの石碑があります。かつて浜辺に広がっていた松林{{spot:suzume-no-matsubara}}は、古くから街道の名所として歌にもよまれました。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    },
+    {
+      "h": "『信長公記』に出てくる松原",
+      "p": "天正6年（1578）、摂津の{{warlord:araki-murashige}}が信長にそむきました。信長が送った滝川一益・丹羽長秀の軍は、西宮・芦屋の里・雀の松原・御影の宿などに陣を取ります。『信長公記』に出てくるこの地名が、いまの魚崎のあたりです。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    },
+    {
+      "h": "海辺の村々",
+      "p": "戦国時代の終わりには、魚崎・御影・青木など海辺の村がほぼできあがっていました。戦乱が収まると秀吉が検地を行い、いまの東灘区のほぼ全域が豊臣家の直轄地になります。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "yamashina-1478",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1478,
+  "date_text": "文明10年（1478）",
+  "title": "蓮如が山科本願寺を造り始める",
+  "description": "蓮如が本願寺を再興するため、{{castle:yamashina-honganji}}の造営を始めた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:yamashina-honganji"
+  ],
+  "sources": [
+    {
+      "source": "bunka-yamashina"
+    },
+    {
+      "source": "kyoto-yamashina-2014"
+    }
+  ]
+}

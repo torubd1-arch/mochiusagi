@@ -1,0 +1,14 @@
+{
+  "id": "bessho",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "別所氏",
+  "kana": "べっしょし",
+  "color": "#b5651d",
+  "description": "播磨の三木城を居城とした一族。天正6年（1578）に織田方から離れ、羽柴秀吉と戦った。",
+  "sources": [
+    {
+      "source": "miki-kassen"
+    }
+  ]
+}

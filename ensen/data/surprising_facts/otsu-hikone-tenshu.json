@@ -1,0 +1,21 @@
+{
+  "id": "otsu-hikone-tenshu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "国宝の彦根城天守は、大津城のお下がりといわれる",
+  "body": "{{castle:hikone}}の天守は、関ヶ原の前哨戦を戦った{{castle:otsu}}の天守を移したものとされます。解体修理で見つかった部材の印や墨書きが、その手がかりです。",
+  "refs": [
+    "castle:hikone",
+    "castle:otsu",
+    "station:jr-hikone"
+  ],
+  "certainty": "theory",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-otsu-jo"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kannonji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "観音寺城",
+  "kana": "かんのんじじょう",
+  "address": "滋賀県近江八幡市安土町・東近江市（繖山）",
+  "lat": 35.145444,
+  "lng": 136.162931,
+  "castle_type": "山城",
+  "builder": "六角氏",
+  "current_state": "国の史跡。山中に石垣や虎口が残る。",
+  "remains": "石垣・曲輪・虎口",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:rokkaku-yoshikata",
+      "faction": "faction:rokkaku",
+      "to": 1568,
+      "period": "〜永禄11年（1568）",
+      "sources": [
+        {
+          "source": "shiga-kannonji"
+        },
+        {
+          "source": "wp-rokkaku-yoshikata"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "近江守護・六角氏の居城。標高432mの繖山の南斜面いっぱいに郭が広がる、全国でも指折りの規模の山城。安土城より前の城としては例外的に石垣が多い。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "ふもとの居館を使っていたが、16世紀の後半には山の上に拠点を移した。南のふもとには城下町の石寺があった。",
+      "sources": [
+        {
+          "source": "shiga-course4"
+        }
+      ]
+    },
+    {
+      "p": "永禄11年（1568）、織田信長の軍勢が迫ると、六角承禎・義治の親子は戦わずに城を出て甲賀へ逃れた。",
+      "sources": [
+        {
+          "source": "shiga-kannonji"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia「観音寺城の戦い」の記事による。",
+  "sources": [
+    {
+      "source": "shiga-course4"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "shiga-kannonji"
+    },
+    {
+      "source": "wp-rokkaku-yoshikata"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "sawayama-1571",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1571,
+  "date_text": "元亀2年（1571）2月",
+  "title": "磯野員昌が佐和山城を開く",
+  "description": "8か月の籠城の末、{{warlord:isono-kazumasa}}が{{castle:sawayama}}を織田方に明け渡した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:isono-kazumasa",
+    "castle:sawayama"
+  ],
+  "sources": [
+    {
+      "source": "hikone-sawayama"
+    },
+    {
+      "source": "wp-isono-kazumasa"
+    }
+  ]
+}

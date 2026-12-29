@@ -1,0 +1,51 @@
+{
+  "id": "seta-karahashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "瀬田の唐橋",
+  "kana": "せたのからはし",
+  "kind": "その他",
+  "address": "滋賀県大津市瀬田・唐橋町",
+  "lat": 34.973056,
+  "lng": 135.906111,
+  "background": [
+    {
+      "p": "明治のなかばまで、瀬田川にかかる唯一の橋だった。東国から京都へ入る要所で、たびたび戦いの舞台になった。",
+      "sources": [
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）、織田信長が山岡景隆らに命じて、欄干を備えた長さ約324mの橋に架け替えた。",
+      "sources": [
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ]
+    },
+    {
+      "p": "本能寺の変の後、景隆は橋を落として明智光秀の軍をはばんだ。光秀が仮の橋を架けるのに3日かかったという。",
+      "sources": [
+        {
+          "source": "wp-seta-karahashi"
+        },
+        {
+          "source": "wp-yamaoka-kagetaka"
+        }
+      ]
+    }
+  ],
+  "visible_now": "いまの橋",
+  "visitable": true,
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-seta-karahashi"
+    },
+    {
+      "source": "wp-yamaoka-kagetaka"
+    }
+  ]
+}

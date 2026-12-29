@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-29",
   "id": "akechi-mitsuhide",
   "name": "明智光秀",
   "kana": "あけちみつひで",
@@ -31,6 +31,14 @@
           "source": "nagaokakyo-shoryuji"
         }
       ]
+    },
+    {
+      "p": "元亀2年（1571）の比叡山焼き討ちの後、信長の命で琵琶湖のほとりに坂本城を築いた。宣教師フロイスは、安土城に次ぐ壮大な城とほめている。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
     }
   ],
   "sources": [
@@ -39,6 +47,9 @@
     },
     {
       "source": "oyamazaki-kassen-course"
+    },
+    {
+      "source": "shiga-100jo"
     }
   ]
 }

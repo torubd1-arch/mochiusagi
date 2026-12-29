@@ -1,0 +1,21 @@
+{
+  "id": "miki-hyoro",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "神戸の山道は、三木城へ米を運ぶ命綱だった",
+  "body": "{{battle:miki-kassen}}のとき、花隈から丹生山・淡河を越えて三木城へ兵糧が運ばれました。羽柴秀長がこの道を断ち、三木城は追いつめられていきます。",
+  "refs": [
+    "battle:miki-kassen",
+    "castle:hanakuma",
+    "station:hanshin-motomachi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kobe-yamajiro"
+    },
+    {
+      "source": "wp-miki-kassen"
+    }
+  ]
+}

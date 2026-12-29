@@ -1,0 +1,77 @@
+{
+  "id": "gochaku",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "御着城",
+  "kana": "ごちゃくじょう",
+  "address": "兵庫県姫路市御国野町御着",
+  "lat": 34.818361,
+  "lng": 134.74125,
+  "castle_type": "平城",
+  "builder": "小寺政隆",
+  "built": "永正16年（1519）とされる",
+  "abandoned": "落城後",
+  "current_state": "本丸跡の付近は公園や市の施設になっている。",
+  "remains": "堀の跡など",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:kodera-masamoto",
+      "faction": "faction:kodera",
+      "to": 1579,
+      "period": "〜天正7年（1579）ごろ",
+      "sources": [
+        {
+          "source": "wp-kodera-masamoto"
+        },
+        {
+          "source": "wp-gochaku-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "赤松氏の家臣だった小寺氏の居城。発掘調査で、柵をめぐらせた小さな居館が、しだいに堀で区切られ、大型の堀と石垣をもつ城へと発展したことが分かった。",
+      "sources": [
+        {
+          "source": "himeji-gochaku"
+        }
+      ]
+    },
+    {
+      "p": "城の中に山陽道や町を取り込んだ構えで、三木城・英賀城とともに播磨三大城と呼ばれた。",
+      "sources": [
+        {
+          "source": "wp-gochaku-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正年間、羽柴秀吉の播磨攻めで落城したとされる。落城の年は、天正7年（1579）とする説明と天正8年（1580）とする説明がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "himeji-gochaku"
+        },
+        {
+          "source": "wp-gochaku-jo"
+        },
+        {
+          "source": "wp-kodera-masamoto"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "himeji-gochaku"
+    },
+    {
+      "source": "wp-gochaku-jo"
+    },
+    {
+      "source": "wp-kodera-masamoto"
+    }
+  ]
+}

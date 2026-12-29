@@ -1,0 +1,39 @@
+{
+  "id": "hanshin-nishinomiya",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:hanshin-nishinomiya",
+  "catchcopy": "えびすの門前町に、寝返りの軍勢が着いた",
+  "body": [
+    {
+      "h": "えびすの門前町",
+      "p": "西宮駅の南西には{{spot:nishinomiya-jinja}}があります。鎌倉時代には門前に町が広がり、西宮の町の核になりました。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        }
+      ]
+    },
+    {
+      "h": "赤松軍の着陣",
+      "p": "享禄4年（1531）6月2日、播磨の赤松政祐（政村）の軍勢が、西宮の六湛寺に着き、まもなく神呪寺へ陣を移しました。細川高国を助ける援軍のはずでしたが、2日後、政祐は高国を裏切って背後から攻めかかります（{{battle:daimotsu-kuzure}}）。",
+      "sources": [
+        {
+          "source": "wp-daimotsu-kuzure"
+        }
+      ]
+    },
+    {
+      "h": "北の丘の越水城",
+      "p": "町の北の丘には{{castle:koshimizu}}がありました。{{warlord:kawarabayashi-masayori}}が築き、のちに{{warlord:miyoshi-nagayoshi}}が居城とした城です。正頼は家臣の一部を西宮に住まわせたといい、城下町の先がけともいわれます。",
+      "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        },
+        {
+          "source": "ashiya-museum-sengoku-2022"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "jr-omi-hachiman",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-omi-hachiman",
+  "catchcopy": "18歳の秀次がひらいた商人の町",
+  "body": [
+    {
+      "h": "秀吉の甥の城",
+      "p": "近江八幡駅の北西の山に{{castle:hachimanyama}}があります。天正13年（1585）、四国攻めの手柄で近江を与えられた{{warlord:toyotomi-hidetsugu}}が築き始めた城です。秀次はこのとき18歳でした。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
+    },
+    {
+      "h": "安土から引っ越した町",
+      "p": "ふもとの城下町は、安土の町を移して造られたと伝えられ、安土と同じ町名が残っています。八幡堀は城の堀であると同時に、琵琶湖の船を町へ引き入れる水路でもありました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ]
+    },
+    {
+      "h": "商いの町の土台",
+      "p": "秀次が出した掟は、街道を通る商人を八幡に立ち寄らせ、商船を港に入れるというものでした。ここから、江戸時代に全国で活躍する八幡の商人の町が育っていきます。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        }
+      ]
+    },
+    {
+      "h": "10年で消えた城",
+      "p": "秀次の後には{{warlord:kyogoku-takatsugu}}が入りましたが、文禄4年（1595）に秀次が切腹すると、城は廃されました。城下町だけが生き続けたのです。",
+      "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
+        {
+          "source": "wp-hachimanyama-jo"
+        }
+      ]
+    },
+    {
+      "h": "瓶割り柴田の山",
+      "p": "駅の南東の山には{{castle:chokoji}}がありました。城主の{{warlord:shibata-katsuie}}が、残り少ない水を兵に飲ませて水がめを割り、敵の中へ打って出たという話で知られます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-chokoji-jo"
+        }
+      ]
+    }
+  ]
+}

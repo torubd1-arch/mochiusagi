@@ -1,0 +1,65 @@
+{
+  "id": "chokoji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "長光寺城",
+  "kana": "ちょうこうじじょう",
+  "address": "滋賀県近江八幡市長光寺町",
+  "lat": 35.10544,
+  "lng": 136.13181,
+  "castle_type": "山城",
+  "aliases": [
+    "瓶割山城"
+  ],
+  "abandoned": "天正4年（1576）ごろか",
+  "current_state": "山頂に曲輪や堀切、石垣の一部が残る。",
+  "remains": "曲輪・堀切・石垣",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:shibata-katsuie",
+      "faction": "faction:oda",
+      "from": 1568,
+      "to": 1576,
+      "period": "永禄11年（1568）ごろ〜",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-chokoji-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "六角氏の支城だったが、織田信長が攻め落とし、柴田勝家を城主にした。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "勝家が水がめを割って兵の覚悟を固めたという話から「瓶割山城」とも呼ばれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-chokoji-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-chokoji-jo"
+    }
+  ]
+}

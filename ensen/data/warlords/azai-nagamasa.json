@@ -1,0 +1,46 @@
+{
+  "id": "azai-nagamasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "浅井長政",
+  "kana": "あざいながまさ",
+  "died": "天正元年（1573）",
+  "factions": [
+    "faction:azai"
+  ],
+  "career": [
+    {
+      "p": "小谷城を本拠とした北近江の戦国大名。家督をつぐと六角氏から離れ、野良田の戦いで六角義賢を破った。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "wp-norada-battle"
+        }
+      ]
+    },
+    {
+      "p": "元亀元年（1570）、朝倉氏と結んで織田信長と敵対し、姉川の戦いで織田・徳川軍に敗れた。天正元年（1573）に小谷城が落ち、浅井氏は滅んだ。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-norada-battle"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

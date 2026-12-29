@@ -1,0 +1,34 @@
+{
+  "id": "daikakuji-amagasaki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "大覚寺",
+  "kana": "だいかくじ",
+  "kind": "寺院",
+  "address": "兵庫県尼崎市寺町9",
+  "lat": 34.71823,
+  "lng": 135.41238,
+  "background": [
+    {
+      "p": "尼崎に残る最も古い寺。三好長慶の弟・三好実休が出した禁制（乱暴などを禁じる命令書）が伝わる。",
+      "sources": [
+        {
+          "source": "amagasaki-daikakuji"
+        },
+        {
+          "source": "amagasaki-kikaku8"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は住所から求めた寺町の代表点。",
+  "sources": [
+    {
+      "source": "amagasaki-daikakuji"
+    },
+    {
+      "source": "amagasaki-kikaku8"
+    }
+  ]
+}

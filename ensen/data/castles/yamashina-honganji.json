@@ -1,0 +1,72 @@
+{
+  "id": "yamashina-honganji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "山科本願寺",
+  "kana": "やましなほんがんじ",
+  "address": "京都府京都市山科区西野阿芸沢町ほか",
+  "lat": 34.98407,
+  "lng": 135.81114,
+  "castle_type": "城郭寺院",
+  "built": "文明10年（1478）",
+  "builder": "蓮如",
+  "abandoned": "天文元年（1532）",
+  "current_state": "国の史跡。住宅地や公園の中に高い土塁の一部が残る。",
+  "remains": "土塁・堀",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "蓮如・実如・証如（本願寺の宗主）",
+      "faction": "faction:honganji",
+      "from": 1478,
+      "to": 1532,
+      "period": "文明10年（1478）〜天文元年（1532）",
+      "sources": [
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "文明10年（1478）、蓮如が本願寺を再興するために造り始めた。「御本寺」「内寺内」「外寺内」の3つの郭を土塁と堀で囲んだ、東西800m・南北1kmほどの寺の町だった。",
+      "sources": [
+        {
+          "source": "bunka-yamashina"
+        },
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ]
+    },
+    {
+      "p": "折れ曲がった外郭の線は、戦国大名の城を先取りした最先端の構造とされる。",
+      "sources": [
+        {
+          "source": "kyoto-yamashina-2014"
+        }
+      ]
+    },
+    {
+      "p": "天文元年（1532）、六角定頼や法華宗徒らの軍に攻められて焼け落ちた。約50年の繁栄だった。",
+      "sources": [
+        {
+          "source": "kyoto-yamashina-2014"
+        },
+        {
+          "source": "bunka-yamashina"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は西野阿芸沢町の住所から求めた代表点。",
+  "sources": [
+    {
+      "source": "bunka-yamashina"
+    },
+    {
+      "source": "kyoto-yamashina-2014"
+    }
+  ]
+}

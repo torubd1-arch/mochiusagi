@@ -1,0 +1,17 @@
+{
+  "id": "jr-ishiyama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "石山",
+  "kana": "いしやま",
+  "lines": [
+    "line:jr-biwako"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 34.980065,
+  "lng": 135.898785,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "瀬田の橋を落として、光秀を止めた山岡景隆"
+}

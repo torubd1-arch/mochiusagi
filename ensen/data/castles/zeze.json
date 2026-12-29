@@ -1,0 +1,59 @@
+{
+  "id": "zeze",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "膳所城",
+  "kana": "ぜぜじょう",
+  "address": "滋賀県大津市本丸町（膳所城跡公園）",
+  "lat": 34.99527,
+  "lng": 135.89536,
+  "castle_type": "平城",
+  "built": "慶長6年（1601）",
+  "builder": "徳川家康（天下普請）",
+  "abandoned": "明治3年（1870）",
+  "aliases": [
+    "石鹿城"
+  ],
+  "current_state": "本丸跡は公園。門が膳所神社・篠津神社などに移されて残る。",
+  "remains": "石垣の一部・移築された門",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "戸田一西",
+      "faction": "faction:tokugawa",
+      "from": 1601,
+      "period": "慶長6年（1601）〜",
+      "sources": [
+        {
+          "source": "wp-zeze-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長6年（1601）、徳川家康が西国の大名への押さえとして、諸大名に命じて築かせた城。本丸と二の丸が琵琶湖に浮かぶ島のような造りだった。",
+      "sources": [
+        {
+          "source": "shiga-course3"
+        }
+      ]
+    },
+    {
+      "p": "寛文2年（1662）の大地震で大きく壊れ、本丸と二の丸を一つにする大改造が行われた。",
+      "sources": [
+        {
+          "source": "shiga-course3"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-course3"
+    },
+    {
+      "source": "wp-zeze-jo"
+    }
+  ]
+}

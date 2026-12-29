@@ -1,0 +1,17 @@
+{
+  "id": "jr-kakogawa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "加古川",
+  "kana": "かこがわ",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "lat": 34.767555,
+  "lng": 134.839515,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "播磨の運命を変えた「加古川評定」"
+}

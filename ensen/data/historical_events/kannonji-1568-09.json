@@ -1,0 +1,21 @@
+{
+  "id": "kannonji-1568-09",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1568,
+  "date_text": "永禄11年（1568）9月",
+  "title": "六角氏が観音寺城を捨てる",
+  "description": "上洛する{{warlord:oda-nobunaga}}の軍勢を前に、{{warlord:rokkaku-yoshikata}}らは{{castle:kannonji}}から甲賀へ逃れた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "warlord:rokkaku-yoshikata",
+    "castle:kannonji",
+    "battle:kannonji-1568"
+  ],
+  "sources": [
+    {
+      "source": "shiga-kannonji"
+    }
+  ]
+}

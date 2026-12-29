@@ -1,0 +1,36 @@
+{
+  "id": "jr-hyogo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-hyogo",
+  "catchcopy": "数年間だけの城下町・兵庫",
+  "body": [
+    {
+      "h": "運河のほとりの兵庫城",
+      "p": "兵庫駅の東1kmほど、兵庫運河のほとりに{{castle:hyogo}}がありました。花隈城を落とした{{warlord:ikeda-tsuneoki}}が、天正9年（1581）、その石材や木材を使って築いた城です。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    },
+    {
+      "h": "土塁で囲まれた港町",
+      "p": "恒興は城とともに兵庫の町を広げ、町の外側を土塁と堀で囲みました。城下町として整えられたのは数年間だけでしたが、土塁はのちに「都賀堤」と呼ばれ、長く町の境になりました。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    },
+    {
+      "h": "城から県庁へ",
+      "p": "いまは運河の近くに「兵庫城跡 最初の兵庫県庁の地」の石碑があります。戦国の城は、明治には県庁へと姿を変えました。",
+      "sources": [
+        {
+          "source": "kobe-hyogoku-sentoki"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "kasuya-takenori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "糟屋武則",
+  "kana": "かすやたけのり",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:kakogawa"
+  ],
+  "career": [
+    {
+      "p": "播磨の加古川城主。黒田孝高の推挙で羽柴秀吉に仕え、三木合戦に加わった。",
+      "sources": [
+        {
+          "source": "wp-kasuya-takenori"
+        }
+      ]
+    },
+    {
+      "p": "天正11年（1583）の賤ヶ岳の戦いで手柄を立て、「賤ヶ岳の七本槍」の一人に数えられた。",
+      "sources": [
+        {
+          "source": "wp-kasuya-takenori"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いで西軍について領地を失った。",
+      "sources": [
+        {
+          "source": "wp-kakogawa-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kasuya-takenori"
+    },
+    {
+      "source": "wp-kakogawa-jo"
+    }
+  ]
+}

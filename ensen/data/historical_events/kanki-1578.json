@@ -1,0 +1,19 @@
+{
+  "id": "kanki-1578",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1578,
+  "date_text": "天正6年（1578）7月",
+  "title": "神吉城が落ちる",
+  "description": "織田信忠らの大軍に囲まれていた{{castle:kanki}}が落城した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:kanki",
+    "battle:miki-kassen"
+  ],
+  "sources": [
+    {
+      "source": "wp-kanki-jo"
+    }
+  ]
+}

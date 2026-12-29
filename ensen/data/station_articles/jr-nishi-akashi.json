@@ -1,0 +1,49 @@
+{
+  "id": "jr-nishi-akashi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-nishi-akashi",
+  "catchcopy": "三好長慶の大軍に囲まれた枝吉城",
+  "body": [
+    {
+      "h": "2つの街道を押さえる城",
+      "p": "西明石駅の東、明石川に近い台地に{{castle:edayoshi}}がありました。明石郡に勢力を持つ明石氏の城で、山陽道と、明石と三木を結ぶ街道が交わる要所でした。",
+      "sources": [
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ]
+    },
+    {
+      "h": "赤松・細川軍の来襲",
+      "p": "天文8年（1539）、淡路から海を渡ってきた赤松晴政と細川持隆の軍が、いまの明石公園のあたりに陣を置いて城を囲みました。城主の明石正風は、戦わずに和睦を選びます。",
+      "sources": [
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ]
+    },
+    {
+      "h": "三好長慶の播磨攻め",
+      "p": "天文23年（1554）11月、今度は{{warlord:miyoshi-nagayoshi}}が弟の{{warlord:miyoshi-jikkyu}}らを送りました。阿波と京都を結ぶ道を守るためだったとされます。城はすぐには落ちず、翌年1月に長慶みずからの軍が加わって、ようやく和睦となりました。",
+      "sources": [
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ]
+    },
+    {
+      "h": "高山右近は来たのか",
+      "p": "明石市の資料は、天正13年（1585）に{{warlord:takayama-ukon}}がまずこの城に入ったとします。右近がいた確かな史料はないとする研究もあり、はっきりしていません。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "akashi-funage"
+        },
+        {
+          "source": "wp-edayoshi-jo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "hosokawa-takakuni",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "name": "細川高国",
   "kana": "ほそかわたかくに",
   "born": "文明16年（1484）",
@@ -22,6 +22,17 @@
           "source": "wp-katsuragawara"
         }
       ]
+    },
+    {
+      "p": "享禄4年（1531）、浦上村宗と結んで再起をはかったが、赤松氏の寝返りで総崩れとなった（大物崩れ）。尼崎へ逃げ込んだところを捕らえられ、大物の広徳寺で自害した。",
+      "sources": [
+        {
+          "source": "amagasaki-daimotsu"
+        },
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        }
+      ]
     }
   ],
   "sources": [
@@ -30,6 +41,12 @@
     },
     {
       "source": "wp-hosokawa-takakuni"
+    },
+    {
+      "source": "amagasaki-daimotsu"
+    },
+    {
+      "source": "amagasaki-kita-tosho-2022"
     }
   ]
 }

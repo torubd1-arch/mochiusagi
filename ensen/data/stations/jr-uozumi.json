@@ -1,0 +1,17 @@
+{
+  "id": "jr-uozumi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "魚住",
+  "kana": "うおずみ",
+  "lines": [
+    "line:jr-kobe"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "明石市",
+  "lat": 34.69644,
+  "lng": 134.90611,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "三木城へ米を送った海辺の城"
+}

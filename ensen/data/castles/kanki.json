@@ -1,0 +1,54 @@
+{
+  "id": "kanki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "神吉城",
+  "kana": "かんきじょう",
+  "address": "兵庫県加古川市東神吉町神吉（常楽寺）",
+  "lat": 34.795111,
+  "lng": 134.829389,
+  "castle_type": "平城",
+  "builder": "神吉氏",
+  "abandoned": "天正6年（1578）",
+  "current_state": "中の丸の跡は常楽寺で、頼定の墓がある。",
+  "remains": "土塁・空堀の一部",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "神吉頼定",
+      "faction": "faction:bessho",
+      "to": 1578,
+      "period": "〜天正6年（1578）",
+      "sources": [
+        {
+          "source": "wp-kanki-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "赤松氏の一族・神吉氏の城。三木合戦では城主の神吉頼定が別所氏についた。",
+      "sources": [
+        {
+          "source": "wp-kanki-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）6月から、織田信忠らの大軍に攻められ、7月に落城した。頼定は、寝返った叔父に討たれたとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kanki-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-kanki-jo"
+    }
+  ]
+}

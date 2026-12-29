@@ -1,0 +1,29 @@
+{
+  "id": "suzume-no-matsubara",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "雀の松原",
+  "kana": "すずめのまつばら",
+  "kind": "古戦場",
+  "address": "兵庫県神戸市東灘区魚崎西町付近",
+  "lat": 34.7127,
+  "lng": 135.2675,
+  "background": [
+    {
+      "p": "魚崎の浜辺に広がっていた松林で、古くから知られた景勝地。天正6年（1578）、荒木村重の謀反に対して織田信長が送った軍勢が、ここにも陣を取った。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    }
+  ],
+  "visible_now": "公園の2つの石碑と数株の松",
+  "visitable": true,
+  "notes": "座標は「魚崎駅の西に二百m」という資料の説明からの概算。",
+  "sources": [
+    {
+      "source": "higashinada-sanpo-chusei"
+    }
+  ]
+}

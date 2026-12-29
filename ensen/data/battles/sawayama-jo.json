@@ -1,0 +1,63 @@
+{
+  "id": "sawayama-jo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "佐和山城の戦い",
+  "kana": "さわやまじょうのたたかい",
+  "start": "慶長5年（1600）9月17日",
+  "end": "慶長5年（1600）9月18日",
+  "place": "近江国 佐和山城",
+  "sides": [
+    {
+      "name": "東軍",
+      "commanders": [
+        "小早川秀秋",
+        "井伊直政"
+      ]
+    },
+    {
+      "name": "石田方",
+      "commanders": [
+        "石田正継",
+        "石田正澄"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "9月15日の関ヶ原の戦いで石田三成を破った徳川家康は、その日のうちに小早川秀秋らを佐和山城へ向かわせた。",
+      "sources": [
+        {
+          "source": "wp-sawayama-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "城には三成の父の正継、兄の正澄ら約2,800人がいるだけだった。約1万5000の東軍に囲まれ、9月17日の攻撃には持ちこたえたが、翌日、城内から裏切りが出た。",
+      "sources": [
+        {
+          "source": "wp-sawayama-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "正継・正澄ら一族の多くが自害し、城は落ちた。江戸時代の軍記は城が炎上したと書くが、本丸などの瓦には焼けた跡が見られず、大きな火災はなかったとの指摘がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sawayama-battle"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-sawayama-battle"
+    }
+  ]
+}

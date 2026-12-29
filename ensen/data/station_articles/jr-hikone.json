@@ -1,0 +1,66 @@
+{
+  "id": "jr-hikone",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-hikone",
+  "catchcopy": "石田三成の佐和山城と、井伊家の彦根城",
+  "body": [
+    {
+      "h": "難攻不落の境目の城",
+      "p": "彦根駅の北東に見える山が、{{castle:sawayama}}のあった佐和山です。北近江と南近江の境目にあり、いつも奪い合いの的でした。元亀元年（1570）の姉川の戦いの後には、浅井方の{{warlord:isono-kazumasa}}が立てこもり、織田方を相手に8か月も耐えています。",
+      "sources": [
+        {
+          "source": "hikone-sawayama"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "三成に過ぎたる城",
+      "p": "のちに城主となった{{warlord:ishida-mitsunari}}は、城を大きく整えました。「三成に過ぎたるものが2つあり、嶋の左近と佐和山の城」とうたわれたほどです。五層の天守があったといわれますが、城の中はとても質素だったという記録も残っています。",
+      "sources": [
+        {
+          "source": "hikone-mononofu"
+        },
+        {
+          "source": "shiga-mitsunari-meguri"
+        }
+      ]
+    },
+    {
+      "h": "三成のいない城",
+      "p": "慶長5年（1600）、関ヶ原で三成が敗れると、東軍はすぐに佐和山へ向かいました。父の正継や兄の正澄がわずかな兵で守りましたが、9月18日に城は落ち、一族の多くが命を絶ちます（{{battle:sawayama-jo}}）。",
+      "sources": [
+        {
+          "source": "wp-sawayama-battle"
+        }
+      ]
+    },
+    {
+      "h": "彦根城へ",
+      "p": "佐和山には{{warlord:ii-naomasa}}が入りました。しかし直政は関ヶ原の傷がもとで亡くなり、慶長9年（1604）、子の代に新しい{{castle:hikone}}の築城が始まります。天守は大津城から移したものとされ、佐和山城の建物も多くが使われたといいます。",
+      "sources": [
+        {
+          "source": "wp-hikone-jo"
+        },
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "hikone-mononofu"
+        }
+      ]
+    },
+    {
+      "h": "歩くときは",
+      "p": "佐和山はいま私有地です。登るときは所有者の意向を守るよう、市が呼びかけています。",
+      "sources": [
+        {
+          "source": "hikone-mononofu"
+        }
+      ]
+    }
+  ]
+}

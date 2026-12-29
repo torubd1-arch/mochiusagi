@@ -1,0 +1,65 @@
+{
+  "id": "jr-nagahama",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-nagahama",
+  "catchcopy": "「今浜」から「長浜」へ、秀吉の出世城",
+  "body": [
+    {
+      "h": "秀吉がつけた地名",
+      "p": "長浜駅の西、琵琶湖のほとりの豊公園が{{castle:nagahama}}の跡です。天正元年（1573）に浅井氏が滅びると、手柄を立てた{{warlord:toyotomi-hideyoshi}}は北近江を与えられました。秀吉は古い今浜城を築き直し、地名を「長浜」と改めます。",
+      "sources": [
+        {
+          "source": "nagahama-jo"
+        },
+        {
+          "source": "shiga-course8"
+        }
+      ]
+    },
+    {
+      "h": "豊臣の城下町の原点",
+      "p": "城の東には、碁盤の目のように整った城下町を造りました。のちの近江八幡や大坂へと続く、豊臣の城下町の最初の形とされます。",
+      "sources": [
+        {
+          "source": "shiga-course8"
+        }
+      ]
+    },
+    {
+      "h": "三成との出会い",
+      "p": "近くの石田村で生まれたのが{{warlord:ishida-mitsunari}}です（{{spot:ishida-mitsunari-yashiki}}）。鷹狩りの帰りに寺に寄った秀吉へ、ぬるい茶、やや熱い茶、熱い茶と三杯を出し、その気配りを見込まれたと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-mitsunari"
+        },
+        {
+          "source": "shiga-mitsunari-meguri"
+        }
+      ]
+    },
+    {
+      "h": "小谷攻めの城と鉄砲の村",
+      "p": "東の山の{{castle:yokoyama}}は、秀吉が長浜へ移る前にいた城です。元亀元年（1570）の姉川の戦いの後に織田方が奪い、浅井氏の小谷城を攻める拠点になりました。北の{{spot:kunitomo}}は、鉄砲づくりで知られた村です。",
+      "sources": [
+        {
+          "source": "shiga-course6"
+        },
+        {
+          "source": "wp-kunitomo"
+        }
+      ]
+    },
+    {
+      "h": "城のその後",
+      "p": "長浜城は、天正11年（1583）の賤ヶ岳の戦いでも秀吉の根拠地になりました。元和元年（1615）に廃城となり、建物や石垣の大半は彦根城へ運ばれます。大通寺の台所門や彦根城の天秤櫓は、長浜城から移したものと伝えられています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagahama-jo"
+        }
+      ]
+    }
+  ]
+}
