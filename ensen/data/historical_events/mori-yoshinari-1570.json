@@ -1,0 +1,23 @@
+{
+  "id": "mori-yoshinari-1570",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1570,
+  "date_text": "元亀元年（1570）9月ごろ",
+  "title": "森可成が討ち死にする",
+  "description": "坂本へ攻め下ってきた浅井・朝倉の軍と戦い、宇佐山城の森可成が討ち死にした。",
+  "certainty": "fact",
+  "refs": [
+    "battle:shiga-no-jin",
+    "warlord:mori-yoshinari",
+    "castle:usayama"
+  ],
+  "sources": [
+    {
+      "source": "otsu-rekibun-3"
+    },
+    {
+      "source": "rekihaku-kouza-h20"
+    }
+  ]
+}

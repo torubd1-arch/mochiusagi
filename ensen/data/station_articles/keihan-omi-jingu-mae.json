@@ -1,0 +1,54 @@
+{
+  "id": "keihan-omi-jingu-mae",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-omi-jingu-mae",
+  "catchcopy": "信長の道を守って死んだ、森可成の山城",
+  "body": [
+    {
+      "h": "京都への道を守る城",
+      "p": "近江神宮の背後にそびえる宇佐山の頂に、{{castle:usayama}}の跡があります。元亀元年（1570）、{{warlord:oda-nobunaga}}の家臣の{{warlord:mori-yoshinari}}が、京都と大津を結ぶ二つの道を守るために築きました。",
+      "sources": [
+        {
+          "source": "rekihaku-069"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "3万の敵",
+      "p": "同じ年の9月、{{warlord:azai-nagamasa}}と朝倉義景が3万の軍で湖の西を攻め下ってきます（{{battle:shiga-no-jin}}）。可成はこの敵と戦い、討ち死にしました。",
+      "sources": [
+        {
+          "source": "rekihaku-kouza-h20"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "h": "寺を救ったという縁",
+      "p": "遺骸は{{spot:shoju-raikoji}}が引き取って葬ったと伝えられます。翌年の焼き討ちで、この寺が焼かれずにすんだのはそのためだといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "いまも残る石垣",
+      "p": "標高336mの山頂には、背の高い石垣が所々に残り、琵琶湖と湖西の平野を見わたせます。山道なので、登るときは歩きやすい靴で。",
+      "sources": [
+        {
+          "source": "rekihaku-069"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

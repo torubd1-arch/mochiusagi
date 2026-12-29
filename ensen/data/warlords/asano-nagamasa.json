@@ -1,0 +1,45 @@
+{
+  "id": "asano-nagamasa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "浅野長政",
+  "kana": "あさのながまさ",
+  "aliases": [
+    "浅野長吉"
+  ],
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "豊臣秀吉の家臣。初めの名は長吉。杉原家次のあとを受けて、坂本城の最後の城主になった。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "p": "天正14年（1586）ごろ、秀吉の命で坂本城を廃し、新しく大津城を築いた。坂本や堅田などの港から百艘の船を集めて「大津百艘船」をつくり、大津から荷物や旅人を運ぶ権利を認めた。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    }
+  ]
+}

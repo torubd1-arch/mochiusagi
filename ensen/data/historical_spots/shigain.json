@@ -1,0 +1,39 @@
+{
+  "id": "shigain",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "滋賀院門跡・慈眼堂",
+  "kana": "しがいんもんぜき・じげんどう",
+  "kind": "寺院",
+  "address": "滋賀県大津市坂本四丁目6-1",
+  "lat": 35.069113,
+  "lng": 135.867448,
+  "background": [
+    {
+      "p": "滋賀院は、天台座主の御座所。元和元年（1615）、天海が京都の法勝寺を朝廷からもらい受けて建てた。",
+      "sources": [
+        {
+          "source": "rekihaku-045"
+        }
+      ]
+    },
+    {
+      "p": "となりの慈眼堂は、焼き討ちのあとの延暦寺の復興に力をつくした天海をまつる。",
+      "sources": [
+        {
+          "source": "rekihaku-046"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石垣に囲まれた滋賀院の庭園と襖絵、慈眼堂の石仏など。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "rekihaku-045"
+    },
+    {
+      "source": "rekihaku-046"
+    }
+  ]
+}

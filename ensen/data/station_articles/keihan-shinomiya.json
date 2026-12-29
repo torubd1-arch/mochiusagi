@@ -1,0 +1,29 @@
+{
+  "id": "keihan-shinomiya",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:keihan-shinomiya",
+  "catchcopy": "蓮如が晩年を過ごした屋敷",
+  "body": [
+    {
+      "h": "本願寺の東の屋敷",
+      "p": "四宮駅の南、住宅街の中に{{spot:yamashina-nanden}}があります。本願寺の蓮如が、{{castle:yamashina-honganji}}の東に築いた屋敷です。蓮如の隠居所ともいわれます。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nanden"
+        }
+      ]
+    },
+    {
+      "h": "本山とともに焼ける",
+      "p": "天文元年（1532）、山科本願寺が焼き討ちにあったとき、南殿も焼けました。いまは光照寺の境内に石碑が立っています。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nanden"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

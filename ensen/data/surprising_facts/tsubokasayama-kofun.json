@@ -1,0 +1,16 @@
+{
+  "id": "tsubokasayama-kofun",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "城の下から古墳が出てきた",
+  "body": "浅井・朝倉の軍が立てこもった壺笠山城は、4世紀ごろの古墳の上に造られていた。",
+  "refs": [
+    "castle:tsubokasayama"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "rekihaku-049"
+    }
+  ]
+}

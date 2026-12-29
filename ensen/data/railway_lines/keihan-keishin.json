@@ -1,0 +1,23 @@
+{
+  "id": "keihan-keishin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "京津線",
+  "company": "京阪電気鉄道",
+  "company_id": "keihan",
+  "color": "#1f8a8a",
+  "prefectures": [
+    "京都府",
+    "滋賀県"
+  ],
+  "stations": [
+    "station:keihan-misasagi",
+    "station:keihan-yamashina",
+    "station:keihan-shinomiya",
+    "station:keihan-oiwake",
+    "station:keihan-otani",
+    "station:keihan-kamisakaemachi",
+    "station:keihan-hamaotsu"
+  ],
+  "data_source": "京阪電気鉄道 京津線の御陵〜びわ湖浜大津の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

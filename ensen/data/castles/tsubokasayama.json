@@ -1,0 +1,45 @@
+{
+  "id": "tsubokasayama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "壺笠山城",
+  "kana": "つぼかさやまじょう",
+  "address": "滋賀県大津市（穴太の西、壺笠山の山頂）",
+  "lat": 35.055666,
+  "lng": 135.851886,
+  "castle_type": "陣城",
+  "current_state": "山林",
+  "remains": "石垣・石段の一部",
+  "remains_exist": "一部あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "元亀元年（1570）の志賀の陣で、浅井・朝倉の軍が陣を取り、織田信長の軍と向き合った山の城。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "rekihaku-049"
+        }
+      ]
+    },
+    {
+      "p": "標高426mの山頂に、本丸跡を囲む石垣と石段の一部が残る。調べてみると、城は4世紀ごろの古墳の上に造られていた。",
+      "sources": [
+        {
+          "source": "rekihaku-049"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は壺笠山の山頂。",
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "rekihaku-049"
+    }
+  ]
+}

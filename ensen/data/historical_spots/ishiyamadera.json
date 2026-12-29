@@ -1,0 +1,37 @@
+{
+  "id": "ishiyamadera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "石山寺",
+  "kana": "いしやまでら",
+  "kind": "寺院",
+  "address": "滋賀県大津市石山寺一丁目1-1",
+  "lat": 34.960609,
+  "lng": 135.90564,
+  "background": [
+    {
+      "p": "京都へ上る道の要所にあり、天正元年（1573）、織田信長と争う足利義昭がここを陣地にした。多くの堂が戦いの火で焼け、寺の領地五千石も信長に取り上げられた。",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ]
+    },
+    {
+      "p": "慶長年間（1596〜1615）、淀殿の寄進で大がかりな修復と再建が行われ、いまの姿ができた。",
+      "sources": [
+        {
+          "source": "ishiyamadera-history"
+        }
+      ]
+    }
+  ],
+  "visible_now": "戦いの火をまぬがれた本堂・多宝塔・鐘楼。本堂の礼堂は慶長7年（1602）の建築。",
+  "visitable": true,
+  "notes": "大坂にあった石山本願寺とは別の寺。",
+  "sources": [
+    {
+      "source": "ishiyamadera-history"
+    }
+  ]
+}

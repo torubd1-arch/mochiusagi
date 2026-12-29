@@ -1,0 +1,100 @@
+{
+  "id": "shiga-no-jin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "志賀の陣",
+  "kana": "しがのじん",
+  "start": "元亀元年（1570）9月",
+  "end": "元亀元年（1570）",
+  "aliases": [
+    "宇佐山城の戦い"
+  ],
+  "place": "近江国 坂本・宇佐山城・比叡山のふもと",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "warlord:mori-yoshinari"
+      ]
+    },
+    {
+      "name": "浅井長政・朝倉義景・延暦寺",
+      "commanders": [
+        "warlord:azai-nagamasa",
+        "朝倉義景"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "元亀元年4月に浅井長政が信長から離れると、信長は岐阜と京都の行き来を守るため、宇佐山に森可成、永原に佐久間信盛、長光寺に柴田勝家たちを置いた。9月には大坂本願寺も信長を倒そうと立ち上がった。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "9月、浅井長政と朝倉義景が3万の軍を率いて湖の西を南へ下り、坂本へ進んだ。宇佐山城の森可成は、これと戦って討ち死にした。",
+      "sources": [
+        {
+          "source": "rekihaku-kouza-h20"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "p": "坂本のまわりには多くの陣城が築かれ、浅井・朝倉の軍は壺笠山城などに立てこもって信長と向き合った。",
+      "sources": [
+        {
+          "source": "rekihaku-kouza-h20"
+        },
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "rekihaku-049"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "延暦寺は浅井・朝倉の側についていた。翌年9月、信長は比叡山を焼き討ちする。",
+      "sources": [
+        {
+          "source": "mlit-chinkonzuka"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    }
+  ],
+  "notes": "森可成が討ち死にした日と、和睦の経緯は、開いて読めた公的な資料で確かめられなかったため書いていない。",
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "rekihaku-kouza-h20"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "rekihaku-049"
+    },
+    {
+      "source": "mlit-chinkonzuka"
+    }
+  ]
+}

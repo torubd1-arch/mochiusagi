@@ -1,0 +1,51 @@
+{
+  "id": "mori-yoshinari",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "森可成",
+  "kana": "もりよしなり",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "織田信長の家臣。元亀元年（1570）、京都と近江を結ぶ道を守る宇佐山城を築き、最初の城主になった。",
+      "sources": [
+        {
+          "source": "rekihaku-069"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "otsu-usayama-gojoin"
+        }
+      ]
+    },
+    {
+      "p": "同じ年、湖西を南下してきた浅井長政・朝倉義景の軍と戦い、討ち死にした。遺骸は聖衆来迎寺が引き取って葬ったと伝えられ、寺に墓がある。",
+      "sources": [
+        {
+          "source": "otsu-rekibun-3"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "rekihaku-069"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    },
+    {
+      "source": "otsu-usayama-gojoin"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sakamoto-1585",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）11月",
+  "title": "天正大地震",
+  "description": "坂本城にいた羽柴秀吉は、大きな地震にあい、急いで大坂城へ帰った。",
+  "certainty": "fact",
+  "refs": [
+    "castle:sakamoto",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "otsu-sakamoto-leaf"
+    }
+  ]
+}

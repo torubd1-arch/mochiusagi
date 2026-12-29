@@ -1,0 +1,103 @@
+{
+  "id": "hieizan-yakiuchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "比叡山焼き討ち",
+  "kana": "ひえいざんやきうち",
+  "start": "元亀2年（1571）9月12日",
+  "aliases": [
+    "元亀の兵乱",
+    "山門焼き討ち"
+  ],
+  "place": "近江国 比叡山延暦寺・坂本",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga"
+      ]
+    },
+    {
+      "name": "比叡山延暦寺",
+      "commanders": []
+    }
+  ],
+  "background": [
+    {
+      "p": "延暦寺は、越前の朝倉・近江の浅井など、信長に敵対する大名と手を結んでいた。",
+      "sources": [
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "信長の軍は、まずふもとの坂本の町と日吉社を焼き、続いて山に登って、根本中堂をはじめとする山上の堂を焼き払った。",
+      "sources": [
+        {
+          "source": "rekihaku-theme2"
+        },
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ]
+    },
+    {
+      "p": "町から逃げた人や僧など、多くの人が殺された。延暦寺の鎮魂塚の説明は、坂本から逃げこんだ千余人と、山上の千余人が殺されたと伝える。",
+      "sources": [
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ]
+    },
+    {
+      "p": "焼き討ちの煙は、京都からも見えたとされる。",
+      "sources": [
+        {
+          "source": "otsu-sakamoto-leaf"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "延暦寺は力を失った。信長は滋賀郡を明智光秀に任せ、光秀は坂本城を築いた。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "otsu-rekibun-3"
+        }
+      ]
+    },
+    {
+      "p": "山は、のちに豊臣秀吉や徳川家康の助けを受けて復興した。",
+      "sources": [
+        {
+          "source": "mlit-chinkonzuka"
+        }
+      ]
+    }
+  ],
+  "notes": "鎮魂塚の説明板の訳文には日付が「11月12日」とあるが、大津市歴史博物館などに合わせて9月12日とした。",
+  "sources": [
+    {
+      "source": "mlit-chinkonzuka"
+    },
+    {
+      "source": "rekihaku-theme2"
+    },
+    {
+      "source": "otsu-sakamoto-leaf"
+    },
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    }
+  ]
+}

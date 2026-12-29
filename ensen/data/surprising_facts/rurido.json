@@ -1,0 +1,20 @@
+{
+  "id": "rurido",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "焼き討ちを逃れた、ただ一つの堂",
+  "body": "信長の焼き討ちで比叡山の堂はことごとく焼けたとされるが、西塔の瑠璃堂だけは逃れたという。室町時代の後期の建築とされる。",
+  "refs": [
+    "spot:enryakuji",
+    "battle:hieizan-yakiuchi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "enryakuji-saito"
+    },
+    {
+      "source": "otsu-rekibun-3"
+    }
+  ]
+}
