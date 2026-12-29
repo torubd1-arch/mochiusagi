@@ -1,0 +1,72 @@
+{
+  "id": "feature-onin-2026-12-29",
+  "status": "review",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:subway-imadegawa",
+      "to": "spot:nishijin-hi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-imadegawa",
+      "to": "spot:dodobashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-imadegawa",
+      "to": "spot:ichijo-modoribashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-emmachi",
+      "to": "spot:daihoonji",
+      "type": "nearby"
+    },
+    {
+      "from": "battle:onin-no-ran",
+      "to": "spot:dodobashi",
+      "type": "located_at",
+      "note": "激戦地の一つ",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "from": "battle:onin-no-ran",
+      "to": "spot:ichijo-modoribashi",
+      "type": "located_at",
+      "note": "東軍の兵や馬が堀川へ落ちたと伝わる",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "from": "battle:onin-no-ran",
+      "to": "spot:daihoonji",
+      "type": "burned",
+      "note": "本堂だけが残る",
+      "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    },
+    {
+      "from": "battle:onin-no-ran",
+      "to": "spot:nishijin-hi",
+      "type": "other",
+      "note": "西軍の陣があったことを伝える",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nishijin"
+        }
+      ]
+    }
+  ]
+}

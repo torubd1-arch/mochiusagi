@@ -1,0 +1,35 @@
+{
+  "id": "nishijin-hi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "西陣の碑（京都市考古資料館前）",
+  "kana": "にしじんのひ",
+  "kind": "石碑",
+  "address": "京都府京都市上京区今出川通大宮東入",
+  "lat": 35.029583,
+  "lng": 135.74975,
+  "background": [
+    {
+      "p": "「西陣」の名が、応仁の乱で西軍の陣が置かれたことによると伝える石碑。乱で町を離れていた織物の職人たちが戻り、のちに西陣織の町になった。",
+      "sources": [
+        {
+          "source": "kyoto-ishibumi-nishijin"
+        },
+        {
+          "source": "kyoto-toshi14-onin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑。うしろの京都市考古資料館は、大正4年（1915）に建った西陣織物館を使っている。",
+  "visitable": true,
+  "notes": "座標は石碑（京都のいしぶみデータベース KA085）の位置。",
+  "sources": [
+    {
+      "source": "kyoto-ishibumi-nishijin"
+    },
+    {
+      "source": "kyoto-toshi14-onin"
+    }
+  ]
+}
