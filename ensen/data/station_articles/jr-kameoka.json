@@ -1,6 +1,6 @@
 {
   "id": "jr-kameoka",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kameoka",
   "catchcopy": "本能寺の変は、この城から始まった",
@@ -60,5 +60,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

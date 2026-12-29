@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-momoyamagoryomae",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-momoyamagoryomae",
   "catchcopy": "伏見城の門が残る、駅前の神社",
@@ -42,5 +42,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

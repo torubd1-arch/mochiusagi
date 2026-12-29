@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-tambabashi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-tambabashi",
   "catchcopy": "秀吉が世を去り、家康が政治をとった伏見城",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

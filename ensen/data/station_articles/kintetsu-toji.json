@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-toji",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-toji",
   "catchcopy": "応仁の乱をのがれ、土一揆に焼かれた東寺",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-tamamizu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-tamamizu",
   "catchcopy": "対岸に眠る、武田の重臣",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
