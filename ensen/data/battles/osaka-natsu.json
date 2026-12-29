@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "osaka-natsu",
   "name": "大坂夏の陣",
   "kana": "おおさかなつのじん",
@@ -52,6 +52,9 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
         }
       ]
     }

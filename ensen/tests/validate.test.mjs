@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import path from "node:path";
 import { loadData } from "../scripts/lib/data.mjs";
 import { validate } from "../scripts/lib/validate.mjs";
@@ -96,4 +97,13 @@ test("id とファイル名の不一致・路線と駅の不整合を見つけ�
   const e = run(d).errors;
   assert.ok(has(e, /ファイル名/));
   assert.ok(has(e, /2回出てきます/));
+});
+
+test("公開が終わった出典は、url を残すとエラーになる", () => {
+  const dir = tmpFixture(), d = path.join(dir, "data");
+  const f = fs.readdirSync(path.join(d, "sources")).find((x) => JSON.parse(fs.readFileSync(path.join(d, "sources", x), "utf8")).url);
+  edit(d, "sources/" + f, (s) => { s.closed_on = "2026-12-29"; });
+  assert.ok(validate(loadData(d)).errors.some((e) => e.includes("closed_url")));
+  edit(d, "sources/" + f, (s) => { s.closed_url = s.url; delete s.url; });
+  assert.ok(!validate(loadData(d)).errors.some((e) => e.includes("closed_url")));
 });

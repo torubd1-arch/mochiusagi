@@ -45,7 +45,7 @@
 | `station_articles` | 駅別歴史記事 | station, catchcopy, body[], reviewed_by, reviewed_on |
 | `game_parameters` | ゲーム内の武将能力値 | warlord, game_title, version, values{統率:…}, source_title, source_url, permission_confirmed, permission_note |
 | `relations` | データ間の関係 | edges[{from, to, type, note?, certainty?, sources[]}] |
-| `sources` | 史料・出典 | title, author, publisher, url, kind, priority（A/B/C）, accessed, checked |
+| `sources` | 史料・出典 | title, author, publisher, url, kind, priority（A/B/C）, accessed, checked, closed_on・closed_url（確認後に公開が終わった資料。リンクを外して「ネットでの公開は終了」と出す） |
 | `images` | 画像 | file, caption, rights_holder, license, source_url, ai_generated |
 | `meta/` | 設定 | prefectures.json（都道府県と旧国）, site.json（公開URL）, map_years.json（勢力図の年代） |
 

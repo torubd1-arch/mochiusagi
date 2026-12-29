@@ -1,7 +1,7 @@
 {
   "id": "jr-osakajokoen",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "station": "station:jr-osakajokoen",
   "catchcopy": "本願寺の寺内町が、秀吉の大坂城になった",
   "body": [
@@ -25,6 +25,9 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     },
@@ -38,6 +41,12 @@
         },
         {
           "source": "pref-toyotomi"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     },
@@ -51,6 +60,12 @@
         },
         {
           "source": "osakacastle-official"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     }

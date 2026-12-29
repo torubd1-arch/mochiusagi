@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-29",
   "id": "osaka",
   "name": "大坂城",
   "kana": "おおさかじょう",
@@ -24,6 +24,9 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
         }
       ]
     },
@@ -36,6 +39,9 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
         }
       ]
     }
@@ -71,6 +77,12 @@
         },
         {
           "source": "pref-toyotomi"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     },
@@ -80,6 +92,12 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     }

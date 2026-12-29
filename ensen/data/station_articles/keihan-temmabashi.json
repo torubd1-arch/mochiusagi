@@ -12,6 +12,12 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.17-18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     },
@@ -31,6 +37,12 @@
         {
           "source": "osaka-castle-plan-ch2",
           "locator": "p.18"
+        },
+        {
+          "source": "osaka-chuo-osakajo"
+        },
+        {
+          "source": "osaka-sanpomichi-osakajo"
         }
       ]
     }

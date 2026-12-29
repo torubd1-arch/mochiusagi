@@ -193,6 +193,9 @@ export const SCHEMAS = {
     priority: "enum:A|B|C",
     accessed: "date?",
     checked: "boolean",
+    // 確認したあとでネット上の公開が終わった資料。url は外して closed_url に移す
+    closed_on: "date?",
+    closed_url: "string?",
   },
   images: {
     ...common,
