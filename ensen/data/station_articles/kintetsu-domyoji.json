@@ -1,0 +1,59 @@
+{
+  "id": "kintetsu-domyoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-domyoji",
+  "catchcopy": "後藤又兵衛と薄田兼相、最後の戦場",
+  "body": [
+    {
+      "h": "石川を渡った又兵衛",
+      "p": "慶長20年（1615）5月6日、道明寺から東の玉手山にかけては、{{battle:domyoji}}の戦場でした。未明に石川を渡った{{warlord:goto-mototsugu}}は{{spot:tamateyama-kosenjo}}を占め、何倍もの徳川軍と戦って討ち死にします。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
+        {
+          "source": "wp-domyoji-battle"
+        }
+      ]
+    },
+    {
+      "h": "汚名を返した兼相",
+      "p": "遅れて着いた{{warlord:susukida-kanesuke}}は、冬の陣で砦を落とされ「橙武者」とからかわれた武将です。この日は軍の先頭に立って敵に切り込み、道明寺の河原で討ち死にしました。",
+      "sources": [
+        {
+          "source": "wp-susukida-kanesuke"
+        },
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "h": "誉田の真田隊",
+      "p": "西の誉田では、{{warlord:sanada-nobushige}}の隊が伊達の隊を押し返します。しかし八尾・若江の負けが伝わり、夕方に大坂へ退きました。{{spot:susukida-haka}}は誉田にあります。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
+        {
+          "source": "wp-domyoji-battle"
+        },
+        {
+          "source": "wp-susukida-kanesuke"
+        }
+      ]
+    },
+    {
+      "h": "40年前の戦火",
+      "p": "駅の近くの{{spot:domyoji-tenmangu}}は、その40年前にも戦火にあっています。天正3年（1575）、信長が{{castle:takaya}}を攻めたときに社殿や五重塔が焼けました。",
+      "sources": [
+        {
+          "source": "wp-domyoji-tenmangu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

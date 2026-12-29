@@ -1,0 +1,42 @@
+{
+  "id": "todaiji-daibutsuden",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "東大寺 大仏殿",
+  "kana": "とうだいじ だいぶつでん",
+  "kind": "寺院",
+  "address": "奈良県奈良市雑司町",
+  "lat": 34.688972,
+  "lng": 135.839833,
+  "background": [
+    {
+      "p": "永禄10年（1567）10月、三好三人衆と松永久秀の戦いで大仏殿や戒壇堂などが焼けた。",
+      "sources": [
+        {
+          "source": "todaiji-edo"
+        }
+      ]
+    },
+    {
+      "p": "大仏は山田道安が修理したが、大仏殿は長く再建されなかった。元禄5年（1692）に大仏の開眼、宝永6年（1709）に大仏殿の落慶を迎えた。",
+      "sources": [
+        {
+          "source": "todaiji-edo"
+        },
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    }
+  ],
+  "visible_now": "大仏殿・南大門（国宝）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "todaiji-edo"
+    },
+    {
+      "source": "wp-daibutsuden-battle"
+    }
+  ]
+}

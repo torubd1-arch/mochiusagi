@@ -1,0 +1,23 @@
+{
+  "id": "kyokoji-1562",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1562,
+  "date_text": "永禄5年（1562）5月20日",
+  "title": "教興寺の戦いで三好方が勝つ",
+  "description": "{{battle:kyokoji}}で畠山方が総崩れになり、三好氏の河内と大和の支配が固まった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:hatakeyama-takamasa",
+    "battle:kyokoji",
+    "spot:kyokoji-tera"
+  ],
+  "sources": [
+    {
+      "source": "wp-kyokoji-battle"
+    },
+    {
+      "source": "yao-kyokoji"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "takatori",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "高取城",
+  "kana": "たかとりじょう",
+  "address": "奈良県高市郡高取町高取",
+  "lat": 34.429442,
+  "lng": 135.826825,
+  "castle_type": "山城",
+  "builder": "越智邦澄",
+  "built": "元弘2年（1332）と伝わる",
+  "abandoned": "明治6年（1873）",
+  "current_state": "山の上に石垣がほぼそのまま残る。国の史跡。",
+  "remains": "石垣・曲輪",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "越智氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "wp-takatori-jo"
+        }
+      ]
+    },
+    {
+      "name": "本多利久（豊臣秀長の家臣）",
+      "faction": "faction:toyotomi",
+      "period": "天正13年（1585）より後",
+      "sources": [
+        {
+          "source": "pref-nara-takatori"
+        },
+        {
+          "source": "wp-takatori-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "元弘2年（1332）、南朝方の越智邦澄が築いたと伝わる。戦国時代には越智氏の本城になったとみられる。",
+      "sources": [
+        {
+          "source": "pref-nara-takatori"
+        },
+        {
+          "source": "wp-takatori-jo"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）に信長の命で一度取り壊されたが、筒井順慶がよみがえらせた。豊臣秀長の時代に、家臣の本多利久が石垣と天守のある大きな山城につくり替えた。",
+      "sources": [
+        {
+          "source": "pref-nara-takatori"
+        },
+        {
+          "source": "wp-takatori-jo"
+        }
+      ]
+    },
+    {
+      "p": "ふもとから本丸までの高さの差は390mで日本一とされる。備中松山城・美濃岩村城とともに「日本三大山城」と呼ばれる。",
+      "sources": [
+        {
+          "source": "pref-nara-takatori"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-takatori"
+    },
+    {
+      "source": "wp-takatori-jo"
+    }
+  ]
+}

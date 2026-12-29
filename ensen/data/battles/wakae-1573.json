@@ -1,0 +1,78 @@
+{
+  "id": "wakae-1573",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "若江城の戦い",
+  "kana": "わかえじょうのたたかい",
+  "start": "天正元年（1573）11月",
+  "place": "河内国 若江城（大阪府東大阪市）",
+  "sides": [
+    {
+      "name": "織田信長（佐久間信盛）",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "warlord:sakuma-nobumori"
+      ]
+    },
+    {
+      "name": "三好義継",
+      "commanders": [
+        "warlord:miyoshi-yoshitsugu"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "同じ年の7月、信長に敗れて京を追われた将軍足利義昭が、妹婿の三好義継を頼って若江城に入った。義昭はのちに堺へ移った。",
+      "sources": [
+        {
+          "source": "wp-wakae-jo"
+        },
+        {
+          "source": "wp-miyoshi-yoshitsugu"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "11月、信長は佐久間信盛に若江城を攻めさせた。義継の重臣だった池田教正・野間康久・多羅尾綱知は、織田軍を城の中へ引き入れた。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "wp-wakae-jo"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "義継は自害し、三好氏の本家は絶えた。三人の重臣は城を預かり、「若江三人衆」と呼ばれた。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "yao-haka"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia と八尾市の資料による。合戦の詳しい日付は諸説あり、月までにした。",
+  "sources": [
+    {
+      "source": "wp-wakae-jo"
+    },
+    {
+      "source": "wp-miyoshi-yoshitsugu"
+    },
+    {
+      "source": "wp-ikeda-norimasa"
+    },
+    {
+      "source": "yao-haka"
+    }
+  ]
+}

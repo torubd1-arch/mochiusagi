@@ -1,0 +1,46 @@
+{
+  "id": "kimura-shigenari-haka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "木村重成の墓",
+  "kana": "きむらしげなりのはか",
+  "kind": "墓所",
+  "address": "大阪府八尾市幸町6丁目（公園内）",
+  "lat": 34.65003,
+  "lng": 135.60667,
+  "background": [
+    {
+      "p": "慶長20年（1615）の若江の戦いで討ち死にした木村重成の墓。150回忌の宝暦14年（1764）に、重成を討った安藤長三郎の子孫が建てた。大阪府の指定史跡。",
+      "sources": [
+        {
+          "source": "yao-haka"
+        },
+        {
+          "source": "yao-natsunojin"
+        }
+      ]
+    },
+    {
+      "p": "文政11年（1828）には願いをかなえる神として急にお参りがはやり、「残念様」と呼ばれた。",
+      "sources": [
+        {
+          "source": "wp-kimura-shigenari"
+        }
+      ]
+    }
+  ],
+  "visible_now": "墓碑",
+  "visitable": true,
+  "notes": "座標は幸町6丁目の代表点。",
+  "sources": [
+    {
+      "source": "yao-haka"
+    },
+    {
+      "source": "yao-natsunojin"
+    },
+    {
+      "source": "wp-kimura-shigenari"
+    }
+  ]
+}

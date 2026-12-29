@@ -1,0 +1,23 @@
+{
+  "id": "shinkanji-1566",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1566,
+  "date_text": "永禄9年（1566）6月",
+  "title": "三好長慶の葬儀が真観寺で行われる",
+  "description": "隠されていた{{warlord:miyoshi-nagayoshi}}の死が公にされ、{{warlord:miyoshi-yoshitsugu}}が{{spot:shinkanji-yao}}で葬儀を行った。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:miyoshi-nagayoshi",
+    "warlord:miyoshi-yoshitsugu",
+    "spot:shinkanji-yao"
+  ],
+  "sources": [
+    {
+      "source": "wp-shinkanji"
+    },
+    {
+      "source": "wp-daibutsuden-battle"
+    }
+  ]
+}

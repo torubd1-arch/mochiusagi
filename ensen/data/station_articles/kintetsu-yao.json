@@ -1,0 +1,53 @@
+{
+  "id": "kintetsu-yao",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-yao",
+  "catchcopy": "キリシタンの城下町と、藤堂家の墓",
+  "body": [
+    {
+      "h": "キリシタンの城主",
+      "p": "戦国時代の終わり、八尾にはキリシタンの城下町がありました。{{castle:yao}}に入った{{warlord:ikeda-norimasa}}は洗礼名をシメアンといい、天正9年（1581）には800人のキリシタンが八尾に住んでいたといいます。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        },
+        {
+          "source": "wp-yao-jo"
+        }
+      ]
+    },
+    {
+      "h": "見つからない城",
+      "p": "城の場所は二つの説があって決まっていません。その一つ、本町の八尾神社に城の石碑があります。",
+      "sources": [
+        {
+          "source": "wp-yao-jo"
+        }
+      ]
+    },
+    {
+      "h": "大坂夏の陣の激戦地",
+      "p": "慶長20年（1615）5月6日、{{battle:yao-wakae}}で、藤堂高虎の軍が{{warlord:chosokabe-morichika}}と激しく戦いました。駅の西にある「八尾地蔵」の{{spot:jokoji-yao}}には、藤堂家が建てた戦死者の墓や碑が残ります。",
+      "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
+        {
+          "source": "yao-jokoji"
+        }
+      ]
+    },
+    {
+      "h": "もう一つの寺内町",
+      "p": "さらに西の{{spot:daishinji-yao}}は、久宝寺から分かれてできた八尾寺内町の中心の寺です。",
+      "sources": [
+        {
+          "source": "yao-daishinji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

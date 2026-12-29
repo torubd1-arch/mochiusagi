@@ -1,0 +1,40 @@
+{
+  "id": "kintetsu-kawachimatsubara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-kawachimatsubara",
+  "catchcopy": "三好長慶が陣を置き、真田隊が駆け抜けた",
+  "body": [
+    {
+      "h": "長慶の陣",
+      "p": "松原は、河内の守護がいた{{castle:takaya}}と大坂のあいだにあります。河内をめぐって戦った{{warlord:miyoshi-nagayoshi}}は、高屋城を攻めるとき、市の北東の若林に陣を置きました。若林神社には、長慶の生誕500年を記念したのぼりが立てられました。",
+      "sources": [
+        {
+          "source": "matsubara-nagayoshi"
+        }
+      ]
+    },
+    {
+      "h": "街道沿いの神社が焼けた",
+      "p": "慶長20年（1615）の{{battle:osaka-natsu}}では、町を通る竹内街道が軍の道になります。岡・新堂・上田などの神社は「慶長年中に焼けた」と記録され、この戦いで焼かれたと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "matsubara-natsunojin"
+        }
+      ]
+    },
+    {
+      "h": "救い出された仏像",
+      "p": "南の丹南の来迎寺では、本尊の阿弥陀如来が焼かれそうになったところを、機転をきかせて運び出したと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "matsubara-natsunojin"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

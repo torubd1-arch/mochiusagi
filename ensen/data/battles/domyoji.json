@@ -1,0 +1,101 @@
+{
+  "id": "domyoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "道明寺の戦い",
+  "kana": "どうみょうじのたたかい",
+  "start": "慶長20年（1615）5月6日",
+  "aliases": [
+    "小松山の戦い",
+    "誉田の戦い"
+  ],
+  "place": "河内国 小松山（玉手山）・道明寺・誉田（大阪府柏原市・藤井寺市・羽曳野市）",
+  "sides": [
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "warlord:goto-mototsugu",
+        "warlord:susukida-kanesuke",
+        "warlord:sanada-nobushige"
+      ]
+    },
+    {
+      "name": "徳川方",
+      "commanders": [
+        "warlord:mizuno-katsunari",
+        "伊達政宗",
+        "片倉重綱",
+        "本多忠政",
+        "松平忠明"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "堀を埋められた大坂城では籠城できず、豊臣方は大和から来る徳川軍を、山を抜けた国分のあたりで迎え撃つことにした。",
+      "sources": [
+        {
+          "source": "wp-domyoji-battle"
+        },
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "後藤基次は約2,800人で平野を出て藤井寺に着いたが、濃い霧で後続の隊が来なかった。基次は単独で進んで小松山を占め、約2万3千の徳川方を相手に何時間も戦い、討ち死にした。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "p": "遅れて着いた薄田兼相らも道明寺の河原で討ち死にした。真田信繁の隊は誉田で伊達の隊を退けた。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
+        {
+          "source": "wp-domyoji-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "八尾・若江での負けが伝わり、豊臣方は大坂城へ退いた。翌日、天王寺方面で最後の決戦になる。",
+      "sources": [
+        {
+          "source": "wp-domyoji-battle"
+        }
+      ]
+    },
+    {
+      "p": "玉手の村には死体の山ができたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
+        {
+          "source": "kashiwara-ieyasu"
+        }
+      ]
+    }
+  ],
+  "notes": "基次が戦った時間は、柏原市は約6時間、Wikipedia は約8時間とする。",
+  "sources": [
+    {
+      "source": "wp-domyoji-battle"
+    },
+    {
+      "source": "kashiwara-tamate"
+    },
+    {
+      "source": "kashiwara-ieyasu"
+    }
+  ]
+}

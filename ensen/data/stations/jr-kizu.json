@@ -1,0 +1,17 @@
+{
+  "id": "jr-kizu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "木津",
+  "kana": "きづ",
+  "lines": [
+    "line:jr-yamatoji"
+  ],
+  "prefecture": "京都府",
+  "municipality": "木津川市",
+  "lat": 34.735595,
+  "lng": 135.824775,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "大和の入口を守る二つの城"
+}

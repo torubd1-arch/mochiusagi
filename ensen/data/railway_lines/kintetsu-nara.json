@@ -1,0 +1,40 @@
+{
+  "id": "kintetsu-nara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "近鉄奈良線",
+  "company": "近畿日本鉄道",
+  "company_id": "kintetsu",
+  "color": "#c8102e",
+  "prefectures": [
+    "大阪府",
+    "奈良県"
+  ],
+  "stations": [
+    "station:kintetsu-osaka-namba",
+    "station:kintetsu-nippombashi",
+    "station:kintetsu-osaka-uehommachi",
+    "station:kintetsu-tsuruhashi",
+    "station:kintetsu-imazato",
+    "station:kintetsu-fuse",
+    "station:kintetsu-kawachieiwa",
+    "station:kintetsu-kawachikosaka",
+    "station:kintetsu-yaenosato",
+    "station:kintetsu-wakaeiwata",
+    "station:kintetsu-kawachihanazono",
+    "station:kintetsu-higashihanazono",
+    "station:kintetsu-hyotanyama",
+    "station:kintetsu-hiraoka",
+    "station:kintetsu-nukata",
+    "station:kintetsu-ishikiri",
+    "station:kintetsu-ikoma",
+    "station:kintetsu-higashiikoma",
+    "station:kintetsu-tomio",
+    "station:kintetsu-gakuemmae",
+    "station:kintetsu-ayameike",
+    "station:kintetsu-yamatosaidaiji",
+    "station:kintetsu-shinomiya",
+    "station:kintetsu-nara"
+  ],
+  "data_source": "近鉄難波線・大阪線・奈良線の大阪難波〜近鉄奈良の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

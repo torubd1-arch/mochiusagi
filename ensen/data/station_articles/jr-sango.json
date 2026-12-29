@@ -1,0 +1,66 @@
+{
+  "id": "jr-sango",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-sango",
+  "catchcopy": "松永久秀が滅びた信貴山城",
+  "body": [
+    {
+      "h": "国境の大きな山城",
+      "p": "三郷駅の北西にそびえる信貴山に、奈良県で最大級の山城{{castle:shigisan}}がありました。天文5年（1536）に{{warlord:kizawa-nagamasa}}が築き、永禄2年（1559）から{{warlord:matsunaga-hisahide}}が大きく改修した城です。",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    },
+    {
+      "h": "二度目の裏切り、最後の籠城",
+      "p": "天正5年（1577）8月、久秀は{{warlord:oda-nobunaga}}にそむいて城に立てこもりました。織田信忠を大将とする大軍が攻め、10月10日に城は落ちて、久秀は自害します（{{battle:shigisan}}）。",
+      "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "h": "10年前と同じ日",
+      "p": "ちょうど10年前の同じ日、奈良では久秀と三好三人衆の戦いで大仏殿が焼けていました。",
+      "sources": [
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    },
+    {
+      "h": "爆死は本当か",
+      "p": "茶釜「平蜘蛛」とともに爆死した話は有名ですが、後の時代の俗説とされています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "h": "いまの信貴山",
+      "p": "城とともに焼けた{{spot:chogosonshiji}}は、{{warlord:toyotomi-hideyori}}が建て直しました。頂上のお堂から北の尾根に、「松永屋敷」と呼ばれる平らな土地が残ります。",
+      "sources": [
+        {
+          "source": "shigisan-history"
+        },
+        {
+          "source": "heguri-shigisan"
+        },
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

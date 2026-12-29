@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-kawachiamami",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "河内天美",
+  "kana": "かわちあまみ",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "松原市",
+  "lat": 34.586057,
+  "lng": 135.535437,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "田も家も失った、夏の陣の村"
+}

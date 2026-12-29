@@ -1,0 +1,29 @@
+{
+  "id": "genseiji-nukata",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "玄清寺",
+  "kana": "げんせいじ",
+  "kind": "寺院",
+  "address": "大阪府東大阪市額田町",
+  "lat": 34.67763,
+  "lng": 135.65027,
+  "background": [
+    {
+      "p": "織田信長に従って本願寺と戦った高内正定が、戦死者を弔うために慶長2年（1597）に建てた寺。寺の名は正定の法名による。",
+      "sources": [
+        {
+          "source": "higashiosaka-ishikiri"
+        }
+      ]
+    }
+  ],
+  "visible_now": "観音堂・南無仏太子像（市指定文化財）",
+  "visitable": true,
+  "notes": "座標は額田町の代表点。",
+  "sources": [
+    {
+      "source": "higashiosaka-ishikiri"
+    }
+  ]
+}

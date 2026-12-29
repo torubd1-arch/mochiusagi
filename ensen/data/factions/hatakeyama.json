@@ -1,0 +1,17 @@
+{
+  "id": "hatakeyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "畠山氏",
+  "kana": "はたけやまし",
+  "color": "#5b6b2f",
+  "description": "河内・紀伊などの守護をつとめた名門。家督をめぐって政長と義就の二つの流れに分かれ、争いは応仁の乱の引き金の一つになった。",
+  "sources": [
+    {
+      "source": "wp-hatakeyama-yoshinari"
+    },
+    {
+      "source": "habikino-takaya"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "takaya-1575",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1575,
+  "date_text": "天正3年（1575）4月",
+  "title": "高屋城が開く",
+  "description": "{{warlord:oda-nobunaga}}が三好康長の立てこもる{{castle:takaya}}を攻めて開かせた。城は焼かれ、使われなくなった。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "castle:takaya"
+  ],
+  "sources": [
+    {
+      "source": "habikino-takaya"
+    },
+    {
+      "source": "wp-takaya-jo"
+    }
+  ]
+}

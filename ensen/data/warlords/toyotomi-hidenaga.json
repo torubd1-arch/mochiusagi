@@ -32,6 +32,20 @@
           "source": "wakayamajo-history"
         }
       ]
+    },
+    {
+      "p": "天正13年（1585）9月に郡山城へ入り、大和・紀伊・和泉などを治めた。城を大きく整え、城下の商工業を育てた。天正19年（1591）1月、郡山城で亡くなった。",
+      "sources": [
+        {
+          "source": "koriyama-ayumi"
+        },
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "wp-toyotomi-hidenaga"
+        }
+      ]
     }
   ],
   "sources": [
@@ -43,6 +57,12 @@
     },
     {
       "source": "wp-toyotomi-hidenaga"
+    },
+    {
+      "source": "koriyama-ayumi"
+    },
+    {
+      "source": "pref-nara-koriyama"
     }
   ]
 }

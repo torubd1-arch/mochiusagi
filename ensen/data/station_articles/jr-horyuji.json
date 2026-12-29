@@ -1,0 +1,47 @@
+{
+  "id": "jr-horyuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-horyuji",
+  "catchcopy": "家康が泊まり、秀頼が直した世界最古の木の寺",
+  "body": [
+    {
+      "h": "信長の保護",
+      "p": "駅の北に{{spot:horyuji}}があります。戦国時代も大きな戦火をまぬがれ、天正2年（1574）には{{warlord:oda-nobunaga}}から、兵が泊まったり木を切ったりすることを禁じる文書を受けました。",
+      "sources": [
+        {
+          "source": "wp-horyuji"
+        }
+      ]
+    },
+    {
+      "h": "信貴山攻めの陣",
+      "p": "天正5年（1577）の{{battle:shigisan}}では、{{warlord:tsutsui-junkei}}・{{warlord:akechi-mitsuhide}}・{{warlord:hosokawa-fujitaka}}の軍がここに集まり、信貴山へ向かいました。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "h": "秀頼の大修理",
+      "p": "慶長5年（1600）ごろから、{{warlord:toyotomi-hideyori}}がすべての建物の修理を始めます。6年ほどかけた大工事でした。",
+      "sources": [
+        {
+          "source": "wp-horyuji"
+        }
+      ]
+    },
+    {
+      "h": "家康の一泊",
+      "p": "その秀頼を攻める慶長19年（1614）の{{battle:osaka-fuyu}}で、{{warlord:tokugawa-ieyasu}}は大坂へ向かう途中、法隆寺で聖徳太子の像を拝み、一泊しました。",
+      "sources": [
+        {
+          "source": "wp-horyuji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

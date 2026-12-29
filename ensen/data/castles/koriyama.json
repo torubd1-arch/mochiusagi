@@ -1,0 +1,135 @@
+{
+  "id": "koriyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "郡山城",
+  "kana": "こおりやまじょう",
+  "address": "奈良県大和郡山市城内町",
+  "lat": 34.651917,
+  "lng": 135.778944,
+  "castle_type": "平山城",
+  "builder": "筒井順慶",
+  "built": "天正8年（1580）",
+  "abandoned": "明治維新まで",
+  "current_state": "天守台・石垣・堀が残り、追手門や櫓が復元されている。天守台は展望台として上れる。",
+  "remains": "天守台・石垣・内堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:tsutsui-junkei",
+      "faction": "faction:tsutsui",
+      "from": 1580,
+      "to": 1584,
+      "period": "天正8年（1580）〜天正12年（1584）",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "faction": "faction:toyotomi",
+      "from": 1585,
+      "to": 1591,
+      "period": "天正13年（1585）〜天正19年（1591）",
+      "sources": [
+        {
+          "source": "koriyama-ayumi"
+        },
+        {
+          "source": "wp-toyotomi-hidenaga"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:masuda-nagamori",
+      "faction": "faction:toyotomi",
+      "from": 1595,
+      "to": 1600,
+      "period": "文禄4年（1595）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:mizuno-katsunari",
+      "faction": "faction:tokugawa",
+      "from": 1615,
+      "period": "元和元年（1615）〜",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天正8年（1580）、織田信長に郡山城を与えられた筒井順慶が築城を始めた。多聞城の石を運び、奈良中の大工を集めた。明智光秀も工事の見回りに来たという。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    },
+    {
+      "p": "天正13年（1585）に豊臣秀長が入り、大和・紀伊・和泉などを治める大きな城に整えた。石垣には寺の礎石や石地蔵など、集められた石が使われている。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "koriyama-ayumi"
+        },
+        {
+          "source": "koriyama-jo"
+        }
+      ]
+    },
+    {
+      "p": "長く謎だった天守は、平成の発掘調査で礎石と金箔瓦が見つかり、豊臣の時代に実際にあったことがわかった。",
+      "sources": [
+        {
+          "source": "koriyama-tenshu"
+        }
+      ]
+    },
+    {
+      "p": "増田長盛が城下町ごと囲む外堀をつくったが、関ヶ原の戦いの後に建物は伏見城へ移された。大坂夏の陣の後に水野勝成が修築し、江戸時代は譜代大名の城になった。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-koriyama"
+    },
+    {
+      "source": "koriyama-junkei"
+    },
+    {
+      "source": "koriyama-ayumi"
+    },
+    {
+      "source": "koriyama-jo"
+    },
+    {
+      "source": "koriyama-tenshu"
+    },
+    {
+      "source": "wp-toyotomi-hidenaga"
+    }
+  ]
+}

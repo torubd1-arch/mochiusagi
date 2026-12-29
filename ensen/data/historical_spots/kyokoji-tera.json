@@ -1,0 +1,35 @@
+{
+  "id": "kyokoji-tera",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "教興寺",
+  "kana": "きょうこうじ",
+  "kind": "寺院",
+  "address": "大阪府八尾市教興寺7丁目",
+  "lat": 34.61874,
+  "lng": 135.63496,
+  "background": [
+    {
+      "p": "聖徳太子ゆかりと伝わり、鎌倉時代に西大寺の叡尊らが立て直した寺。永禄5年（1562）の教興寺の戦いで畠山方の陣になり、焼けた。",
+      "sources": [
+        {
+          "source": "yao-kyokoji"
+        },
+        {
+          "source": "wp-kyokoji-battle"
+        }
+      ]
+    }
+  ],
+  "visible_now": "お堂",
+  "visitable": true,
+  "notes": "座標は教興寺7丁目の代表点。",
+  "sources": [
+    {
+      "source": "yao-kyokoji"
+    },
+    {
+      "source": "wp-kyokoji-battle"
+    }
+  ]
+}

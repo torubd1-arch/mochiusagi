@@ -1,0 +1,71 @@
+{
+  "id": "takada-yamato",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "高田城",
+  "kana": "たかだじょう",
+  "address": "奈良県大和高田市旭北町",
+  "lat": 34.511861,
+  "lng": 135.748167,
+  "castle_type": "平城",
+  "built": "永享4年（1432）と伝わる",
+  "abandoned": "天正8年（1580）",
+  "remains_exist": "なし",
+  "current_state": "片塩小学校と常光寺池のあたりが城の跡とされる。",
+  "lords": [
+    {
+      "name": "高田氏",
+      "from": 1432,
+      "to": 1580,
+      "period": "永享4年（1432）〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "takada-rekishi"
+        },
+        {
+          "source": "wp-takada-jo-yamato"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "永享4年（1432）に当麻高田氏が築いたと伝わる平城。約200m四方で、堀の中に二重の城壁をめぐらせていた。",
+      "sources": [
+        {
+          "source": "takada-rekishi"
+        },
+        {
+          "source": "wp-takada-jo-yamato"
+        }
+      ]
+    },
+    {
+      "p": "永禄年間には松永久秀方につき、筒井方の布施氏に4年にわたって囲まれた。",
+      "sources": [
+        {
+          "source": "wp-takada-jo-yamato"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）に信長の命で取り壊され、その年の10月に城主の高田氏も討たれた。",
+      "sources": [
+        {
+          "source": "takada-rekishi"
+        },
+        {
+          "source": "wp-takada-jo-yamato"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takada-rekishi"
+    },
+    {
+      "source": "wp-takada-jo-yamato"
+    }
+  ]
+}

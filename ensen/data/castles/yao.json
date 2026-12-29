@@ -1,0 +1,58 @@
+{
+  "id": "yao",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "八尾城",
+  "kana": "やおじょう",
+  "address": "大阪府八尾市本町（八尾神社付近とする説）",
+  "lat": 34.63018,
+  "lng": 135.60028,
+  "castle_type": "平城",
+  "current_state": "場所は確定していない。本町の八尾神社の境内に石碑がある。",
+  "remains": "石碑",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "warlord": "warlord:ikeda-norimasa",
+      "faction": "faction:oda",
+      "from": 1580,
+      "to": 1583,
+      "period": "天正8年（1580）ごろ〜天正11年（1583）",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "南北朝時代から戦国時代の末まで続いた城。本願寺との戦いのあと、若江城にいた池田教正らが移った。",
+      "sources": [
+        {
+          "source": "wp-yao-jo"
+        },
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    },
+    {
+      "p": "教正はキリシタンで、天正9年（1581）には城下に800人のキリシタンがいたという。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「西郷説」（八尾神社付近）と「八尾座説」（南本町など）の二つがある。座標は本町7丁目の代表点で、城の位置ではない。Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-yao-jo"
+    },
+    {
+      "source": "wp-ikeda-norimasa"
+    }
+  ]
+}

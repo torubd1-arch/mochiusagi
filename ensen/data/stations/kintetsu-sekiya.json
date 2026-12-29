@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-sekiya",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "関屋",
+  "kana": "せきや",
+  "lines": [
+    "line:kintetsu-osaka"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "香芝市",
+  "lat": 34.553755,
+  "lng": 135.66792,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

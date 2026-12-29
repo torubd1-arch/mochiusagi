@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-hiraoka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "枚岡",
+  "kana": "ひらおか",
+  "lines": [
+    "line:kintetsu-nara"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "東大阪市",
+  "lat": 34.66954,
+  "lng": 135.648055,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "豊臣秀頼が建て直した河内一宮"
+}

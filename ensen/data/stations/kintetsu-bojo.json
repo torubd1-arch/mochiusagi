@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-bojo",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "坊城",
+  "kana": "ぼうじょう",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "橿原市",
+  "lat": 34.49346,
+  "lng": 135.765155,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

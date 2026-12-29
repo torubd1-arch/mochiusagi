@@ -1,0 +1,38 @@
+{
+  "id": "doton-hi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "安井道頓・道卜の紀功碑",
+  "kana": "やすいどうとん・どうぼくのきこうひ",
+  "kind": "石碑",
+  "address": "大阪府大阪市中央区日本橋（日本橋の北東角）",
+  "lat": 34.66846,
+  "lng": 135.50645,
+  "background": [
+    {
+      "p": "道頓堀を開いた人たちをたたえて、大正4年（1915）に建てられた碑。",
+      "sources": [
+        {
+          "source": "wp-nariyasu-doton"
+        }
+      ]
+    },
+    {
+      "p": "「安井道頓」は、平野の有力者だった成安道頓とする説が有力になっている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-nariyasu-doton"
+        }
+      ]
+    }
+  ],
+  "visible_now": "石碑",
+  "visitable": true,
+  "notes": "座標は日本橋のたもとの概算。",
+  "sources": [
+    {
+      "source": "wp-nariyasu-doton"
+    }
+  ]
+}

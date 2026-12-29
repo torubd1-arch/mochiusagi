@@ -1,0 +1,23 @@
+{
+  "id": "daibutsuden-1567",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1567,
+  "date_text": "永禄10年（1567）10月10日",
+  "title": "東大寺の大仏殿が焼ける",
+  "description": "{{battle:daibutsuden}}のさなかに火が出て、{{spot:todaiji-daibutsuden}}が焼け落ちた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:matsunaga-hisahide",
+    "battle:daibutsuden",
+    "spot:todaiji-daibutsuden"
+  ],
+  "sources": [
+    {
+      "source": "todaiji-edo"
+    },
+    {
+      "source": "wp-daibutsuden-battle"
+    }
+  ]
+}

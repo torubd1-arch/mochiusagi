@@ -1,0 +1,37 @@
+{
+  "id": "kumata-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "杭全神社",
+  "kana": "くまたじんじゃ",
+  "kind": "神社",
+  "address": "大阪府大阪市平野区平野宮町",
+  "lat": 34.628944,
+  "lng": 135.554944,
+  "background": [
+    {
+      "p": "自治の町だった平野の鎮守。永正10年（1513）に建てられた二つの本殿は、大阪市内に残る最も古い木造の建物とされる。",
+      "sources": [
+        {
+          "source": "wp-kumata-jinja"
+        }
+      ]
+    },
+    {
+      "p": "慶長19年（1614）の大坂冬の陣で連歌所が焼けた。宝永5年（1708）に再建され、日本でただ一つ残る連歌所になっている。",
+      "sources": [
+        {
+          "source": "wp-kumata-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（重要文化財）・連歌所",
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-kumata-jinja"
+    }
+  ]
+}

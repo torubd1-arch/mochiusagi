@@ -1,0 +1,56 @@
+{
+  "id": "jr-yamatokoizumi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-yamatokoizumi",
+  "catchcopy": "筒井順慶のふるさとと、片桐家の城",
+  "body": [
+    {
+      "h": "取られては取り返す",
+      "p": "駅の東2kmほどに、{{warlord:tsutsui-junkei}}が生まれ育った{{castle:tsutsui}}がありました。筒井の集落をまるごと堀で囲んだ城です。順慶は2歳で家を継ぎ、松永久秀に何度も城を奪われながら、そのたびに取り返しました。",
+      "sources": [
+        {
+          "source": "wp-tsutsui-jo"
+        },
+        {
+          "source": "wp-tsutsui-junkei"
+        }
+      ]
+    },
+    {
+      "h": "れんこん畑の堀",
+      "p": "天正8年（1580）、{{warlord:oda-nobunaga}}の命で城は壊され、順慶は{{castle:koriyama}}へ移ります。いま内堀の跡では「筒井れんこん」が作られています。",
+      "sources": [
+        {
+          "source": "wp-tsutsui-jo"
+        },
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "pref-nara-tsutsui"
+        }
+      ]
+    },
+    {
+      "h": "順慶の墓所",
+      "p": "順慶は36歳で亡くなりました。長安寺の{{spot:junkei-byo}}には、五輪塔とそれを覆う建物が残り、国の重要文化財になっています。",
+      "sources": [
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    },
+    {
+      "h": "茶人大名の城",
+      "p": "駅の北西には{{castle:koizumi}}がありました。{{warlord:katagiri-katsumoto}}の弟、貞隆が入り、小泉藩として明治まで続きます。2代藩主の貞昌は、茶道の石州流を開いた人です。",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -40,6 +40,28 @@
           "source": "wp-edayoshi-jo"
         }
       ]
+    },
+    {
+      "p": "永禄3年（1560）に畠山高政を追って河内を手に入れ、飯盛城を居城にした。永禄5年（1562）の教興寺の戦いで畠山方を破り、河内と大和の支配を固めた。",
+      "sources": [
+        {
+          "source": "wp-kyokoji-battle"
+        },
+        {
+          "source": "wp-takaya-jo"
+        }
+      ]
+    },
+    {
+      "p": "墓は八尾市の真観寺にあり、養子の義継の墓と並んでいる。",
+      "sources": [
+        {
+          "source": "yao-haka"
+        },
+        {
+          "source": "wp-shinkanji"
+        }
+      ]
     }
   ],
   "residences": [
@@ -54,6 +76,18 @@
     },
     {
       "source": "wp-edayoshi-jo"
+    },
+    {
+      "source": "wp-kyokoji-battle"
+    },
+    {
+      "source": "wp-takaya-jo"
+    },
+    {
+      "source": "yao-haka"
+    },
+    {
+      "source": "wp-shinkanji"
     }
   ]
 }

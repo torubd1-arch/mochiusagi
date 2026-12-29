@@ -1,0 +1,39 @@
+{
+  "id": "kintetsu-kawachiamami",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-kawachiamami",
+  "catchcopy": "田も家も失った、夏の陣の村",
+  "body": [
+    {
+      "h": "村の記録が語る戦争",
+      "p": "天美のあたりは、大坂と高野山を結ぶ下高野街道が通る村々でした。江戸時代の城連寺村の記録には、大坂夏の陣のころ、戦場になって田の作付けどころか住むこともできなかった、とあります。",
+      "sources": [
+        {
+          "source": "matsubara-natsunojin"
+        }
+      ]
+    },
+    {
+      "h": "真田隊が通った道",
+      "p": "慶長20年（1615）5月6日、{{warlord:sanada-nobushige}}の隊は大坂から道明寺へ向かいました（{{battle:domyoji}}）。松原市の調べでは、下高野街道を南へ下り、天美を通ったのではないかと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "matsubara-natsunojin"
+        }
+      ]
+    },
+    {
+      "p": "村は、このとき真田の隊に焼かれたとみられます。武将の活躍の裏で、街道沿いの人々が大きな被害を受けていました。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "matsubara-natsunojin"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

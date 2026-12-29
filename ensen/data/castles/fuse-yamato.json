@@ -1,0 +1,55 @@
+{
+  "id": "fuse-yamato",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "布施城",
+  "kana": "ふせじょう",
+  "address": "奈良県葛城市",
+  "lat": 34.484278,
+  "lng": 135.691806,
+  "castle_type": "山城",
+  "current_state": "尾根に曲輪や堀切、横堀、土塁が残る。",
+  "remains": "曲輪・堀切・横堀・土塁",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "布施氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "wp-fuse-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "葛城山系の長い尾根の上に築かれた、布施氏の山城。筒井方にとって葛城地方で最大の拠点だったとみられている。",
+      "sources": [
+        {
+          "source": "wp-fuse-jo"
+        }
+      ]
+    },
+    {
+      "p": "永禄8年（1565）11月、筒井城を松永久秀に奪われた筒井順慶を迎え入れた。その報復として、布施氏が久秀に出していた人質は処刑された。",
+      "sources": [
+        {
+          "source": "wp-fuse-jo"
+        },
+        {
+          "source": "wp-tsutsui-junkei"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-fuse-jo"
+    },
+    {
+      "source": "wp-tsutsui-junkei"
+    }
+  ]
+}

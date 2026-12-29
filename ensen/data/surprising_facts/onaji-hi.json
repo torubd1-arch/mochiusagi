@@ -1,0 +1,21 @@
+{
+  "id": "onaji-hi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "大仏殿が焼けた日と、久秀が滅びた日",
+  "body": "大仏殿が焼けたのは永禄10年10月10日の夜。{{warlord:matsunaga-hisahide}}が信貴山城で自害したのは、ちょうど10年後の10月10日でした。",
+  "refs": [
+    "warlord:matsunaga-hisahide",
+    "battle:daibutsuden",
+    "battle:shigisan"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "koriyama-junkei"
+    },
+    {
+      "source": "wp-shigisan-battle"
+    }
+  ]
+}

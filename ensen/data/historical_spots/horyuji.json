@@ -1,0 +1,48 @@
+{
+  "id": "horyuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "法隆寺",
+  "kana": "ほうりゅうじ",
+  "kind": "寺院",
+  "address": "奈良県生駒郡斑鳩町法隆寺山内",
+  "lat": 34.614739,
+  "lng": 135.734172,
+  "background": [
+    {
+      "p": "慶長5年（1600）ごろから慶長11年（1606）にかけて、豊臣秀頼がすべての建物を修理した。",
+      "sources": [
+        {
+          "source": "wp-horyuji"
+        }
+      ]
+    },
+    {
+      "p": "慶長19年（1614）10月、大坂冬の陣へ向かう徳川家康が太子像を拝み、阿弥陀院に一泊した。",
+      "sources": [
+        {
+          "source": "wp-horyuji"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）の信貴山城攻めでは、織田方の軍がここに陣を置いた。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "visible_now": "西院伽藍・夢殿など",
+  "visitable": true,
+  "notes": "Wikipedia のみ。冬の陣の泊まりの日付は、寺の年表（Wikipedia）の10月16日が柏原市の記す行程（11月15日奈良）と合わないため、月までにした。",
+  "sources": [
+    {
+      "source": "wp-horyuji"
+    },
+    {
+      "source": "wp-shigisan-battle"
+    }
+  ]
+}

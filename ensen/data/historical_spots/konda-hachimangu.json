@@ -1,0 +1,37 @@
+{
+  "id": "konda-hachimangu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "誉田八幡宮",
+  "kana": "こんだはちまんぐう",
+  "kind": "神社",
+  "address": "大阪府羽曳野市誉田3丁目",
+  "lat": 34.559111,
+  "lng": 135.611306,
+  "background": [
+    {
+      "p": "応神天皇陵のそばの神社。享徳3年（1454）からの畠山氏の争いで社殿が焼け、荒れた。織田信長には領地を取り上げられた。",
+      "sources": [
+        {
+          "source": "wp-konda-hachimangu"
+        }
+      ]
+    },
+    {
+      "p": "慶長11年（1606）、豊臣秀頼が片桐且元に命じて建て直した。大坂の陣で豊臣氏が滅んだため、拝殿の中は未完成のままになった。",
+      "sources": [
+        {
+          "source": "wp-konda-hachimangu"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・拝殿",
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-konda-hachimangu"
+    }
+  ]
+}

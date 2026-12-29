@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-higashiikoma",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "東生駒",
+  "kana": "ひがしいこま",
+  "lines": [
+    "line:kintetsu-nara"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "生駒市",
+  "lat": 34.691903,
+  "lng": 135.709587,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-kawachimatsubara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "河内松原",
+  "kana": "かわちまつばら",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "松原市",
+  "lat": 34.575495,
+  "lng": 135.557415,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "三好長慶が陣を置き、真田隊が駆け抜けた"
+}

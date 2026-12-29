@@ -1,0 +1,23 @@
+{
+  "id": "wakae-1573",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1573,
+  "date_text": "天正元年（1573）11月",
+  "title": "三好義継が若江城で自害する",
+  "description": "足利義昭をかくまった{{warlord:miyoshi-yoshitsugu}}が織田軍に攻められ、{{castle:wakae}}で自害した。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:miyoshi-yoshitsugu",
+    "castle:wakae",
+    "battle:wakae-1573"
+  ],
+  "sources": [
+    {
+      "source": "wp-wakae-jo"
+    },
+    {
+      "source": "yao-haka"
+    }
+  ]
+}

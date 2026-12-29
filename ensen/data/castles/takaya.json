@@ -1,0 +1,98 @@
+{
+  "id": "takaya",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "高屋城",
+  "kana": "たかやじょう",
+  "address": "大阪府羽曳野市古市5〜7丁目",
+  "lat": 34.548889,
+  "lng": 135.609617,
+  "castle_type": "平山城",
+  "builder": "畠山氏",
+  "built": "応仁の乱の後",
+  "abandoned": "天正3年（1575）",
+  "current_state": "大部分は住宅地。土塁の一部と古墳が残る。",
+  "remains": "土塁の一部",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:hatakeyama-takamasa",
+      "faction": "faction:hatakeyama",
+      "from": 1558,
+      "to": 1562,
+      "period": "永禄元年（1558）〜永禄3年（1560）ごろ、永禄5年（1562）",
+      "sources": [
+        {
+          "source": "wp-takaya-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:miyoshi-jikkyu",
+      "faction": "faction:miyoshi",
+      "from": 1560,
+      "period": "永禄3年（1560）〜",
+      "sources": [
+        {
+          "source": "wp-takaya-jo"
+        }
+      ]
+    },
+    {
+      "name": "三好康長",
+      "faction": "faction:miyoshi",
+      "from": 1574,
+      "to": 1575,
+      "period": "天正2年（1574）〜天正3年（1575）",
+      "sources": [
+        {
+          "source": "wp-takaya-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "応仁の乱の後、河内守護の畠山氏が居城として築いた。丘を土塁と堀で三つに仕切り、南北約800m・東西約450mにおよぶ。",
+      "sources": [
+        {
+          "source": "habikino-takaya"
+        }
+      ]
+    },
+    {
+      "p": "1郭は、安閑天皇陵とされる古墳をそのまま利用していた。2郭からは礎石の建物や庭の跡、中国の陶磁器や茶器が見つかり、身分の高い人が暮らしたと考えられる。",
+      "sources": [
+        {
+          "source": "habikino-takaya"
+        }
+      ]
+    },
+    {
+      "p": "畠山氏の内輪もめや三好氏との戦いで、城主は何度も入れ替わった。天正3年（1575）、三好康長が立てこもる城を信長が攻めて開かせ、城は焼かれて使われなくなった。",
+      "sources": [
+        {
+          "source": "habikino-takaya"
+        },
+        {
+          "source": "wp-takaya-jo"
+        },
+        {
+          "source": "wp-domyoji-tenmangu"
+        }
+      ]
+    }
+  ],
+  "notes": "丘の三つの郭の配置と規模は羽曳野市、城主の入れ替わりは Wikipedia による。",
+  "sources": [
+    {
+      "source": "habikino-takaya"
+    },
+    {
+      "source": "wp-takaya-jo"
+    },
+    {
+      "source": "wp-domyoji-tenmangu"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "daidai-musha",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "「橙武者」の汚名を返した最期",
+  "body": "{{warlord:susukida-kanesuke}}は冬の陣で砦を落とされ、見かけだけの「橙武者」とからかわれました。夏の陣では道明寺で敵の中へ切り込み、討ち死にしました。",
+  "refs": [
+    "warlord:susukida-kanesuke",
+    "battle:domyoji"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-susukida-kanesuke"
+    }
+  ]
+}

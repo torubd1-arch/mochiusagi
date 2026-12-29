@@ -1,0 +1,56 @@
+{
+  "id": "kintetsu-miminashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-miminashi",
+  "catchcopy": "二つに割れた十市氏の城",
+  "body": [
+    {
+      "h": "川べりの大きな平城",
+      "p": "駅の北西2.5kmほど、寺川のほとりに{{castle:toichi}}がありました。大和の有力な武士、十市氏の本拠です。東西約550m、南北約430mの大きな平城でした。",
+      "sources": [
+        {
+          "source": "kashihara-toichi"
+        }
+      ]
+    },
+    {
+      "h": "人質になった娘",
+      "p": "天文年間、遠忠の代に最も栄え、山の上に龍王山城も築きます。しかし子とされる{{warlord:toichi-tokatsu}}の代に{{warlord:matsunaga-hisahide}}が大和へ攻め込み、遠勝は娘のおなへを人質に出して従いました。",
+      "sources": [
+        {
+          "source": "kashihara-toichi"
+        },
+        {
+          "source": "wp-toichi-tokatsu"
+        }
+      ]
+    },
+    {
+      "h": "家を割った争い",
+      "p": "永禄12年（1569）に遠勝が亡くなると、家中は松永派と{{warlord:tsutsui-junkei}}派に割れ、城を取り合います。松永派の人たちは今井町へ移りました。",
+      "sources": [
+        {
+          "source": "wp-toichi-jo"
+        },
+        {
+          "source": "wp-imaicho"
+        }
+      ]
+    },
+    {
+      "h": "いまの城跡",
+      "p": "天正4年（1576）、城は織田方に接収されました。いまは集落の北に、少し高い土地が残っています。",
+      "sources": [
+        {
+          "source": "wp-toichi-jo"
+        },
+        {
+          "source": "kashihara-toichi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

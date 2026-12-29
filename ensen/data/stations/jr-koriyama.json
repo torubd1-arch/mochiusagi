@@ -1,0 +1,17 @@
+{
+  "id": "jr-koriyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "郡山",
+  "kana": "こおりやま",
+  "lines": [
+    "line:jr-yamatoji"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "大和郡山市",
+  "lat": 34.648217,
+  "lng": 135.790397,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国",
+  "catchcopy": "豊臣秀長がつくった大和の都"
+}

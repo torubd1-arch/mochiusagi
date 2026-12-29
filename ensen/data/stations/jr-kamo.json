@@ -1,0 +1,17 @@
+{
+  "id": "jr-kamo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "加茂",
+  "kana": "かも",
+  "lines": [
+    "line:jr-yamatoji"
+  ],
+  "prefecture": "京都府",
+  "municipality": "木津川市",
+  "lat": 34.75257,
+  "lng": 135.869595,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "大坂城に行けなかった「残念石」"
+}

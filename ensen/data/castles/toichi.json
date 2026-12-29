@@ -1,0 +1,59 @@
+{
+  "id": "toichi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "十市城",
+  "kana": "とおちじょう",
+  "address": "奈良県橿原市十市町",
+  "lat": 34.532694,
+  "lng": 135.803306,
+  "castle_type": "平城",
+  "current_state": "十市町の北に、中心部とみられる約70m四方の少し高い土地が残る。",
+  "remains": "微高地",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:toichi-tokatsu",
+      "from": 1545,
+      "to": 1569,
+      "period": "天文14年（1545）〜永禄12年（1569）",
+      "sources": [
+        {
+          "source": "wp-toichi-tokatsu"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "大和の国人、十市氏の本拠。小字の名や地割りから、東西約550m・南北約430mと推定されている。天文年間、遠忠の代に最も栄え、山の上に龍王山城も構えた。",
+      "sources": [
+        {
+          "source": "kashihara-toichi"
+        }
+      ]
+    },
+    {
+      "p": "永禄12年（1569）に十市遠勝が亡くなると、家中は松永派と筒井派に割れ、城を取り合った。天正4年（1576）に織田方が城を接収した。",
+      "sources": [
+        {
+          "source": "wp-toichi-jo"
+        },
+        {
+          "source": "wp-toichi-tokatsu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kashihara-toichi"
+    },
+    {
+      "source": "wp-toichi-jo"
+    },
+    {
+      "source": "wp-toichi-tokatsu"
+    }
+  ]
+}

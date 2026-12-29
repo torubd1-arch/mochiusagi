@@ -1,0 +1,43 @@
+{
+  "id": "kimura-shigenari",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "木村重成",
+  "kana": "きむらしげなり",
+  "died": "慶長20年（1615）5月6日",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "豊臣秀頼の家臣。秀頼の乳母の子とされ、幼いころから仕えた。冬の陣では今福の戦いで名を上げ、和議の使者もつとめた。",
+      "sources": [
+        {
+          "source": "wp-kimura-shigenari"
+        }
+      ]
+    },
+    {
+      "p": "慶長20年（1615）5月6日、若江で井伊直孝の軍と戦って討ち死にした。墓は八尾市幸町の公園にある。",
+      "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
+        {
+          "source": "yao-haka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kimura-shigenari"
+    },
+    {
+      "source": "yao-natsunojin"
+    },
+    {
+      "source": "yao-haka"
+    }
+  ]
+}

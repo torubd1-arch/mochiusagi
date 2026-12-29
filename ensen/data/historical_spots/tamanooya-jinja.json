@@ -1,0 +1,38 @@
+{
+  "id": "tamanooya-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "玉祖神社",
+  "kana": "たまのおやじんじゃ",
+  "kind": "神社",
+  "address": "大阪府八尾市神立5丁目",
+  "lat": 34.63567,
+  "lng": 135.65102,
+  "background": [
+    {
+      "p": "戦国時代に荒れていた社を、豊臣秀頼が慶長9年（1604）に立て直した。そのとき寄進したと伝わる、市内で最も古い石灯籠がある。",
+      "sources": [
+        {
+          "source": "yao-tamanooya"
+        }
+      ]
+    },
+    {
+      "p": "慶長20年（1615）の大坂夏の陣で、秀頼の建てた本殿は取り払われたとみられる。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "yao-tamanooya"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（江戸時代の中ごろ）・石灯籠",
+  "visitable": true,
+  "notes": "座標は神立5丁目の代表点。",
+  "sources": [
+    {
+      "source": "yao-tamanooya"
+    }
+  ]
+}

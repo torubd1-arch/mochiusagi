@@ -1,0 +1,40 @@
+{
+  "id": "kintetsu-hyotanyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-hyotanyama",
+  "catchcopy": "秀吉と久秀の話が残る、ひょうたん形の山",
+  "body": [
+    {
+      "h": "金のひょうたんを埋めた話",
+      "p": "駅の近くの瓢箪山稲荷神社は、ひょうたん形の古墳の上にあります。{{warlord:toyotomi-hideyoshi}}が大坂城を築くとき、ここに金のひょうたんを埋め、伏見から稲荷を招いたのが始まりと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "higashiosaka-hyotanyama"
+        }
+      ]
+    },
+    {
+      "h": "久秀と餅",
+      "p": "近くには、若いころの{{warlord:matsunaga-hisahide}}の話もあります。旅の途中で食べ物に困り、供えてあった餅を食べてしのいだ久秀が、出世したあとに木の橋を石橋に架けかえたというものです。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "higashiosaka-hyotanyama"
+        }
+      ]
+    },
+    {
+      "h": "東高野街道の道",
+      "p": "商店街の道は、京と高野山を結んだ東高野街道です。近くの安養寺には、永正7年（1510）に村の道場として開かれた記録が残ります。",
+      "sources": [
+        {
+          "source": "higashiosaka-hyotanyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

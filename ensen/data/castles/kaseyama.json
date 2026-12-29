@@ -1,0 +1,50 @@
+{
+  "id": "kaseyama",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "鹿背山城",
+  "kana": "かせやまじょう",
+  "address": "京都府木津川市鹿背山",
+  "lat": 34.745972,
+  "lng": 135.844,
+  "castle_type": "山城",
+  "current_state": "標高136mの「城山」に、東西約350m・南北約300mの遺構が残る。",
+  "remains": "曲輪・堀・土塁",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "松永久秀方",
+      "period": "永禄2年（1559）より後〜天正2年（1574）ごろか",
+      "sources": [
+        {
+          "source": "wp-kaseyama-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "南山城で最大級の山城。文明11年（1479）の記録に木津氏の関わりがうかがえ、もとは木津氏の出城だったと推測されている。",
+      "sources": [
+        {
+          "source": "wp-kaseyama-jo"
+        }
+      ]
+    },
+    {
+      "p": "永禄2年（1559）に大和へ入った松永久秀が、北の守りとして改修したとみられる。いま残る遺構もこのときのものと考えられている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "wp-kaseyama-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-kaseyama-jo"
+    }
+  ]
+}

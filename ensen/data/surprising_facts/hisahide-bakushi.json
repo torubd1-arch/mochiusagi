@@ -1,0 +1,17 @@
+{
+  "id": "hisahide-bakushi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "「茶釜と爆死」は後の時代の話",
+  "body": "{{warlord:matsunaga-hisahide}}が茶釜「平蜘蛛」とともに爆死したという話は、戦後に広まった俗説とされます。当時の日記には、首が安土へ送られたと書かれています。",
+  "refs": [
+    "warlord:matsunaga-hisahide",
+    "castle:shigisan"
+  ],
+  "certainty": "theory",
+  "sources": [
+    {
+      "source": "wp-shigisan-battle"
+    }
+  ]
+}

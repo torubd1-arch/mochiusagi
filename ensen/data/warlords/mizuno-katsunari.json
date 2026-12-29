@@ -1,0 +1,46 @@
+{
+  "id": "mizuno-katsunari",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "水野勝成",
+  "kana": "みずのかつなり",
+  "born": "永禄7年（1564）",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:koriyama"
+  ],
+  "career": [
+    {
+      "p": "三河の刈谷城主。大坂夏の陣では大和口から進む軍の先鋒をまかされ、道明寺で後藤基次らと戦った。",
+      "sources": [
+        {
+          "source": "wp-mizuno-katsunari"
+        },
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "p": "戦いの後に郡山城へ入り、荒れた城を修築した。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-mizuno-katsunari"
+    },
+    {
+      "source": "kashiwara-tamate"
+    },
+    {
+      "source": "pref-nara-koriyama"
+    }
+  ]
+}

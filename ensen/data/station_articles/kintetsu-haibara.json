@@ -1,0 +1,53 @@
+{
+  "id": "kintetsu-haibara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-haibara",
+  "catchcopy": "高山右近が洗礼を受けた山の城",
+  "body": [
+    {
+      "h": "松永方の山城",
+      "p": "駅から南東へ3.5kmほどの山の上に、{{castle:sawa-uda}}がありました。永禄3年（1560）、{{warlord:matsunaga-hisahide}}がこの城を攻め落とし、家臣の高山飛騨守（友照）を城主にします。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    },
+    {
+      "h": "山の城の教会",
+      "p": "永禄7年（1564）、飛騨守は城にキリスト教の修道士を招きました。妻や子、城兵ら約150人が洗礼を受け、城の中に教会ができます。のちのキリシタン大名、{{warlord:takayama-ukon}}もこの城で洗礼を受けたとされます。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        },
+        {
+          "source": "pref-nara-sengoku"
+        }
+      ]
+    },
+    {
+      "h": "沢氏の帰還",
+      "p": "永禄10年（1567）ごろ、もとの城主の沢氏が城を取り戻し、高山氏は宇陀を去りました。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    },
+    {
+      "h": "もう一つの宇陀の城",
+      "p": "駅の南西5kmほどの大宇陀には、豊臣政権が大和をおさえるために整えた{{castle:uda-matsuyama}}があります。大坂夏の陣の年に壊され、いまは石垣の跡と城下町が残ります。",
+      "sources": [
+        {
+          "source": "pref-nara-uda"
+        },
+        {
+          "source": "uda-matsuyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

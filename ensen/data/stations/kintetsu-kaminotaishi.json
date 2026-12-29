@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-kaminotaishi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "上ノ太子",
+  "kana": "かみのたいし",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "羽曳野市",
+  "lat": 34.532945,
+  "lng": 135.63765,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

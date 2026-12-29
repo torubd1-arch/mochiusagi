@@ -1,0 +1,74 @@
+{
+  "id": "sawa-uda",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "沢城（宇陀）",
+  "kana": "さわじょう",
+  "address": "奈良県宇陀市榛原沢",
+  "lat": 34.500639,
+  "lng": 135.971889,
+  "castle_type": "山城",
+  "current_state": "標高538mの山の上に曲輪や横堀、土塁が残る。",
+  "remains": "曲輪・横堀・土塁・堀切",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "沢氏",
+      "period": "〜永禄3年（1560）、永禄10年（1567）ごろ〜",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    },
+    {
+      "name": "高山飛騨守（友照）",
+      "from": 1560,
+      "to": 1567,
+      "period": "永禄3年（1560）〜永禄10年（1567）ごろ",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "宇陀の国人、沢氏の本城。永禄3年（1560）11月に松永久秀が攻め落とし、家臣の高山飛騨守（友照）を城主にした。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    },
+    {
+      "p": "永禄7年（1564）、飛騨守は城にロレンソ了斎を招き、妻子や城兵ら約150人が洗礼を受けた。息子の右近も、この城の教会で洗礼を受けたとされる。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        },
+        {
+          "source": "pref-nara-sengoku"
+        }
+      ]
+    },
+    {
+      "p": "永禄10年（1567）ごろ、沢氏が伊勢の北畠氏の力を借りて城を取り戻した。",
+      "sources": [
+        {
+          "source": "wp-sawa-jo-uda"
+        }
+      ]
+    }
+  ],
+  "notes": "奈良県のページは友照が「築いた」と書くが、Wikipedia は沢氏の城を攻め取って入ったとする。本文は後者に合わせた。洗礼の年は資料により永禄6年・7年がある。",
+  "sources": [
+    {
+      "source": "wp-sawa-jo-uda"
+    },
+    {
+      "source": "pref-nara-sengoku"
+    }
+  ]
+}
