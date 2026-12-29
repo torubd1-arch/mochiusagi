@@ -1,0 +1,47 @@
+{
+  "id": "kuki-yoshitaka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "九鬼嘉隆",
+  "kana": "くきよしたか",
+  "born": "天文11年（1542）",
+  "died": "慶長5年（1600）",
+  "factions": [
+    "faction:oda"
+  ],
+  "career": [
+    {
+      "p": "志摩（いまの三重県東部）の海の武士。{{warlord:oda-nobunaga}}に仕え、水軍を率いた。",
+      "sources": [
+        {
+          "source": "wp-kuki-yoshitaka"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、信長の命で大砲をのせた大船6隻を造り、伊勢から大坂へ回した。{{battle:kizugawaguchi-1578}}で、毛利・村上の水軍と戦った。",
+      "sources": [
+        {
+          "source": "wp-kizugawaguchi-1578"
+        }
+      ]
+    },
+    {
+      "p": "のちに{{warlord:toyotomi-hideyoshi}}に仕え、志摩を治める大名になった。慶長5年（1600）の関ヶ原の戦いでは西軍につき、戦いのあと、答志島で自害した。",
+      "sources": [
+        {
+          "source": "wp-kuki-yoshitaka"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-kuki-yoshitaka"
+    },
+    {
+      "source": "wp-kizugawaguchi-1578"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bakurofuchi-toride",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "博労淵砦跡",
+  "kana": "ばくろうぶちとりであと",
+  "kind": "古戦場",
+  "address": "大阪府大阪市西区（西長堀駅の北側付近）",
+  "lat": 34.675256,
+  "lng": 135.487222,
+  "background": [
+    {
+      "p": "大坂冬の陣で、豊臣方が木津川ぞいに築いた砦。{{warlord:susukida-kanesuke}}が守っていたが、留守の夜に攻め落とされた（{{battle:bakurofuchi}}）。",
+      "sources": [
+        {
+          "source": "wp-bakurofuchi"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "座標は西長堀駅の位置（Wikipedia）。砦は駅の北側とされる。",
+  "sources": [
+    {
+      "source": "wp-bakurofuchi"
+    }
+  ]
+}
