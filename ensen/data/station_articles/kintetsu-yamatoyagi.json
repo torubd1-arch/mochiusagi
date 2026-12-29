@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-yamatoyagi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-yamatoyagi",
   "catchcopy": "信長と半年戦った自治の町、今井",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

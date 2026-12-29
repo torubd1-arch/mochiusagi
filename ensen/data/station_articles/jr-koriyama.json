@@ -1,6 +1,6 @@
 {
   "id": "jr-koriyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-koriyama",
   "catchcopy": "豊臣秀長がつくった大和の都",
@@ -65,5 +65,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

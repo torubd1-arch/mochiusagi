@@ -1,6 +1,6 @@
 {
   "id": "jr-hirano",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-hirano",
   "catchcopy": "堺と手を結んだ堀の町",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

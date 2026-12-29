@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-kashiharajingumae",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-kashiharajingumae",
   "catchcopy": "日本一高い山城、高取城へ",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

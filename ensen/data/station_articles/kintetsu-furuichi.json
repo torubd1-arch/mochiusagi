@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-furuichi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-furuichi",
   "catchcopy": "天皇陵を取り込んだ河内守護の城",
@@ -53,5 +53,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

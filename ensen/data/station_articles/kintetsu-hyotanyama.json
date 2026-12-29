@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-hyotanyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-hyotanyama",
   "catchcopy": "秀吉と久秀の話が残る、ひょうたん形の山",
@@ -34,5 +34,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

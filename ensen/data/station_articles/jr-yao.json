@@ -1,6 +1,6 @@
 {
   "id": "jr-yao",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-yao",
   "catchcopy": "長宗我部盛親、最後の勝ちいくさ",
@@ -50,5 +50,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

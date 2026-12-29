@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-kawachiyamamoto",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:kintetsu-kawachiyamamoto",
   "catchcopy": "古墳の石は大坂城へ運ばれた",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
