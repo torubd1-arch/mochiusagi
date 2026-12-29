@@ -1,0 +1,45 @@
+{
+  "id": "jr-shinobugaoka",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-shinobugaoka",
+  "catchcopy": "将軍秀忠が陣を置いた、キリシタンの丘",
+  "body": [
+    {
+      "h": "飯盛城を守る丘",
+      "p": "駅の西約300mの丘に{{spot:shinobugaoka-jinja}}があります。{{warlord:miyoshi-nagayoshi}}が、飯盛城を守る岡山城を築いたと伝わる場所です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-shinobugaoka-jinja"
+        },
+        {
+          "source": "daito-iimori-plan"
+        }
+      ]
+    },
+    {
+      "h": "信仰の拠点",
+      "p": "城主の結城氏はキリシタンで、岡山は、三箇や砂とならぶ河内のキリシタンの拠点になりました。",
+      "sources": [
+        {
+          "source": "wp-shinobugaoka-jinja"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "大坂夏の陣の本陣",
+      "p": "慶長20年（1615）の{{battle:osaka-natsu}}では、将軍の徳川秀忠がこの丘に陣を置き、大坂城へ向かいました。",
+      "sources": [
+        {
+          "source": "shijonawate-momoyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

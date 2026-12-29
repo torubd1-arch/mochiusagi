@@ -1,0 +1,17 @@
+{
+  "id": "jr-shijonawate",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "四条畷",
+  "kana": "しじょうなわて",
+  "lines": [
+    "line:jr-gakkentoshi"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "大東市",
+  "lat": 34.7304,
+  "lng": 135.639245,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "三好長慶が天下を治めた、飯盛城のふもと"
+}

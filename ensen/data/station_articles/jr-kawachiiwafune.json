@@ -1,0 +1,50 @@
+{
+  "id": "jr-kawachiiwafune",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-kawachiiwafune",
+  "catchcopy": "信長に味方した、安見右近の平城",
+  "body": [
+    {
+      "h": "平地に残る戦国の城",
+      "p": "駅の北約1.5kmに{{castle:katano}}があります。平地に築かれた戦国時代の城が、地上に形を残すのは、大阪府ではとても珍しいことです。",
+      "sources": [
+        {
+          "source": "katano-kisabejo"
+        }
+      ]
+    },
+    {
+      "h": "呼び出された城主",
+      "p": "城主の{{warlord:yasumi-ukon}}は、信長に味方した武将です。元亀2年（1571）、{{warlord:matsunaga-hisahide}}に奈良へ呼び出され、自害に追いこまれました。",
+      "sources": [
+        {
+          "source": "katano-kisabejo"
+        },
+        {
+          "source": "wp-katanojo"
+        }
+      ]
+    },
+    {
+      "h": "守りぬいた人びと",
+      "p": "久秀はすぐに城を攻めましたが、残された人びとは守りぬきます。翌年にも攻められ、柴田勝家や佐久間信盛らが助けに駆けつけました。",
+      "sources": [
+        {
+          "source": "wp-katanojo"
+        }
+      ]
+    },
+    {
+      "h": "安土城より早い瓦",
+      "p": "城では瓦も使われていました。安土城より前の城では珍しく、注目されています。",
+      "sources": [
+        {
+          "source": "katano-kisabejo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

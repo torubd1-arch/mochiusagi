@@ -1,0 +1,17 @@
+{
+  "id": "jr-kyotanabe",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "京田辺",
+  "kana": "きょうたなべ",
+  "lines": [
+    "line:jr-gakkentoshi"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京田辺市",
+  "lat": 34.821803,
+  "lng": 135.768297,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "一休の寺と、石垣の城"
+}

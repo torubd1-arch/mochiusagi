@@ -1,0 +1,42 @@
+{
+  "id": "jr-hosono",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-hosono",
+  "catchcopy": "国一揆が最後に立てこもった城",
+  "body": [
+    {
+      "h": "戦をやめさせた一揆",
+      "p": "文明17年（1485）、南山城の武士と農民は、争いを続ける{{warlord:hatakeyama-yoshinari}}と{{warlord:hatakeyama-masanaga}}の軍を追い出しました。山城国一揆です。",
+      "sources": [
+        {
+          "source": "seika-ikki"
+        }
+      ]
+    },
+    {
+      "h": "最後の籠城",
+      "p": "自治は約8年で終わります。明応2年（1493）、守護を受け入れることに反対した数百人が、{{castle:inayazuma}}に立てこもって戦いました。",
+      "sources": [
+        {
+          "source": "seika-ikki"
+        },
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "h": "有力な「城山」",
+      "p": "城の場所には諸説があり、駅の北西の北稲八間にある「城山」が最も有力とされています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "seika-ikki"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

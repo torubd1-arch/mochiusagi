@@ -1,0 +1,41 @@
+{
+  "id": "jr-suminodo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-suminodo",
+  "catchcopy": "湖に浮かぶ、キリシタンの城",
+  "body": [
+    {
+      "h": "池の中の島",
+      "p": "いまの住宅地には、戦国時代、深野池という大きな池が広がっていました。駅の北約1.7kmの三箇は、その池に浮かぶ島です。ここに{{castle:sanga}}がありました。",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "船の上の復活祭",
+      "p": "城主の{{warlord:sanga-yoriteru}}は熱心なキリシタンでした。復活祭には京都や堺からも信者が集まり、たくさんの船を出して魚をとり、船の上で食事を楽しんだといいます。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "h": "焼かれた教会",
+      "p": "三箇の教会は、宣教師のフロイスらが京都を追われたときの逃げ場にもなりました。しかし天正10年（1582）、三箇氏は明智光秀に味方して敗れ、城も教会も焼かれます。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

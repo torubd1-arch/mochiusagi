@@ -1,0 +1,17 @@
+{
+  "id": "jr-shimokoma",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "下狛",
+  "kana": "しもこま",
+  "lines": [
+    "line:jr-gakkentoshi"
+  ],
+  "prefecture": "京都府",
+  "municipality": "精華町",
+  "lat": 34.780575,
+  "lng": 135.788555,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "奪われて、西軍の拠点になった城"
+}

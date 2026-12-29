@@ -1,0 +1,45 @@
+{
+  "id": "sanga-yoriteru",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三箇頼照",
+  "kana": "さんがよりてる",
+  "aliases": [
+    "サンチョ"
+  ],
+  "factions": [
+    "faction:miyoshi"
+  ],
+  "career": [
+    {
+      "p": "深野池の島にあった{{castle:sanga}}の城主。{{warlord:miyoshi-nagayoshi}}に仕え、永禄5年（1562）に飯盛城で説教を聞いて、キリスト教に入信した。洗礼名はサンチョ。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "p": "長慶の死後は{{warlord:miyoshi-yoshitsugu}}、ついで{{warlord:oda-nobunaga}}に従い、川をさかのぼって攻めてくる本願寺の兵を防いだ。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "p": "のちに子の頼連へ家を譲り、教会にこもって祈りの日々を送った。天正10年（1582）、明智光秀に味方して敗れ、親子で領地を捨てて逃れた。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-sangajo"
+    }
+  ]
+}

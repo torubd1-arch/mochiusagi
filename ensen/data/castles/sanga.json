@@ -1,0 +1,81 @@
+{
+  "id": "sanga",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "三箇城",
+  "kana": "さんがじょう",
+  "address": "大阪府大東市三箇（推定地）",
+  "lat": 34.720769,
+  "lng": 135.627778,
+  "castle_type": "平城",
+  "remains": "なし（三箇菅原神社の近くに石碑）",
+  "remains_exist": "なし",
+  "current_state": "深野池は、江戸時代に大和川の付け替えで新田になった。",
+  "lords": [
+    {
+      "warlord": "warlord:sanga-yoriteru",
+      "period": "永禄5年（1562）ごろ〜天正6年（1578）ごろ",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "name": "三箇頼連",
+      "period": "天正6年（1578）ごろ〜天正10年（1582）",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "name": "結城如安",
+      "period": "天正10年（1582）より後〜天正12年（1584）",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "飯盛山のふもとに広がっていた深野池の、島の上にあった城。{{castle:iimori|飯盛城}}を守る支城の一つだった。城の跡はまだ見つかっていない。",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "p": "城主の{{warlord:sanga-yoriteru|三箇頼照}}は、永禄5年（1562）に一族とともにキリスト教に入信し、城下に聖堂を建てた。三箇は、河内のキリシタンの中心地になる。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の本能寺の変で明智光秀に味方したため、{{battle:yamazaki}}のあと、城も教会も焼き討ちにあった。",
+      "sources": [
+        {
+          "source": "wp-sangajo"
+        }
+      ]
+    }
+  ],
+  "notes": "城の場所は分かっていない。座標は、石碑のある三箇菅原神社のあたり（候補地の一つ）。",
+  "sources": [
+    {
+      "source": "daito-iimori-plan"
+    },
+    {
+      "source": "wp-sangajo"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "gakkentoshi-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:jr-suminodo",
+      "to": "castle:sanga",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nozaki",
+      "to": "spot:jigenji-daito",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nozaki",
+      "to": "castle:iimori",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shijonawate",
+      "to": "castle:iimori",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shinobugaoka",
+      "to": "spot:shinobugaoka-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawachiiwafune",
+      "to": "castle:katano",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tsuda",
+      "to": "castle:tsuda-kawachi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-matsuiyamate",
+      "to": "spot:horagatoge",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyotanabe",
+      "to": "spot:shuonan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kyotanabe",
+      "to": "castle:tanabe-yamashiro",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-doshishamae",
+      "to": "castle:kusaji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-miyamaki",
+      "to": "spot:kannonji-kyotanabe",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-miyamaki",
+      "to": "spot:baisetsu-haka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shimokoma",
+      "to": "castle:okita-shimokoma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hosono",
+      "to": "castle:inayazuma",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shigino",
+      "to": "battle:shigino",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-shigino",
+      "to": "battle:imafuku",
+      "type": "nearby"
+    },
+    {
+      "from": "castle:iimori",
+      "to": "castle:sanga",
+      "type": "other",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        }
+      ],
+      "note": "支城"
+    },
+    {
+      "from": "castle:iimori",
+      "to": "castle:tawara-kawachi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        }
+      ],
+      "note": "東を守る支城"
+    },
+    {
+      "from": "castle:iimori",
+      "to": "spot:shinobugaoka-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        },
+        {
+          "source": "wp-shinobugaoka-jinja"
+        }
+      ],
+      "note": "支城の岡山城があったと伝わる"
+    },
+    {
+      "from": "warlord:matsunaga-hisahide",
+      "to": "castle:katano",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-katanojo"
+        }
+      ],
+      "note": "元亀2年・3年に攻める"
+    },
+    {
+      "from": "warlord:matsunaga-hisahide",
+      "to": "castle:tsuda-kawachi",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-tsudajo"
+        }
+      ],
+      "note": "元亀4年（1573）に入る"
+    },
+    {
+      "from": "battle:osaka-natsu",
+      "to": "spot:shinobugaoka-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "shijonawate-momoyama"
+        }
+      ],
+      "note": "徳川秀忠が陣を置く"
+    },
+    {
+      "from": "warlord:tsutsui-junkei",
+      "to": "spot:horagatoge",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-horagatoge"
+        }
+      ],
+      "note": "様子を見ていたと語られる",
+      "certainty": "tradition"
+    },
+    {
+      "from": "battle:yamazaki",
+      "to": "spot:horagatoge",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-horagatoge"
+        }
+      ],
+      "note": "「洞ヶ峠を決めこむ」の由来とされる",
+      "certainty": "tradition"
+    }
+  ]
+}

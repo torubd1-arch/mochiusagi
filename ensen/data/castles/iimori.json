@@ -74,9 +74,28 @@
           "source": "wp-iimoriyama-jo"
         }
       ]
+    },
+    {
+      "p": "享禄3年（1530）、木沢長政の居城として記録に初めて出てくる。長慶が亡くなったあと、養子の{{warlord:miyoshi-yoshitsugu}}が若江城へ移った永禄12年（1569）ごろに、城の役目を終えたとみられる。",
+      "sources": [
+        {
+          "source": "daito-iimori-plan"
+        }
+      ]
+    },
+    {
+      "p": "城の中では連歌や茶の湯の会が開かれ、宣教師も訪れた。73人の家臣が城の中で洗礼を受け、河内にキリシタンが広まるきっかけになった。",
+      "sources": [
+        {
+          "source": "shijonawate-iimori"
+        },
+        {
+          "source": "daito-iimori-plan"
+        }
+      ]
     }
   ],
-  "notes": "座標は Wikipedia の記事による山頂付近。最寄りはJR学研都市線の四条畷駅・野崎駅で、このサイトではまだ紹介していない路線。",
+  "notes": "座標は Wikipedia の記事による山頂付近。役目を終えた時期は、大東市・四條畷市の計画書が永禄12年（1569）ごろ、Wikipedia が天正4年（1576）とする。",
   "sources": [
     {
       "source": "bunka-iimorijo"
@@ -86,6 +105,12 @@
     },
     {
       "source": "wp-kyokoji-battle"
+    },
+    {
+      "source": "daito-iimori-plan"
+    },
+    {
+      "source": "shijonawate-iimori"
     }
   ]
 }
