@@ -1,6 +1,6 @@
 {
   "id": "jr-shimotaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-shimotaki",
   "catchcopy": "二つの敵を見下ろした、光秀の山城",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

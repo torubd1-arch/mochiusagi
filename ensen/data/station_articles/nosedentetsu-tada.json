@@ -1,6 +1,6 @@
 {
   "id": "nosedentetsu-tada",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nosedentetsu-tada",
   "catchcopy": "足利将軍も敬った、源氏の霊廟",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

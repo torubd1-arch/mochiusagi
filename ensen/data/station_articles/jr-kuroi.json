@@ -1,6 +1,6 @@
 {
   "id": "jr-kuroi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kuroi",
   "catchcopy": "光秀を一度は破った「丹波の赤鬼」の城",
@@ -51,5 +51,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

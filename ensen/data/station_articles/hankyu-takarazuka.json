@@ -1,6 +1,6 @@
 {
   "id": "hankyu-takarazuka",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:hankyu-takarazuka",
   "catchcopy": "秀吉も通った、有馬への湯の道",
@@ -37,5 +37,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

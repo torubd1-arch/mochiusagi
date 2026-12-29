@@ -1,6 +1,6 @@
 {
   "id": "nosedentetsu-myokenguchi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nosedentetsu-myokenguchi",
   "catchcopy": "領地を失い、関ヶ原で取り戻した能勢氏",
@@ -48,5 +48,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

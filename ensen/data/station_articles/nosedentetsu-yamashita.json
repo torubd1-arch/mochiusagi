@@ -1,6 +1,6 @@
 {
   "id": "nosedentetsu-yamashita",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nosedentetsu-yamashita",
   "catchcopy": "能勢氏と争いつづけた、塩川氏の城下町",
@@ -51,5 +51,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

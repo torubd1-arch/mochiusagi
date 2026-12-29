@@ -1,6 +1,6 @@
 {
   "id": "hankyu-arashiyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:hankyu-arashiyama",
   "catchcopy": "渡月橋を見下ろした、戦国の山城",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
