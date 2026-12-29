@@ -3,3 +3,5 @@
 # Cloudflare Pages 用の出力（Cloudflare が build のたびに作る）
 dist/
 node_modules/
+# 読んだ資料の控え（他のサイトの著作物なので公開しない）
+.cache/

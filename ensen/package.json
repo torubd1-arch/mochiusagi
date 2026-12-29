@@ -15,6 +15,7 @@
     "approve": "node scripts/approve.mjs",
     "import-stations": "node scripts/import-stations.mjs",
     "check-links": "node scripts/check-links.mjs",
+    "read-source": "node scripts/read-source.mjs",
     "check-sites": "node scripts/check-sites.mjs",
     "check-sources": "node scripts/check-sites.mjs --all",
     "check-history": "node scripts/check-history.mjs",

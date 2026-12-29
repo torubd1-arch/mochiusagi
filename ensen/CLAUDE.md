@@ -50,6 +50,7 @@
 |---|---|
 | `npm run status` | 調査・公開の進み具合（`--line ID` `--next N` `--review` `--unchecked`） |
 | `npm run new -- <種類> <id> <名前>` | ひな形を作る（feature warlord castle battle spot event fact faction territory article source relation game image） |
+| `npm run read-source -- <URL> --find 正規表現` | 資料を読む（間隔を空け、手元に残す。読めないときは `research/unread-sources.md`） |
 | `npm run check-sites` | 出典サイトの安全点検（月1回） |
 | `npm run check-sources` | Wikipedia 以外の出典を全件ひらき、リンク切れを調べる（約1分） |
 | `npm run check-history` | 和暦と西暦のずれ、没後の出来事などの矛盾さがし |
