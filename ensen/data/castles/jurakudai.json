@@ -1,0 +1,83 @@
+{
+  "id": "jurakudai",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "聚楽第",
+  "kana": "じゅらくだい",
+  "address": "京都府京都市上京区（堀川下立売の北西一帯）",
+  "lat": 35.025,
+  "lng": 135.745833,
+  "castle_type": "平城",
+  "builder": "warlord:toyotomi-hideyoshi",
+  "built": "天正14〜15年（1586〜87）",
+  "abandoned": "文禄4年（1595）",
+  "current_state": "地上に建物は残らない。松林寺の境内などに、堀の跡とみられるくぼみがある。如水町・浮田町など、大名屋敷にちなむ町名が残る。",
+  "remains": "堀跡のくぼみ・町名",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:toyotomi",
+      "from": 1587,
+      "to": 1591,
+      "period": "天正15年（1587）〜天正19年（1591）",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hidetsugu",
+      "faction": "faction:toyotomi",
+      "from": 1591,
+      "to": 1595,
+      "period": "天正19年（1591）〜文禄4年（1595）",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "関白になった豊臣秀吉が京都に築いた、政治の場を兼ねた屋敷。天正14年（1586）に着工し、翌年完成した。幅30mを超える大きな堀に囲まれていた。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "wp-jurakudai"
+        }
+      ]
+    },
+    {
+      "p": "天正16年（1588）には後陽成天皇を迎え、秀吉はその場で大名たちに誓いの書を出させた。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    },
+    {
+      "p": "天正19年（1591）に関白を継いだおいの豊臣秀次に譲られた。文禄4年（1595）、秀次が自害に追いこまれると、徹底的に壊された。建物の一部は伏見城へ移されたという。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "wp-jurakudai"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kyoto-toshi18-jurakudai"
+    },
+    {
+      "source": "wp-jurakudai"
+    }
+  ]
+}

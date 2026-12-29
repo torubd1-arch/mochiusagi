@@ -1,0 +1,49 @@
+{
+  "id": "kintetsu-miyamaki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-miyamaki",
+  "catchcopy": "家康とはぐれた武将、穴山梅雪の墓",
+  "body": [
+    {
+      "h": "武田の重臣の墓",
+      "p": "駅の北東約1.1km、飯岡の丘に{{spot:baisetsu-haka}}と伝わる五輪塔があります。{{warlord:anayama-baisetsu}}は武田信玄の親族で、武田氏が滅びる直前に徳川家康の側についた武将です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-anayama-nobutada"
+        }
+      ]
+    },
+    {
+      "h": "一日の差",
+      "p": "本能寺の変を知ったとき、梅雪は{{warlord:tokugawa-ieyasu}}とともに堺を見物したところでした。家康に遅れて同じ道を帰る途中、草内のあたりで一揆に襲われ、命を落とします。",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-igagoe"
+        }
+      ]
+    },
+    {
+      "h": "なぜ討たれたのか",
+      "p": "家康とまちがえて討たれたという話や、家来が道案内の人を殺したためという話もあり、最期には諸説があります。村の人は梅雪を手厚く葬ったと伝えられます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-anayama-nobutada"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

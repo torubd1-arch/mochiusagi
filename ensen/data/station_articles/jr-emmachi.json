@@ -1,0 +1,44 @@
+{
+  "id": "jr-emmachi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-emmachi",
+  "catchcopy": "秀吉の土塁と、千人の大茶会",
+  "body": [
+    {
+      "h": "神社になった土塁",
+      "p": "駅のあたりは、{{warlord:toyotomi-hideyoshi}}が京都を囲んだ「御土居」の西の端です。駅の南約700mの{{spot:odoi-nishinokyo}}には土塁の一部が残り、参道は堀の跡とされます。",
+      "sources": [
+        {
+          "source": "wp-odoi"
+        },
+        {
+          "source": "kyoto-suzaku4"
+        }
+      ]
+    },
+    {
+      "h": "だれでも来てよい茶会",
+      "p": "駅の北約1.3kmの{{spot:kitano-tenmangu}}では、天正15年（1587）10月1日、秀吉が大茶会を開きました。身分も服装も問わず、釜や茶碗を持って来ればだれでも加われる会です。集まったのは約千人。秀吉や千利休が、くじで決まった客に茶をたてました。",
+      "sources": [
+        {
+          "source": "wp-kitano-ochanoyu"
+        }
+      ]
+    },
+    {
+      "h": "8年で消えた聚楽第",
+      "p": "駅の北東約1.6kmには、秀吉の屋敷{{castle:jurakudai}}がありました。関白を継いだおいの{{warlord:toyotomi-hidetsugu}}に譲られましたが、文禄4年（1595）に秀次が自害に追いこまれると、徹底的に壊されます。完成から8年ほどの命でした。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "wp-jurakudai"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

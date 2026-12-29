@@ -1,0 +1,16 @@
+{
+  "id": "jr-tanakura",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "棚倉",
+  "kana": "たなくら",
+  "lines": [
+    "line:jr-nara"
+  ],
+  "prefecture": "京都府",
+  "municipality": "木津川市",
+  "lat": 34.774635,
+  "lng": 135.81602,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

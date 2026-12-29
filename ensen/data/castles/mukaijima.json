@@ -1,0 +1,85 @@
+{
+  "id": "mukaijima",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "向島城",
+  "kana": "むかいじまじょう",
+  "address": "京都府京都市伏見区向島本丸町",
+  "lat": 34.923889,
+  "lng": 135.770806,
+  "castle_type": "平城",
+  "builder": "warlord:toyotomi-hideyoshi",
+  "built": "文禄3年（1594）",
+  "abandoned": "元和6年（1620）とされる",
+  "current_state": "城跡は残らず、「本丸町」「二ノ丸町」の町名だけが残る。",
+  "remains": "町名",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:toyotomi",
+      "from": 1594,
+      "to": 1598,
+      "period": "文禄3年（1594）〜",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:tokugawa-ieyasu",
+      "faction": "faction:tokugawa",
+      "from": 1599,
+      "period": "慶長4年（1599）",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        },
+        {
+          "source": "wp-mukaijima-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "豊臣秀吉が、伏見城の支城として宇治川の南側に築いた城。文禄3年（1594）、槇島堤を築く工事と並行して造られた。月見のための城だったともいう。",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "p": "慶長元年（1596）の地震で伏見城（指月城）が倒れると、秀吉は木幡山の新しい城ができるまで、この城を仮の住まいにした。",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        }
+      ]
+    },
+    {
+      "p": "秀吉の死後、慶長4年（1599）に徳川家康が入った。同じ年に起きた石田三成の襲撃事件は、この城にいた家康が間に入っておさめた。",
+      "sources": [
+        {
+          "source": "wp-mukaijima-jo"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-mukaijima-jo"
+    },
+    {
+      "source": "kyoto-fushimi-azuchi"
+    }
+  ]
+}

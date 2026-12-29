@@ -1,0 +1,63 @@
+{
+  "id": "okita-shimokoma",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "下狛大北城",
+  "kana": "しもこまおおきたじょう",
+  "address": "京都府相楽郡精華町下狛",
+  "lat": 34.77575,
+  "lng": 135.7833,
+  "castle_type": "館",
+  "abandoned": "文明9年（1477）に破棄",
+  "aliases": [
+    "大北城"
+  ],
+  "current_state": "城跡と考えられる中世の堀が残る。",
+  "remains": "堀",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "大北氏",
+      "period": "応仁の乱のころまで",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "name": "大内氏・古市氏",
+      "to": 1477,
+      "period": "〜文明9年（1477）",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "南山城の国人で、東軍の細川勝元に仕えた大北氏の城。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    },
+    {
+      "p": "応仁の乱で西軍に奪われ、大内氏や大和の古市氏が入って拠点にした。文明9年（1477）、両氏は城を捨てて帰り、乱は終わった。",
+      "sources": [
+        {
+          "source": "seika-chusei"
+        }
+      ]
+    }
+  ],
+  "notes": "位置は「下狛」の代表点で、城跡の正確な場所ではない。",
+  "sources": [
+    {
+      "source": "seika-chusei"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "anrakujuin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "安楽寿院",
+  "kana": "あんらくじゅいん",
+  "kind": "寺院",
+  "address": "京都府京都市伏見区竹田中内畑町74",
+  "lat": 34.9525,
+  "lng": 135.754861,
+  "background": [
+    {
+      "p": "平安時代の鳥羽離宮の仏堂から始まる寺。文禄5年（1596）の大地震で、上皇らをまつる塔などが倒れた。伏見城を倒したのと同じ地震である。",
+      "sources": [
+        {
+          "source": "wp-anrakujuin"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "p": "近衛天皇の陵になっている多宝塔は、慶長11年（1606）に豊臣秀頼が片桐且元を奉行として建て直した。",
+      "sources": [
+        {
+          "source": "wp-anrakujuin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "多宝塔（近衛天皇陵）、鐘楼など。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-anrakujuin"
+    },
+    {
+      "source": "kyoto-fushimi-azuchi"
+    }
+  ]
+}

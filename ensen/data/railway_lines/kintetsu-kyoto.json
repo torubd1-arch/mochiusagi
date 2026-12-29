@@ -1,0 +1,42 @@
+{
+  "id": "kintetsu-kyoto",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "近鉄京都線",
+  "company": "近畿日本鉄道",
+  "company_id": "kintetsu",
+  "color": "#d9822b",
+  "prefectures": [
+    "京都府",
+    "奈良県"
+  ],
+  "stations": [
+    "station:kintetsu-kyoto",
+    "station:kintetsu-toji",
+    "station:kintetsu-jujo",
+    "station:kintetsu-kamitobaguchi",
+    "station:kintetsu-takeda",
+    "station:kintetsu-fushimi",
+    "station:kintetsu-tambabashi",
+    "station:kintetsu-momoyamagoryomae",
+    "station:kintetsu-mukaijima",
+    "station:kintetsu-ogura",
+    "station:kintetsu-iseda",
+    "station:kintetsu-okubo",
+    "station:kintetsu-kutsukawa",
+    "station:kintetsu-terada",
+    "station:kintetsu-tonosho",
+    "station:kintetsu-shintanabe",
+    "station:kintetsu-kodo",
+    "station:kintetsu-miyamaki",
+    "station:kintetsu-miyazu",
+    "station:kintetsu-komada",
+    "station:kintetsu-shinhosono",
+    "station:kintetsu-kizugawadai",
+    "station:kintetsu-yamadagawa",
+    "station:kintetsu-takanohara",
+    "station:kintetsu-heijo",
+    "station:kintetsu-yamatosaidaiji"
+  ],
+  "data_source": "近鉄京都線の京都〜大和西大寺の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

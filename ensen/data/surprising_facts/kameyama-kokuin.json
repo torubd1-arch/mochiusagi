@@ -1,0 +1,16 @@
+{
+  "id": "kameyama-kokuin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "亀山城の石垣には、大名のしるしが残る",
+  "body": "慶長15年（1610）の工事では、大名たちが石を運びました。石垣の石には、どの大名が受け持ったかを示す刻印が見られます。",
+  "refs": [
+    "castle:kameyama-tanba"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kameoka-history1"
+    }
+  ]
+}

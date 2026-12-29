@@ -1,0 +1,17 @@
+{
+  "id": "jr-tambaguchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "丹波口",
+  "kana": "たんばぐち",
+  "lines": [
+    "line:jr-sagano"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京都市下京区",
+  "lat": 34.99655,
+  "lng": 135.74227,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "御土居にあった、丹波への出入り口"
+}

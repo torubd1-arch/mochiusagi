@@ -1,0 +1,71 @@
+{
+  "id": "maruoka-tanba",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "余部丸岡城",
+  "kana": "あまるべまるおかじょう",
+  "address": "京都府亀岡市余部町古城（西岸寺）",
+  "lat": 35.018722,
+  "lng": 135.571778,
+  "castle_type": "平城",
+  "aliases": [
+    "余部城"
+  ],
+  "current_state": "西岸寺になっている。",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "福井因幡守貞政",
+      "period": "光秀の丹波攻めまで（伝）",
+      "sources": [
+        {
+          "source": "kameoka-maruoka"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "川に三方を囲まれた台地の城で、口丹波でいちばんの軍事拠点だったとされる。応仁の乱では東軍の拠点になった。",
+      "sources": [
+        {
+          "source": "kameoka-maruoka"
+        },
+        {
+          "source": "wp-maruoka-jo-tanba"
+        }
+      ]
+    },
+    {
+      "p": "明智光秀の丹波攻めでは、城主の福井因幡守貞政が立てこもって激しく抵抗し、自害したと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-maruoka"
+        }
+      ]
+    },
+    {
+      "p": "光秀は亀山城を築く前、この余部を拠点にし、丹波の国人から取った人質もここへ集めさせた。",
+      "sources": [
+        {
+          "source": "wp-maruoka-jo-tanba"
+        },
+        {
+          "source": "wp-obata-nagaaki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kameoka-maruoka"
+    },
+    {
+      "source": "wp-maruoka-jo-tanba"
+    },
+    {
+      "source": "wp-obata-nagaaki"
+    }
+  ]
+}

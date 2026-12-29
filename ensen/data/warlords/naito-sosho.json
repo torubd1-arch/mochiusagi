@@ -1,0 +1,64 @@
+{
+  "id": "naito-sosho",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "内藤宗勝",
+  "kana": "ないとうそうしょう",
+  "aliases": [
+    "松永長頼"
+  ],
+  "died": "永禄8年（1565）8月2日",
+  "factions": [
+    "faction:naito",
+    "faction:miyoshi"
+  ],
+  "residences": [
+    "castle:yagi-tanba"
+  ],
+  "career": [
+    {
+      "p": "松永久秀の弟で、はじめ松永長頼と名乗った。三好長慶に仕えた有力な武将で、京や近江、丹波で戦った。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-nagayori"
+        },
+        {
+          "source": "kameoka-hatano"
+        }
+      ]
+    },
+    {
+      "p": "天文22年（1553）に丹波守護代の内藤国貞が戦死すると、八木城に入って内藤氏の跡を引き受けた。はじめは子の千勝を当主に立てて支え、のちに自分が当主になった。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-nagayori"
+        },
+        {
+          "source": "wp-naito-joan"
+        }
+      ]
+    },
+    {
+      "p": "永禄2年（1559）には波多野氏の八上城を奪い、丹波の大部分をおさえた。永禄8年（1565）8月、荻野直正（赤井直正）と戦って討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-nagayori"
+        },
+        {
+          "source": "wp-naito-joan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-matsunaga-nagayori"
+    },
+    {
+      "source": "kameoka-hatano"
+    },
+    {
+      "source": "wp-naito-joan"
+    }
+  ]
+}

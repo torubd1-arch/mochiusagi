@@ -1,0 +1,43 @@
+{
+  "id": "hatano-hideharu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "波多野秀治",
+  "kana": "はたのひではる",
+  "died": "天正7年（1579）6月",
+  "factions": [
+    "faction:hatano"
+  ],
+  "career": [
+    {
+      "p": "丹波の八上城（兵庫県丹波篠山市）の城主。はじめは織田方として明智光秀の丹波攻めに加わったが、天正4年（1576）1月に突然そむき、光秀の軍を敗走させた。",
+      "sources": [
+        {
+          "source": "wp-hatano-hideharu"
+        },
+        {
+          "source": "kameoka-yakami"
+        }
+      ]
+    },
+    {
+      "p": "光秀は八上城を堀や塀で囲み、兵糧攻めにした。天正7年（1579）6月1日、秀治は弟たちとともに捕らえられ、亀山城を経て安土へ送られ、処刑された。",
+      "sources": [
+        {
+          "source": "kameoka-yakami"
+        },
+        {
+          "source": "wp-hatano-hideharu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-hatano-hideharu"
+    },
+    {
+      "source": "kameoka-yakami"
+    }
+  ]
+}

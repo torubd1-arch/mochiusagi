@@ -1,0 +1,37 @@
+{
+  "id": "jr-nara",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "JR奈良線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#b5651d",
+  "prefectures": [
+    "京都府",
+    "奈良県"
+  ],
+  "stations": [
+    "station:jr-kyoto",
+    "station:jr-tofukuji",
+    "station:jr-inari",
+    "station:jr-fujinomori",
+    "station:jr-momoyama",
+    "station:jr-rokujizo",
+    "station:jr-kohata",
+    "station:jr-obaku",
+    "station:jr-uji",
+    "station:jr-ogura",
+    "station:jr-shinden",
+    "station:jr-joyo",
+    "station:jr-nagaike",
+    "station:jr-yamashiroaodani",
+    "station:jr-yamashirotaga",
+    "station:jr-tamamizu",
+    "station:jr-tanakura",
+    "station:jr-kamikoma",
+    "station:jr-kizu",
+    "station:jr-narayama",
+    "station:jr-nara"
+  ],
+  "data_source": "JR西日本 JR奈良線の京都〜奈良の駅順（木津〜奈良は関西本線）。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

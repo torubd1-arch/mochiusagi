@@ -1,0 +1,59 @@
+{
+  "id": "jr-umahori",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-umahori",
+  "catchcopy": "本能寺へ向かう光秀が越えた峠",
+  "body": [
+    {
+      "h": "夜の峠越え",
+      "p": "天正10年（1582）6月1日、{{warlord:akechi-mitsuhide}}は1万3千の兵を率いて亀山城を出ました。駅の南東にある{{spot:oinosaka}}を越え、京の桂川へ向かったとされます。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-oinosaka"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    },
+    {
+      "h": "もう一つの道、唐櫃越",
+      "p": "山の尾根を通る「唐櫃越」という近道もありました。重臣の明智秀満が先鋒としてこちらを進んだともいわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-karatogoe"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    },
+    {
+      "h": "光秀をいさめた武将",
+      "p": "その入口には、宇野氏の{{castle:yamamoto-tanba}}がありました。宇野秀清は、信長を討つ計画への協力を断って光秀をいさめたため、暗殺されたと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-yamamoto"
+        }
+      ]
+    },
+    {
+      "h": "足利尊氏の旗揚げの地",
+      "p": "駅の南東約1.2kmの{{spot:shinomura-hachimangu}}は、足利尊氏が鎌倉幕府を倒す兵を挙げた神社です。光秀の丹波攻めで、多くのものを失ったといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-shinomura-hachimangu"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

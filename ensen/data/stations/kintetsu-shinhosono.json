@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-shinhosono",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "新祝園",
+  "kana": "しんほうその",
+  "lines": [
+    "line:kintetsu-kyoto"
+  ],
+  "prefecture": "京都府",
+  "municipality": "相楽郡精華町",
+  "lat": 34.760327,
+  "lng": 135.792773,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国",
+  "catchcopy": "武士と農民が戦をやめさせた、山城国一揆"
+}

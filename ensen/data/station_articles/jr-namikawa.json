@@ -1,0 +1,48 @@
+{
+  "id": "jr-namikawa",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-namikawa",
+  "catchcopy": "光秀の家臣になった、村の武士の城",
+  "body": [
+    {
+      "h": "信長からの手紙",
+      "p": "駅の東約1kmに{{castle:namikawa}}がありました。天正3年（1575）、{{warlord:oda-nobunaga}}は丹波の武士たちに、{{warlord:akechi-mitsuhide}}に従って働くよう求めます。並河氏もその一人でした。",
+      "sources": [
+        {
+          "source": "kameoka-no14"
+        },
+        {
+          "source": "kameoka-namikawa"
+        }
+      ]
+    },
+    {
+      "h": "光秀とともに山崎へ",
+      "p": "{{warlord:namikawa-yasuie}}は光秀の家臣になり、八上城攻めなどで働きます。山崎の戦いでは天王山のふもとに陣を置きましたが、秀吉軍に敗れました（{{battle:yamazaki}}）。",
+      "sources": [
+        {
+          "source": "kameoka-no14"
+        },
+        {
+          "source": "kameoka-namikawa"
+        }
+      ]
+    },
+    {
+      "h": "亀山城の前の拠点",
+      "p": "駅の南東約2kmの{{castle:maruoka-tanba}}は、光秀が亀山城を築く前の拠点です。はじめ城主の福井貞政が立てこもり、激しく抵抗して自害したと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kameoka-maruoka"
+        },
+        {
+          "source": "wp-maruoka-jo-tanba"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

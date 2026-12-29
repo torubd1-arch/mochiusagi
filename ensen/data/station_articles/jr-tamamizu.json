@@ -1,0 +1,45 @@
+{
+  "id": "jr-tamamizu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-tamamizu",
+  "catchcopy": "対岸に眠る、武田の重臣",
+  "body": [
+    {
+      "h": "川の向こうの墓",
+      "p": "駅から見て木津川の対岸、飯岡の丘に{{spot:baisetsu-haka}}があります。{{warlord:anayama-baisetsu}}は、武田信玄の親族で重臣だった武将です。",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-anayama-nobutada"
+        }
+      ]
+    },
+    {
+      "h": "明暗を分けた木津川",
+      "p": "天正10年（1582）6月、本能寺の変を知って堺から帰る途中、{{warlord:tokugawa-ieyasu}}の一行と離れていた梅雪は、草内のあたりで一揆に襲われて命を落としました。先に川を渡った家康は、宇治田原を通り、伊賀を越えて三河へ帰り着きます。",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-igagoe"
+        }
+      ]
+    },
+    {
+      "h": "最期の場所",
+      "p": "梅雪が亡くなったのは宇治田原だとする記録もあり、くわしい場所は分かっていません。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-anayama-nobutada"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

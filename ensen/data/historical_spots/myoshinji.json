@@ -1,0 +1,58 @@
+{
+  "id": "myoshinji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "妙心寺",
+  "kana": "みょうしんじ",
+  "kind": "寺院",
+  "address": "京都府京都市右京区花園妙心寺町1",
+  "lat": 35.023164,
+  "lng": 135.720186,
+  "background": [
+    {
+      "p": "応仁の乱で応仁元年（1467）に焼け、文明9年（1477）に再興された禅寺。",
+      "sources": [
+        {
+          "source": "wp-myoshinji"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）、本能寺の変で討たれた織田信長の百か日の法要を、妹のお市がここで行った。",
+      "sources": [
+        {
+          "source": "wp-myoshinji"
+        }
+      ]
+    },
+    {
+      "p": "境内の浴室「明智風呂」は、明智光秀の叔父とされる塔頭の僧、密宗が、天正15年（1587）に光秀の菩提を弔って建てたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "myoshinji-kouen"
+        },
+        {
+          "source": "wp-myoshinji"
+        },
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三門・仏殿・法堂・浴室などの伽藍。",
+  "visitable": true,
+  "notes": "明智風呂の公開の有無は事前の確認が必要。",
+  "sources": [
+    {
+      "source": "wp-myoshinji"
+    },
+    {
+      "source": "myoshinji-kouen"
+    },
+    {
+      "source": "kyotonavi-akechi"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "maeda-geni",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "前田玄以",
+  "kana": "まえだげんい",
+  "born": "天文8年（1539）とされる",
+  "died": "慶長7年（1602）5月7日",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:kameyama-tanba"
+  ],
+  "career": [
+    {
+      "p": "もとは僧侶。織田信長の子の信忠に仕え、のちに豊臣秀吉のもとで京都の公家・寺社・町を受け持った。五奉行の一人に数えられる。",
+      "sources": [
+        {
+          "source": "wp-maeda-geni"
+        }
+      ]
+    },
+    {
+      "p": "丹波亀山城に5万石を得て、城を直した。慶長5年（1600）の関ヶ原の戦いのあとも、徳川家康から領地を認められた。",
+      "sources": [
+        {
+          "source": "wp-maeda-geni"
+        },
+        {
+          "source": "kameoka-kameyama"
+        }
+      ]
+    },
+    {
+      "p": "天正15年（1587）の北野大茶湯では、準備の仕事を受け持った。",
+      "sources": [
+        {
+          "source": "wp-kitano-ochanoyu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-maeda-geni"
+    },
+    {
+      "source": "kameoka-kameyama"
+    },
+    {
+      "source": "wp-kitano-ochanoyu"
+    }
+  ]
+}

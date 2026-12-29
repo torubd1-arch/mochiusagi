@@ -1,0 +1,48 @@
+{
+  "id": "kintetsu-momoyamagoryomae",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-momoyamagoryomae",
+  "catchcopy": "伏見城の門が残る、駅前の神社",
+  "body": [
+    {
+      "h": "城へ移された神社",
+      "p": "駅のすぐ北東に{{spot:gokonomiya}}があります。{{warlord:toyotomi-hideyoshi}}が伏見城の鬼門を守る神として城へ移し、{{warlord:tokugawa-ieyasu}}が慶長10年（1605）に元の場所へ戻しました。",
+      "sources": [
+        {
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
+        }
+      ]
+    },
+    {
+      "h": "伏見城の大手門",
+      "p": "表門は、伏見城の大手門を移したものと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-gokonomiya"
+        },
+        {
+          "source": "bunka-gokonomiya"
+        }
+      ]
+    },
+    {
+      "h": "地震で倒れた城",
+      "p": "駅の南東約600mには、秀吉のはじめの伏見城、{{castle:shigetsu}}がありました。完成してまもない慶長元年（1596）の大地震で倒れ、秀吉は東の木幡山に城を造り直します。",
+      "sources": [
+        {
+          "source": "kyoto-shigetsu-011"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

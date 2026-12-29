@@ -1,0 +1,20 @@
+{
+  "id": "kitano-1587",
+  "status": "published",
+  "updated": "2026-12-29",
+  "year": 1587,
+  "date_text": "天正15年（1587）10月1日",
+  "title": "秀吉が北野大茶湯を開く",
+  "description": "{{spot:kitano-tenmangu}}で、町人や百姓も参加できる大茶会を開いた。10日の予定だったが、1日で終わった。",
+  "certainty": "fact",
+  "refs": [
+    "spot:kitano-tenmangu",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:maeda-geni"
+  ],
+  "sources": [
+    {
+      "source": "wp-kitano-ochanoyu"
+    }
+  ]
+}

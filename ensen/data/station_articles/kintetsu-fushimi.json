@@ -1,0 +1,38 @@
+{
+  "id": "kintetsu-fushimi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-fushimi",
+  "catchcopy": "秀吉が造りかえた、伏見の町",
+  "body": [
+    {
+      "h": "城下町の区画整理",
+      "p": "{{warlord:toyotomi-hideyoshi}}は文禄3年（1594）から、伏見に大きな城下町を造りはじめました。武家屋敷、寺、町家、道路を区切りなおし、いまの町の形ができました。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "h": "堀の土で埋め立てる",
+      "p": "城の西側には外堀が掘られ、出た土で西の低い湿地を埋め立てました。南北に通る京町通と両替町通が、町人の住む中心でした。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "h": "大名屋敷の町",
+      "p": "石田三成や浅野長政など、全国の大名の屋敷もならびました。大名に呼ばれた商人や職人も移り住み、伏見は天下の中心の一つになります。",
+      "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

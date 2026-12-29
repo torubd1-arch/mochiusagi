@@ -1,0 +1,50 @@
+{
+  "id": "daigoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "醍醐寺",
+  "kana": "だいごじ",
+  "kind": "寺院",
+  "address": "京都府京都市伏見区醍醐東大路町22",
+  "lat": 34.9515,
+  "lng": 135.821778,
+  "background": [
+    {
+      "p": "応仁の乱で五重塔だけを残して下醍醐が焼けた。",
+      "sources": [
+        {
+          "source": "wp-daigoji"
+        }
+      ]
+    },
+    {
+      "p": "慶長3年（1598）、豊臣秀吉はこの寺を整えて盛大な「醍醐の花見」を開いた。北政所や淀殿、前田利家の妻のまつらが招かれた。秀吉はその約5か月後に亡くなった。",
+      "sources": [
+        {
+          "source": "wp-daigoji"
+        },
+        {
+          "source": "wp-daigo-hanami"
+        }
+      ]
+    },
+    {
+      "p": "いまの金堂は、秀吉が紀伊の寺から移させたもので、慶長5年（1600）に秀頼の代で完成した。",
+      "sources": [
+        {
+          "source": "wp-daigoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "五重塔・金堂（国宝）、三宝院。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-daigoji"
+    },
+    {
+      "source": "wp-daigo-hanami"
+    }
+  ]
+}

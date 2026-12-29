@@ -1,0 +1,53 @@
+{
+  "id": "kintetsu-shintanabe",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-shintanabe",
+  "catchcopy": "一休が荒れた寺を立て直した里",
+  "body": [
+    {
+      "h": "一休が立て直した寺",
+      "p": "駅の西約1.4kmに、「一休寺」の名で知られる{{spot:shuonan}}があります。戦火で焼けて荒れていた寺を、一休が長い年月をかけて立て直しました。",
+      "sources": [
+        {
+          "source": "kyotanabe-takigi"
+        }
+      ]
+    },
+    {
+      "h": "応仁の乱をさけて",
+      "p": "応仁の乱が京都で広がると、一休は東山にあった建物をここへ移しました。文明13年（1481）、88歳で亡くなるまでこの里で暮らしています。",
+      "sources": [
+        {
+          "source": "wp-shuonan"
+        },
+        {
+          "source": "kyotanabe-takigi"
+        }
+      ]
+    },
+    {
+      "h": "前田利常の約束",
+      "p": "一休の死後に寺はまた荒れますが、慶長19年（1614）、大坂の陣へ向かう加賀の前田利常が立ち寄り、勝てば直すと約束しました。いまの方丈や庫裏は、利常が再建したものです。",
+      "sources": [
+        {
+          "source": "kyotanabe-takigi"
+        },
+        {
+          "source": "wp-shuonan"
+        }
+      ]
+    },
+    {
+      "h": "早い時代の石垣",
+      "p": "駅の西の丘には{{castle:tanabe-yamashiro}}がありました。15世紀ごろの、京都府では珍しい石垣造りの出入り口が見つかっています。",
+      "sources": [
+        {
+          "source": "maibun-tanabe"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

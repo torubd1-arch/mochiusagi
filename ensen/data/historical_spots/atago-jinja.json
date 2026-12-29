@@ -1,0 +1,70 @@
+{
+  "id": "atago-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "愛宕神社",
+  "kana": "あたごじんじゃ",
+  "kind": "神社",
+  "address": "京都府京都市右京区嵯峨愛宕町1",
+  "lat": 35.059944,
+  "lng": 135.634447,
+  "background": [
+    {
+      "p": "標高924mの愛宕山の山頂にある神社。戦の神の勝軍地蔵がまつられ、武士に信仰された。明智光秀も丹波攻めの勝利を祈らせ、お礼に土地などを納めている。",
+      "sources": [
+        {
+          "source": "kameoka-atago"
+        },
+        {
+          "source": "kameoka-no16"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）5月、光秀は本能寺の変の直前に参り、何度もくじを引いたといわれる。連歌の会で「ときは今 あめが下しる 五月哉」と詠んだ。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "wp-atago-hyakuin"
+        }
+      ]
+    },
+    {
+      "p": "この句は信長を討つ決意を示すとされてきたが、もとは「あめが下なる」で、後の人が書きかえた可能性も指摘されている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "wp-atago-hyakuin"
+        }
+      ]
+    }
+  ],
+  "visible_now": "山頂の社殿。",
+  "visitable": true,
+  "notes": "連歌の会の日付は5月24日・27日・28日の説がある。山頂までは登山になる。",
+  "sources": [
+    {
+      "source": "kameoka-atago"
+    },
+    {
+      "source": "kameoka-no16"
+    },
+    {
+      "source": "kameoka-honnoji"
+    },
+    {
+      "source": "kameoka-history2"
+    },
+    {
+      "source": "wp-atago-hyakuin"
+    }
+  ]
+}

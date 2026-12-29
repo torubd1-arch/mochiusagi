@@ -1,0 +1,43 @@
+{
+  "id": "odoi-nishinokyo",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "御土居（市五郎稲荷神社）",
+  "kana": "おどい（いちごろういなりじんじゃ）",
+  "kind": "その他",
+  "address": "京都府京都市中京区西ノ京原町",
+  "lat": 35.01218,
+  "lng": 135.73357,
+  "background": [
+    {
+      "p": "豊臣秀吉が天正19年（1591）に京都のまちを囲ませた土塁「御土居」の、西側の一部。全長約22.5kmが、わずか数か月で築かれた。",
+      "sources": [
+        {
+          "source": "kyoto-suzaku4"
+        },
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    },
+    {
+      "p": "神社の建物は土塁に接して建ち、鳥居がならぶ参道は堀の跡とされる。",
+      "sources": [
+        {
+          "source": "kyoto-suzaku4"
+        }
+      ]
+    }
+  ],
+  "visible_now": "土塁と、堀跡とされる参道。国の史跡。",
+  "visitable": true,
+  "notes": "位置は「西ノ京原町」の代表点。",
+  "sources": [
+    {
+      "source": "kyoto-suzaku4"
+    },
+    {
+      "source": "kyoto-toshi18-jurakudai"
+    }
+  ]
+}

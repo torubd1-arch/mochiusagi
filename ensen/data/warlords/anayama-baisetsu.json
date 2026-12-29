@@ -1,0 +1,63 @@
+{
+  "id": "anayama-baisetsu",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "穴山梅雪",
+  "kana": "あなやまばいせつ",
+  "aliases": [
+    "穴山信君",
+    "穴山梅雪斎"
+  ],
+  "born": "天文10年（1541）",
+  "died": "天正10年（1582）6月2日",
+  "factions": [
+    "faction:tokugawa"
+  ],
+  "career": [
+    {
+      "p": "武田信玄の親族で重臣。名は信君。母は信玄の姉、妻は信玄の娘にあたる。長篠の戦いなどで戦った。",
+      "sources": [
+        {
+          "source": "wp-anayama-nobutada"
+        },
+        {
+          "source": "kyotanabe-baisetsu"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）、織田・徳川軍が武田勝頼を攻めると徳川家康の誘いに応じて織田方につき、武田氏が滅びたあとも領地を認められた。",
+      "sources": [
+        {
+          "source": "wp-anayama-nobutada"
+        }
+      ]
+    },
+    {
+      "p": "同じ年、家康とともに安土と堺を訪れているときに本能寺の変が起こる。家康と離れて帰ろうとし、山城の草内のあたりで一揆に襲われて命を落とした。場所や事情には諸説がある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyotanabe-baisetsu"
+        },
+        {
+          "source": "wp-anayama-nobutada"
+        },
+        {
+          "source": "wp-igagoe"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-anayama-nobutada"
+    },
+    {
+      "source": "kyotanabe-baisetsu"
+    },
+    {
+      "source": "wp-igagoe"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ashikaga",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "足利将軍家",
+  "kana": "あしかがしょうぐんけ",
+  "color": "#6a4c93",
+  "description": "室町幕府の将軍の家。応仁の乱のあと力が弱まり、戦国時代には京を追われる将軍も出た。元亀4年（1573）に義昭が京を追われ、幕府は事実上滅びた。",
+  "sources": [
+    {
+      "source": "wp-ashikaga-yoshiaki"
+    },
+    {
+      "source": "wp-makishima-battle"
+    }
+  ]
+}

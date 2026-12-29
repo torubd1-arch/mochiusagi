@@ -1,0 +1,47 @@
+{
+  "id": "kintetsu-toji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-toji",
+  "catchcopy": "応仁の乱をのがれ、土一揆に焼かれた東寺",
+  "body": [
+    {
+      "h": "乱のあとに焼けた寺",
+      "p": "駅の北西約600mに{{spot:toji}}があります。11年続いた応仁の乱では焼けずにすみましたが、文明18年（1486）の土一揆で、金堂や講堂などを失いました。",
+      "sources": [
+        {
+          "source": "toji-history"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    },
+    {
+      "h": "秀頼が建てた金堂",
+      "p": "いまの金堂は、{{warlord:toyotomi-hideyori}}の寄進で慶長8年（1603）に建て直されたものです。{{warlord:katagiri-katsumoto}}が工事の奉行をつとめました。",
+      "sources": [
+        {
+          "source": "toji-kondo"
+        },
+        {
+          "source": "wp-toji"
+        }
+      ]
+    },
+    {
+      "h": "京都の南の端",
+      "p": "寺の南には、{{warlord:toyotomi-hideyoshi}}が京都のまちを囲んだ土塁「御土居」の南の端がありました。東寺口は、まちの出入り口の一つでした。",
+      "sources": [
+        {
+          "source": "wp-odoi"
+        },
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

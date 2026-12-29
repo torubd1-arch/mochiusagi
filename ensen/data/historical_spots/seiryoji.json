@@ -1,0 +1,37 @@
+{
+  "id": "seiryoji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "清凉寺（嵯峨釈迦堂）",
+  "kana": "せいりょうじ（さがしゃかどう）",
+  "kind": "寺院",
+  "address": "京都府京都市右京区嵯峨釈迦堂藤ノ木町46",
+  "lat": 35.023492,
+  "lng": 135.674289,
+  "background": [
+    {
+      "p": "応仁の乱で焼け、文明13年（1481）に再興された。慶長7年（1602）には豊臣秀頼が本堂を建て直したが、のちの火事で焼けている。",
+      "sources": [
+        {
+          "source": "wp-seiryoji"
+        }
+      ]
+    },
+    {
+      "p": "本堂の横に豊臣秀頼の首塚がある。昭和55年（1980）に大坂城の三の丸跡から見つかり、秀頼のものとされた首の骨を、昭和58年に葬ったもの。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-seiryoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（釈迦堂）、豊臣秀頼公首塚。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-seiryoji"
+    }
+  ]
+}

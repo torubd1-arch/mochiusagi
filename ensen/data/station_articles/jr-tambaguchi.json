@@ -1,0 +1,47 @@
+{
+  "id": "jr-tambaguchi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-tambaguchi",
+  "catchcopy": "御土居にあった、丹波への出入り口",
+  "body": [
+    {
+      "h": "京都を囲んだ土塁",
+      "p": "天正19年（1591）、{{warlord:toyotomi-hideyoshi}}は京都のまちを、全長約22.5kmの土塁と堀で囲みました。「御土居」と呼ばれます。",
+      "sources": [
+        {
+          "source": "kyoto-suzaku4"
+        },
+        {
+          "source": "wp-odoi"
+        }
+      ]
+    },
+    {
+      "h": "駅名になった「口」",
+      "p": "街道が御土居を通りぬける所には、出入り口の「口」が開かれました。丹波口は、その一つです。口は10か所ほどで、いまも鞍馬口や荒神口などの地名が残ります。",
+      "sources": [
+        {
+          "source": "kyoto-toshi18-jurakudai"
+        },
+        {
+          "source": "wp-odoi"
+        }
+      ]
+    },
+    {
+      "h": "光秀が来た方角",
+      "p": "丹波口の道は、西の丹波へ向かいます。天正10年（1582）の本能寺の変では、丹波から老ノ坂を越えた{{warlord:akechi-mitsuhide}}の軍勢が、桂川を渡って京に入りました。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "shuonan",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "酬恩庵（一休寺）",
+  "kana": "しゅうおんあん（いっきゅうじ）",
+  "kind": "寺院",
+  "address": "京都府京田辺市薪里ノ内102",
+  "lat": 34.821028,
+  "lng": 135.757556,
+  "background": [
+    {
+      "p": "戦火で荒れた寺を、とんち話で知られる一休が建て直し、晩年を過ごした寺。応仁の乱が広がると、京都の東山にあった建物をここへ移した。一休は文明13年（1481）に88歳で亡くなった。",
+      "sources": [
+        {
+          "source": "kyotanabe-takigi"
+        },
+        {
+          "source": "wp-shuonan"
+        }
+      ]
+    },
+    {
+      "p": "慶長19年（1614）、加賀の前田利常が大坂の陣へ向かう途中に立ち寄り、のちに方丈や庫裏などを再建した。",
+      "sources": [
+        {
+          "source": "kyotanabe-takigi"
+        },
+        {
+          "source": "wp-shuonan"
+        }
+      ]
+    }
+  ],
+  "visible_now": "江戸時代の方丈・庫裏・鐘楼など（国の重要文化財）。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "kyotanabe-takigi"
+    },
+    {
+      "source": "wp-shuonan"
+    }
+  ]
+}

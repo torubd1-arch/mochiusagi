@@ -1,0 +1,30 @@
+{
+  "id": "kusaji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "草路城",
+  "kana": "くさじじょう",
+  "address": "京都府京田辺市草内（咋岡神社）",
+  "lat": 34.81139,
+  "lng": 135.78693,
+  "castle_type": "館",
+  "current_state": "咋岡神社の境内。神社のまわりに堀がめぐり、土塁の跡が残る。",
+  "remains": "堀・土塁",
+  "remains_exist": "一部あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "木津川の西岸、いまの咋岡神社の場所にあった城館。山城国一揆の拠点の一つだった。",
+      "sources": [
+        {
+          "source": "pref-kyoto-kusaji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-kyoto-kusaji"
+    }
+  ]
+}

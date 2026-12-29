@@ -1,0 +1,16 @@
+{
+  "id": "jr-joyo",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "城陽",
+  "kana": "じょうよう",
+  "lines": [
+    "line:jr-nara"
+  ],
+  "prefecture": "京都府",
+  "municipality": "城陽市",
+  "lat": 34.85558,
+  "lng": 135.78106,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "山城国"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "uji-taikozutsumi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "宇治川太閤堤跡",
+  "kana": "うじがわたいこうづつみあと",
+  "kind": "その他",
+  "address": "京都府宇治市菟道丸山付近",
+  "lat": 34.89838,
+  "lng": 135.80504,
+  "background": [
+    {
+      "p": "豊臣秀吉は伏見城を築くとき、文禄3年（1594）から大名たちに堤を築かせ、巨椋池へ流れこんでいた宇治川の流れを伏見へ導いた。堤は道としても使われ、一帯の堤を「太閤堤」と呼ぶ。",
+      "sources": [
+        {
+          "source": "uji-taikozutsumi"
+        },
+        {
+          "source": "wp-taikozutsumi"
+        },
+        {
+          "source": "kyoto-fushimi-azuchi"
+        }
+      ]
+    },
+    {
+      "p": "平成19年（2007）、宇治橋の下流で石張りの護岸が見つかり、国の史跡になった。秀吉の堤そのものかどうかなど、研究が続いている。",
+      "sources": [
+        {
+          "source": "uji-taikozutsumi"
+        },
+        {
+          "source": "wp-taikozutsumi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "国の史跡。護岸を再現する整備が進められた。",
+  "visitable": true,
+  "notes": "位置は「菟道丸山」の代表点。",
+  "sources": [
+    {
+      "source": "uji-taikozutsumi"
+    },
+    {
+      "source": "wp-taikozutsumi"
+    },
+    {
+      "source": "kyoto-fushimi-azuchi"
+    }
+  ]
+}

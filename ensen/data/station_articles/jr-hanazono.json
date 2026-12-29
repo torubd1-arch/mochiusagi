@@ -1,0 +1,45 @@
+{
+  "id": "jr-hanazono",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-hanazono",
+  "catchcopy": "信長の法要と、光秀の風呂がある寺",
+  "body": [
+    {
+      "h": "お市が開いた法要",
+      "p": "駅の北約500mに{{spot:myoshinji}}があります。天正10年（1582）、本能寺の変で討たれた{{warlord:oda-nobunaga}}の百か日の法要を、妹のお市がこの寺で行いました。",
+      "sources": [
+        {
+          "source": "wp-myoshinji"
+        }
+      ]
+    },
+    {
+      "h": "光秀をしのぶ風呂",
+      "p": "同じ寺に、信長を討った{{warlord:akechi-mitsuhide}}のための建物もあります。「明智風呂」と呼ばれる浴室で、光秀の叔父とされる僧の密宗が、天正15年（1587）に光秀の菩提を弔って建てたと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "myoshinji-kouen"
+        },
+        {
+          "source": "kyotonavi-akechi"
+        },
+        {
+          "source": "wp-myoshinji"
+        }
+      ]
+    },
+    {
+      "h": "総大将の寺ゆえに",
+      "p": "駅の北約1.8kmの{{spot:ryoanji}}は、応仁の乱の東軍の総大将、細川勝元の寺でした。そのため西軍に攻められ、応仁2年（1468）に焼けています。",
+      "sources": [
+        {
+          "source": "wp-ryoanji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

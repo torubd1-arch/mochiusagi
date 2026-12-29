@@ -1,0 +1,43 @@
+{
+  "id": "daikakuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "大覚寺（嵯峨）",
+  "kana": "だいかくじ",
+  "kind": "寺院",
+  "address": "京都府京都市右京区嵯峨大沢町4",
+  "lat": 35.028236,
+  "lng": 135.677742,
+  "background": [
+    {
+      "p": "応仁2年（1468）に応仁の乱でほとんどの建物が焼けた。天文5年（1536）には、木沢長政に火をつけられて再び焼けている。",
+      "sources": [
+        {
+          "source": "wp-daikakuji"
+        }
+      ]
+    },
+    {
+      "p": "境内の「明智門」と「明智陣屋」は、明智光秀が築いた亀山城から移したと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-daikakuji"
+        },
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "明智門・明智陣屋、大沢池。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-daikakuji"
+    },
+    {
+      "source": "kyotonavi-akechi"
+    }
+  ]
+}
