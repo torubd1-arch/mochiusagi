@@ -1,0 +1,39 @@
+{
+  "id": "akechi-kubizuka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "明智光秀の首塚",
+  "kana": "あけちみつひでのくびづか",
+  "kind": "墓所",
+  "address": "京都府京都市東山区梅宮町474-23",
+  "lat": 35.008289,
+  "lng": 135.780655,
+  "background": [
+    {
+      "p": "明智光秀の首を埋めたと伝わる塚。光秀は首を知恩院で灰にするよう命じたが、たどり着けず、粟田口のあたりに埋められたという。塚はのちに、いまの三条白川へ移された。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    },
+    {
+      "p": "京都市の観光案内は、光秀の胴を埋めたと伝わる「胴塚」も、山科区勧修寺の地に紹介している。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "塚。",
+  "visitable": true,
+  "notes": "位置は「梅宮町474番地」の住所検索による。",
+  "sources": [
+    {
+      "source": "kyotonavi-akechi"
+    }
+  ]
+}
