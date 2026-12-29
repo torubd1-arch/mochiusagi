@@ -1,6 +1,6 @@
 {
   "id": "jr-kumeda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-kumeda",
   "catchcopy": "三好実休が討ち死にした、池のほとりの古墳",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

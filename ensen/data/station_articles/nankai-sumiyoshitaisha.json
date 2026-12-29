@@ -1,6 +1,6 @@
 {
   "id": "nankai-sumiyoshitaisha",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-sumiyoshitaisha",
   "catchcopy": "豊臣家が祈り、家康が本陣を置いた社",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

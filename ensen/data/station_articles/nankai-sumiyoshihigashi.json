@@ -1,6 +1,6 @@
 {
   "id": "nankai-sumiyoshihigashi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-sumiyoshihigashi",
   "catchcopy": "淀殿と秀頼が社殿を整えた住吉大社",
@@ -26,5 +26,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

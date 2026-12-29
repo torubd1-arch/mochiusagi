@@ -1,6 +1,6 @@
 {
   "id": "jr-hineno",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-hineno",
   "catchcopy": "公家の領主が住んだ荘園と、焼かれた神社",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

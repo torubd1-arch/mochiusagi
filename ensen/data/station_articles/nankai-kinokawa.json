@@ -1,6 +1,6 @@
 {
   "id": "nankai-kinokawa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-kinokawa",
   "catchcopy": "雑賀孫一が織田軍をむかえうった城",
@@ -37,5 +37,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

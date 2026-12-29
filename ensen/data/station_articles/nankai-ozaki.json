@@ -1,6 +1,6 @@
 {
   "id": "nankai-ozaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-ozaki",
   "catchcopy": "秀吉の根来攻めで焼かれた大きな寺",
@@ -24,5 +24,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

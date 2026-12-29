@@ -1,6 +1,6 @@
 {
   "id": "nankai-yoshiminosato",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-yoshiminosato",
   "catchcopy": "塙団右衛門が討ち死にした樫井の村",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

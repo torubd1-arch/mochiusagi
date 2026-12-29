@@ -1,6 +1,6 @@
 {
   "id": "jr-shinge",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-shinge",
   "catchcopy": "大坂夏の陣の最初の戦い、樫井合戦",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

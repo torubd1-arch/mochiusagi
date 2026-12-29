@@ -1,6 +1,6 @@
 {
   "id": "jr-izumi-hashimoto",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:jr-izumi-hashimoto",
   "catchcopy": "秀吉の大軍をむかえうった根来衆の城",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

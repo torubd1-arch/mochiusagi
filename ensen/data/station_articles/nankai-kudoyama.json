@@ -1,6 +1,6 @@
 {
   "id": "nankai-kudoyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-kudoyama",
   "catchcopy": "真田父子が14年暮らした里",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

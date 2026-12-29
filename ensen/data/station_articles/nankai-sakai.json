@@ -1,6 +1,6 @@
 {
   "id": "nankai-sakai",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-sakai",
   "catchcopy": "大坂夏の陣の前に焼かれた、自治の町",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }

@@ -1,6 +1,6 @@
 {
   "id": "nankai-sakaihigashi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-29",
   "station": "station:nankai-sakaihigashi",
   "catchcopy": "本能寺の変の日、家康がいた寺",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
 }
