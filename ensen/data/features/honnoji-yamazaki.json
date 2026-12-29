@@ -1,0 +1,390 @@
+{
+  "id": "honnoji-yamazaki",
+  "status": "published",
+  "updated": "2026-12-29",
+  "title": "本能寺の変と山崎の戦い",
+  "lead": "明智光秀が織田信長を討ち、羽柴秀吉に敗れて命を落とすまで、わずか11日。愛宕山での連歌の会から、本能寺、安土、天王山のふもと、そして光秀の最期の地まで、駅から訪ねられる15か所でたどります。",
+  "subject": "battle:honnoji-no-hen",
+  "intro": [
+    {
+      "p": "天正10年（1582）6月2日、{{warlord:akechi-mitsuhide}}が京都の本能寺で主君の{{warlord:oda-nobunaga}}を討ちました（{{battle:honnoji-no-hen}}）。11日後の13日、光秀は{{battle:yamazaki}}で羽柴秀吉（{{warlord:toyotomi-hideyoshi}}）に敗れ、同じ日の深夜に討たれたとされます。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "p": "舞台は、丹波の{{castle:kameyama-tanba|亀山城}}から京都、近江、山城の南へと広がります。光秀の動きを中心に、できるだけ出来事の順に並べました。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "spot:atago-jinja",
+      "station": "station:jr-hozukyo",
+      "note": "5月の末、光秀が戦の勝利を祈りに参った山の上の神社です。何度もくじを引いたといわれ、連歌の会では「ときは今」で始まる句を詠みました。山頂までは登山になります。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    },
+    {
+      "ref": "castle:kameyama-tanba",
+      "station": "station:jr-kameoka",
+      "note": "光秀が丹波を攻める拠点として築いた城です。6月1日、秀吉の応援に向かうはずの1万3千の兵を率いて、ここから出陣しました。いまは宗教法人大本の本部で、石垣などは受付で申し込んで見学できます。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-kameyama"
+        }
+      ]
+    },
+    {
+      "ref": "spot:oinosaka",
+      "station": "station:jr-umahori",
+      "approx": true,
+      "note": "丹波と山城の境の峠です。6月1日の夜、光秀の軍勢はここを越えて京都側へ下り、中国地方へは向かわずに桂川を渡りました。",
+      "sources": [
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "kameoka-oinosaka"
+        }
+      ]
+    },
+    {
+      "ref": "spot:honnoji-ato",
+      "station": "station:hankyu-omiya",
+      "note": "6月2日の早朝、信長が襲われた場所です。発掘調査で、寺を囲む堀や石垣、焼けて赤くなった瓦が見つかりました。いまは町の中に石碑があります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-ishibumi-honnoji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:seta-karahashi",
+      "station": "station:jr-ishiyama",
+      "note": "京都から安土へ向かうときの要の橋です。{{warlord:yamaoka-kagetaka}}が橋を落としたため、光秀はその日のうちに安土へ進めませんでした。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "wp-seta-karahashi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:azuchi",
+      "station": "station:jr-azuchi",
+      "note": "信長の居城です。6月4日、直した瀬田の橋を渡って光秀が入りました。光秀が敗れたすぐあとに、天主と本丸が焼け落ちます。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "shiga-azuchi450"
+        }
+      ]
+    },
+    {
+      "ref": "spot:kusauchi-watashi",
+      "station": "station:kintetsu-shintanabe",
+      "approx": true,
+      "note": "信長の同盟者だった{{warlord:tokugawa-ieyasu}}は、堺から京都へ向かう途中で変を知りました。このあたりで木津川を渡り、伊賀を越えて三河へ逃げ帰ります。",
+      "sources": [
+        {
+          "source": "wp-igagoe"
+        },
+        {
+          "source": "kyotanabe-kusauchi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:hoshakuji",
+      "station": "station:jr-yamazaki",
+      "certainty": "theory",
+      "note": "天王山のふもとの寺です。秀吉の本陣が置かれたと一般にいわれますが、同じ時代の史料には書かれていないという指摘もあります。",
+      "sources": [
+        {
+          "source": "wp-yamazaki-battle"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "ref": "spot:igenoyama",
+      "station": "station:hankyu-nishiyama-tennozan",
+      "certainty": "theory",
+      "note": "光秀が本陣を置いたとされる大きな前方後円墳です。本陣の場所には別の説もあり、大山崎町は近くの境野1号墳と推定しています。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "ref": "castle:shoryuji",
+      "station": "station:jr-nagaokakyo",
+      "note": "敗れた光秀が、最期の夜に逃げ込んだ城です。夜のうちに北門から抜け出したと伝わります。4年前には、娘の{{warlord:hosokawa-gracia|たま}}がここで婚礼を挙げていました。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        }
+      ]
+    },
+    {
+      "ref": "spot:akechi-yabu",
+      "station": "station:jr-rokujizo",
+      "certainty": "tradition",
+      "approx": true,
+      "note": "居城の坂本城へ帰る途中の光秀が、土地の人に襲われたと伝わる場所です。",
+      "sources": [
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:akechi-kubizuka",
+      "station": "station:keihan-sanjo",
+      "certainty": "tradition",
+      "note": "光秀の首を埋めたと伝わる塚です。はじめは粟田口のあたりにあり、のちに今の三条白川へ移されました。",
+      "sources": [
+        {
+          "source": "kyotonavi-akechi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:yamazaki",
+      "station": "station:jr-yamazaki",
+      "note": "勝った秀吉が、戦いのすぐあとに天王山の上に築いた城です。大坂城へ移るまで、ここを本拠にしました。山崎駅からは歩いて約1時間の山道です。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        },
+        {
+          "source": "wp-yamazaki-jo"
+        }
+      ]
+    },
+    {
+      "ref": "spot:honnoji",
+      "station": "station:keihan-sanjo",
+      "note": "いまの本能寺は、変のあと秀吉の命令で移った場所にあります。信長が討たれた場所ではありませんが、境内に信長の供養塔があります。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kyoto-sanjo-map"
+        }
+      ]
+    },
+    {
+      "ref": "spot:goryo-jinja-fukuchiyama",
+      "station": "station:jr-fukuchiyama",
+      "approx": true,
+      "note": "「主君を討った人」として知られる光秀を、神としてまつる神社です。福知山の人々は、城下町を開いた光秀の霊をなぐさめようと、江戸時代にまつり始めました。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "もてなし役から、出陣の命令へ",
+      "p": "天正10年5月、光秀は安土で徳川家康をもてなす役を任されていました。ところが信長から、毛利氏と戦う秀吉の応援に行くよう命じられます。役を解かれた光秀は坂本城に戻り、26日に丹波の亀山城へ入りました。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "kameoka-honnoji"
+        }
+      ]
+    },
+    {
+      "certainty": "theory",
+      "p": "愛宕山で詠んだ「ときは今 あめが下しる 五月哉」は、信長を討つ決意を示した句とされてきました。しかし、もとは「あめが下なる」で、後の人が書きかえた可能性も指摘されています。連歌の会の日も、5月24日・27日・28日の説があります。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "wp-atago-hyakuin"
+        }
+      ]
+    },
+    {
+      "h": "「敵は本能寺にあり」",
+      "certainty": "tradition",
+      "p": "6月1日に亀山城を出た軍勢は、{{spot:oinosaka}}を越えて桂川に着きます。「敵は本能寺にあり」の号令はここで出されたといわれます。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        }
+      ]
+    },
+    {
+      "certainty": "theory",
+      "p": "先鋒の{{warlord:akechi-hidemitsu}}は、別の山道の唐櫃越を進んだと亀岡市は紹介しています。{{spot:akechi-goe|明智越}}を通った兵がいたという説もあり、道すじははっきり決まっていません。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "kameoka-no16"
+        }
+      ]
+    },
+    {
+      "p": "当時の本能寺は、堀や石垣を備えた寺でした。それでも光秀の大軍には持ちこたえられず、信長は自害に追い込まれます。近くにいた長男の信忠は二条の御所に移って戦い、{{warlord:murai-sadakatsu}}たちとともに討たれました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-kouza204"
+        },
+        {
+          "source": "kameoka-honnoji"
+        },
+        {
+          "source": "wp-murai-sadakatsu"
+        }
+      ]
+    },
+    {
+      "h": "なぜ討ったのか",
+      "certainty": "theory",
+      "p": "光秀がなぜそむいたのかは、いまも分かっていません。うらみ、天下取りの野望、四国をめぐる問題、黒幕がいたなど、多くの説があります。妙心寺で開かれた講座の資料は、動機を語る史料は後の時代の創作だとしたうえで、信長が少ない供で京都にいて、信忠も同時に京都にいたことを、またとない機会だったと見ています。",
+      "sources": [
+        {
+          "source": "myoshinji-kouen"
+        }
+      ]
+    },
+    {
+      "h": "味方が集まらなかった11日間",
+      "p": "光秀は信長の本拠の安土へ急ぎますが、瀬田の橋を落とされ、入城は6月4日になりました。秀満を安土に残し、8日には坂本城へ戻ります。頼みにしていた{{warlord:hosokawa-fujitaka}}・忠興の親子と{{warlord:tsutsui-junkei}}は、味方になりませんでした。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "kameoka-honnoji"
+        }
+      ]
+    },
+    {
+      "p": "10日、光秀は洞ヶ峠で順慶の軍を待ちましたが、来ませんでした。11日に下鳥羽へ移り、淀（{{castle:yodo-ko}}）と勝龍寺城の守りを固めます。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "kyoto-yodo-map"
+        }
+      ]
+    },
+    {
+      "h": "2時間ほどの決戦",
+      "p": "12日、秀吉の軍が摂津から天王山に着きました。13日の午後4時ごろに戦いが始まり、6時ごろには光秀の軍が敗れて逃げ出したと、亀岡市の年表は伝えます。秀吉の側では、摂津の{{warlord:takayama-ukon}}と{{warlord:nakagawa-kiyohide}}が先鋒を務めたとされます。",
+      "sources": [
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "wp-takayama-ukon"
+        },
+        {
+          "source": "ibaraki-nakagawa-ten"
+        }
+      ]
+    },
+    {
+      "p": "戦いの場は、天王山の上ではなく、ふもとを流れる円明寺川（いまの小泉川）をはさんだ一帯とされます。",
+      "sources": [
+        {
+          "source": "oyamazaki-kassen-course"
+        }
+      ]
+    },
+    {
+      "h": "光秀と家臣たちの最期",
+      "certainty": "theory",
+      "p": "勝龍寺城を抜け出した光秀は、坂本城をめざす途中で討たれました。場所は、年表では伏見の小栗栖、『兼見卿記』では醍醐のあたりとされています。",
+      "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
+        {
+          "source": "kameoka-history2"
+        },
+        {
+          "source": "kameoka-honnoji"
+        }
+      ]
+    },
+    {
+      "certainty": "theory",
+      "p": "安土にいた秀満は坂本城に戻りますが、囲まれて自害しました。重臣の{{warlord:saito-toshimitsu}}は近江の堅田で捕らえられ、京都の六条河原で処刑されます。安土城の天主が焼けた原因には諸説あり、秀満が火を付けたとも、信長の子の信雄が焼いたともいわれます。",
+      "sources": [
+        {
+          "source": "wp-akechi-hidemitsu"
+        },
+        {
+          "source": "wp-saito-toshimitsu"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の天下へ",
+      "p": "勝った秀吉は天王山に{{castle:yamazaki}}を築き、大坂城へ移るまで本拠としました。大山崎町は、この城を「天下統一の出発点になった城」と紹介しています。",
+      "sources": [
+        {
+          "source": "oyamazaki-yamazakijo"
+        },
+        {
+          "source": "wp-yamazaki-jo"
+        }
+      ]
+    }
+  ],
+  "access_note": "15か所は京都市内と亀岡、大山崎・長岡京、滋賀、京田辺、福知山に分かれているので、何回かに分けるのがおすすめです。山崎駅から宝積寺と山崎城、長岡京駅から勝龍寺城と恵解山古墳は、それぞれ一日で歩けます。愛宕神社と山崎城は山の上にあるので、歩きやすい服と時間の余裕が必要です。亀山城の見学方法や寺社の公開時間は、出かける前に各施設の案内でご確認ください。",
+  "published_on": "2026-12-29",
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
