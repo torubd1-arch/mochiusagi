@@ -1,0 +1,20 @@
+{
+  "id": "koriyama-1585",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1585,
+  "date_text": "天正13年（1585）9月3日",
+  "title": "豊臣秀長が郡山城に入る",
+  "description": "{{warlord:toyotomi-hidenaga}}が兄の秀吉とともに5千の兵を連れて{{castle:koriyama}}に入った。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:toyotomi-hidenaga",
+    "warlord:toyotomi-hideyoshi",
+    "castle:koriyama"
+  ],
+  "sources": [
+    {
+      "source": "koriyama-ayumi"
+    }
+  ]
+}

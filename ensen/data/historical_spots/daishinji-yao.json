@@ -1,0 +1,38 @@
+{
+  "id": "daishinji-yao",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "八尾御坊 大信寺",
+  "kana": "やおごぼう だいしんじ",
+  "kind": "寺院",
+  "address": "大阪府八尾市本町4丁目",
+  "lat": 34.62884,
+  "lng": 135.59558,
+  "background": [
+    {
+      "p": "久宝寺の寺内町から分かれた八尾寺内町の中心になった寺。江戸時代の初めに本願寺の教如が開いた。",
+      "sources": [
+        {
+          "source": "yao-daishinji"
+        }
+      ]
+    },
+    {
+      "p": "かつては伏見城から移したと伝わる太鼓楼があった。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "yao-daishinji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（昭和の再建）",
+  "visitable": true,
+  "notes": "座標は本町4丁目の代表点。",
+  "sources": [
+    {
+      "source": "yao-daishinji"
+    }
+  ]
+}

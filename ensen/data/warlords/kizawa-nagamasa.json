@@ -1,0 +1,46 @@
+{
+  "id": "kizawa-nagamasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "木沢長政",
+  "kana": "きざわながまさ",
+  "died": "天文11年（1542）3月17日",
+  "residences": [
+    "castle:shigisan"
+  ],
+  "career": [
+    {
+      "p": "畠山氏の家臣から細川晴元に近づき、主家をしのぐ力をつけた武将。天文5年（1536）に信貴山城を築き、大和にも勢力を広げた。",
+      "sources": [
+        {
+          "source": "wp-kizawa-nagamasa"
+        },
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    },
+    {
+      "p": "三好長慶や遊佐長教と対立して孤立し、天文11年（1542）3月、河内の太平寺の戦いに敗れて討たれた。",
+      "sources": [
+        {
+          "source": "wp-kizawa-nagamasa"
+        },
+        {
+          "source": "wp-taiheiji-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kizawa-nagamasa"
+    },
+    {
+      "source": "pref-nara-shigisan"
+    },
+    {
+      "source": "wp-taiheiji-battle"
+    }
+  ]
+}

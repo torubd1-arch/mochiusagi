@@ -1,0 +1,73 @@
+{
+  "id": "taiheiji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "太平寺の戦い",
+  "kana": "たいへいじのたたかい",
+  "start": "天文11年（1542）3月17日",
+  "place": "河内国 太平寺の周辺（大阪府柏原市）",
+  "sides": [
+    {
+      "name": "三好長慶・遊佐長教ほか（細川晴元方）",
+      "commanders": [
+        "warlord:miyoshi-nagayoshi",
+        "warlord:miyoshi-masanaga",
+        "遊佐長教"
+      ]
+    },
+    {
+      "name": "木沢長政",
+      "commanders": [
+        "warlord:kizawa-nagamasa"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "木沢長政は約10年にわたって畿内で力をふるったが、将軍や細川晴元と対立して孤立した。高屋城も畠山稙長と遊佐長教に押さえられた。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        },
+        {
+          "source": "wp-kizawa-nagamasa"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "二上山城にいた長政は、高屋城から出た軍と先手どうしがぶつかると、約7,000の兵で加勢した。戦いは午後3時ごろに始まり、途中で三好軍が横から攻めかかった。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "長政は飯盛城へ逃げようとして討たれ、信貴山城も焼けた。三好長慶が畿内で力を伸ばすきっかけの一つになった。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        },
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    }
+  ],
+  "notes": "戦いの経過は Wikipedia（優先度C）による。",
+  "sources": [
+    {
+      "source": "wp-taiheiji-battle"
+    },
+    {
+      "source": "wp-kizawa-nagamasa"
+    },
+    {
+      "source": "pref-nara-shigisan"
+    }
+  ]
+}

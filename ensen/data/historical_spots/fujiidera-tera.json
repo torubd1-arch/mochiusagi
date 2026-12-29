@@ -1,0 +1,37 @@
+{
+  "id": "fujiidera-tera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "葛井寺",
+  "kana": "ふじいでら",
+  "kind": "寺院",
+  "address": "大阪府藤井寺市藤井寺",
+  "lat": 34.570186,
+  "lng": 135.596556,
+  "background": [
+    {
+      "p": "西国三十三所の札所。明応2年（1493）、畠山氏の争いで多くの建物が焼けた。",
+      "sources": [
+        {
+          "source": "wp-fujiidera-temple"
+        }
+      ]
+    },
+    {
+      "p": "西門は、慶長6年（1601）に豊臣秀頼が南大門として建て直したもの。のちにいまの場所へ移された。",
+      "sources": [
+        {
+          "source": "wp-fujiidera-temple"
+        }
+      ]
+    }
+  ],
+  "visible_now": "西門（重要文化財）・本堂",
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-fujiidera-temple"
+    }
+  ]
+}

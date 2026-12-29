@@ -1,0 +1,37 @@
+{
+  "id": "hasedera-yamato",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "長谷寺",
+  "kana": "はせでら",
+  "kind": "寺院",
+  "address": "奈良県桜井市初瀬",
+  "lat": 34.535889,
+  "lng": 135.906833,
+  "background": [
+    {
+      "p": "天正16年（1588）、秀吉の紀州攻めで根来寺を追われた僧の専誉が入り、真言宗豊山派の本山になっていった。",
+      "sources": [
+        {
+          "source": "wp-hasedera"
+        }
+      ]
+    },
+    {
+      "p": "境内に豊臣秀長の供養塔がある。",
+      "sources": [
+        {
+          "source": "wp-hasedera"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（国宝）・豊臣秀長供養塔",
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-hasedera"
+    }
+  ]
+}

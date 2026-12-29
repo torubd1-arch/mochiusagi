@@ -5,7 +5,8 @@
   "name": "新今宮",
   "kana": "しんいまみや",
   "lines": [
-    "line:jr-osaka-loop"
+    "line:jr-osaka-loop",
+    "line:jr-yamatoji"
   ],
   "prefecture": "大阪府",
   "municipality": "大阪市浪速区",

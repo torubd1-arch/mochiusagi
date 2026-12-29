@@ -1,0 +1,41 @@
+{
+  "id": "tsubai",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "椿井城",
+  "kana": "つばいじょう",
+  "address": "奈良県生駒郡平群町椿井",
+  "lat": 34.61726,
+  "lng": 135.71088,
+  "castle_type": "山城",
+  "current_state": "地元の人たちが遊歩道や標識を整えている。",
+  "remains": "曲輪・堀切・横堀・土塁",
+  "remains_exist": "あり",
+  "lords": [],
+  "role": [
+    {
+      "p": "矢田丘陵の南の山の上にある、南北約310mの山城。土豪の椿井氏の城だったとされ、島左近の居城とも伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-tsubai-jo"
+        }
+      ]
+    },
+    {
+      "p": "左近の城だったことを示す確かな史料はない。いま残る形から、松永久秀が関わったとする見方も出ている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-tsubai-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は住所検索による椿井の代表点で、城の位置ではない。Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-tsubai-jo"
+    }
+  ]
+}

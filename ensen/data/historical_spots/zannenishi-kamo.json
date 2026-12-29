@@ -1,0 +1,29 @@
+{
+  "id": "zannenishi-kamo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "大野の残念石",
+  "kana": "おおののざんねんいし",
+  "kind": "その他",
+  "address": "京都府木津川市加茂町大野",
+  "lat": 34.75024,
+  "lng": 135.85786,
+  "background": [
+    {
+      "p": "大坂の陣の後、徳川氏が大坂城を建て直すときに、藤堂高虎が大野山から切り出した石。運ばれずに残ったものが「残念石」と呼ばれる。",
+      "sources": [
+        {
+          "source": "kizugawa-zannenishi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "木津川の河原に残る切り石",
+  "visitable": true,
+  "notes": "座標は大野の代表点。",
+  "sources": [
+    {
+      "source": "kizugawa-zannenishi"
+    }
+  ]
+}

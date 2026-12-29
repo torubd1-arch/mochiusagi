@@ -1,0 +1,39 @@
+{
+  "id": "jr-yamatoji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "JR大和路線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#1a9a5c",
+  "prefectures": [
+    "大阪府",
+    "奈良県",
+    "京都府"
+  ],
+  "stations": [
+    "station:jr-namba",
+    "station:jr-imamiya",
+    "station:jr-shin-imamiya",
+    "station:jr-tennoji",
+    "station:jr-tobushijomae",
+    "station:jr-hirano",
+    "station:jr-kami",
+    "station:jr-kyuhoji",
+    "station:jr-yao",
+    "station:jr-shiki",
+    "station:jr-kashiwara",
+    "station:jr-takaida",
+    "station:jr-kawachikatakami",
+    "station:jr-sango",
+    "station:jr-oji",
+    "station:jr-horyuji",
+    "station:jr-yamatokoizumi",
+    "station:jr-koriyama",
+    "station:jr-nara",
+    "station:jr-narayama",
+    "station:jr-kizu",
+    "station:jr-kamo"
+  ],
+  "data_source": "JR西日本 JR大和路線（関西本線）のJR難波〜加茂の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

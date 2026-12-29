@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-yamatosaidaiji",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "大和西大寺",
+  "kana": "やまとさいだいじ",
+  "lines": [
+    "line:kintetsu-nara"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "奈良市",
+  "lat": 34.69365,
+  "lng": 135.78307,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "masuda-nagamori",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "増田長盛",
+  "kana": "ましたながもり",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:koriyama"
+  ],
+  "career": [
+    {
+      "p": "豊臣政権の五奉行の一人。文禄4年（1595）に20万石で郡山城に入り、城下町ごと囲む外堀をつくった。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "koriyama-jo"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）の関ヶ原の戦いで西軍が敗れ、郡山城を明け渡した。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-koriyama"
+    },
+    {
+      "source": "koriyama-jo"
+    }
+  ]
+}

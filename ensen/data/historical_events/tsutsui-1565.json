@@ -1,0 +1,24 @@
+{
+  "id": "tsutsui-1565",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1565,
+  "date_text": "永禄8年（1565）11月18日",
+  "title": "筒井城が松永久秀に落とされる",
+  "description": "{{warlord:tsutsui-junkei}}は{{castle:tsutsui}}を追われ、{{castle:fuse-yamato}}に逃れた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:tsutsui-junkei",
+    "warlord:matsunaga-hisahide",
+    "castle:tsutsui",
+    "castle:fuse-yamato"
+  ],
+  "sources": [
+    {
+      "source": "wp-tsutsui-junkei"
+    },
+    {
+      "source": "wp-fuse-jo"
+    }
+  ]
+}

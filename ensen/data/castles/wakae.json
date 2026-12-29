@@ -1,0 +1,96 @@
+{
+  "id": "wakae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "若江城",
+  "kana": "わかえじょう",
+  "address": "大阪府東大阪市若江南町・若江本町付近",
+  "lat": 34.654472,
+  "lng": 135.603889,
+  "castle_type": "平城",
+  "abandoned": "天正8年（1580）ごろ",
+  "current_state": "町の下に埋まり、地上に遺構は残らない。発掘調査で約130m四方の主郭と幅の広い堀が見つかっている。",
+  "remains": "地下の堀・建物跡（発掘調査）",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:miyoshi-yoshitsugu",
+      "faction": "faction:miyoshi",
+      "to": 1573,
+      "period": "天正元年（1573）11月まで",
+      "sources": [
+        {
+          "source": "wp-wakae-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:ikeda-norimasa",
+      "faction": "faction:oda",
+      "from": 1573,
+      "period": "天正元年（1573）〜（若江三人衆の一人）",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "河内守護の畠山氏が築き、守護代らが守った城。畠山義就と政長の家督争いのなかで、何度も取り合いになった。文明9年（1477）には義就が攻め落とした。",
+      "sources": [
+        {
+          "source": "higashiosaka-imamukashi"
+        },
+        {
+          "source": "wp-wakae-jo"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代の後半には三好義継の居城になった。天正元年（1573）7月には、信長に京を追われた将軍足利義昭が入っている。",
+      "sources": [
+        {
+          "source": "higashiosaka-imamukashi"
+        },
+        {
+          "source": "wp-wakae-jo"
+        }
+      ]
+    },
+    {
+      "p": "同じ年の11月、織田方の佐久間信盛に攻められ、重臣が敵を引き入れて義継は自害した。その後は織田方の城となり、天正4年（1576）には信長が入って本願寺攻めの指揮をとった。",
+      "sources": [
+        {
+          "source": "wp-wakae-jo"
+        },
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    },
+    {
+      "p": "本願寺との戦いが終わった天正8年（1580）ごろに役目を終え、池田教正らは八尾城へ移ったとされる。",
+      "sources": [
+        {
+          "source": "wp-wakae-jo"
+        },
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "higashiosaka-imamukashi"
+    },
+    {
+      "source": "wp-wakae-jo"
+    },
+    {
+      "source": "wp-ikeda-norimasa"
+    }
+  ]
+}

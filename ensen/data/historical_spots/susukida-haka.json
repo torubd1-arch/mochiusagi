@@ -1,0 +1,29 @@
+{
+  "id": "susukida-haka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "薄田兼相の墓",
+  "kana": "すすきだかねすけのはか",
+  "kind": "墓所",
+  "address": "大阪府羽曳野市誉田7丁目",
+  "lat": 34.56129,
+  "lng": 135.61513,
+  "background": [
+    {
+      "p": "道明寺の戦いで討ち死にした薄田兼相の墓。子孫にあたる浅野家の一族が建てた。羽曳野市の指定文化財。",
+      "sources": [
+        {
+          "source": "wp-susukida-kanesuke"
+        }
+      ]
+    }
+  ],
+  "visible_now": "墓碑",
+  "visitable": true,
+  "notes": "座標は誉田7丁目の代表点。Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-susukida-kanesuke"
+    }
+  ]
+}

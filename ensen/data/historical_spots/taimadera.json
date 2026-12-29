@@ -1,0 +1,30 @@
+{
+  "id": "taimadera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "當麻寺",
+  "kana": "たいまでら",
+  "kind": "寺院",
+  "address": "奈良県葛城市當麻",
+  "lat": 34.516083,
+  "lng": 135.694639,
+  "background": [
+    {
+      "p": "中将姫の伝説で知られる古い寺。塔頭の庭に、豊臣秀吉が大坂城を築くときの石の一つと伝わる「太閤石」がある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-taimadera"
+        }
+      ]
+    }
+  ],
+  "visible_now": "東塔・西塔（国宝）・庭園",
+  "visitable": true,
+  "notes": "Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-taimadera"
+    }
+  ]
+}

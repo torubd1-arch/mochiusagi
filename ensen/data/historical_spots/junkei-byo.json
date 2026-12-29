@@ -1,0 +1,29 @@
+{
+  "id": "junkei-byo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "筒井順慶の墓所",
+  "kana": "つついじゅんけいのぼしょ",
+  "kind": "墓所",
+  "address": "奈良県大和郡山市長安寺町",
+  "lat": 34.60693,
+  "lng": 135.78557,
+  "background": [
+    {
+      "p": "天正12年（1584）に亡くなった順慶は、はじめ奈良の寺に葬られ、母の願いで長安寺に墓所が建てられた。五輪塔とそれを覆う建物は重要文化財。",
+      "sources": [
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    }
+  ],
+  "visible_now": "五輪塔と覆屋（重要文化財）",
+  "visitable": true,
+  "notes": "座標は長安寺町の代表点。",
+  "sources": [
+    {
+      "source": "koriyama-junkei"
+    }
+  ]
+}

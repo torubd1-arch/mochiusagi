@@ -1,0 +1,38 @@
+{
+  "id": "shogakuji-hirano",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "正覚寺（正覚寺城跡）",
+  "kana": "しょうがくじ",
+  "kind": "城跡",
+  "address": "大阪府大阪市平野区加美正覚寺",
+  "lat": 34.630972,
+  "lng": 135.559861,
+  "background": [
+    {
+      "p": "明応2年（1493）、畠山政長と将軍足利義材が本陣を置いた地。京で細川政元が別の将軍を立てると味方が敵に回り、政長は自害、義材は捕らえられた。",
+      "sources": [
+        {
+          "source": "wp-shogakuji-osaka"
+        }
+      ]
+    },
+    {
+      "p": "寺は三日三晩燃え続けたという。城は旭神社のあたりにあったとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-shogakuji-osaka"
+        }
+      ]
+    }
+  ],
+  "visible_now": "寺（現代の再興）・由来の碑",
+  "visitable": true,
+  "notes": "Wikipedia のみ。座標は寺の位置。",
+  "sources": [
+    {
+      "source": "wp-shogakuji-osaka"
+    }
+  ]
+}

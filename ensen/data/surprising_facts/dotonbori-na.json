@@ -1,0 +1,16 @@
+{
+  "id": "dotonbori-na",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "道頓堀の名は、大坂の陣で死んだ町人の名",
+  "body": "道頓堀を掘りはじめた成安道頓は、豊臣方として大坂城に入り、堀の完成を見ずに亡くなりました。",
+  "refs": [
+    "spot:doton-hi"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "wp-nariyasu-doton"
+    }
+  ]
+}

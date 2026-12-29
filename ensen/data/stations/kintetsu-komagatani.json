@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-komagatani",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "駒ヶ谷",
+  "kana": "こまがたに",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "羽曳野市",
+  "lat": 34.545693,
+  "lng": 135.622077,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

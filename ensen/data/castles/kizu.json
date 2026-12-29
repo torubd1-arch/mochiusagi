@@ -1,0 +1,57 @@
+{
+  "id": "kizu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "木津城",
+  "kana": "きづじょう",
+  "address": "京都府木津川市木津",
+  "lat": 34.730661,
+  "lng": 135.833639,
+  "castle_type": "平山城",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "木津氏",
+      "period": "康正3年（1457）ごろ",
+      "sources": [
+        {
+          "source": "wp-kizu-jo"
+        }
+      ]
+    },
+    {
+      "name": "三好政康（三好三人衆）",
+      "faction": "faction:miyoshi",
+      "period": "戦国時代の末",
+      "sources": [
+        {
+          "source": "wp-kizu-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "大和と山城の境、木津川の左岸にあった木津氏の城。康正3年（1457）に畠山義就の攻撃を受け、木津氏がみずから焼いた。",
+      "sources": [
+        {
+          "source": "wp-kizu-jo"
+        }
+      ]
+    },
+    {
+      "p": "応仁の乱では筒井順永ら大和の武士の拠点になり、戦国時代の末には三好三人衆の三好政康の手にあった。",
+      "sources": [
+        {
+          "source": "wp-kizu-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）の短い記事のみ。城の種別は「城山」という立地から平山城とした。",
+  "sources": [
+    {
+      "source": "wp-kizu-jo"
+    }
+  ]
+}

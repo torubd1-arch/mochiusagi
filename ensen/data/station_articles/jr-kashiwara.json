@@ -1,0 +1,48 @@
+{
+  "id": "jr-kashiwara",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-kashiwara",
+  "catchcopy": "河内に入った徳川の大軍",
+  "body": [
+    {
+      "h": "奈良を回った家康",
+      "p": "大和川が河内の平野に出る柏原は、大和と大坂を結ぶ道の要です。慶長19年（1614）の{{battle:osaka-fuyu}}では、{{warlord:tokugawa-ieyasu}}の軍が奈良を通り、亀の瀬越えと関屋越えに分かれて河内へ入りました。淀川沿いの京街道は、狭くて大軍に向かなかったのです。",
+      "sources": [
+        {
+          "source": "kashiwara-ieyasu"
+        }
+      ]
+    },
+    {
+      "h": "守る人のいない道",
+      "p": "亀の瀬の道を守るはずだったのは、竜田に領地をもつ豊臣の家臣、{{warlord:katagiri-katsumoto}}でした。しかし家康との話し合いのなかで豊臣方の強硬派に疑われ、もう大坂城を去っていました。",
+      "sources": [
+        {
+          "source": "kashiwara-ieyasu"
+        }
+      ]
+    },
+    {
+      "h": "夏には戦場に",
+      "p": "翌年の夏の陣では、南の玉手山のあたりが激しい戦場になります（{{battle:domyoji}}）。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
+        {
+          "source": "kashiwara-ieyasu"
+        }
+      ]
+    },
+    {
+      "h": "さらに昔の戦い",
+      "p": "駅の東の太平寺は、天文11年（1542）に{{warlord:kizawa-nagamasa}}が討ち死にした地です（{{battle:taiheiji}}）。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        }
+      ]
+    }
+  ]
+}

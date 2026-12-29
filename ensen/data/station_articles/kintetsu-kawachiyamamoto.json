@@ -1,0 +1,39 @@
+{
+  "id": "kintetsu-kawachiyamamoto",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-kawachiyamamoto",
+  "catchcopy": "古墳の石は大坂城へ運ばれた",
+  "body": [
+    {
+      "h": "石の道、十三街道",
+      "p": "駅の東、生駒山地のふもとには古墳が集まっています。{{warlord:toyotomi-hideyoshi}}は{{castle:osaka}}を築くとき、この古墳の石室を壊して石を取り、十三街道を通して運びました。街道はこのとき、大坂城への道として大きく整えられます。",
+      "sources": [
+        {
+          "source": "yao-jusankaido"
+        },
+        {
+          "source": "yao-jusantoge"
+        }
+      ]
+    },
+    {
+      "h": "秀頼の石灯籠",
+      "p": "街道の先、十三峠の下にある{{spot:tamanooya-jinja}}は、子の{{warlord:toyotomi-hideyori}}が慶長9年（1604）に立て直した神社です。そのとき寄進したと伝わる石灯籠が、市内で最も古いものとして残っています。",
+      "sources": [
+        {
+          "source": "yao-tamanooya"
+        }
+      ]
+    },
+    {
+      "h": "徳川軍の陣",
+      "p": "慶長20年（1615）の{{battle:osaka-natsu}}では、街道の北に井伊直孝、南の千塚に藤堂高虎が陣を置きました。秀頼の建てた本殿は、このとき取り払われたようです。",
+      "sources": [
+        {
+          "source": "yao-tamanooya"
+        }
+      ]
+    }
+  ]
+}

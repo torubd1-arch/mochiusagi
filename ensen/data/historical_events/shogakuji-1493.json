@@ -1,0 +1,19 @@
+{
+  "id": "shogakuji-1493",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1493,
+  "date_text": "明応2年（1493）",
+  "title": "畠山政長が正覚寺で自害する",
+  "description": "河内へ出陣中に京で政変が起き、{{warlord:hatakeyama-masanaga}}は{{spot:shogakuji-hirano}}で敗れて自害した。将軍足利義材も捕らえられた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:hatakeyama-masanaga",
+    "spot:shogakuji-hirano"
+  ],
+  "sources": [
+    {
+      "source": "wp-shogakuji-osaka"
+    }
+  ]
+}

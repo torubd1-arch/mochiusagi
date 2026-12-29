@@ -1,0 +1,51 @@
+{
+  "id": "kintetsu-katashimo",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-katashimo",
+  "catchcopy": "畿内を動かした木沢長政、最期の地",
+  "body": [
+    {
+      "h": "太平寺の戦い",
+      "p": "駅の南東、ぶどう畑のある山のふもとが太平寺です。天文11年（1542）3月17日、このあたりで{{warlord:kizawa-nagamasa}}が討ち死にしました（{{battle:taiheiji}}）。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        }
+      ]
+    },
+    {
+      "h": "主家をしのいだ家臣",
+      "p": "長政は畠山氏の家臣から身を起こし、{{castle:shigisan}}を築いて、10年ほど畿内で権勢をふるった武将です。しかし将軍や細川晴元と対立し、味方が離れていきました。",
+      "sources": [
+        {
+          "source": "wp-kizawa-nagamasa"
+        },
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    },
+    {
+      "h": "横からの一撃",
+      "p": "二上山の城にいた長政は、高屋城から出た軍と戦い、北へ移りながらぶつかります。そこへ{{warlord:miyoshi-masanaga}}らの三好軍が横から攻めかかり、長政の軍は崩れました。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        }
+      ]
+    },
+    {
+      "h": "三好長慶の時代へ",
+      "p": "この戦いには若い{{warlord:miyoshi-nagayoshi}}も加わっていました。父の元長を死に追いやった一人を倒し、長慶は力を伸ばしていきます。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        },
+        {
+          "source": "wp-kizawa-nagamasa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "jokoji-yao",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "常光寺",
+  "kana": "じょうこうじ",
+  "kind": "寺院",
+  "address": "大阪府八尾市本町5丁目",
+  "lat": 34.62946,
+  "lng": 135.59817,
+  "background": [
+    {
+      "p": "「八尾地蔵」で知られる寺。大坂夏の陣では藤堂高虎の軍がこのあたりで長宗我部盛親と戦った。",
+      "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
+        {
+          "source": "yao-jokoji"
+        }
+      ]
+    },
+    {
+      "p": "戦いで多くの家臣を失った藤堂家が、ここに墓をつくって弔った。宝暦14年（1764）に建てた「勢伊死事碑」も残る。",
+      "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
+        {
+          "source": "yao-jokoji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三門・本堂・藤堂家の墓と碑",
+  "visitable": true,
+  "notes": "座標は本町5丁目の代表点。",
+  "sources": [
+    {
+      "source": "yao-natsunojin"
+    },
+    {
+      "source": "yao-jokoji"
+    }
+  ]
+}

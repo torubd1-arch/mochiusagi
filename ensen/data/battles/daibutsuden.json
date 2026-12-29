@@ -1,0 +1,87 @@
+{
+  "id": "daibutsuden",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "東大寺大仏殿の戦い",
+  "kana": "とうだいじだいぶつでんのたたかい",
+  "start": "永禄10年（1567）4月18日",
+  "end": "永禄10年（1567）10月11日",
+  "place": "大和国 東大寺・多聞城の周辺（奈良市）",
+  "sides": [
+    {
+      "name": "松永久秀・三好義継",
+      "commanders": [
+        "warlord:matsunaga-hisahide",
+        "warlord:miyoshi-yoshitsugu"
+      ]
+    },
+    {
+      "name": "三好三人衆・筒井順慶",
+      "commanders": [
+        "三好長逸",
+        "三好政康",
+        "warlord:ishinari-tomomichi",
+        "warlord:tsutsui-junkei",
+        "warlord:ikeda-katsumasa"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "三好長慶の死後、松永久秀と三好三人衆が争うようになった。永禄10年（1567）、三好家の当主の義継が三人衆を離れて久秀についた。",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "三人衆と筒井順慶は1万あまり（2万とも）の兵で奈良に入り、東大寺に陣を置いた。久秀は多聞城を背に戒壇院や転害門に兵を進め、南大門のあたりで鉄砲の撃ち合いになった。にらみ合いは半年続いた。",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    },
+    {
+      "p": "10月10日の夜、久秀は東大寺の三人衆の本陣を襲った。戦いのなかで火が出て、日付が変わったころ大仏殿が焼け落ちた。",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "三人衆の軍は崩れて退いた。大仏の頭も落ち、大仏殿がよみがえるのは宝永6年（1709）になる。",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        },
+        {
+          "source": "todaiji-edo"
+        }
+      ]
+    },
+    {
+      "p": "久秀が大仏殿を焼いたと語られてきたが、近年は、戦いのさなかの思わぬ失火だったという見方が有力とされる。三好方の兵が火をつけたとするフロイスの記録もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-daibutsuden-battle"
+    },
+    {
+      "source": "todaiji-edo"
+    }
+  ]
+}

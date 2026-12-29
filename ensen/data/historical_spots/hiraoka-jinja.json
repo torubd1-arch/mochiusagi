@@ -1,0 +1,37 @@
+{
+  "id": "hiraoka-jinja",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "枚岡神社",
+  "kana": "ひらおかじんじゃ",
+  "kind": "神社",
+  "address": "大阪府東大阪市出雲井町",
+  "lat": 34.67,
+  "lng": 135.651111,
+  "background": [
+    {
+      "p": "河内国の一宮。神職の水走氏は武士としても力を持っていた。天正年間に織田信長の軍との戦いで社殿が焼けた。",
+      "sources": [
+        {
+          "source": "wp-hiraoka-jinja"
+        }
+      ]
+    },
+    {
+      "p": "慶長7年（1602）に豊臣秀頼が本殿を再建した。橋の擬宝珠や釣灯籠も寄進し、いまも残る。",
+      "sources": [
+        {
+          "source": "wp-hiraoka-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿・秀頼が寄進した擬宝珠と釣灯籠（文化財）",
+  "visitable": true,
+  "notes": "焼けた年は天正2年と天正7年の二つの説がある。Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-hiraoka-jinja"
+    }
+  ]
+}

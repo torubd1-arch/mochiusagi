@@ -1,0 +1,40 @@
+{
+  "id": "toichi-tokatsu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "十市遠勝",
+  "kana": "とおちとおかつ",
+  "died": "永禄12年（1569）10月24日",
+  "residences": [
+    "castle:toichi"
+  ],
+  "career": [
+    {
+      "p": "大和の国人十市氏の当主。天文14年（1545）、父とされる遠忠の死で跡を継いだ。",
+      "sources": [
+        {
+          "source": "wp-toichi-tokatsu"
+        }
+      ]
+    },
+    {
+      "p": "松永久秀の大和侵攻に押されて従い、娘のおなへを人質に出した。永禄12年（1569）の死後、家中は松永派と筒井派に割れた。",
+      "sources": [
+        {
+          "source": "wp-toichi-tokatsu"
+        },
+        {
+          "source": "wp-toichi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-toichi-tokatsu"
+    },
+    {
+      "source": "wp-toichi-jo"
+    }
+  ]
+}

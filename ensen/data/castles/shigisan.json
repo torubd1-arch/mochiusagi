@@ -1,0 +1,101 @@
+{
+  "id": "shigisan",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "信貴山城",
+  "kana": "しぎさんじょう",
+  "address": "奈良県生駒郡平群町信貴山",
+  "lat": 34.612736,
+  "lng": 135.668337,
+  "castle_type": "山城",
+  "builder": "木沢長政",
+  "built": "天文5年（1536）",
+  "abandoned": "天正5年（1577）",
+  "current_state": "雄岳の頂上に空鉢護法堂が立ち、北の尾根に「松永屋敷」と呼ばれる段々の平地が残る。",
+  "remains": "曲輪・土塁・堀切など",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:kizawa-nagamasa",
+      "from": 1536,
+      "to": 1542,
+      "period": "天文5年（1536）〜天文11年（1542）",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:matsunaga-hisahide",
+      "from": 1559,
+      "to": 1577,
+      "period": "永禄2年（1559）〜天正5年（1577）",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        },
+        {
+          "source": "heguri-shigisan"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天文5年（1536）に木沢長政が築いた。大和と河内の境、標高437mの信貴山の上にあり、信貴越えの道をおさえた。",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        }
+      ]
+    },
+    {
+      "p": "天文11年（1542）、長政が太平寺の戦いで敗れて城も焼けた。永禄2年（1559）に松永久秀が改修し、東西約550m・南北約700mにおよぶ大きな城にした。",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        },
+        {
+          "source": "heguri-shigisan"
+        }
+      ]
+    },
+    {
+      "p": "永禄11年（1568）に筒井順慶・三好三人衆の軍に落とされたが、久秀は織田信長の力を借りて取り返した。",
+      "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        },
+        {
+          "source": "wp-daibutsuden-battle"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）10月10日、信長にそむいた久秀が織田信忠らの大軍に攻められて自害し、城も焼け落ちた。",
+      "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-shigisan"
+    },
+    {
+      "source": "heguri-shigisan"
+    },
+    {
+      "source": "wp-daibutsuden-battle"
+    },
+    {
+      "source": "wp-shigisan-battle"
+    }
+  ]
+}

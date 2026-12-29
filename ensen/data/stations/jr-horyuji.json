@@ -1,0 +1,17 @@
+{
+  "id": "jr-horyuji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "法隆寺",
+  "kana": "ほうりゅうじ",
+  "lines": [
+    "line:jr-yamatoji"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "生駒郡斑鳩町",
+  "lat": 34.60155,
+  "lng": 135.7389,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国",
+  "catchcopy": "家康が泊まり、秀頼が直した世界最古の木の寺"
+}

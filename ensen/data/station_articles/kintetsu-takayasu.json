@@ -1,0 +1,48 @@
+{
+  "id": "kintetsu-takayasu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-takayasu",
+  "catchcopy": "三好長慶の力を固めた教興寺の戦い",
+  "body": [
+    {
+      "h": "河内をかけた決戦",
+      "p": "永禄5年（1562）5月20日、駅の東の教興寺のあたりで大きな戦いがありました。{{warlord:miyoshi-nagayoshi}}の三好方と、{{warlord:hatakeyama-takamasa}}の畠山方がぶつかった{{battle:kyokoji}}です。",
+      "sources": [
+        {
+          "source": "wp-kyokoji-battle"
+        },
+        {
+          "source": "yao-kyokoji"
+        }
+      ]
+    },
+    {
+      "h": "追いつめられた長慶",
+      "p": "その2か月あまり前、畠山方は{{battle:kumeda}}で長慶の弟の{{warlord:miyoshi-jikkyu}}を討ち取り、勢いに乗っていました。長慶のいる飯盛城も囲まれています。三好方は阿波や摂津から兵を集め、反撃に出ました。",
+      "sources": [
+        {
+          "source": "wp-kyokoji-battle"
+        }
+      ]
+    },
+    {
+      "h": "挟み撃ち",
+      "p": "畠山方の陣で火が上がったのを見て、長慶の軍も城から打って出ます。挟まれた畠山方は総崩れになり、600人あまりが討たれました。",
+      "sources": [
+        {
+          "source": "wp-kyokoji-battle"
+        }
+      ]
+    },
+    {
+      "h": "焼けた寺",
+      "p": "畠山方の陣になった{{spot:kyokoji-tera}}は、この戦いで焼けました。",
+      "sources": [
+        {
+          "source": "yao-kyokoji"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "shonenji-imai",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "称念寺（今井御坊）と今井町",
+  "kana": "しょうねんじといまいちょう",
+  "kind": "寺院",
+  "address": "奈良県橿原市今井町3丁目",
+  "lat": 34.506056,
+  "lng": 135.785389,
+  "background": [
+    {
+      "p": "本願寺の道場がもとになった寺。永禄年間、堀と土塁で囲んだ寺内町の今井がこの寺を中心につくられた。",
+      "sources": [
+        {
+          "source": "wp-shonenji-kashihara"
+        },
+        {
+          "source": "wp-imaicho"
+        }
+      ]
+    },
+    {
+      "p": "今井は本願寺に味方して織田信長と戦い、半年にわたって持ちこたえた。武器を捨てることを条件に、自治を認められた。",
+      "sources": [
+        {
+          "source": "pref-nara-sengoku"
+        },
+        {
+          "source": "wp-imaicho"
+        }
+      ]
+    },
+    {
+      "p": "いまも約500棟の伝統的な建物が残る。",
+      "sources": [
+        {
+          "source": "kashihara-imai"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂（重要文化財）・今井町の町並み",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wp-shonenji-kashihara"
+    },
+    {
+      "source": "wp-imaicho"
+    },
+    {
+      "source": "pref-nara-sengoku"
+    },
+    {
+      "source": "kashihara-imai"
+    }
+  ]
+}

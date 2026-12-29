@@ -1,0 +1,21 @@
+{
+  "id": "uda-1615",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1615,
+  "date_text": "元和元年（1615）",
+  "title": "宇陀松山城が壊される",
+  "description": "城主の福島高晴が領地を失い、小堀遠州らが{{castle:uda-matsuyama}}を取り壊した。",
+  "certainty": "fact",
+  "refs": [
+    "castle:uda-matsuyama"
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-uda"
+    },
+    {
+      "source": "wp-udamatsuyama-jo"
+    }
+  ]
+}

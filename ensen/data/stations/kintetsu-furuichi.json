@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-furuichi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "古市",
+  "kana": "ふるいち",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "羽曳野市",
+  "lat": 34.554047,
+  "lng": 135.609123,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "天皇陵を取り込んだ河内守護の城"
+}

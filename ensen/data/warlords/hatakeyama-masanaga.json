@@ -1,0 +1,37 @@
+{
+  "id": "hatakeyama-masanaga",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "畠山政長",
+  "kana": "はたけやままさなが",
+  "died": "明応2年（1493）",
+  "factions": [
+    "faction:hatakeyama"
+  ],
+  "career": [
+    {
+      "p": "畠山義就と家督を争った武将。細川勝元の後押しを受け、寛正5年（1464）に管領になった。",
+      "sources": [
+        {
+          "source": "wp-hatakeyama-yoshinari"
+        }
+      ]
+    },
+    {
+      "p": "明応2年（1493）、将軍足利義材とともに河内の正覚寺に陣を置いたが、京で細川政元が政変を起こしたため孤立し、自害した。",
+      "sources": [
+        {
+          "source": "wp-shogakuji-osaka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-hatakeyama-yoshinari"
+    },
+    {
+      "source": "wp-shogakuji-osaka"
+    }
+  ]
+}

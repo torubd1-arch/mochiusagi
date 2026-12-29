@@ -23,6 +23,17 @@
           "source": "kishiwada-m100-tatakai"
         }
       ]
+    },
+    {
+      "p": "永禄5年（1562）5月、河内の教興寺の戦いで三好方に大敗し、高屋城を失った。",
+      "sources": [
+        {
+          "source": "wp-kyokoji-battle"
+        },
+        {
+          "source": "yao-kyokoji"
+        }
+      ]
     }
   ],
   "sources": [
@@ -31,6 +42,12 @@
     },
     {
       "source": "kishiwada-nenpyo"
+    },
+    {
+      "source": "wp-kyokoji-battle"
+    },
+    {
+      "source": "yao-kyokoji"
     }
   ]
 }

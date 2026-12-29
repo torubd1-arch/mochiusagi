@@ -1,0 +1,17 @@
+{
+  "id": "renkon-shiro",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "筒井城の堀は、れんこん畑に",
+  "body": "{{warlord:tsutsui-junkei}}の{{castle:tsutsui}}の内堀の跡は、いま蓮田になっています。夏には白いハスの花が咲きます。",
+  "refs": [
+    "warlord:tsutsui-junkei",
+    "castle:tsutsui"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "pref-nara-tsutsui"
+    }
+  ]
+}

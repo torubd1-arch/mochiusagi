@@ -1,0 +1,23 @@
+{
+  "id": "yamato-1559",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1559,
+  "date_text": "永禄2年（1559）",
+  "title": "松永久秀が大和に入る",
+  "description": "{{warlord:matsunaga-hisahide}}が大和へ攻め込み、{{castle:shigisan}}を改修し、奈良に{{castle:tamon}}を築きはじめた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:matsunaga-hisahide",
+    "castle:shigisan",
+    "castle:tamon"
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-shigisan"
+    },
+    {
+      "source": "pref-nara-tamon"
+    }
+  ]
+}

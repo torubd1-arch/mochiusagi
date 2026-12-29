@@ -1,0 +1,40 @@
+{
+  "id": "kintetsu-taimadera",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-taimadera",
+  "catchcopy": "大坂城へ行かなかった太閤石",
+  "body": [
+    {
+      "h": "二つの塔の寺",
+      "p": "駅の西1kmほど、二上山のふもとに{{spot:taimadera}}があります。奈良時代から平安時代の二つの塔がそろって残る寺です。",
+      "sources": [
+        {
+          "source": "wp-taimadera"
+        }
+      ]
+    },
+    {
+      "h": "庭の太閤石",
+      "p": "塔頭の庭に「太閤石」と呼ばれる大きな石があります。{{warlord:toyotomi-hideyoshi}}が{{castle:osaka}}を築くために集めた石の産地の一つが、このあたりだったと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-taimadera"
+        }
+      ]
+    },
+    {
+      "h": "二上山の城",
+      "p": "寺の後ろにそびえる二上山にも、戦国時代には城がありました。天文11年（1542）、{{warlord:kizawa-nagamasa}}はこの城から出て{{battle:taiheiji}}で討ち死にしています。",
+      "sources": [
+        {
+          "source": "wp-taiheiji-battle"
+        },
+        {
+          "source": "wp-kizawa-nagamasa"
+        }
+      ]
+    }
+  ]
+}

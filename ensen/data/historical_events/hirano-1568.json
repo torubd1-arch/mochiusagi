@@ -1,0 +1,19 @@
+{
+  "id": "hirano-1568",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1568,
+  "date_text": "永禄11年（1568）",
+  "title": "堺が平野に助けを求める",
+  "description": "織田信長に多額の金を求められた堺が、同じ自治の町の平野に、協力して信長を防ごうと手紙を送った。",
+  "certainty": "fact",
+  "refs": [
+    "spot:kumata-jinja",
+    "warlord:oda-nobunaga"
+  ],
+  "sources": [
+    {
+      "source": "wp-hirano"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ikeda-norimasa",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "池田教正",
+  "kana": "いけだのりまさ",
+  "aliases": [
+    "池田丹後守"
+  ],
+  "residences": [
+    "castle:wakae",
+    "castle:yao"
+  ],
+  "career": [
+    {
+      "p": "三好長慶・義継に仕えた武将。永禄7年（1564）ごろキリスト教に入信し、シメアンの洗礼名を受けた。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）に織田軍を若江城へ引き入れ、その後は野間康久・多羅尾綱知と城を預かって「若江三人衆」と呼ばれた。若江と八尾に教会を建てた。",
+      "sources": [
+        {
+          "source": "wp-ikeda-norimasa"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-ikeda-norimasa"
+    }
+  ]
+}

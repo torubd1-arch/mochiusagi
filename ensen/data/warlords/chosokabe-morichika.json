@@ -1,0 +1,41 @@
+{
+  "id": "chosokabe-morichika",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "長宗我部盛親",
+  "kana": "ちょうそかべもりちか",
+  "born": "天正3年（1575）",
+  "died": "慶長20年（1615）",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "土佐の長宗我部元親の子。関ヶ原の戦いの後に領地を失い、京で浪人になった。",
+      "sources": [
+        {
+          "source": "wp-chosokabe-morichika"
+        }
+      ]
+    },
+    {
+      "p": "大坂の陣で豊臣方に加わり、慶長20年（1615）5月6日の八尾の戦いで藤堂高虎の軍に大きな損害を与えた。戦いの後に捕らえられ、処刑された。",
+      "sources": [
+        {
+          "source": "wp-chosokabe-morichika"
+        },
+        {
+          "source": "yao-natsunojin"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-chosokabe-morichika"
+    },
+    {
+      "source": "yao-natsunojin"
+    }
+  ]
+}

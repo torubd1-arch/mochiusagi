@@ -1,0 +1,80 @@
+{
+  "id": "tsutsui-junkei",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "筒井順慶",
+  "kana": "つついじゅんけい",
+  "born": "天文18年（1549）",
+  "died": "天正12年（1584）8月",
+  "factions": [
+    "faction:tsutsui",
+    "faction:oda"
+  ],
+  "residences": [
+    "castle:tsutsui",
+    "castle:koriyama"
+  ],
+  "career": [
+    {
+      "p": "筒井順昭の子として天文18年（1549）に生まれた。幼いうちに父を亡くし、叔父の順政に支えられて家を継いだ。",
+      "sources": [
+        {
+          "source": "koriyama-junkei"
+        },
+        {
+          "source": "wp-tsutsui-junkei"
+        }
+      ]
+    },
+    {
+      "p": "永禄8年（1565）、松永久秀に筒井城を奪われ、一族の布施氏の城へ逃れた。その後は三好三人衆と結び、城を取ったり取られたりの戦いを続けた。",
+      "sources": [
+        {
+          "source": "wp-tsutsui-junkei"
+        },
+        {
+          "source": "wp-fuse-jo"
+        }
+      ]
+    },
+    {
+      "p": "元亀2年（1571）、辰市城の戦いで久秀の軍を破った。天正5年（1577）には織田軍として信貴山城を攻め、久秀を滅ぼした。",
+      "sources": [
+        {
+          "source": "wp-tatsuichi-jo"
+        },
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    },
+    {
+      "p": "信長に大和を任され、天正8年（1580）に郡山城へ移った。天正12年（1584）8月に亡くなり、墓所は大和郡山市の長安寺町にある。",
+      "sources": [
+        {
+          "source": "pref-nara-koriyama"
+        },
+        {
+          "source": "koriyama-junkei"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "koriyama-junkei"
+    },
+    {
+      "source": "wp-tsutsui-junkei"
+    },
+    {
+      "source": "wp-fuse-jo"
+    },
+    {
+      "source": "wp-tatsuichi-jo"
+    },
+    {
+      "source": "pref-nara-koriyama"
+    }
+  ]
+}

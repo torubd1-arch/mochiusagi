@@ -1,0 +1,48 @@
+{
+  "id": "jr-hirano",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-hirano",
+  "catchcopy": "堺と手を結んだ堀の町",
+  "body": [
+    {
+      "h": "年寄衆が治める町",
+      "p": "平野は、戦国時代に堺とならぶ自治の町でした。町のまわりに二重の堀と土塁をめぐらせ、「年寄衆」と呼ばれる有力な人たちが町を治めました。",
+      "sources": [
+        {
+          "source": "wp-hirano"
+        }
+      ]
+    },
+    {
+      "h": "堺からの手紙",
+      "p": "永禄11年（1568）、{{warlord:oda-nobunaga}}に多額の金を求められた堺は、「ともに信長を防ごう」と平野へ手紙を送っています。宣教師のフロイスも、竹で囲まれた城のような町だと書きました。",
+      "sources": [
+        {
+          "source": "wp-hirano"
+        }
+      ]
+    },
+    {
+      "h": "家康についた商人",
+      "p": "平野の商人の末吉吉安は、銀貨づくりや海外との貿易で活躍し、{{warlord:tokugawa-ieyasu}}に味方しました。そのため慶長19年（1614）の冬の陣で、豊臣方に町を焼かれます。",
+      "sources": [
+        {
+          "source": "wp-sueyoshi-yoshiyasu"
+        }
+      ]
+    },
+    {
+      "h": "戦火をくぐった本殿",
+      "p": "町の鎮守の{{spot:kumata-jinja}}でも、このとき連歌所が焼けました。戦国時代の本殿はいまも残っています。翌年の{{battle:domyoji}}では、{{warlord:goto-mototsugu}}がこの町から出陣しました。",
+      "sources": [
+        {
+          "source": "wp-kumata-jinja"
+        },
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    }
+  ]
+}

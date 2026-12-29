@@ -1,0 +1,56 @@
+{
+  "id": "jr-oji",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:jr-oji",
+  "catchcopy": "松永久秀の墓と、滅びへの前ぶれの城",
+  "body": [
+    {
+      "h": "敵が葬った墓",
+      "p": "駅の南1kmほどの{{spot:darumaji-oji}}に、{{warlord:matsunaga-hisahide}}の墓があります。{{castle:shigisan}}で自害した久秀を、長年の敵だった{{warlord:tsutsui-junkei}}がここに葬ったと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "h": "片岡城の戦い",
+      "p": "その10日ほど前、駅の南東にあった{{castle:kataoka}}が落ちました。久秀方の海老名勝正と森秀光が約1千人で守りましたが、{{warlord:akechi-mitsuhide}}・{{warlord:hosokawa-fujitaka}}・順慶らの約5千人に攻められ、討ち死にしています。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        },
+        {
+          "source": "kanmaki-kataoka"
+        }
+      ]
+    },
+    {
+      "h": "見つかった瓦",
+      "p": "片岡城からは城の瓦が見つかり、瓦ぶきの立派な建物があったと考えられています。瓦は上牧町文化センターで見られます。",
+      "sources": [
+        {
+          "source": "kanmaki-kataoka"
+        }
+      ]
+    },
+    {
+      "h": "島左近のふるさと",
+      "p": "駅の北、平群の山には、{{warlord:shima-kiyooki}}の城と伝わる{{castle:tsubai}}があります。左近は順慶に仕え、のちに{{warlord:ishida-mitsunari}}の家臣になりました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-tsubai-jo"
+        },
+        {
+          "source": "wp-shima-kiyooki"
+        }
+      ]
+    }
+  ]
+}

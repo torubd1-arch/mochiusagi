@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-kashiharajingunishiguchi",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "橿原神宮西口",
+  "kana": "かしはらじんぐうにしぐち",
+  "lines": [
+    "line:kintetsu-minamiosaka"
+  ],
+  "prefecture": "奈良県",
+  "municipality": "橿原市",
+  "lat": 34.486215,
+  "lng": 135.78133,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "大和国"
+}

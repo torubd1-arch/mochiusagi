@@ -1,0 +1,97 @@
+{
+  "id": "shigisan",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "信貴山城の戦い",
+  "kana": "しぎさんじょうのたたかい",
+  "start": "天正5年（1577）10月5日",
+  "end": "天正5年（1577）10月10日",
+  "place": "大和国 信貴山城（奈良県平群町）",
+  "sides": [
+    {
+      "name": "織田信長（総大将 織田信忠）",
+      "commanders": [
+        "織田信忠",
+        "warlord:akechi-mitsuhide",
+        "warlord:hosokawa-fujitaka",
+        "warlord:sakuma-nobumori",
+        "warlord:tsutsui-junkei"
+      ]
+    },
+    {
+      "name": "松永久秀",
+      "commanders": [
+        "warlord:matsunaga-hisahide",
+        "松永久通"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "8月、本願寺攻めの陣にいた松永久秀が、信長にそむいて信貴山城に立てこもった。信長は使いを送って理由を聞こうとしたが、久秀は応じなかった。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "10月1日、明智光秀・細川藤孝・筒井順慶らが支城の片岡城を落とした。5日からは織田信忠を総大将とする大軍が信貴山城を攻めた。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        },
+        {
+          "source": "heguri-shigisan"
+        }
+      ]
+    },
+    {
+      "p": "久秀が援軍を頼みに出した森好久は筒井方に内通し、連れ帰った鉄砲衆200人が城内で裏切ったという。",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "10月10日、城は落ち、久秀は自害した。10年前に東大寺の大仏殿が焼けたのと同じ日だった。",
+      "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
+        {
+          "source": "koriyama-junkei"
+        },
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    },
+    {
+      "p": "茶釜「平蜘蛛」とともに爆死したという話は後の時代に生まれた俗説とされる。日記には、首が安土へ送られたとある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-shigisan-battle"
+        }
+      ]
+    }
+  ],
+  "notes": "織田軍の数は資料により4万とも10万ともあり、本文に書いていない。",
+  "sources": [
+    {
+      "source": "wp-shigisan-battle"
+    },
+    {
+      "source": "heguri-shigisan"
+    },
+    {
+      "source": "koriyama-junkei"
+    }
+  ]
+}

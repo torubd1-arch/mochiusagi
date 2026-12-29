@@ -1,0 +1,72 @@
+{
+  "id": "koizumi",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "小泉城",
+  "kana": "こいずみじょう",
+  "address": "奈良県大和郡山市小泉町",
+  "lat": 34.626545,
+  "lng": 135.757088,
+  "castle_type": "平城",
+  "aliases": [
+    "片桐城",
+    "小泉陣屋"
+  ],
+  "current_state": "薙刀池・お庭池と堀の一部、石碑が残る。",
+  "remains": "堀・池・石碑",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "羽田長門（豊臣秀長の家臣）",
+      "faction": "faction:toyotomi",
+      "period": "天正13年（1585）より後",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    },
+    {
+      "name": "片桐貞隆",
+      "from": 1601,
+      "period": "慶長6年（1601）〜",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "興福寺の衆徒、小泉氏の館がもと。長禄3年（1459）に筒井順永に攻められ、一族の多くが自害した。のちに小泉氏は筒井氏の家臣になった。",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀長の家臣の羽田長門が4万石で入って広げ、そのあと片桐且元の弟、貞隆の城になった。元和9年（1623）に貞隆が茨木から戻り、小泉藩の陣屋として明治まで続いた。",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    },
+    {
+      "p": "2代藩主の片桐貞昌は、茶道の石州流を開いた人として知られる。",
+      "sources": [
+        {
+          "source": "wp-koizumi-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "Wikipedia（優先度C）のみ。",
+  "sources": [
+    {
+      "source": "wp-koizumi-jo"
+    }
+  ]
+}

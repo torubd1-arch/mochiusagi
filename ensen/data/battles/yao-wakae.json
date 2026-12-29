@@ -1,0 +1,88 @@
+{
+  "id": "yao-wakae",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "八尾・若江の戦い",
+  "kana": "やお・わかえのたたかい",
+  "start": "慶長20年（1615）5月6日",
+  "place": "河内国 八尾・若江（大阪府八尾市・東大阪市）",
+  "sides": [
+    {
+      "name": "豊臣方",
+      "commanders": [
+        "warlord:kimura-shigenari",
+        "warlord:chosokabe-morichika"
+      ]
+    },
+    {
+      "name": "徳川方",
+      "commanders": [
+        "藤堂高虎",
+        "井伊直孝"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "道明寺で戦いがあった同じ日、木村重成と長宗我部盛親は、河内を進む徳川家康・秀忠の本隊を横から突こうと、大坂城から若江と八尾へ兵を進めた。",
+      "sources": [
+        {
+          "source": "wp-yao-wakae"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "八尾では、盛親が兵を長瀬川の堤に伏せさせ、近づいた藤堂軍に一斉に槍を入れて打ち破った。",
+      "sources": [
+        {
+          "source": "wp-yao-wakae"
+        }
+      ]
+    },
+    {
+      "p": "若江では、重成が藤堂軍の一隊を破ったあと、井伊直孝の軍と玉串川のあたりで激しく戦い、討ち死にした。",
+      "sources": [
+        {
+          "source": "wp-yao-wakae"
+        },
+        {
+          "source": "yao-natsunojin"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "重成の敗北を知った盛親は大坂城へ退いた。藤堂・井伊の損害も大きく、翌日の決戦で先鋒を断るほどだった。",
+      "sources": [
+        {
+          "source": "wp-yao-wakae"
+        }
+      ]
+    },
+    {
+      "p": "藤堂家は常光寺に戦死者の墓をつくって弔った。",
+      "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
+        {
+          "source": "yao-jokoji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-yao-wakae"
+    },
+    {
+      "source": "yao-natsunojin"
+    },
+    {
+      "source": "yao-jokoji"
+    }
+  ]
+}

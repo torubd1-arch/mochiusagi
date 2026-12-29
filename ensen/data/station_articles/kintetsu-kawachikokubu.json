@@ -1,0 +1,45 @@
+{
+  "id": "kintetsu-kawachikokubu",
+  "status": "review",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-kawachikokubu",
+  "catchcopy": "大和からの徳川軍を迎え撃つ山のふもと",
+  "body": [
+    {
+      "h": "徳川軍の先鋒",
+      "p": "大和川が山を抜けて河内に出るところが国分です。慶長20年（1615）5月5日の夜、大和から来た徳川軍の先鋒、{{warlord:mizuno-katsunari}}がここに陣を置きました。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "h": "又兵衛、小松山に立つ",
+      "p": "駅の西の丘が{{spot:tamateyama-kosenjo}}です。6日の夜明け前、{{warlord:goto-mototsugu}}がこの山を占め、山のふもとの徳川軍に攻めかかりました。約2,800人に対し、徳川方は約2万3千人。味方の到着が遅れるなか、基次は何時間も戦い続けて討ち死にします（{{battle:domyoji}}）。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "h": "公園になった戦場",
+      "p": "いまの玉手山公園には、基次の碑や、両軍の戦死者を弔う供養塔があります。春には「後藤又兵衛しだれ桜」が咲きます。",
+      "sources": [
+        {
+          "source": "kashiwara-tamate"
+        }
+      ]
+    },
+    {
+      "p": "前の年の冬の陣では、{{warlord:tokugawa-ieyasu}}も奈良から山を越え、玉手山の北の端をかすめて住吉へ向かったとみられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "kashiwara-ieyasu"
+        }
+      ]
+    }
+  ]
+}

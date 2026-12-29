@@ -1,0 +1,17 @@
+{
+  "id": "tsutsui",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "筒井氏",
+  "kana": "つついし",
+  "color": "#a63d57",
+  "description": "大和（奈良県）の国人。興福寺の衆徒から成長し、筒井城を本拠に大和随一の勢力になった。順慶の代に郡山城へ移った。",
+  "sources": [
+    {
+      "source": "pref-nara-sengoku"
+    },
+    {
+      "source": "koriyama-junkei"
+    }
+  ]
+}

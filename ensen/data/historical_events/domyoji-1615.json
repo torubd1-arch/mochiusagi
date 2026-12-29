@@ -1,0 +1,25 @@
+{
+  "id": "domyoji-1615",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1615,
+  "date_text": "慶長20年（1615）5月6日",
+  "title": "道明寺と八尾・若江で豊臣方が敗れる",
+  "description": "同じ日の二つの戦いで、{{warlord:goto-mototsugu}}・{{warlord:susukida-kanesuke}}・{{warlord:kimura-shigenari}}が討ち死にした。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:goto-mototsugu",
+    "warlord:susukida-kanesuke",
+    "warlord:kimura-shigenari",
+    "battle:domyoji",
+    "battle:yao-wakae"
+  ],
+  "sources": [
+    {
+      "source": "kashiwara-tamate"
+    },
+    {
+      "source": "yao-natsunojin"
+    }
+  ]
+}

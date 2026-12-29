@@ -1,0 +1,88 @@
+{
+  "id": "tamon",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "多聞城",
+  "kana": "たもんじょう",
+  "address": "奈良県奈良市法蓮町",
+  "lat": 34.694439,
+  "lng": 135.831442,
+  "castle_type": "平山城",
+  "builder": "松永久秀",
+  "built": "永禄2〜3年（1559〜60）",
+  "abandoned": "天正4〜5年（1576〜77）",
+  "aliases": [
+    "多聞山城"
+  ],
+  "current_state": "跡地は中学校だった。",
+  "remains": "地形・土塁の一部",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:matsunaga-hisahide",
+      "from": 1560,
+      "to": 1573,
+      "period": "永禄3年（1560）ごろ〜天正元年（1573）",
+      "sources": [
+        {
+          "source": "pref-nara-tamon"
+        },
+        {
+          "source": "wp-matsunaga-hisahide"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "永禄2年（1559）から翌年にかけて、松永久秀が築いた。東大寺や興福寺を見下ろし、京都への街道をおさえる場所にある。",
+      "sources": [
+        {
+          "source": "pref-nara-tamon"
+        }
+      ]
+    },
+    {
+      "p": "天守のもとになったとみられる四階櫓や、のちに「多聞櫓」と呼ばれる長屋のような櫓があったとされ、近世の城のさきがけといわれる。",
+      "sources": [
+        {
+          "source": "pref-nara-tamon"
+        }
+      ]
+    },
+    {
+      "p": "城内には多くの茶室があり、文化人が集まった。千利休も訪れたという。",
+      "sources": [
+        {
+          "source": "pref-nara-sengoku"
+        }
+      ]
+    },
+    {
+      "p": "久秀は天正元年（1573）の末に城を信長へ明け渡した。天正4年（1576）に取り壊しが決まり、石はのちに郡山城などへ運ばれた。",
+      "sources": [
+        {
+          "source": "wp-matsunaga-hisahide"
+        },
+        {
+          "source": "pref-nara-koriyama"
+        }
+      ]
+    }
+  ],
+  "notes": "取り壊しの時期は、松永久通の記事（天正4年8月〜翌年7月）による。",
+  "sources": [
+    {
+      "source": "pref-nara-tamon"
+    },
+    {
+      "source": "pref-nara-sengoku"
+    },
+    {
+      "source": "wp-matsunaga-hisahide"
+    },
+    {
+      "source": "pref-nara-koriyama"
+    }
+  ]
+}

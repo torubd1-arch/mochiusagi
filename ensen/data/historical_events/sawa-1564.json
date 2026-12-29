@@ -1,0 +1,22 @@
+{
+  "id": "sawa-1564",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1564,
+  "date_text": "永禄7年（1564）",
+  "title": "沢城で高山一家が洗礼を受ける",
+  "description": "{{castle:sawa-uda}}の城主、高山飛騨守の家族や城兵ら約150人が洗礼を受けた。息子の{{warlord:takayama-ukon}}もこの城で洗礼を受けたとされる。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:takayama-ukon",
+    "castle:sawa-uda"
+  ],
+  "sources": [
+    {
+      "source": "wp-sawa-jo-uda"
+    },
+    {
+      "source": "pref-nara-sengoku"
+    }
+  ]
+}

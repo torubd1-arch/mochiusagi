@@ -1,0 +1,16 @@
+{
+  "id": "kintetsu-higashihanazono",
+  "status": "unresearched",
+  "updated": "2026-12-29",
+  "name": "東花園",
+  "kana": "ひがしはなぞの",
+  "lines": [
+    "line:kintetsu-nara"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "東大阪市",
+  "lat": 34.662365,
+  "lng": 135.62679,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国"
+}

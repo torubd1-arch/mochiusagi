@@ -1,0 +1,23 @@
+{
+  "id": "koriyama-1580",
+  "status": "review",
+  "updated": "2026-12-29",
+  "year": 1580,
+  "date_text": "天正8年（1580）",
+  "title": "筒井順慶が郡山城に移る",
+  "description": "信長の命で大和の城は郡山城を残して壊され、{{warlord:tsutsui-junkei}}は{{castle:tsutsui}}から{{castle:koriyama}}へ移った。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:tsutsui-junkei",
+    "castle:koriyama",
+    "castle:tsutsui"
+  ],
+  "sources": [
+    {
+      "source": "pref-nara-koriyama"
+    },
+    {
+      "source": "wp-tsutsui-jo"
+    }
+  ]
+}
