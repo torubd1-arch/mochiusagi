@@ -533,7 +533,7 @@ ${section("places", "関連する城・寺社・地点", placeRows ? `<ul class=
 ${section("stations", "関連する駅", stations.length ? `<ul class="list">${stations.map((x) => `<li>${ctx.link("station:" + x.station.id, x.station.name + "駅")}${reasons(x.reasons)}</li>`).join("")}</ul>` : "")}
 ${section("warlords", "主な武将", warlords.length ? `<ul class="list">${warlords.map((x) => `<li>${ctx.link("warlord:" + x.rec.id)}${x.edge.note ? `<span class="why">（${ctx.text(x.edge.note)}）</span>` : ""}${ctx.cite(x.edge.sources)}</li>`).join("")}</ul>` : "")}
 ${section("timeline", "年表", events.length ? `<ol class="timeline">${events.map((e) => `<li><span class="yr">${esc(e.date_text)}</span><div><p class="ev">${esc(e.title)}${certaintyBadge(e.certainty)}${ctx.cite(e.sources)}</p><p class="desc">${ctx.text(e.description)}</p></div></li>`).join("")}</ol>` : "")}
-${ctx.sourcesSection(model.collectSources(b).map((s) => s.id))}`;
+${featureSection(ctx, "battle:" + b.id)}${ctx.sourcesSection(model.collectSources(b).map((s) => s.id))}`;
     return { path: `battle/${b.id}.html`, html: layout(ctx, { path: `battle/${b.id}.html`, title: `${b.name}の経過と関連する駅`, description: summary(model, `${b.name}（${b.start}）。`, [...(b.background || []), ...(b.course || [])]), article: true, body, breadcrumbs: [[ctx.root + "battles.html", "合戦"], [null, b.name]], scripts: [ctx.root + "assets/js/minimap.js"] }) };
   });
 }
@@ -580,7 +580,7 @@ ${featureSection(ctx, "spot:" + s.id)}${ctx.sourcesSection(model.collectSources(
 // 特集記事。駅・城・史跡をまとめて、順番に巡れる形で紹介する
 function featureSection(ctx, ref) {
   const list = ctx.model.featuresOf(ref);
-  return section("features", "この場所・人物の特集", list.length ? `<ul class="list">${list.map((f) => `<li>${ctx.link("feature:" + f.id, f.title)}${statusBadge(f, ctx)}</li>`).join("")}</ul>` : "");
+  return section("features", "関連する特集", list.length ? `<ul class="list">${list.map((f) => `<li>${ctx.link("feature:" + f.id, f.title)}${statusBadge(f, ctx)}</li>`).join("")}</ul>` : "");
 }
 function featureCard(ctx, f) {
   return `<article class="card feature-card"><h3>${ctx.link("feature:" + f.id, f.title)}${statusBadge(f, ctx)}</h3><p>${esc(f.lead)}</p><p class="meta"><span class="tag">巡る場所 ${f.stops.length}か所</span></p></article>`;
@@ -618,7 +618,7 @@ ${f.access_note ? `<p class="note">${esc(f.access_note)}</p>` : ""}`;
     const body = `
 <header class="page-head"><p class="kicker">特集</p><h1>${esc(f.title)}${statusBadge(f, ctx)}</h1><p class="lead">${esc(f.lead)}</p>
 ${f.published_on ? `<p class="meta">公開 ${esc(f.published_on)}${f.updated && f.updated > f.published_on ? `　更新 ${esc(f.updated)}` : ""}</p>` : ""}</header>
-<section class="block">${intro}${subject ? `<p class="more">${ctx.link(f.subject, subject.name + "の足跡・年表を見る")}</p>` : ""}</section>
+<section class="block">${intro}${subject ? `<p class="more">${ctx.link(f.subject, subject.name + (f.subject.startsWith("warlord:") ? "の足跡・年表を見る" : "のページを見る"))}</p>` : ""}</section>
 <nav class="feature-toc" aria-label="目次"><h2>目次</h2><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></nav>
 ${section("stops", "巡る場所", stopHtml)}
 ${groups.map((g, i) => section(`part-${i + 1}`, g.h, ctx.paras(g.ps))).join("\n")}
