@@ -1,0 +1,246 @@
+{
+  "id": "kumano-suigun",
+  "status": "review",
+  "updated": "2026-12-29",
+  "title": "熊野水軍の海を行く",
+  "lead": "源平の合戦で名をはせ、戦国の世には山城を築き、秀吉の命で朝鮮へも渡った紀伊の海の武士たち。田辺から白浜、古座、太地、新宮まで、黒潮の海ぞいを走るJRきのくに線の駅から、9か所を訪ねます。",
+  "intro": [
+    {
+      "p": "熊野水軍は、熊野三山を中心に結びついた、海の武士たちです。一人の大名が率いる軍団ではなく、入り江や川の河口ごとに領主がいて、手を結んだり争ったりしていました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "wakayama-bunkazai-957"
+        }
+      ]
+    },
+    {
+      "p": "山が海にせまる熊野では、船が人と物を運ぶ頼みの綱でした。田辺・潮岬・新宮は、紀伊でも指折りの港です。この特集では、西の田辺から東の新宮へ、海ぞいの順にたどります。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "ref": "spot:tokei-jinja",
+      "station": "station:jr-kii-tanabe",
+      "certainty": "tradition",
+      "note": "物語の始まりの社です。熊野別当の湛増は、赤と白の鶏を戦わせ、白が全て勝ったので源氏に味方したと『平家物語』は語ります。湛増の率いる熊野水軍は、源氏の勝利を支えました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-850"
+        },
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "ref": "spot:kaizoji-tanabe",
+      "station": "station:jr-kii-tanabe",
+      "certainty": "tradition",
+      "approx": true,
+      "note": "「弁慶観音」と呼ばれる菩薩像があります。湛増が屋島の戦いで船にまつり、勝利を祈ったと伝わる像です。寺は、慶長年間に浅野左衛門佐が建てました。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-1532"
+        }
+      ]
+    },
+    {
+      "ref": "castle:ryushozan",
+      "station": "station:jr-asso",
+      "approx": true,
+      "note": "熊野の水軍が、助けに駆けつけた山の城です。16世紀の前半、守護の畠山稙長の命で、安宅氏・久木小山氏・泰地氏が、山本氏のこの城へ向かいました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "wakayama-bunkazai-946"
+        }
+      ]
+    },
+    {
+      "ref": "castle:ataka-yakata",
+      "station": "station:jr-kii-hiki",
+      "approx": true,
+      "note": "熊野水軍を代表する安宅氏の本拠です。幅約17mの堀に囲まれ、中国や朝鮮の焼き物、鉛の鉄砲玉も見つかりました。船で運ばれた品々が、海とのつながりを語ります。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "wakayama-bunkazai-957"
+        }
+      ]
+    },
+    {
+      "ref": "castle:hachimanyama-ataka",
+      "station": "station:jr-kii-hiki",
+      "approx": true,
+      "note": "館の北の山に築いた、いざという時の城です。硬い岩を掘り削った堀切が、山の尾根を断ち切っています。16世紀の前半に、火災で使われなくなりました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    },
+    {
+      "ref": "spot:nishimukai-koza",
+      "station": "station:jr-koza",
+      "approx": true,
+      "note": "西向小山氏の名が残る港町です。南北朝時代、小山実隆らは足利方の船団と海で戦いました。7月の河内祭では、水軍の凱旋を伝えるという御船が、古座川をのぼります。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        },
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "kushimoto-kochi"
+        }
+      ]
+    },
+    {
+      "ref": "spot:wada-yorimoto-haka",
+      "station": "station:jr-taiji",
+      "approx": true,
+      "note": "慶長11年（1606）、武士の出の和田頼元が、組織的な捕鯨を始めました。船団を組み、のろしや旗で合図を送る。水軍で培った技は、くじら捕りに受け継がれます。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-805"
+        },
+        {
+          "source": "taiji-kujira"
+        },
+        {
+          "source": "japan-heritage-kujira"
+        }
+      ]
+    },
+    {
+      "ref": "spot:horiuchi-yashiki",
+      "station": "station:jr-shingu",
+      "approx": true,
+      "note": "戦国の終わりに、新宮で最も力を持った堀内氏の屋敷跡とされます。{{warlord:horiuchi-ujiyoshi}}は信長、ついで秀吉に領地を認められ、町を整えました。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "ref": "castle:shingu-kii",
+      "station": "station:jr-shingu",
+      "note": "関ヶ原の戦いで堀内氏が力を失ったあと、慶長6年（1601）から浅野氏が築いた城です。熊野川の河口を見下ろし、川と海の両方をおさえました。石垣の上から、旅の終わりの海が望めます。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        },
+        {
+          "source": "shingu-rekishi"
+        },
+        {
+          "source": "wakayama-bunkazai-766"
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "h": "幕府を手こずらせた「熊野海賊」",
+      "p": "徳治3年（1308）、熊野の浦々で「海賊」が立ち上がりました。鎌倉幕府は15か国の軍勢を送りますが、戦いは少なくとも8年近く続いたといいます。北条氏に海の利権を奪われた人びとの、抵抗だったともみられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "h": "敵にも味方にもなる海の武士",
+      "p": "観応元年（1350）、安宅氏は幕府から、淡路の沼島の海賊を退治するよう命じられました。海賊をおさえる側に立ったのです。そのあとは、幕府方と南朝方のあいだを行き来しました。紀伊と阿波の領地を守るためだったとされます。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "海の武士が山城を築いたわけ",
+      "p": "安宅荘のまわりには、館を守るように八幡山城・中山城・土井城などが並びます。15世紀の終わりごろから、守護の畠山氏が二つに分かれて争い、熊野の武士も巻きこまれました。標高212mの勝山城からは、海も、味方の城の多くも見わたせます。五重に続く堀切は、すさみ方面からの敵に備えたものです。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
+        {
+          "source": "shirahama-ataka-2"
+        }
+      ]
+    },
+    {
+      "h": "誓いを交わした熊野の領主たち",
+      "p": "天正5年（1577）の春、{{warlord:oda-nobunaga}}が紀伊北部の雑賀を攻めました。その約4か月後、安宅氏・久木小山氏・周参見氏・温井氏は、神仏に誓う起請文を交わしています。天正13年（1585）の{{battle:kishu-zeme-1585|秀吉の紀州攻め}}では、安宅・久木小山・周参見の三氏は秀吉に従い、領地を認められました。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "檜の皮と材木を運ぶ",
+      "p": "熊野の武士は、山の恵みも船で運びました。秀吉は{{spot:hokoji|方広寺の大仏殿}}をつくるため、屋根に使う檜の皮を、堀内・安宅・小山・高河原・周参見の五氏に催促しています。ところが安宅氏と久木小山氏は、大坂城に使う材木を、何度催促されても渡さなかったことがありました。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        },
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "朝鮮へ渡った水軍",
+      "p": "秀吉の朝鮮出兵で、熊野の武士たちは{{warlord:todo-takatora}}のもと、「紀伊国船手」として海を渡りました。朝鮮の城に米を預けたことを、周参見・安宅・小山・高川原・玉置の諸氏が、連名で高虎に報告しています。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原と海の武士の終わり",
+      "p": "慶長5年（1600）、堀内氏善は西軍について伊勢へ攻めこみますが、敗れて失脚しました。安宅氏の館も、17世紀の初めごろに使われなくなったとみられます。安宅氏はその後、紀州藩の地士として、ふるさとに残りました。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        },
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "h": "歌になって残った水軍",
+      "p": "河内祭の御船では、いまも「御舟歌」がうたわれます。くじら捕りの人びと、さらにさかのぼって、熊野の水軍の人びとがうたった舟歌がもとになったと考えられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "japan-heritage-kujira-tokushu"
+        }
+      ]
+    }
+  ],
+  "access_note": "紀伊田辺から新宮までは距離が長いので、二日に分けるのがおすすめです。一日目は田辺・朝来・紀伊日置、二日目は古座・太地・新宮。普通列車の本数が少ない区間なので、帰りの時刻を先に調べておくと安心です。朝来駅から龍松山城、太地駅から和田頼元の墓までは離れているため、バスやタクシーの利用も考えてください。八幡山城などの山城は、足もとの悪い山道です。歩きやすい靴で、天気のよい日にお出かけください。"
+}

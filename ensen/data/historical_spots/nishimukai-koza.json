@@ -1,0 +1,55 @@
+{
+  "id": "nishimukai-koza",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "西向と古座の浦",
+  "kana": "にしむかいとこざのうら",
+  "kind": "集落",
+  "address": "和歌山県東牟婁郡串本町西向・古座",
+  "lat": 33.51405,
+  "lng": 135.821609,
+  "background": [
+    {
+      "p": "古座川の河口の港町。延元元年（1336）、熊野の小山実隆らは、京へ上ろうとする足利方の船団と海で戦い、追い返したという。西向には、西向小山氏と呼ばれる一族がいた。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        },
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "p": "豊臣秀吉の朝鮮出兵では、西向の小山氏も、紀伊のほかの領主とともに水軍として海を渡った。",
+      "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        }
+      ]
+    },
+    {
+      "p": "古座川の河内祭では、飾り立てた三隻の船が川をのぼる。源平の合戦に勝った熊野水軍の、凱旋の姿を伝えるものといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kushimoto-kochi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "毎年7月の河内祭（国の重要無形民俗文化財）",
+  "visitable": true,
+  "notes": "座標は地名「西向」の代表点。小山氏の屋敷の位置は確かめられなかった。",
+  "sources": [
+    {
+      "source": "shingu-shimohonmachi"
+    },
+    {
+      "source": "shirahama-ataka-3"
+    },
+    {
+      "source": "kushimoto-kochi"
+    }
+  ]
+}

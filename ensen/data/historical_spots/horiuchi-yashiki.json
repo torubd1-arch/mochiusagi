@@ -1,0 +1,37 @@
+{
+  "id": "horiuchi-yashiki",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "堀内氏屋敷跡（全龍寺）",
+  "kana": "ほりうちしやしきあと（ぜんりゅうじ）",
+  "kind": "寺院",
+  "address": "和歌山県新宮市（権現山の東のふもと）",
+  "lat": 33.725666,
+  "lng": 135.985321,
+  "background": [
+    {
+      "p": "新宮を治めた堀内氏の屋敷があったとされる寺。堀の跡も残る。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    },
+    {
+      "p": "堀内氏はここを本拠に、新宮の町を整え、神倉神社を建て直した。のちの城下町のもとになった。",
+      "sources": [
+        {
+          "source": "shingu-shimohonmachi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "堀の跡",
+  "visitable": true,
+  "notes": "座標は権現山の東のふもと（千穂一丁目）の代表点。",
+  "sources": [
+    {
+      "source": "shingu-shimohonmachi"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "hachimanyama-ataka",
+  "status": "review",
+  "updated": "2026-12-29",
+  "name": "八幡山城（安宅）",
+  "kana": "はちまんやまじょう",
+  "address": "和歌山県白浜町（安宅の北）",
+  "lat": 33.5824,
+  "lng": 135.4734,
+  "castle_type": "山城",
+  "remains": "土塁・堀切・曲輪",
+  "remains_exist": "一部あり",
+  "current_state": "国の史跡「安宅氏城館跡」の一つ。",
+  "lords": [
+    {
+      "name": "安宅氏",
+      "period": "〜16世紀前半",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "安宅氏の館の北約300mにある、いざという時に立てこもる城。標高約80mの山の上に、南北約200m・東西約120mに広がり、安宅氏の城のなかで最も大きい。",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    },
+    {
+      "p": "南北の堀切は、硬い岩を掘り削った大がかりなもの。16世紀の初めごろに直され、16世紀の前半に火災にあって使われなくなったとみられる。",
+      "sources": [
+        {
+          "source": "shirahama-ataka"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は、安宅氏の館の代表点から北へ約300mの位置。城跡の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "shirahama-ataka"
+    }
+  ]
+}
