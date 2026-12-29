@@ -1,0 +1,18 @@
+{
+  "id": "yuki-yaheiji-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "warlord:yuki-yaheiji",
+      "to": "spot:shinobugaoka-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-yuki-yaheiji"
+        }
+      ],
+      "note": "岡山城主の結城ジョアンを後見し、教会づくりに力をつくす"
+    }
+  ]
+}
