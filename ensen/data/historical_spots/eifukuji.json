@@ -1,0 +1,37 @@
+{
+  "id": "eifukuji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "叡福寺",
+  "kana": "えいふくじ",
+  "kind": "寺院",
+  "address": "大阪府南河内郡太子町太子2146",
+  "lat": 34.518625,
+  "lng": 135.639761,
+  "background": [
+    {
+      "p": "聖徳太子の墓を守る寺。{{warlord:oda-nobunaga}}の兵火で、寺の全体が焼けた。",
+      "sources": [
+        {
+          "source": "taishi-eifukuji"
+        }
+      ]
+    },
+    {
+      "p": "慶長8年（1603）、{{warlord:toyotomi-hideyori}}が聖霊殿を再建した。奉行は伊藤左馬頭則長。これをはじめに、ほかの建物も順に建て直された。",
+      "sources": [
+        {
+          "source": "taishi-eifukuji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "聖霊殿（重要文化財）、聖徳太子墓",
+  "visitable": true,
+  "notes": "焼けた年を、Wikipedia は天正2年（1574）とする。太子町の資料は年を書いていない。",
+  "sources": [
+    {
+      "source": "taishi-eifukuji"
+    }
+  ]
+}

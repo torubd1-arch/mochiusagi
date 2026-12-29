@@ -1,0 +1,35 @@
+{
+  "id": "kushuonin",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "久修園院",
+  "kana": "くしゅうおんいん",
+  "kind": "寺院",
+  "address": "大阪府枚方市楠葉中之芝2丁目46",
+  "lat": 34.878194,
+  "lng": 135.682389,
+  "background": [
+    {
+      "p": "奈良時代の僧、行基が建てたと伝わる寺。慶長20年（1615）の{{battle:osaka-natsu}}のとき、逃げこんだ豊臣方の兵が火をつけ、焼けた。",
+      "sources": [
+        {
+          "source": "hirakata-shukaku"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代に、住職の宗覚が寄付を集めて再興した。",
+      "sources": [
+        {
+          "source": "hirakata-shukaku"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "sources": [
+    {
+      "source": "hirakata-shukaku"
+    }
+  ]
+}

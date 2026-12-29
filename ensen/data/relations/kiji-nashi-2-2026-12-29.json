@@ -1,0 +1,95 @@
+{
+  "id": "kiji-nashi-2-2026-12-29",
+  "status": "published",
+  "updated": "2026-12-29",
+  "edges": [
+    {
+      "from": "station:kintetsu-yamatosaidaiji",
+      "to": "spot:saidaiji-nara",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-ishikiri",
+      "to": "spot:ishikiri-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-kaminotaishi",
+      "to": "spot:eifukuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-tsuruhashi",
+      "to": "spot:himekoso-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-tsuruhashi",
+      "to": "castle:sanadamaru",
+      "type": "nearby"
+    },
+    {
+      "from": "station:keihan-kuzuha",
+      "to": "spot:kushuonin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-kokusaikaikan",
+      "to": "spot:jissoin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-kokusaikaikan",
+      "to": "spot:miyake-hachimangu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:nankai-shichido",
+      "to": "spot:teppo-kaji-yashiki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-onji",
+      "to": "spot:ongi-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-fujinomori",
+      "to": "spot:fujinomori-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:toyotomi-hideyori",
+      "to": "spot:eifukuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "taishi-eifukuji"
+        }
+      ],
+      "note": "慶長8年（1603）に聖霊殿を再建"
+    },
+    {
+      "from": "warlord:oda-nobunaga",
+      "to": "spot:eifukuji",
+      "type": "other",
+      "sources": [
+        {
+          "source": "taishi-eifukuji"
+        }
+      ],
+      "note": "兵火で全山が焼ける"
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:fujinomori-jinja",
+      "type": "other",
+      "sources": [
+        {
+          "source": "wp-fujinomori-jinja"
+        }
+      ],
+      "note": "伏見城の築城で七つの社を移す"
+    }
+  ]
+}

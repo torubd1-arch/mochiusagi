@@ -1,0 +1,28 @@
+{
+  "id": "ishikiri-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "石切劔箭神社",
+  "kana": "いしきりつるぎやじんじゃ",
+  "kind": "神社",
+  "address": "大阪府東大阪市東石切町1丁目1-1",
+  "lat": 34.682194,
+  "lng": 135.64625,
+  "background": [
+    {
+      "p": "「石切さん」と呼ばれる古い神社。足利時代の末に戦いの火で社殿と宝庫がすべて焼け、神社の始まりを伝える記録も失われた。",
+      "sources": [
+        {
+          "source": "ishikiri-yuisho"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "神社の由緒は「今からおよそ七百年前、足利時代の末」と書いており、年代ははっきりしない。",
+  "sources": [
+    {
+      "source": "ishikiri-yuisho"
+    }
+  ]
+}

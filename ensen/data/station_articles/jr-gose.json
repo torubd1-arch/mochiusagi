@@ -1,0 +1,53 @@
+{
+  "id": "jr-gose",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:jr-gose",
+  "catchcopy": "関ヶ原と大坂の陣で戦った大名の町",
+  "body": [
+    {
+      "h": "関ヶ原でつかんだ領地",
+      "p": "御所の町を整えたと伝わるのが、初代の御所藩主、{{warlord:kuwayama-motoharu}}です。慶長5年（1600）の関ヶ原の戦いで東軍について戦い、大和に領地をもらいました。",
+      "sources": [
+        {
+          "source": "nara-goseshi-kenchi"
+        },
+        {
+          "source": "wp-kuwayama-motoharu"
+        }
+      ]
+    },
+    {
+      "h": "川をはさんだ二つの町",
+      "p": "町は、葛城川をはさんで二つに分かれています。東御所は円照寺を中心とする町、西御所は商人の町でした。",
+      "sources": [
+        {
+          "source": "nara-goseshi-kenchi"
+        }
+      ]
+    },
+    {
+      "h": "短かった御所藩",
+      "p": "元晴は、慶長20年（1615）の{{battle:osaka-natsu}}にも出陣します。しかし元晴の死後、桑山氏は跡つぎがなく、御所藩はなくなりました。",
+      "sources": [
+        {
+          "source": "wp-kuwayama-motoharu"
+        },
+        {
+          "source": "nara-tonosama"
+        }
+      ]
+    },
+    {
+      "h": "洪水で消えた記録",
+      "p": "元文5年（1740）の洪水「御所流れ」で西御所の大半が流され、町の古い記録も失われました。元晴がどのように町をつくったのか、くわしいことは分かっていません。",
+      "sources": [
+        {
+          "source": "nara-goseshi-kenchi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

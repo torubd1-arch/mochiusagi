@@ -1,0 +1,38 @@
+{
+  "id": "kintetsu-yamatosaidaiji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-yamatosaidaiji",
+  "catchcopy": "戦国の始まりに焼き討ちされた大寺",
+  "body": [
+    {
+      "h": "大和へ攻めこんだ軍",
+      "p": "駅のすぐ西の{{spot:saidaiji-nara}}は、東の東大寺に対する「西の大寺」です。明応8年（1499）12月、大和へ攻めこんだ赤沢朝経の軍に焼き討ちされました。赤沢は、幕府の実力者だった細川政元の家臣です。",
+      "sources": [
+        {
+          "source": "wp-saidaiji-nara"
+        }
+      ]
+    },
+    {
+      "h": "塔が消えた境内",
+      "p": "3年後の文亀2年（1502）には、火災で東塔も焼けます。本堂の前に残る四角い土台が、その塔の跡です。",
+      "sources": [
+        {
+          "source": "wp-saidaiji-nara"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の時代の検地",
+      "p": "文禄4年（1595）9月には、このあたりの西大寺村も、{{warlord:toyotomi-hideyoshi}}の時代の検地を受けました。検地は、田畑の広さや、とれる米の量を調べるものです。",
+      "sources": [
+        {
+          "source": "nara-shishi-kinsei"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

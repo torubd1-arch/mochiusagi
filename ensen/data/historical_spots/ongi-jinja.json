@@ -1,0 +1,38 @@
+{
+  "id": "ongi-jinja",
+  "status": "published",
+  "updated": "2026-12-29",
+  "name": "恩智神社",
+  "kana": "おんぢじんじゃ",
+  "kind": "神社",
+  "address": "大阪府八尾市恩智中町5丁目10",
+  "lat": 34.606611,
+  "lng": 135.6385,
+  "background": [
+    {
+      "p": "神社の言い伝えでは、戦国時代、{{warlord:oda-nobunaga}}のころの放火で社殿が焼けたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ongi-jinja"
+        }
+      ]
+    },
+    {
+      "p": "南北朝時代、恩智左近満一が恩智城を築いたとき、城から神社を見下ろす形になるため、神社をいまの高い場所へ移したとも伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ongi-jinja"
+        }
+      ]
+    }
+  ],
+  "visitable": true,
+  "notes": "戦国時代の被害は社伝。Wikipedia のみ。",
+  "sources": [
+    {
+      "source": "wp-ongi-jinja"
+    }
+  ]
+}

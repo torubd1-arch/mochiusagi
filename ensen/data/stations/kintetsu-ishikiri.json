@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-ishikiri",
-  "status": "unresearched",
+  "status": "published",
   "updated": "2026-12-29",
   "name": "石切",
   "kana": "いしきり",
@@ -12,5 +12,6 @@
   "lat": 34.684873,
   "lng": 135.655114,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "河内国"
+  "old_province": "河内国",
+  "catchcopy": "戦いの火で、始まりの記録も失った「石切さん」"
 }

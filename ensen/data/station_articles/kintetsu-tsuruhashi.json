@@ -1,0 +1,45 @@
+{
+  "id": "kintetsu-tsuruhashi",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-tsuruhashi",
+  "catchcopy": "本願寺攻めと大坂の陣、二つの戦いのあいだ",
+  "body": [
+    {
+      "h": "焼けた神社",
+      "p": "駅の北東約400mの{{spot:himekoso-jinja}}は、天正年間、{{warlord:oda-nobunaga}}が大坂の本願寺を攻めた{{battle:ishiyama-kassen}}で社殿が焼けました。",
+      "sources": [
+        {
+          "source": "wp-himekoso"
+        }
+      ]
+    },
+    {
+      "h": "信繁の出城",
+      "p": "それから約40年後、駅の西で新しい戦いが始まります。慶長19年（1614）の{{battle:osaka-fuyu}}で、{{warlord:sanada-nobushige}}が、大坂城の南に出城の{{castle:sanadamaru}}を築きました。",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        }
+      ]
+    },
+    {
+      "h": "真田丸はどこにあったか",
+      "p": "真田丸の正確な場所は分かっていません。駅の西約900mの{{spot:sanko-jinja}}や{{spot:shinganji}}が、その跡と伝えられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sanadamaru"
+        },
+        {
+          "source": "osaka-info-sanada-course"
+        },
+        {
+          "source": "osaka-info-shinganji"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}

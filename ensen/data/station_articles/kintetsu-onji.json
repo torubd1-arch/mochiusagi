@@ -1,0 +1,40 @@
+{
+  "id": "kintetsu-onji",
+  "status": "published",
+  "updated": "2026-12-29",
+  "station": "station:kintetsu-onji",
+  "catchcopy": "信長のころに焼けたと伝わる、山すその古社",
+  "body": [
+    {
+      "h": "言い伝えに残る火事",
+      "p": "駅の東約1.2km、生駒山地のふもとに{{spot:ongi-jinja}}があります。神社の言い伝えでは、戦国時代、{{warlord:oda-nobunaga}}のころの放火で社殿が焼けました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ongi-jinja"
+        }
+      ]
+    },
+    {
+      "h": "城より高い場所へ",
+      "p": "近くには、南北朝時代に楠木正成に従ったという恩智左近の城、恩智城がありました。城が神社を見下ろす形になったため、神社をさらに高い場所へ移したと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ongi-jinja"
+        }
+      ]
+    },
+    {
+      "h": "枚岡につぐ神社",
+      "p": "天文20年（1551）の観心寺の記録では、恩智の神は、河内国で枚岡の神の次に名前があがっています。戦国時代にも、河内を代表する神社の一つだったことが分かります。",
+      "sources": [
+        {
+          "source": "wp-ongi-jinja"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-29"
+}
