@@ -44,6 +44,7 @@
 <div id="route-map" class="map-box rm-box" data-src="data/route-map.json" data-base="data/route-map-base.json" data-spots="data/route-map-spots.json"><canvas tabindex="0" role="application" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます。Enter でまん中の駅を選び、Esc で閉じます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
   <div class="rm-corner"><button type="button" id="rm-full" aria-pressed="false" aria-label="全画面で見る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
   <details id="rm-set"><summary>表示</summary><fieldset><legend>図に出すもの</legend><label><input type="checkbox" value="c" checked>城・城跡</label><label><input type="checkbox" value="ts" checked>寺・神社</label><label><input type="checkbox" value="b" checked>古戦場</label><label><input type="checkbox" value="o" checked>そのほかの史跡</label><label><input type="checkbox" value="p" checked>むかしの国の名前</label></fieldset></details></div>
+  <p class="map-sign"><span aria-hidden="true">戦</span>ぶらり沿線戦国史</p><p class="rm-credit">城・史跡の位置の一部 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</p>
   <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
   <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div></div>
 <ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="M0-10 3-6.5H1.8V-5H5L7-2.6H4.6V.2H7.6L9.6 3H6.6V4.6H8L10 9H-10L-8 4.6H-6.6V3H-9.6L-7.6 .2H-4.6V-2.6H-7L-5-5H-1.8V-6.5H-3Z"/></svg>城</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="M0-9 2-6 9-1.5 8 .5H6.5V7H9V9H-9V7H-6.5V.5H-8L-9-1.5-2-6ZM-3.5 1V7H3.5V1Z"/></svg>寺</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="M-10-8C-5-6.5 5-6.5 10-8V-5H7V-1.5H8.5V1H6.5V9H3.8V1H-3.8V9H-6.5V1H-8.5V-1.5H-7V-5H-10ZM-4-5V-1.5H4V-5Z"/></svg>神社</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="M-8.5-9-5.5-8.5 0-2 5.5-8.5 8.5-9 8-6 2 .5 6 5 7.5 3.5 9 5 5 9 3.5 7.5 5 6 0 2.5-5 6-3.5 7.5-5 9-9 5-7.5 3.5-6 5-2 .5-8-6Z"/></svg>古戦場</li><li><svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="M-4.5-9.5-2.5-10.5H2.5L4.5-9.5V4H7.5V9H-7.5V4H-4.5ZM-1-7V1H1V-7Z"/></svg>そのほかの史跡</li><li><i class="dg"></i>選んだ駅の記事に出てくる史跡</li><li><i class="dl"></i>歴史のつながり（道のりではありません）</li><li><i class="dw"></i>海・湖・川</li></ul>
@@ -56,7 +57,8 @@
     <p class="footer-title">ぶらり沿線戦国史</p>
     <p>いつもの駅に、知らなかった戦国時代がある。</p>
     <p class="note">掲載内容は公開資料をもとに整理したものです。各ページの「出典」と<a href="sources.html">もとの資料の一覧</a>から、自治体や博物館などの資料を直接読めます。伝承・諸説・推測はその旨を表示しています。</p>
-    <p><a href="about.html">このサイトについて・編集方針</a>　<a href="privacy.html">プライバシーポリシー</a>　<a href="search.html">検索</a></p>
+    <p><a href="about.html">このサイトについて・編集方針</a>　<a href="rules.html">利用ルール</a>　<a href="privacy.html">プライバシーポリシー</a>　<a href="search.html">検索</a></p>
+    <p class="copyright"><small>© 2026 ぶらり沿線戦国史</small></p>
   </div>
 </footer>
 <script src="assets/js/common.js"></script>

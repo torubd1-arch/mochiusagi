@@ -1,27 +1,2 @@
-/* もとの資料の一覧：入力した文字で絞りこむ（入力した内容はどこにも送らない・残さない） */
-(function () {
-  "use strict";
-  var box = document.querySelector(".src-filter"), q = document.getElementById("src-q"), count = document.getElementById("src-count");
-  if (!box || !q) return;
-  box.hidden = false;
-  var norm = function (s) { return s.normalize("NFKC").toLowerCase().replace(/\s+/g, ""); };
-  var pubs = [].map.call(document.querySelectorAll(".src-pubs"), function (d) {
-    return { el: d, name: norm(d.querySelector("summary").textContent), items: [].map.call(d.querySelectorAll("li"), function (li) { return { el: li, text: norm(li.textContent) }; }) };
-  });
-  q.addEventListener("input", function () {
-    var words = q.value.trim().split(/\s+/).map(norm).filter(Boolean), total = 0;
-    pubs.forEach(function (p) {
-      var hit = 0;
-      p.items.forEach(function (i) {
-        var ok = words.every(function (w) { return p.name.indexOf(w) >= 0 || i.text.indexOf(w) >= 0; });
-        i.el.hidden = !ok;
-        if (ok) hit += 1;
-      });
-      p.el.hidden = !hit;
-      p.el.open = words.length > 0 && hit > 0;
-      total += hit;
-    });
-    [].forEach.call(document.querySelectorAll("main section.block"), function (s) { s.hidden = !s.querySelector(".src-pubs:not([hidden])"); });
-    count.textContent = words.length ? (total ? total + "件見つかりました" : "見つかりませんでした。別の言葉で試してください。") : "";
-  });
-})();
+/*! (c) ぶらり沿線戦国史 無断転載禁止。利用ルールは rules のページ */
+(function(){"use strict";var l=document.querySelector(".src-filter"),o=document.getElementById("src-q"),d=document.getElementById("src-count");if(!(!l||!o)){l.hidden=!1;var c=function(e){return e.normalize("NFKC").toLowerCase().replace(/\s+/g,"")},m=[].map.call(document.querySelectorAll(".src-pubs"),function(e){return{el:e,name:c(e.querySelector("summary").textContent),items:[].map.call(e.querySelectorAll("li"),function(n){return{el:n,text:c(n.textContent)}})}});o.addEventListener("input",function(){var e=o.value.trim().split(/\s+/).map(c).filter(Boolean),n=0;m.forEach(function(t){var r=0;t.items.forEach(function(u){var i=e.every(function(a){return t.name.indexOf(a)>=0||u.text.indexOf(a)>=0});u.el.hidden=!i,i&&(r+=1)}),t.el.hidden=!r,t.el.open=e.length>0&&r>0,n+=r}),[].forEach.call(document.querySelectorAll("main section.block"),function(t){t.hidden=!t.querySelector(".src-pubs:not([hidden])")}),d.textContent=e.length?n?n+"件見つかりました":"見つかりませんでした。別の言葉で試してください。":""})}})();
