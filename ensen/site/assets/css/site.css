@@ -211,6 +211,7 @@ button { font: inherit; }
 .src-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: -.3em 0 1.3em; }
 .src-label { font-size: .78rem; color: var(--ink-2); }
 .src-band { margin: 14px 0; padding: 12px 14px; background: #edf3ea; border: 1px solid #b9cdb8; border-left: 6px solid var(--green); border-radius: 6px; }
+.src-band b { font-size: .94em; }
 .src-band p { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
 .src-band .src-links { margin-top: 8px; gap: 8px; }
 .src-all { font-size: .88rem; }
@@ -353,6 +354,14 @@ mark { background: #ffe39a; color: inherit; padding: 0 1px; }
 .rm-all summary { cursor: pointer; min-height: 44px; }
 .rm-areas button[aria-pressed="true"], .map-factions button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 /* ===== 勢力図 ===== */
+.leaflet-aura-pane { mix-blend-mode: multiply; pointer-events: none; } /* 地図の文字や線をかくさない */
+.leaflet-aura-pane canvas { pointer-events: none; }
+.map-bar { display: flex; align-items: center; gap: 4px 14px; margin-top: 10px; padding: 0 12px; border: 1px solid var(--line); border-bottom: 0; border-radius: 6px 6px 0 0; background: var(--card); }
+.map-bar label { flex: none; display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 700; font-size: .92rem; cursor: pointer; }
+.map-bar input { width: 18px; height: 18px; margin: 0; accent-color: var(--red); }
+.map-bar p { margin: 0; padding: 6px 0; font-size: .8rem; line-height: 1.5; color: var(--ink-2); }
+.has-bar .map-box { margin-top: 0; border-radius: 0 0 6px 6px; }
+@media (max-width: 599.98px) { .map-bar { gap: 10px; padding: 0 10px; } .map-bar label { white-space: nowrap; font-size: .85rem; } .map-year-row { flex-wrap: wrap; justify-content: space-between; } .map-year-row input { flex-basis: 100%; } .map-bar p { font-size: .72rem; } }
 .map-year-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
 .map-year-row button { flex: none; width: 44px; height: 44px; border: 1px solid var(--ink); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
 .map-year-row output { flex: none; min-width: 5.2em; text-align: center; font-family: var(--serif); font-size: 1.35rem; font-weight: 700; }

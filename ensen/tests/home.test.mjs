@@ -91,3 +91,17 @@ test("琵琶湖の形が入っていて、湖の位置が合っている", () =>
   const xs = lakes[0].map((p) => p[0]), ys = lakes[0].map((p) => p[1]);
   assert.ok(Math.min(...xs) > 135.8 && Math.max(...xs) < 136.4 && Math.min(...ys) > 34.9 && Math.max(...ys) < 35.6);
 });
+
+test("勢力図：色の広がりの注記と切りかえがあり、トップの図も同じ設定で描く", () => {
+  const { dir, html } = build();
+  const map = fs.readFileSync(path.join(dir, "map.html"), "utf8"), { AURA } = globalThis.FactionRules;
+  assert.ok(map.includes(AURA.note) && map.includes('id="map-aura" checked') && map.includes("aura.js"));
+  assert.equal(AURA.note, "色の広がりは、収録されている城の位置と所属勢力をもとにしたイメージです。実際の領地や支配範囲を示すものではありません。");
+  assert.ok(AURA.stops[0][1] > 0 && AURA.stops.at(-1)[0] === 1 && AURA.stops.at(-1)[1] === 0); // 外周で消える
+  if (html.includes("map-thumb") && html.includes("aura-")) assert.ok(html.includes(AURA.note));
+  const castle = (lat, faction) => ({ lat, lng: 135, holders: [{ faction, from: 1580, to: 1580 }] });
+  const { svg } = factionPreview({ years: [1580], factions: [{ id: "a", color: "#aa0000" }], castles: [castle(34.5, "a"), castle(35, "")] });
+  assert.equal(svg.match(/<radialGradient/g).length, 1); // 勢力が分からない城には、色の広がりを出さない
+  assert.equal(svg.match(/r="4.2"/g).length, 2);
+  assert.ok(svg.includes(`opacity="${AURA.opacity}"`));
+});

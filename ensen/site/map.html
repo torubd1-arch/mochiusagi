@@ -42,13 +42,14 @@
   <div class="map-year-row"><button type="button" data-step="-1" aria-label="1年前">◀</button><output id="map-year-text" for="map-year">　</output><button type="button" data-step="1" aria-label="1年後">▶</button><input type="range" id="map-year" min="1467" max="1615" step="1" aria-label="年"></div>
 </div>
 <div id="map-factions" class="map-factions" role="group" aria-label="勢力でしぼる"></div>
-<div class="map-stage"><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
+<div class="map-stage has-bar"><div class="map-bar"><label><input type="checkbox" id="map-aura" checked> 色の広がり</label><p>色の広がりは、収録されている城の位置と所属勢力をもとにしたイメージです。実際の領地や支配範囲を示すものではありません。</p></div><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
 <p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
 <div class="map-layers" role="group" aria-label="地図に足すもの"><label><input type="checkbox" id="map-unknown"> 城主を確かめられていない城</label><label><input type="checkbox" id="map-stations"> 駅</label><label><input type="checkbox" id="map-spots"> 史跡</label></div>
 <section class="block"><h2>このころのできごと</h2><div id="map-events"></div></section>
 <section class="block"><h2>表示のきまり</h2><ul class="legend-rules">
 <li>色のついた丸は、その年の城主を資料で確かめた城です。丸の字は、勢力の名前の1文字目です。</li>
-<li>城主の勢力がはっきりしない城は「他」と表示します。</li>
+<li>城のまわりの色の広がりは、どの城も同じ大きさ（半径約22km）です。城の強さや領地の広さは表していません。</li>
+<li>城主の勢力がはっきりしない城は「他」と表示し、色の広がりは出しません。</li>
 <li>色のない場所は、だれもいなかったのではなく、まだ確かめられていない場所です。</li>
 <li>城の位置には、地区の代表点を使ったものがあります。</li></ul></section>
 
@@ -64,6 +65,7 @@
 <script src="assets/js/common.js"></script>
 <script src="assets/js/leaflet-loader.js"></script>
 <script src="assets/js/faction-rules.js"></script>
+<script src="assets/js/aura.js"></script>
 <script src="assets/js/map.js"></script>
 </body>
 </html>

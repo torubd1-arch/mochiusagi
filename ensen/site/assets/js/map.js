@@ -7,7 +7,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var range = $("map-year"), out = $("map-year-text"), legend = $("map-factions"), panel = $("map-panel"), events = $("map-events");
   var rules = window.FactionRules, OTHER = rules.OTHER, holderAt = rules.holderAt; // 決まりは faction-rules.js
-  var data, map, L, year, only = null, picked = null, layers = {}, castles = [];
+  var data, map, aura, L, year, only = null, picked = null, layers = {}, castles = [];
 
   function make(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function link(name, url, cls) { var a = make("a", name, cls); a.href = root + url; return a; }
@@ -40,6 +40,10 @@
       (h ? layers.castle : layers.none).addLayer(m);
       castles.push({ c: c, h: h, m: m });
     });
+    // 色の広がりは、所属勢力が分かる城だけ
+    aura.set(castles.filter(function (x) { return x.h && faction(x.h.faction) !== OTHER; }).map(function (x) {
+      return { id: x.c.id, lat: x.c.lat, lng: x.c.lng, faction: x.h.faction, color: faction(x.h.faction).color };
+    }));
     legend.textContent = "";
     Object.keys(count).sort(function (a, b) { return (a === "") - (b === "") || count[b] - count[a]; }).forEach(function (id) {
       var b = button("", function () { only = only === id ? null : id; render(); if (only !== null) fitKnown(); });
@@ -127,6 +131,9 @@
     L = leaflet;
     map = window.makeBaseMap(L, el, { scrollWheelZoom: true, zoomSnap: 0.25 });
     map.setView([34.8, 135.4], 9);
+    aura = window.makeAura(L, map);
+    $("map-aura").addEventListener("change", function () { aura.show(this.checked); });
+    if (!$("map-aura").checked) aura.show(false);
     layers.none = L.layerGroup().addTo(map); layers.castle = L.layerGroup().addTo(map);
     data.territories.forEach(function (t) { t.layer = L.geoJSON({ type: "Feature", geometry: t.geometry, properties: {} }, { interactive: false, style: { color: faction(t.faction).color, weight: 2, fillOpacity: t.certainty === "sourced" ? 0.28 : 0.1, dashArray: t.certainty === "sourced" ? null : t.certainty === "estimated" ? "6 6" : "2 6" } }); });
     var draw = render;
