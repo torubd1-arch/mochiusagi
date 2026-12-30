@@ -1,0 +1,29 @@
+{
+  "id": "kintetsu-shigi-2026-12-30",
+  "status": "review",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:kintetsu-hattorigawa",
+      "to": "spot:mansho-bohi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-shigisanguchi",
+      "to": "castle:shigisan-dejiro",
+      "type": "nearby"
+    },
+    {
+      "from": "castle:shigisan-dejiro",
+      "to": "castle:shigisan",
+      "type": "other",
+      "note": "信貴山城の出城と考えられている",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "yao-takayasuyama-map"
+        }
+      ]
+    }
+  ]
+}

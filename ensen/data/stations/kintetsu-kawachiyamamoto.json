@@ -1,11 +1,12 @@
 {
   "id": "kintetsu-kawachiyamamoto",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "河内山本",
   "kana": "かわちやまもと",
   "lines": [
-    "line:kintetsu-osaka"
+    "line:kintetsu-osaka",
+    "line:kintetsu-shigi"
   ],
   "prefecture": "大阪府",
   "municipality": "八尾市",
