@@ -1,13 +1,13 @@
 {
   "id": "darumaji-oji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "達磨寺（松永久秀の墓）",
   "kana": "だるまじ",
   "kind": "墓所",
   "address": "奈良県北葛城郡王寺町本町2丁目",
-  "lat": 34.58752,
-  "lng": 135.70497,
+  "lat": 34.59024,
+  "lng": 135.706668,
   "background": [
     {
       "p": "信貴山城で自害した松永久秀の遺体を、敵だった筒井順慶がこの寺に葬ったと伝わる。",
@@ -35,7 +35,7 @@
   ],
   "visible_now": "松永久秀の墓",
   "visitable": true,
-  "notes": "座標は本町2丁目の代表点。",
+  "notes": "座標は国土地理院の地名情報「達磨寺」。",
   "sources": [
     {
       "source": "wp-matsunaga-hisahide"

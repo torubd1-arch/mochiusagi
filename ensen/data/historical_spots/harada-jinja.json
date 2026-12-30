@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-30",
   "id": "harada-jinja",
   "name": "原田神社",
   "kana": "はらだじんじゃ",
@@ -38,5 +38,5 @@
       "source": "harada-jinja-official"
     }
   ],
-  "notes": "座標は国土地理院の住所検索による。"
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

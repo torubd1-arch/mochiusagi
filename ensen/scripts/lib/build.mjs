@@ -3,12 +3,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { loadData, refOf } from "./data.mjs";
 import { validate } from "./validate.mjs";
-import { buildModel } from "./model.mjs";
+import { buildModel, distanceKm } from "./model.mjs";
 import { pathOf } from "./html.mjs";
 import * as P from "./pages.mjs";
 import { pageIndex, todayList } from "./home.mjs";
-import { sitemap, plainText } from "./seo.mjs";
+import { sitemap, plainText, clip } from "./seo.mjs";
 import { finishForCloudflare } from "./cloudflare.mjs";
+import { placeKnown, placeLevel, PLACE_LEVEL } from "./place.mjs";
 
 export function normalize(s) {
   return String(s ?? "")
@@ -49,10 +50,6 @@ function searchIndex(model) {
   return items;
 }
 
-// 位置をはっきり確かめていないもの（町の代表点・およその位置など）は、路線図に出さない
-const VAGUE = /代表点|目安|住所検索|住所から|およそ|およその|おおよそ|概算|推定|推測|不明|近く|付近|あたり|周辺|ふもと|候補|大字|となり|とは限らない|ではない|確かめて(?:いない|いません)|確かめられ|確認できな|駅の位置|駅からの|小学校|公園の位置|仮の/;
-export const placeKnown = (x) => !(x.notes || "").split(/(?<=。)/).some((s) => /座標|位置/.test(s) && VAGUE.test(s));
-
 // 路線図の下じき（海岸線・湖・川・旧国名・城や史跡）。駅と同じ計算で平面に直す
 export function routeBaseData(model, { west, north }) {
   const X = (lng) => Math.round((lng - west) * 820), Y = (lat) => Math.round((north - lat) * 1000);
@@ -67,13 +64,13 @@ export function routeBaseData(model, { west, north }) {
     }
     return out;
   };
-  const kindOf = { 城跡: "c", 寺院: "t", 神社: "s", 古戦場: "b" };
+  const kindOf = { 城跡: "c", 寺院: "t", 神社: "s", 古戦場: "b" }; // ほかは「その他の史跡」
   const all = JSON.stringify([model.list("stations"), model.list("battles"), model.list("warlords"), model.list("historical_events"), model.list("relations")]);
   const rank = (ref) => all.split(`"${ref}"`).length - 1; // ほかのページから何回よばれるか
   const site = (type, x, k) => ({ t: k, n: x.name, x: X(x.lng), y: Y(x.lat), u: pathOf(`${type}:${x.id}`), s: k === "c" ? x.castle_type || x.kind : x.kind, r: rank(`${type}:${x.id}`) + (x.lords || []).length });
   const sites = [
     ...model.list("castles").filter(placeKnown).map((c) => ({ ...site("castle", c, "c"), s: c.castle_type === "不明" ? "城" : c.castle_type })),
-    ...model.list("historical_spots").filter((s) => kindOf[s.kind] && placeKnown(s)).map((s) => site("spot", s, kindOf[s.kind])),
+    ...model.list("historical_spots").filter(placeKnown).map((s) => site("spot", s, kindOf[s.kind] || "o")),
   ].sort((a, b) => (b.t === "c") - (a.t === "c") || b.r - a.r || (a.u < b.u ? -1 : 1));
   // 旧国名は、その国にあった駅の場所にだけ置く（国境は引かない）
   const byProv = {};
@@ -89,6 +86,51 @@ export function routeBaseData(model, { west, north }) {
   };
 }
 
+// 路線図で駅や印を押したときの中身。s＝下じきの sites と同じ順の説明・武将・駅、hide＝駅にかかわるが、位置があいまいで図に出さない場所
+export function routeSpotData(model, routeMap, routeBase) {
+  const at = new Map(routeMap.stations.map((s, i) => [s.id, i]));
+  const refOfUrl = (u) => u.replace(/\.html$/, "").replace("/", ":");
+  const stations = new Map(); // 場所 → [駅の番号, 直線km, 記事で取り上げているか]
+  const hide = {};
+  for (const s of model.list("stations")) {
+    if (!at.has(s.id)) continue;
+    const i = at.get(s.id), told = model.toldPlaces("station:" + s.id);
+    const near = model.placesOfStation("station:" + s.id).map((x) => refOf(x.place));
+    for (const ref of new Set([...told, ...near])) {
+      const p = model.get(ref);
+      if (placeKnown(p)) {
+        if (!stations.has(ref)) stations.set(ref, []);
+        stations.get(ref).push([i, Math.round(distanceKm(s, p) * 10) / 10, told.has(ref) ? 1 : 0]);
+      } else if (told.has(ref)) (hide[i] ||= []).push([p.name, pathOf(ref), PLACE_LEVEL[placeLevel(p)]]);
+    }
+  }
+  return {
+    s: routeBase.sites.map((x) => {
+      const ref = refOfUrl(x.u), p = model.get(ref);
+      const lords = [...(p.lords || []).map((l) => l.warlord), ...model.direct(ref, "warlord").map((w) => refOf(w.rec))].filter((w) => w && model.get(w));
+      return {
+        d: clip(plainText(model, (p.role || p.background || [])[0]?.p || ""), 90),
+        w: [...new Set(lords)].slice(0, 5).map((w) => [model.get(w).name, pathOf(w)]),
+        st: (stations.get(ref) || []).sort((a, b) => a[1] - b[1]),
+        ...(placeLevel(p) === "plain" && { q: 1 }),
+      };
+    }),
+    hide,
+  };
+}
+
+// 広い図で先に出す町の名前。県庁のある市と、駅の多い市（区は市にまとめる）。町の点は、市と同じ名前の駅か、いちばん多くの路線が集まる駅
+export function routeCities(model, stations) {
+  const capital = new Set((model.db.meta.prefectures || []).map((p) => p.capital));
+  const by = {};
+  model.list("stations").forEach((s) => { const c = (s.municipality || "").replace(/^(.+市).+区$/, "$1"); if (c) (by[c] ||= []).push(s.id); });
+  return Object.entries(by).filter(([c, ids]) => /市$/.test(c) && (capital.has(c) || ids.length >= 12)).map(([c, ids]) => {
+    const own = stations.map((s, i) => [s, i]).filter(([s]) => ids.includes(s.id)), n = c.replace(/市$/, "");
+    const [, i] = own.sort(([a], [b]) => (b.n === n) - (a.n === n) || b.l.length - a.l.length)[0];
+    return { n, i, r: ids.length + (capital.has(c) ? 1000 : 0) };
+  }).sort((a, b) => b.r - a.r);
+}
+
 // 駅の位置を平面に直すときの、左上のすみ
 export const mapOrigin = (model) => ({ west: Math.min(...model.list("stations").map((s) => s.lng)), north: Math.max(...model.list("stations").map((s) => s.lat)) });
 
@@ -100,15 +142,16 @@ export function routeMapData(model) {
   const sts = refs.map((r) => model.get(r));
   const { west, north } = mapOrigin(model);
   const round = (n) => Math.round(n * 10) / 10;
-  return {
-    stations: sts.map((s, i) => {
+  const stations = sts.map((s, i) => {
       const a = model.articleOf(refs[i]);
       return {
         id: s.id, n: s.name, k: normalize(s.kana), a: s.prefecture, d: model.stationResearched(refs[i]) ? 1 : 0,
         c: (a && a.catchcopy) || "", x: round((s.lng - west) * 820), y: round((north - s.lat) * 1000),
         l: lines.flatMap((l, n) => (l.stations.includes(refs[i]) ? [n] : [])),
       };
-    }),
+    });
+  return {
+    stations, cities: routeCities(model, stations),
     lines: lines.map((l) => {
       const paths = [[]];
       let joins = null;
@@ -196,6 +239,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   json("map.json", map);
   json("route-map.json", routeMap);
   json("route-map-base.json", routeBase);
+  json("route-map-spots.json", routeSpotData(model, routeMap, routeBase));
   json("today.json", todayList(model));
   json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: plainText(model, f.body), url: `facts.html#fact-${f.id}` })));
 

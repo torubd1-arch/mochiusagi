@@ -8,6 +8,7 @@ import {
 } from "./html.mjs";
 import { CERTAINTY_LABEL } from "./html.mjs";
 import { distanceKm } from "./model.mjs";
+import { placeLevelText } from "./place.mjs";
 import { siteConfig, summary, clip } from "./seo.mjs";
 
 
@@ -146,7 +147,7 @@ ${companies.map((c) => `<section class="block"><h2>${esc(c)}</h2><div class="lin
 
 // 路線図の印の形は、描く側（route-map.js）の ICON をそのまま使う
 export const WASHI_NOTE = "路線図の背景の和紙と山水の絵は、AI生成のイメージイラストです。特定の場所や実際の地形を表すものではありません。";
-export const ROUTE_ICONS = Object.fromEntries([...fs.readFileSync(new URL("../../assets/js/route-map.js", import.meta.url), "utf8").matchAll(/^ {4}([ctsb]): "(M[^"]+)"/gm)].map((m) => [m[1], m[2]]));
+export const ROUTE_ICONS = Object.fromEntries([...fs.readFileSync(new URL("../../assets/js/route-map.js", import.meta.url), "utf8").matchAll(/^ {4}([ctsbo]): "(M[^"]+)"/gm)].map((m) => [m[1], m[2]]));
 
 // 路線図から探す（図は assets/js/route-map.js が描く。動かないときも下の一覧から進める）
 export function pageRouteMap(model) {
@@ -157,16 +158,18 @@ export function pageRouteMap(model) {
   const prefs = (model.db.meta.prefectures || []).map((p) => p.name).filter((n) => stations.some((s) => s.prefecture === n));
   const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
   const mark = (d) => `<svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="${d}"/></svg>`;
-  const body = `<div class="rm-head"><h1>路線図から探す</h1><select id="rm-area" aria-label="地域へ動かす">${opt("", "全体")}${lines.some((l) => l.loop) ? opt("loop", "大阪の中心") : ""}${prefs.map((p) => opt(p, p)).join("")}</select>
+  const body = `<div id="rm-app" class="rm-app"><div class="rm-head"><h1>路線図から探す</h1><select id="rm-area" aria-label="地域へ動かす">${opt("", "全体")}${lines.some((l) => l.loop) ? opt("loop", "大阪の中心") : ""}${prefs.map((p) => opt(p, p)).join("")}</select>
 <div class="rm-tools">
   <form id="rm-form" class="rm-search" role="search"><button type="submit" aria-label="さがす"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button><input type="search" id="rm-q" placeholder="駅名で検索" aria-label="駅名で路線図を動かす" autocomplete="off"><ul id="rm-list"></ul></form>
   <select id="rm-line" aria-label="路線をえらぶ"><option value="">すべての路線</option>${companies.map((c) => `<optgroup label="${esc(c)}">${opt("co:" + c, c)}${lines.filter((l) => l.company === c).map((l) => opt(l.id, l.name)).join("")}</optgroup>`).join("")}</select>
 </div></div>
-<div id="route-map" class="map-box rm-box" data-src="data/route-map.json" data-base="data/route-map-base.json"><canvas tabindex="0" role="application" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます。Enter でまん中の駅を選び、Esc で閉じます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
+<div id="route-map" class="map-box rm-box" data-src="data/route-map.json" data-base="data/route-map-base.json" data-spots="data/route-map-spots.json"><canvas tabindex="0" role="application" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます。Enter でまん中の駅を選び、Esc で閉じます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
+  <div class="rm-corner"><button type="button" id="rm-full" aria-pressed="false" aria-label="全画面で見る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
+  <details id="rm-set"><summary>表示</summary><fieldset><legend>図に出すもの</legend>${[["c", "城・城跡"], ["ts", "寺・神社"], ["b", "古戦場"], ["o", "そのほかの史跡"], ["p", "むかしの国の名前"]].map(([v, n]) => `<label><input type="checkbox" value="${v}" checked>${n}</label>`).join("")}</fieldset></details></div>
   <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
-  <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div>
-<ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li>${mark(ROUTE_ICONS.c)}城</li><li>${mark(ROUTE_ICONS.t)}寺</li><li>${mark(ROUTE_ICONS.s)}神社</li><li>${mark(ROUTE_ICONS.b)}古戦場</li><li><i class="dw"></i>海・湖・川</li></ul>
-<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。駅に近い城は、印を横にずらし、もとの場所と線で結んでいます。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
+  <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div></div>
+<ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li>${mark(ROUTE_ICONS.c)}城</li><li>${mark(ROUTE_ICONS.t)}寺</li><li>${mark(ROUTE_ICONS.s)}神社</li><li>${mark(ROUTE_ICONS.b)}古戦場</li><li>${mark(ROUTE_ICONS.o)}そのほかの史跡</li><li><i class="dg"></i>選んだ駅の記事に出てくる史跡</li><li><i class="dl"></i>歴史のつながり（道のりではありません）</li><li><i class="dw"></i>海・湖・川</li></ul>
+<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。駅などと重なる史跡は、印を横にずらし、もとの場所と線で結んでいます。金色の史跡は、その駅の記事で取り上げている場所です。近いだけの場所は、金色にしていません。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
 <details class="rm-all"><summary>路線の一覧（${lines.length}路線）</summary><ul class="list">${lines.map((l) => `<li>${ctx.link("line:" + l.id, l.company + " " + l.name)}</li>`).join("")}</ul></details>`;
   return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], bodyClass: "rm-page", scripts: ["assets/js/route-map.js"] }) };
 }
@@ -439,6 +442,7 @@ export function pagesCastle(model) {
       ["種類", esc(c.castle_type)], ["築城", esc(c.built || "")], ["築城者", esc(c.builder || "")],
       ["歴代城主", lords], ["廃城", esc(c.abandoned || "")], ["遺構", esc([c.remains_exist, c.remains].filter(Boolean).join("　"))],
       ["現在のようす", esc(c.current_state || "")],
+      ["位置の確かさ", esc(placeLevelText(model, c))],
       ["最寄り駅", nearest.map((n) => `${ctx.link("station:" + n.station.id)}（直線${esc(fmtKm(n.km))}）`).join("<br>")],
     ]);
     const body = `
@@ -516,6 +520,7 @@ export function pagesSpot(model) {
     const info = dl([
       ["読み", esc(s.kana)], ["種類", esc(s.kind)], ["所在地", esc(s.address)],
       ["現在見られるもの", esc(s.visible_now || "")],
+      ["位置の確かさ", esc(placeLevelText(model, s))],
       ["最寄り駅", nearest.map((n) => `${ctx.link("station:" + n.station.id)}（直線${esc(fmtKm(n.km))}）`).join("<br>")],
     ]);
     const body = `

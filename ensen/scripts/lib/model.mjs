@@ -76,6 +76,14 @@ export function buildModel(db, { preview = false } = {}) {
     return [...out.entries()].map(([sref, reasons]) => ({ station: m.get(sref), reasons: [...reasons] }));
   };
 
+  // 駅の記事（出典つき）の中で取り上げている城・史跡。近いだけの場所は入らない
+  m.toldPlaces = (sref) => {
+    const a = m.articleOf(sref), text = JSON.stringify(a ? [a.catchcopy, a.body] : []);
+    const out = new Set((text.match(/\{\{(?:castle|spot):[a-z0-9-]+/g) || []).map((s) => s.slice(2)).filter((r) => m.get(r)));
+    for (const x of m.placesOfStation(sref)) if (text.includes(x.place.name.replace(/（.*/, ""))) out.add(refOf(x.place));
+    return out;
+  };
+
   // 駅 → 関係する城・史跡（直接つながっているもの）
   m.placesOfStation = (sref) => {
     const st = m.get(sref);

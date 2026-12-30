@@ -1,7 +1,7 @@
 {
   "id": "kumedadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "久米田寺・貝吹山古墳",
   "kana": "くめだでら・かいぶきやまこふん",
   "kind": "古戦場",
@@ -22,7 +22,7 @@
     }
   ],
   "visitable": true,
-  "notes": "座標は国土地理院の住所検索による代表点。",
+  "notes": "座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "kishiwada-m100-tatakai"
