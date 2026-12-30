@@ -1,4 +1,5 @@
 // 各ページの生成。データから HTML を作る（ページごとの手書き HTML は使わない）。
+import "../../assets/js/faction-rules.js"; // 勢力図の決まり（globalThis.FactionRules）
 import { refOf } from "./data.mjs";
 import {
   esc, layout, makeCtx, section, dl, fmtKm, emptyNote, statusBadge, certaintyBadge,
@@ -78,6 +79,8 @@ function stationStats(model, st) {
 // ===== サイトの紹介文（トップページは home.mjs） =====
 // サイトの一言紹介（トップページにも出す）
 export const SITE_CONCEPT = "「ぶらり沿線戦国史」は、各地の自治体や博物館、研究機関などが公開する歴史資料をもとに、地域に埋もれた戦国時代の歴史を、鉄道の駅を起点として体系的に紹介するサイトです。";
+// メインの絵の説明（トップページと「このサイトについて」）
+export const HERO_NOTE = "トップページのメインビジュアルは、現代の鉄道と戦国時代の風景を組み合わせたAI生成のイメージイラストです。特定の場所や史実を再現したものではありません。";
 // サイト紹介文（トップページと「このサイトについて」で使う）
 export const INTRO_PARAGRAPHS = [
   "歴史の教科書に登場するのは、有名な武将や大きな合戦ばかりです。しかし、その陰には、語られることの少ない数多くの地域の歴史があります。",
@@ -597,16 +600,17 @@ export function pageMap(model) {
   <div class="map-year-row"><button type="button" data-step="-1" aria-label="1年前">◀</button><output id="map-year-text" for="map-year">　</output><button type="button" data-step="1" aria-label="1年後">▶</button><input type="range" id="map-year" min="${Math.min(...years)}" max="${Math.max(...years)}" step="1" aria-label="年"></div>
 </div>
 <div id="map-factions" class="map-factions" role="group" aria-label="勢力でしぼる"></div>
-<div class="map-stage"><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
+<div class="map-stage has-bar"><div class="map-bar"><label><input type="checkbox" id="map-aura" checked> 色の広がり</label><p>${esc(globalThis.FactionRules.AURA.note)}</p></div><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
 <p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
 <div class="map-layers" role="group" aria-label="地図に足すもの">${box("map-unknown", "城主を確かめられていない城")}${box("map-stations", "駅")}${box("map-spots", "史跡")}</div>
 <section class="block"><h2>このころのできごと</h2><div id="map-events"></div></section>
 <section class="block"><h2>表示のきまり</h2><ul class="legend-rules">
 <li>色のついた丸は、その年の城主を資料で確かめた城です。丸の字は、勢力の名前の1文字目です。</li>
-<li>城主の勢力がはっきりしない城は「他」と表示します。</li>
+<li>城のまわりの色の広がりは、どの城も同じ大きさ（半径約${globalThis.FactionRules.AURA.km}km）です。城の強さや領地の広さは表していません。</li>
+<li>城主の勢力がはっきりしない城は「他」と表示し、色の広がりは出しません。</li>
 <li>色のない場所は、だれもいなかったのではなく、まだ確かめられていない場所です。</li>
 <li>城の位置には、地区の代表点を使ったものがあります。</li></ul></section>`;
-  return { path: "map.html", html: layout(ctx, { path: "map.html", title: "戦国時代の勢力図", description: "1467年から1615年まで、年代を切り替えて城主の勢力を見られる地図。駅・城・史跡の場所も表示します。", body, breadcrumbs: [[null, "勢力図"]], scripts: ["assets/js/leaflet-loader.js", "assets/js/map.js"], bodyClass: "map-page" }) };
+  return { path: "map.html", html: layout(ctx, { path: "map.html", title: "戦国時代の勢力図", description: "1467年から1615年まで、年代を切り替えて城主の勢力を見られる地図。駅・城・史跡の場所も表示します。", body, breadcrumbs: [[null, "勢力図"]], scripts: ["assets/js/leaflet-loader.js", "assets/js/faction-rules.js", "assets/js/aura.js", "assets/js/map.js"], bodyClass: "map-page" }) };
 }
 
 // ===== 検索 =====
@@ -693,9 +697,10 @@ ${contact ? `<p><a class="btn" href="${esc(contact)}" target="_blank" rel="noope
 <li>地図：国土地理院の地理院タイル</li>
 <li>駅の位置：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noopener">「国土数値情報（鉄道データ）」（国土交通省）</a>の2024年度版（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>）を加工して、駅の中心を計算しています。</li>
 <li>画像は出典・権利者・ライセンスを確認できたものだけを掲載します。AIで作った想像図を使う場合は、その旨を明記します。</li>
-<li>トップページの絵は、AIで作った想像の風景です。実在の駅・電車・城を描いたものではありません。</li>
+<li>${esc(HERO_NOTE)}</li>
 <li>トップページの勢力図の海岸線：<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン）</li>
-<li>トップページの見出しの文字：Noto Serif JP（SIL Open Font License 1.1）</li></ul></section>
+<li>トップページの勢力図の湖：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-v2_2.html" target="_blank" rel="noopener">「国土数値情報（湖沼データ）」（国土交通省）</a>を加工して作成。湖岸は現代のものです。</li>
+<li>見出しとメニューの文字：Noto Serif JP（SIL Open Font License 1.1）</li></ul></section>
 <section class="block"><h2>プライバシー</h2><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></section>`;
   return { path: "about.html", html: layout(ctx, { path: "about.html", title: "このサイトについて・編集方針", description: "ぶらり沿線戦国史の目的と編集方針。記事の作り方、生成AIの使い方、出典の選び方、地図とデータの利用条件を説明します。", body, breadcrumbs: [[null, "このサイトについて"]] }) };
 }

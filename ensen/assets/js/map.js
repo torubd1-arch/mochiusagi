@@ -6,17 +6,13 @@
   var root = window.SITE_ROOT || "";
   var $ = function (id) { return document.getElementById(id); };
   var range = $("map-year"), out = $("map-year-text"), legend = $("map-factions"), panel = $("map-panel"), events = $("map-events");
-  var OTHER = { id: "", name: "そのほかの城主", color: "#6b5a8a" };
-  var data, map, L, year, only = null, picked = null, layers = {}, castles = [];
+  var rules = window.FactionRules, OTHER = rules.OTHER, holderAt = rules.holderAt; // 決まりは faction-rules.js
+  var data, map, aura, L, year, only = null, picked = null, layers = {}, castles = [];
 
   function make(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function link(name, url, cls) { var a = make("a", name, cls); a.href = root + url; return a; }
   function button(cls, fn) { var b = make("button", "", cls); b.type = "button"; b.addEventListener("click", fn); return b; }
-  function faction(id) { return data.factions.find(function (f) { return f.id === id; }) || OTHER; }
-  // 同じ年に2人いるときは、その年に入った城主を先に出す
-  function holderAt(c, y) {
-    return c.holders.filter(function (h) { return h.from <= y && y <= h.to; }).sort(function (a, b) { return b.from - a.from; })[0] || null;
-  }
+  function faction(id) { return rules.faction(data, id); }
   function short(f) { return f.name.replace(/（.*/, ""); }
   function small() { return map.getZoom() < 9.5; }
   function km(a, b) { var r = Math.PI / 180; return Math.hypot((a.lat - b.lat) * 111, (a.lng - b.lng) * 111 * Math.cos(a.lat * r)); }
@@ -44,6 +40,10 @@
       (h ? layers.castle : layers.none).addLayer(m);
       castles.push({ c: c, h: h, m: m });
     });
+    // 色の広がりは、所属勢力が分かる城だけ
+    aura.set(castles.filter(function (x) { return x.h && faction(x.h.faction) !== OTHER; }).map(function (x) {
+      return { id: x.c.id, lat: x.c.lat, lng: x.c.lng, faction: x.h.faction, color: faction(x.h.faction).color };
+    }));
     legend.textContent = "";
     Object.keys(count).sort(function (a, b) { return (a === "") - (b === "") || count[b] - count[a]; }).forEach(function (id) {
       var b = button("", function () { only = only === id ? null : id; render(); if (only !== null) fitKnown(); });
@@ -131,12 +131,15 @@
     L = leaflet;
     map = window.makeBaseMap(L, el, { scrollWheelZoom: true, zoomSnap: 0.25 });
     map.setView([34.8, 135.4], 9);
+    aura = window.makeAura(L, map);
+    $("map-aura").addEventListener("change", function () { aura.show(this.checked); });
+    if (!$("map-aura").checked) aura.show(false);
     layers.none = L.layerGroup().addTo(map); layers.castle = L.layerGroup().addTo(map);
     data.territories.forEach(function (t) { t.layer = L.geoJSON({ type: "Feature", geometry: t.geometry, properties: {} }, { interactive: false, style: { color: faction(t.faction).color, weight: 2, fillOpacity: t.certainty === "sourced" ? 0.28 : 0.1, dashArray: t.certainty === "sourced" ? null : t.certainty === "estimated" ? "6 6" : "2 6" } }); });
     var draw = render;
     render = function () { data.territories.forEach(function (t) { if (t.year === year) t.layer.addTo(map); else t.layer.remove(); }); draw(); };
     // 開いたときは、城主の分かる城がいちばん多い年にする
-    setYear(data.years.map(function (y) { return [data.castles.filter(function (c) { return holderAt(c, y); }).length, y]; }).sort(function (a, b) { return b[0] - a[0]; })[0][1]);
+    setYear(rules.startYear(data));
     fitKnown();
     toggleLayer("map-stations", "stations", "station"); toggleLayer("map-spots", "spots", "spot");
     $("map-unknown").addEventListener("change", render);

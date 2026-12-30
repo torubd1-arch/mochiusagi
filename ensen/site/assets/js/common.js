@@ -10,7 +10,7 @@
     });
   }
 
-  // トップページのメニューの小さな一覧（路線・地域など）
+  // 広い画面のメニューの小さな一覧（路線・地域など）
   var groups = Array.prototype.slice.call(document.querySelectorAll(".nav-group > button"));
   function closeGroups(except) { groups.forEach(function (b) { if (b !== except) b.setAttribute("aria-expanded", "false"); }); }
   groups.forEach(function (b) {
