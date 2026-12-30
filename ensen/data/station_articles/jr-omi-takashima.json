@@ -1,0 +1,79 @@
+{
+  "id": "jr-omi-takashima",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-omi-takashima",
+  "catchcopy": "信長のおいが築いた、湖に浮かぶ城",
+  "body": [
+    {
+      "h": "湖をおさえる4つの城",
+      "p": "駅の近くに、{{castle:omizo}}の天守台の石垣が残っています。天正6年（1578）、{{warlord:oda-nobunaga}}がおいの{{warlord:oda-nobuzumi}}に築かせました。{{castle:azuchi}}・{{castle:sakamoto}}・長浜城とともに琵琶湖を囲み、湖の水運をおさえる城です。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "shigabun-202"
+        }
+      ]
+    },
+    {
+      "h": "水に浮かぶように見えた",
+      "p": "城は、内湖の乙女ヶ池を守りに使った水城でした。本丸や二の丸は、水に浮かんでいるように見えたといいます。琵琶湖から船を直接着けることもできました。安土城と同じ型で作った瓦も見つかっています。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "shigabun-202"
+        }
+      ]
+    },
+    {
+      "h": "光秀の娘婿の最期",
+      "p": "城の設計をしたのは、{{warlord:akechi-mitsuhide}}と伝えられます。信澄の妻は光秀の娘でした。その縁が、信澄の命取りになります。天正10年（1582）に本能寺の変が起きると、光秀の仲間と疑われ、最期をとげました。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "shigabun-202"
+        }
+      ]
+    },
+    {
+      "h": "お初が暮らした城",
+      "p": "そのあと城主は次々に代わり、{{warlord:kyogoku-takatsugu}}も城主になりました。天正15年（1587）に高次と結婚した浅井三姉妹の次女、お初は、新婚の3年間をここで過ごしたといわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "shigabun-066"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "城のあとに残った町",
+      "p": "城はのちに取りこわされ、部材の多くが{{castle:mizukuchi-okayama}}へ運ばれたと伝えられます。元和5年（1619）、伊勢から来た分部光信が三の丸の跡に陣屋を置き、城下町を整えました。陣屋の総門と、通りの中央を流れる水路が、いまも残ります。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "shigabun-202"
+        }
+      ]
+    },
+    {
+      "h": "秀頼が建てた本殿",
+      "p": "湖岸を南へ行くと{{spot:shirahige-jinja}}があります。いまの本殿は、慶長8年（1603）に{{warlord:toyotomi-hideyori}}の命令で建てられました。神社の縁起は秀頼の名を出さず、「長政の娘」（淀殿）が社殿を直したと書きます。幕府に遠慮したのかもしれません。",
+      "sources": [
+        {
+          "source": "shigabun-024"
+        }
+      ]
+    }
+  ]
+}

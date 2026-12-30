@@ -1,0 +1,17 @@
+{
+  "id": "jr-wani",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "和邇",
+  "kana": "わに",
+  "lines": [
+    "line:jr-kosei"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 35.161653,
+  "lng": 135.922322,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "越前へ向かう信長が、最初の夜に陣を置いた"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "katata",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "堅田城",
+  "kana": "かたたじょう",
+  "address": "滋賀県大津市今堅田",
+  "lat": 35.122593,
+  "lng": 135.921921,
+  "castle_type": "不明",
+  "remains_exist": "なし",
+  "role": [
+    {
+      "p": "元亀4年（1573）2月、将軍{{warlord:ashikaga-yoshiaki}}の呼びかけにこたえて、{{warlord:oda-nobunaga}}に反対する人々が兵をあげた城。同じ月の29日、信長の軍に攻められて落ちた。",
+      "sources": [
+        {
+          "source": "otsu-kanko-mitsuhide-spot"
+        }
+      ]
+    },
+    {
+      "p": "城にちなむ地名は残るが、正確な場所は分かっておらず、遺構も見つかっていない。",
+      "sources": [
+        {
+          "source": "otsu-kanko-mitsuhide-spot"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "otsu-kanko-mitsuhide-spot"
+    }
+  ],
+  "notes": "座標は今堅田二丁目の代表点。城の正確な場所は分かっていない。"
+}

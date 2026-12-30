@@ -1,0 +1,63 @@
+{
+  "id": "jr-shin-asahi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-shin-asahi",
+  "catchcopy": "湖西でいちばん大きな山城、清水山城",
+  "body": [
+    {
+      "h": "高島七頭の本家",
+      "p": "駅の西の山に、{{castle:shimizuyama}}の跡があります。高島郡に勢力をはった佐々木氏の一族「高島七頭」の、本家にあたる越中氏の城です。滋賀県の資料は、湖西で最大の山城と紹介しています。",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        },
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    },
+    {
+      "h": "山の上の御殿",
+      "p": "標高約210mの主郭からは、石段やかまどのある大きな建物の跡が見つかりました。客をもてなす場所を兼ねた、城主の御殿と考えられています。見つかった焼き物の多くは、16世紀の中ごろのものです。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        }
+      ]
+    },
+    {
+      "h": "めずらしい形の堀",
+      "p": "斜面には、たての堀を何本も並べた「畝状空堀群」があります。近江ではめずらしい形です。浅井・朝倉の影響で伝わったと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        }
+      ]
+    },
+    {
+      "h": "信長に攻められる",
+      "p": "『信長公記』には、元亀4年（1573）に{{warlord:oda-nobunaga}}が高島郡の「木戸城」と{{castle:tanaka-omi}}を攻めた、とあります。この木戸城が清水山城とみられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        }
+      ]
+    },
+    {
+      "h": "いまの城山",
+      "p": "城跡は国の史跡です。ふもとには、道の両側に四角い屋敷の区画が並んだ跡も残ります。駅から山のふもとの公園まで歩いて約15分、そこから主郭までは約30分です。",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        },
+        {
+          "source": "shigabun-209"
+        }
+      ]
+    }
+  ]
+}

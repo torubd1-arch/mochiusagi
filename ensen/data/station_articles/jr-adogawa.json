@@ -1,0 +1,51 @@
+{
+  "id": "jr-adogawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-adogawa",
+  "catchcopy": "信長が泊まり、3年後に攻めた城",
+  "body": [
+    {
+      "h": "高島七頭の田中氏",
+      "p": "駅の西の田中に、田中氏の{{castle:tanaka-omi}}がありました。田中氏は、高島郡に分かれて勢力をはった佐々木氏の一族「高島七頭」の一人です。",
+      "sources": [
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    },
+    {
+      "h": "越前へ向かう信長の宿",
+      "p": "元亀元年（1570）4月21日、越前へ向かう{{warlord:oda-nobunaga}}がこの城に泊まりました。高島郡は、信長と同盟を結ぶ{{warlord:azai-nagamasa}}の支配下にありました。",
+      "sources": [
+        {
+          "source": "shigabun-216"
+        }
+      ]
+    },
+    {
+      "h": "こんどは攻める側に",
+      "p": "長政は、この数日後に信長から離れます。湖の西は、信長と浅井・朝倉が争う場所になりました。元亀4年（1573）、信長は「木戸城」とこの田中城を攻めます。かつて泊まった城が、敵の城になっていました。",
+      "sources": [
+        {
+          "source": "shigabun-216"
+        },
+        {
+          "source": "bunka-shimizuyama"
+        }
+      ]
+    },
+    {
+      "h": "将軍たちがのがれた谷",
+      "p": "安曇川をさかのぼった山あいが、朽木谷です。京の戦乱をのがれた足利義晴や{{warlord:ashikaga-yoshiteru}}は、ここに身を寄せました。領主の朽木氏が館を用意し、その庭が{{spot:kyu-shurinji-teien}}として残っています。",
+      "sources": [
+        {
+          "source": "shiga-100jo-map"
+        },
+        {
+          "source": "shigabun-223"
+        }
+      ]
+    }
+  ]
+}

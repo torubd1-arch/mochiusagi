@@ -1,0 +1,23 @@
+{
+  "id": "kutsuki-goe-1570",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1570,
+  "date_text": "元亀元年（1570）4月",
+  "title": "信長の朽木越え",
+  "description": "越前を攻めていた{{warlord:oda-nobunaga}}が、浅井長政の離反を知って引き返す。{{warlord:kutsuki-mototsuna}}の助けで朽木谷を抜け、京へ戻った。",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "warlord:kutsuki-mototsuna",
+    "warlord:azai-nagamasa"
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "shigabun-219"
+    }
+  ],
+  "certainty": "fact"
+}

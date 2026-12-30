@@ -1,0 +1,37 @@
+{
+  "id": "jr-kosei",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "JR湖西線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#2f8fb3",
+  "prefectures": [
+    "京都府",
+    "滋賀県"
+  ],
+  "stations": [
+    "station:jr-yamashina",
+    "station:jr-otsukyo",
+    "station:jr-karasaki",
+    "station:jr-hieizan-sakamoto",
+    "station:jr-ogotoonsen",
+    "station:jr-katata",
+    "station:jr-ono-shiga",
+    "station:jr-wani",
+    "station:jr-horai",
+    "station:jr-shiga",
+    "station:jr-hira",
+    "station:jr-omi-maiko",
+    "station:jr-kita-komatsu",
+    "station:jr-omi-takashima",
+    "station:jr-adogawa",
+    "station:jr-shin-asahi",
+    "station:jr-omi-imazu",
+    "station:jr-omi-nakasho",
+    "station:jr-makino",
+    "station:jr-nagahara",
+    "station:jr-omi-shiotsu"
+  ],
+  "data_source": "JR西日本 湖西線の山科〜近江塩津の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

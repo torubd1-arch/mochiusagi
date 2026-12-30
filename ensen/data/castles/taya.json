@@ -1,0 +1,57 @@
+{
+  "id": "taya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "田屋城",
+  "kana": "たやじょう",
+  "address": "滋賀県高島市マキノ町森西",
+  "lat": 35.461929,
+  "lng": 136.019562,
+  "castle_type": "山城",
+  "remains": "土塁・枡形虎口・堀切・竪堀",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "田屋氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "shigabun-120"
+        },
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "「海津衆」の一人、田屋氏の城とされる。標高約310mの「城山」にあり、北陸道と海津の港を見下ろした。",
+      "sources": [
+        {
+          "source": "shigabun-120"
+        },
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    },
+    {
+      "p": "土塁に囲まれた曲輪が6か所ある。主郭の背後の堀切は、滋賀県でも最大級の大きさ。",
+      "sources": [
+        {
+          "source": "shigabun-120"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shigabun-120"
+    },
+    {
+      "source": "shiga-100jo-map"
+    }
+  ],
+  "notes": "座標はマキノ町森西の代表点で、城跡そのものの位置ではない。"
+}

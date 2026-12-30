@@ -1,0 +1,62 @@
+{
+  "id": "tanaka-omi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "田中城（上寺城）",
+  "kana": "たなかじょう（うえでらじょう）",
+  "address": "滋賀県高島市安曇川町田中",
+  "lat": 35.331825,
+  "lng": 135.999695,
+  "castle_type": "山城",
+  "aliases": [
+    "上寺城"
+  ],
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "田中氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "高島七頭の一人、田中氏の城。元亀元年（1570）4月21日、越前へ向かう{{warlord:oda-nobunaga}}が泊まった。",
+      "sources": [
+        {
+          "source": "shiga-100jo-map"
+        },
+        {
+          "source": "shigabun-216"
+        }
+      ]
+    },
+    {
+      "p": "3年後の元亀4年（1573）には、その信長に攻められた。{{warlord:akechi-mitsuhide}}が立てこもったこともある。",
+      "sources": [
+        {
+          "source": "bunka-shimizuyama"
+        },
+        {
+          "source": "shiga-100jo-map"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo-map"
+    },
+    {
+      "source": "shigabun-216"
+    },
+    {
+      "source": "bunka-shimizuyama"
+    }
+  ],
+  "notes": "座標は安曇川町田中の代表点で、城跡そのものの位置ではない。"
+}

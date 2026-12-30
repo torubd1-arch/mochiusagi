@@ -1,0 +1,49 @@
+{
+  "id": "jr-omi-imazu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-omi-imazu",
+  "catchcopy": "右は京、左は巡礼道。信長の分かれ道",
+  "body": [
+    {
+      "h": "若狭へ抜ける道",
+      "p": "今津の西の山あいに、保坂という集落があります。琵琶湖から若狭へ抜ける「九里半越え」の大事な場所で、朽木を通って京へ向かう道がここで分かれます。いまも{{spot:hozaka|道しるべの石}}が立っています。",
+      "sources": [
+        {
+          "source": "shigabun-216"
+        }
+      ]
+    },
+    {
+      "h": "行きは若狭へ",
+      "p": "元亀元年（1570）4月22日、越前へ向かう{{warlord:oda-nobunaga}}は、高島の{{castle:tanaka-omi}}から若狭の熊川へ進みました。保坂を通ったとみられます。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "shigabun-216"
+        }
+      ]
+    },
+    {
+      "h": "帰りは朽木へ",
+      "p": "数日後、信長は{{warlord:azai-nagamasa}}の離反を知り、引き返すことを決めます。来るときに通った高島の道は、長政の支配下です。残されたのは、朽木を抜けて京へ向かう道でした。",
+      "sources": [
+        {
+          "source": "shigabun-216"
+        }
+      ]
+    },
+    {
+      "h": "元綱の決断",
+      "p": "朽木谷の領主の{{warlord:kutsuki-mototsuna}}も、このころは長政に従っていました。それでも元綱は信長に味方し、谷を通します。説得に行ったのは{{warlord:matsunaga-hisahide}}でした。信長は4月の末に、京へ戻りました。",
+      "sources": [
+        {
+          "source": "shigabun-219"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ]
+}
