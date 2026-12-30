@@ -37,6 +37,7 @@
 
 ## 作業の始め方（トークンを節約する）
 
+- **最初に [docs/HANDOFF.md](docs/HANDOFF.md) を読む。** 新しい会話での始め方、1回分の流れ、まとめて作る道具、公開の手順、利用者との約束がある。
 - まず `npm run status`（全体）、`npm run status -- --line <路線ID>`、`npm run status -- --next 5 --line <路線ID>` で状態を確認する。
 - `research/notes/` に既存の調査メモがあれば先に読む。同じ武将・合戦・地域を調べ直さない。
 - 必要なファイルだけを読む（`data/<種類>/<id>.json` は1件1ファイル）。全ファイルを読み込まない。
@@ -51,6 +52,10 @@
 | `npm run status` | 調査・公開の進み具合（`--line ID` `--next N` `--review` `--unchecked`） |
 | `npm run new -- <種類> <id> <名前>` | ひな形を作る（feature warlord castle battle spot event fact faction territory article source relation game image） |
 | `npm run read-source -- <URL> --find 正規表現` | 資料を読む（間隔を空け、手元に残す。読めないときは `research/unread-sources.md`） |
+| `npm run -s find -- <正規表現> --in URLの一部` | 読んだ資料から、言葉の前後だけを抜き出す（`--known URL` で登録済みかも分かる） |
+| `npm run -s add-batch -- <原稿.mjs>` | 1つの原稿から、記事・城・出典・関係をまとめて作る（すべて review） |
+| `npm run -s check` | 検証・テスト・矛盾・リンクを同時に点検する（公開前は `-- --release`） |
+| `npm run -s check-live -- station/<id>` | 公開したページが、2つの公開先に出たかを確かめる |
 | `npm run check-sites` | 出典サイトの安全点検（月1回） |
 | `npm run check-sources` | Wikipedia 以外の出典を全件ひらき、リンク切れを調べる（約1分） |
 | `npm run check-history` | 和暦と西暦のずれ、没後の出来事などの矛盾さがし |
