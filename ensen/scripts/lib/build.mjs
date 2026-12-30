@@ -6,7 +6,8 @@ import { validate } from "./validate.mjs";
 import { buildModel } from "./model.mjs";
 import { pathOf } from "./html.mjs";
 import * as P from "./pages.mjs";
-import { sitemap } from "./seo.mjs";
+import { pageIndex, todayList } from "./home.mjs";
+import { sitemap, plainText } from "./seo.mjs";
 import { finishForCloudflare } from "./cloudflare.mjs";
 
 export function normalize(s) {
@@ -125,8 +126,11 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   }
   if (cloudflare) db.meta.site = { ...db.meta.site, host_name: "Cloudflare Pages（Cloudflare, Inc.）" };
   const model = buildModel(db, { preview });
+  const routeMap = routeMapData(model), map = mapData(model);
+  // 特集の画像は、assets/img/features/<特集のid>.webp（jpg・png も可）を置くだけで出る
+  model.featureImage = (id) => ["webp", "jpg", "png"].map((x) => `assets/img/features/${id}.${x}`).find((f) => fs.existsSync(path.join(root, f))) || "";
   const pages = [
-    P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), P.pageRouteMap(model), ...P.pagesLine(model),
+    pageIndex(model, { routeMap, map }), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), P.pageRouteMap(model), ...P.pagesLine(model),
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
     ...P.pageFeatures(model), ...P.pagesFeature(model),
@@ -146,9 +150,10 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
     fs.writeFileSync(f, JSON.stringify(obj));
   };
   json("search-index.json", searchIndex(model));
-  json("map.json", mapData(model));
-  json("route-map.json", routeMapData(model));
-  json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: f.body.replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1").replace(/\{\{[^}]*\}\}/g, ""), url: `facts.html#fact-${f.id}` })));
+  json("map.json", map);
+  json("route-map.json", routeMap);
+  json("today.json", todayList(model));
+  json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: plainText(model, f.body), url: `facts.html#fact-${f.id}` })));
 
   // サイトマップ（公開版だけ）
   const site = db.meta.site || {};

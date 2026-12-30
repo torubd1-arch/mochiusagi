@@ -35,3 +35,9 @@ npm run new -- source takarazuka-shishi 宝塚市史
 1. 画像を `assets/img/` に置く。
 2. `data/images/<id>.json` に出典・権利者・ライセンスを書く。パブリックドメインや利用許諾のある画像を優先。
 3. AI で作った想像図は `ai_generated: true` にし、説明に「AIによる想像図」と書く。
+
+### 特集の画像（トップページ）
+
+1. 横長（16:9、1200×675くらい）の画像を WebP にして、`assets/img/features/<特集のid>.webp` に置く（`jpg`・`png` も可。200KB くらいまで）。特集の id は `data/features/` のファイル名。
+2. 上の2・3のとおり `data/images/feature-<特集のid>.json` に記録する。
+3. `npm run build` で、トップページの特集カードに出る。設定やプログラムの変更はいらない。画像がない特集は、文字だけ（ほかの特集に画像があるときは、もようだけの枠）になる。

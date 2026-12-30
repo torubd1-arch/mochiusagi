@@ -149,7 +149,18 @@ export function nav(ctx) {
   return items.map(([h, t]) => `<a href="${r}${h}">${esc(t)}</a>`).join("");
 }
 
-export function layout(ctx, { title, description, body, breadcrumbs = [], scripts = [], styles = [], bodyClass = "", path = "", noindex = false, article = false }) {
+// トップページのメニュー。広い画面では6つにまとめ、せまい画面では全部を並べる
+function homeNav(ctx) {
+  const a = ([h, t]) => `<a href="${ctx.root}${h}">${esc(t)}</a>`;
+  const group = (id, title, items) => `<div class="nav-group"><button type="button" aria-expanded="false" aria-controls="${id}">${esc(title)}</button><div class="nav-sub" id="${id}">${items.map(a).join("")}</div></div>`;
+  return [
+    a(["route-map.html", "路線図"]), group("nav-area", "路線・地域", [["lines.html", "路線"], ["prefectures.html", "都道府県"]]),
+    a(["map.html", "戦国勢力図"]), group("nav-people", "武将・城・合戦", [["warlords.html", "武将"], ["castles.html", "城"], ["battles.html", "合戦"], ["spots.html", "史跡"], ["facts.html", "意外な事実"]]),
+    ...(ctx.model.features().length ? [a(["features.html", "特集"])] : []), a(["sources.html", "もとの資料"]),
+  ].join("");
+}
+
+export function layout(ctx, { home = false, title, description, body, breadcrumbs = [], scripts = [], styles = [], bodyClass = "", path = "", noindex = false, article = false }) {
   const r = ctx.root;
   const fullTitle = title ? `${title}｜${SITE_NAME}` : `${SITE_NAME}｜${CATCHCOPY}`;
   const desc = description || CATCHCOPY;
@@ -171,22 +182,24 @@ ${headTags(ctx, { path, fullTitle, description: desc, breadcrumbs, noindex, arti
 <meta name="theme-color" content="#2b2622">
 <link rel="icon" href="${r}assets/img/icon.svg" type="image/svg+xml">
 ${styles.map((s) => `<link rel="stylesheet" href="${esc(s)}">`).join("\n")}
-<link rel="stylesheet" href="${r}assets/css/site.css">
+<link rel="stylesheet" href="${r}assets/css/site.css">${home ? `
+<link rel="preload" href="${r}assets/font/home-mincho.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${r}assets/css/home.css">` : ""}
 </head>
 <body class="${esc(bodyClass)}" data-root="${esc(r)}">
 ${previewBar}
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="logo" href="${r}index.html"><span class="logo-mark" aria-hidden="true">戦</span><span class="logo-text">${esc(SITE_NAME)}</span></a>
-    <form class="header-search" action="${r}search.html" method="get" role="search">
+${home ? "" : `    <form class="header-search" action="${r}search.html" method="get" role="search">
       <input type="search" name="q" placeholder="駅・武将・城・合戦" aria-label="サイト内検索">
       <button type="submit" aria-label="検索">検索</button>
     </form>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
+`}    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"${home ? ' aria-label="メニュー"><span class="bars" aria-hidden="true"></span>' : ">メニュー"}</button>
   </div>
-  <nav class="site-nav" id="site-nav"><div class="wrap">${nav(ctx)}</div></nav>
+  <nav class="site-nav" id="site-nav"><div class="wrap">${home ? homeNav(ctx) : nav(ctx)}</div></nav>
 </header>
-<main class="wrap main">
+<main class="${home ? "home-main" : "wrap main"}">
 ${crumbs}
 ${article ? body.replace("</header>", () => `</header>${ctx.sourceBand()}`) : body}
 ${report ? `<p class="report"><a class="ext" href="${esc(report)}" target="_blank" rel="noopener">このページの誤りを知らせる</a></p>` : ""}

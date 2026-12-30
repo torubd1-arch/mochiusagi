@@ -1,0 +1,70 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { buildSite } from "../scripts/lib/build.mjs";
+import { routePreview, factionPreview } from "../scripts/lib/home.mjs";
+import { checkLinks } from "../scripts/lib/links.mjs";
+import { ROOT, FIXTURE } from "./helpers.mjs";
+
+const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), "ensen-home-"));
+const build = (opt = {}) => {
+  const dir = tmp();
+  const { model } = buildSite({ root: ROOT, dataDir: FIXTURE, outDir: dir, quiet: true, ...opt });
+  return { dir, model, html: fs.readFileSync(path.join(dir, "index.html"), "utf8") };
+};
+
+test("トップ：収録数はデータから数え、決めた順に並べる", () => {
+  const { html, model } = build();
+  const nums = [...html.matchAll(/class="num">(\d+)</g)].map((m) => Number(m[1]));
+  assert.equal(nums.length, 6);
+  assert.equal(nums[1], model.list("railway_lines").length);
+  assert.equal(nums[3], model.list("castles").length);
+  const at = ["maps", "today", "features", "lines", "prefs", "random-fact", "featured", "recent", "originals", "about"].map((id) => html.indexOf(`class="home-block" id="${id}"`));
+  assert.ok(at.every((n, i) => n > (at[i - 1] ?? 0)), String(at));
+});
+
+test("トップ：メニューから全部の一覧へ進める", () => {
+  const { html } = build();
+  const nav = html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)[0];
+  for (const p of ["route-map", "lines", "prefectures", "map", "warlords", "castles", "battles", "spots", "facts", "features", "sources"]) assert.ok(nav.includes(`href="${p}.html"`), p);
+});
+
+test("トップ：今日の一駅は、表示できる記事だけから作る", () => {
+  const { dir, model } = build();
+  const list = JSON.parse(fs.readFileSync(path.join(dir, "data/today.json"), "utf8"));
+  assert.equal(list.length, model.list("station_articles").filter((a) => a.catchcopy).length);
+  for (const s of list) assert.ok(fs.existsSync(path.join(dir, s.u)) && s.c && !/\{\{/.test(s.p), s.n);
+});
+
+test("トップ：特集の画像は、ファイルを置くと出て、無ければ文字だけになる", () => {
+  assert.ok(!build().html.includes("feature-pic"));
+  const root = tmp();
+  fs.cpSync(path.join(ROOT, "assets"), path.join(root, "assets"), { recursive: true });
+  fs.mkdirSync(path.join(root, "assets/img/features"), { recursive: true });
+  fs.writeFileSync(path.join(root, "assets/img/features/mihon-tokushu.webp"), "x");
+  const { html, dir } = build({ root });
+  assert.ok(html.includes('src="assets/img/features/mihon-tokushu.webp"') && html.includes("と特集の絵"));
+  assert.deepEqual(checkLinks(dir).broken, []);
+});
+
+test("地図の小さな図は、データの駅・路線の色・城主の勢力から描く", () => {
+  const st = (n, x, y, l) => ({ n, x, y, l });
+  const svg = routePreview({ stations: [st("甲", 0, 0, [0]), st("乙", 50, 50, [0, 1]), st("丙", 90, 0, [1])], lines: [{ c: "#112233", paths: [[0, 1]] }, { c: "#445566", paths: [[1, 2]] }] });
+  assert.ok(svg.includes("#112233") && svg.includes("#445566") && svg.includes("乙駅"));
+  assert.ok(!/NaN|undefined/.test(svg));
+  const castle = (lat, holders) => ({ lat, lng: 135, holders });
+  const f = factionPreview({ years: [1560, 1580], factions: [{ id: "a", color: "#aa0000" }], castles: [castle(34.5, [{ faction: "a", from: 1570, to: 1590 }]), castle(34.9, [{ faction: "a", from: 1580, to: 1580 }]), castle(35, [])] }, [[[134, 34], [136, 34], [136, 36], [134, 36]]]);
+  assert.equal(f.year, 1580);
+  assert.ok(f.svg.includes("#aa0000") && !/NaN/.test(f.svg));
+  assert.equal(factionPreview({ years: [1560], castles: [], factions: [] }), null);
+  assert.equal(routePreview({ stations: [], lines: [] }), "");
+});
+
+test("意外な事実の JSON で、城や人の名前が抜けない", () => {
+  const { dir, model } = build();
+  const list = JSON.parse(fs.readFileSync(path.join(dir, "data/facts.json"), "utf8"));
+  const f = list.find((x) => x.id === "mihon-fact");
+  assert.ok(f.body.startsWith(`${model.get("spot:mihon-ji").name}は${model.get("battle:mihon-kassen").name}で`), f.body);
+});

@@ -28,6 +28,7 @@
 | 内部リンク | 駅ページに近くの駅を表示。長い一覧は折りたたむ |
 | 編集方針・プライバシーポリシー | `about.html` `privacy.html`。使っているサービスに合わせて文が変わる |
 | 外部サービスの受け口 | `data/meta/site.json` に値を入れたときだけ動く（下の表） |
+| トップページ | `scripts/lib/home.mjs`・`assets/css/home.css`。見本は `design/top-a/`。路線図・勢力図の小さな絵、収録数、「今日の一駅」はデータから自動で作る。見出しの言葉を変えたら `scripts/make-home-font.py` で字を作り直す |
 | 点検 | `check-sites`（月1回）、`check-sources`（出典のリンク切れ）、`check-history`（年代などの矛盾） |
 
 ### `data/meta/site.json`

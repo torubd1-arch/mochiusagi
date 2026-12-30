@@ -56,7 +56,7 @@ function prefName(model, id) {
   const p = (model.db.meta.prefectures || []).find((x) => x.id === id);
   return p ? p.name : id;
 }
-function prefIdByName(model, name) {
+export function prefIdByName(model, name) {
   const p = (model.db.meta.prefectures || []).find((x) => x.name === name);
   return p ? p.id : null;
 }
@@ -75,11 +75,11 @@ function stationStats(model, st) {
   return { castles, spots, warlords, battles, article, facts, researched };
 }
 
-// ===== トップページ =====
+// ===== サイトの紹介文（トップページは home.mjs） =====
 // サイトの一言紹介（トップページにも出す）
-const SITE_CONCEPT = "「ぶらり沿線戦国史」は、各地の自治体や博物館、研究機関などが公開する歴史資料をもとに、地域に埋もれた戦国時代の歴史を、鉄道の駅を起点として体系的に紹介するサイトです。";
+export const SITE_CONCEPT = "「ぶらり沿線戦国史」は、各地の自治体や博物館、研究機関などが公開する歴史資料をもとに、地域に埋もれた戦国時代の歴史を、鉄道の駅を起点として体系的に紹介するサイトです。";
 // サイト紹介文（トップページと「このサイトについて」で使う）
-const INTRO_PARAGRAPHS = [
+export const INTRO_PARAGRAPHS = [
   "歴史の教科書に登場するのは、有名な武将や大きな合戦ばかりです。しかし、その陰には、語られることの少ない数多くの地域の歴史があります。",
   "戦火に見舞われた寺社、今は住宅街となった城跡、歴史の表舞台にはほとんど登場しない武将たち。",
   "全国の歴史から見れば小さな出来事でも、その土地にとっては大きな歴史だったはずです。",
@@ -90,90 +90,6 @@ const INTRO_PARAGRAPHS = [
   "歴史を知り、電車に乗り、実際にその地を訪ねる。",
   "いつもの街の風景が、少し違って見えるかもしれません。",
 ];
-
-export function pageIndex(model) {
-  const ctx = makeCtx(model, 0);
-  const stations = model.list("stations");
-  const researched = stations.filter((s) => model.stationResearched("station:" + s.id));
-  const counts = [
-    ["収録済みの駅", researched.length, "lines.html"],
-    ["武将", model.list("warlords").length, "warlords.html"],
-    ["城・城跡", model.list("castles").length, "castles.html"],
-    ["合戦", model.list("battles").length, "battles.html"],
-  ];
-  const prefs = [...new Set(stations.map((s) => s.prefecture))];
-  const lines = model.list("railway_lines");
-  const featured = researched.filter((s) => s.featured).concat(researched.filter((s) => !s.featured)).slice(0, 6);
-  const recent = ["features", "station_articles", "warlords", "castles", "battles", "historical_spots", "surprising_facts"]
-    .flatMap((c) => model.list(c)).filter((r) => r.updated).sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 8);
-
-  const body = `
-<section class="hero">
-  <p class="hero-kicker">駅からはじまる郷土の戦国史</p>
-  <h1>${esc(SITE_NAME)}</h1>
-  <p class="hero-copy">${esc(CATCHCOPY)}</p>
-  <form class="big-search" action="search.html" method="get" role="search">
-    <input type="search" name="q" placeholder="駅名・武将名・城名・合戦名で探す" aria-label="検索">
-    <button type="submit">探す</button>
-  </form>
-  <ul class="stats">${counts.map(([k, v, h]) => `<li><a href="${h}"><span class="num">${v}</span><span class="lbl">${esc(k)}</span></a></li>`).join("")}</ul>
-</section>
-
-<section class="block intro-text">
-  <h2>このサイトについて</h2>
-  ${[...INTRO_PARAGRAPHS.slice(0, 2), SITE_CONCEPT].map((p) => `<p>${esc(p)}</p>`).join("")}
-  <p class="more"><a href="about.html">続きを読む</a></p>
-</section>
-
-<section class="block src-home">
-  <h2>もとの資料を、自分の目で</h2>
-  <p>このサイトの出典は、自治体・博物館・寺社などがネットで公開している資料<b>${usedSources(model).length}件</b>へ直接つながっています。気になった話は、ぜひもとの資料も開いてみてください。</p>
-  <p><a class="btn" href="sources.html">資料から探す</a></p>
-</section>
-
-<section class="block">
-  <h2>路線図から探す</h2>
-  <p>指で動かせる路線図です。駅を押すと、その駅の戦国史へ進めます。</p>
-  <p><a class="btn" href="route-map.html">路線図をひらく</a></p>
-</section>
-
-<section class="block">
-  <h2>路線から探す</h2>
-  <div class="line-cards">${lines.map((l) => `<a class="line-card" href="line/${esc(l.id)}.html" style="--lc:${esc(l.color || "#9b2226")}"><span class="co">${esc(l.company)}</span><span class="nm">${esc(l.name)}</span><span class="ct">${l.stations.length}駅</span></a>`).join("")}</div>
-  <p class="more"><a href="lines.html">すべての路線</a></p>
-</section>
-
-<div class="grid-2">
-<section class="block">
-  <h2>都道府県から探す</h2>
-  <ul class="chips">${prefs.map((p) => { const id = prefIdByName(model, p); return id ? `<li><a href="pref/${esc(id)}.html">${esc(p)}</a></li>` : `<li>${esc(p)}</li>`; }).join("")}</ul>
-  <p class="more"><a href="prefectures.html">都道府県の一覧</a></p>
-</section>
-<section class="block">
-  <h2>地図から探す・勢力図</h2>
-  <p>年を動かすと、城の色（城主の勢力）が変わる地図です。</p>
-  <p><a class="btn" href="map.html">戦国勢力図をひらく</a></p>
-</section>
-</div>
-
-<section class="block fact-random" id="random-fact">
-  <h2>歴史の意外な事実</h2>
-  <div class="fact-slot" data-src="data/facts.json">${model.list("surprising_facts").length ? "" : emptyNote("現在、公開できる「意外な事実」を調査・確認中です。")}</div>
-  <p class="more"><a href="facts.html">意外な事実の一覧</a></p>
-</section>
-
-${section("features", "特集", model.features().length ? `<div class="cards">${model.features().slice(0, 3).map((f) => featureCard(ctx, f)).join("")}</div><p class="more"><a href="features.html">特集の一覧</a></p>` : "")}${section("featured", "おすすめの駅の戦国史", featured.length ? `<div class="cards">${featured.map((s) => {
-    const sref = "station:" + s.id; const a = model.articleOf(sref);
-    return card(ctx, sref, s, `<p class="catch">${esc((a && a.catchcopy) || s.catchcopy || "")}</p><p class="meta">${s.lines.map((l) => esc(model.get(l)?.name || "")).join("・")}</p>`);
-  }).join("")}</div>` : emptyNote("ただいま初期対象の駅（阪急宝塚線）の歴史を調査中です。出典を確認した内容から順に公開します。"))}
-
-${section("recent", "最近追加された歴史コンテンツ", recent.length ? `<ul class="list">${recent.map((r) => {
-    const ref = refOf(r); const label = r.__collection === "station_articles" ? (model.get(r.station)?.name + "の戦国史") : (r.name || r.title);
-    const h = r.__collection === "station_articles" ? ctx.href(r.station) : ctx.href(ref);
-    return `<li><span class="date">${esc(r.updated)}</span> ${h ? `<a href="${esc(h)}">${esc(label)}</a>` : esc(label)}</li>`;
-  }).join("")}</ul>` : emptyNote("まだありません。"))}`;
-  return { path: "index.html", html: layout(ctx, { path: "index.html", title: "", description: `${model.list("railway_lines").length}路線・${model.list("stations").length}駅から、駅のまわりの城跡・合戦・寺社・武将など戦国時代の歴史を探せるサイト。出典つきで紹介します。`, body, scripts: ["assets/js/facts.js"], bodyClass: "home" }) };
-}
 
 // ===== 都道府県 =====
 export function pagePrefectures(model) {
@@ -776,7 +692,10 @@ ${contact ? `<p><a class="btn" href="${esc(contact)}" target="_blank" rel="noope
 <section class="block"><h2>地図・データ</h2><ul>
 <li>地図：国土地理院の地理院タイル</li>
 <li>駅の位置：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html" target="_blank" rel="noopener">「国土数値情報（鉄道データ）」（国土交通省）</a>の2024年度版（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>）を加工して、駅の中心を計算しています。</li>
-<li>画像は出典・権利者・ライセンスを確認できたものだけを掲載します。AIで作った想像図を使う場合は、その旨を明記します。</li></ul></section>
+<li>画像は出典・権利者・ライセンスを確認できたものだけを掲載します。AIで作った想像図を使う場合は、その旨を明記します。</li>
+<li>トップページの絵は、AIで作った想像の風景です。実在の駅・電車・城を描いたものではありません。</li>
+<li>トップページの勢力図の海岸線：<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン）</li>
+<li>トップページの見出しの文字：Noto Serif JP（SIL Open Font License 1.1）</li></ul></section>
 <section class="block"><h2>プライバシー</h2><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></section>`;
   return { path: "about.html", html: layout(ctx, { path: "about.html", title: "このサイトについて・編集方針", description: "ぶらり沿線戦国史の目的と編集方針。記事の作り方、生成AIの使い方、出典の選び方、地図とデータの利用条件を説明します。", body, breadcrumbs: [[null, "このサイトについて"]] }) };
 }
