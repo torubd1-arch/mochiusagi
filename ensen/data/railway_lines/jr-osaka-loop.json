@@ -30,5 +30,6 @@
     "station:jr-noda",
     "station:jr-fukushima"
   ],
+  "loop": true,
   "data_source": "JR西日本 大阪環状線の駅順（大阪から外回り：天満→…→福島）"
 }

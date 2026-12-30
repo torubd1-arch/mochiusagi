@@ -48,13 +48,48 @@ function searchIndex(model) {
   return items;
 }
 
+// 路線図のデータ。駅の位置を平面に直し、支線の手前で線を切る
+export function routeMapData(model) {
+  const lines = model.list("railway_lines");
+  const refs = [...new Set(lines.flatMap((l) => l.stations))].filter((r) => model.get(r));
+  const at = new Map(refs.map((r, i) => [r, i]));
+  const sts = refs.map((r) => model.get(r));
+  const west = Math.min(...sts.map((s) => s.lng)), north = Math.max(...sts.map((s) => s.lat));
+  const round = (n) => Math.round(n * 10) / 10;
+  return {
+    stations: sts.map((s, i) => {
+      const a = model.articleOf(refs[i]);
+      return {
+        id: s.id, n: s.name, k: normalize(s.kana), a: s.prefecture, d: model.stationResearched(refs[i]) ? 1 : 0,
+        c: (a && a.catchcopy) || "", x: round((s.lng - west) * 820), y: round((north - s.lat) * 1000),
+        l: lines.flatMap((l, n) => (l.stations.includes(refs[i]) ? [n] : [])),
+      };
+    }),
+    lines: lines.map((l) => {
+      const paths = [[]];
+      let joins = null;
+      const close = () => { if (joins) paths.at(-1).push(joins); };
+      for (const r of l.stations) {
+        const b = (l.branches || []).find((x) => x.start === r);
+        if (b) { close(); paths.push([]); joins = b.joins; }
+        paths.at(-1).push(r);
+      }
+      close();
+      if (l.loop) paths[0].push(l.stations[0]);
+      return { id: l.id, n: l.name, co: l.company, c: l.color || "#9b2226", ...(l.loop && { loop: 1 }), paths: paths.map((p) => p.filter((r) => at.has(r)).map((r) => at.get(r))) };
+    }),
+  };
+}
+
 function mapData(model) {
   const lineOf = (s) => s.lines;
   return {
     years: model.db.meta.map_years || [1467, 1500, 1550, 1560, 1570, 1580, 1590, 1600, 1615],
     stations: model.list("stations").map((s) => ({ id: s.id, name: s.name, lat: s.lat, lng: s.lng, url: pathOf("station:" + s.id), lines: lineOf(s), done: model.stationResearched("station:" + s.id) })),
     castles: model.list("castles").map((c) => ({ id: c.id, name: c.name, lat: c.lat, lng: c.lng, url: pathOf("castle:" + c.id), type: c.castle_type,
-      holders: (c.lords || []).filter((l) => l.faction && Number.isInteger(l.from)).map((l) => ({ faction: l.faction.replace(/^faction:/, ""), from: l.from, to: l.to ?? l.from, name: l.name || (model.get(l.warlord || "")?.name) || "" })) })),
+      holders: (c.lords || []).filter((l) => Number.isInteger(l.from)).map((l) => ({ faction: (l.faction || "").replace(/^faction:/, ""), from: l.from, to: l.to ?? l.from, name: l.name || (model.get(l.warlord || "")?.name) || "" })),
+      lords: (c.lords || []).map((l) => [l.name || model.get(l.warlord || "")?.name, l.period].filter(Boolean).join("　")) })),
+    events: model.list("historical_events").map((e) => ({ y: e.year, d: e.date_text, t: e.title, u: pathOf((e.refs || []).find((r) => /^(castle|spot|battle|warlord|station):/.test(r) && model.get(r)) || "") || "" })),
     spots: model.list("historical_spots").map((s) => ({ id: s.id, name: s.name, lat: s.lat, lng: s.lng, url: pathOf("spot:" + s.id), kind: s.kind })),
     factions: model.list("factions").map((f) => ({ id: f.id, name: f.name, color: f.color, description: f.description || "" })),
     territories: model.list("territories").map((t) => ({ id: t.id, faction: t.faction.replace(/^faction:/, ""), year: t.year, certainty: t.certainty, label: t.label || "", geometry: t.geometry,
@@ -91,7 +126,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   if (cloudflare) db.meta.site = { ...db.meta.site, host_name: "Cloudflare Pages（Cloudflare, Inc.）" };
   const model = buildModel(db, { preview });
   const pages = [
-    P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), ...P.pagesLine(model),
+    P.pageIndex(model), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), P.pageRouteMap(model), ...P.pagesLine(model),
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
     ...P.pageFeatures(model), ...P.pagesFeature(model),
@@ -112,6 +147,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   };
   json("search-index.json", searchIndex(model));
   json("map.json", mapData(model));
+  json("route-map.json", routeMapData(model));
   json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: f.body.replace(/\{\{[a-z_]+:[a-z0-9-]+\|([^}]*)\}\}/g, "$1").replace(/\{\{[^}]*\}\}/g, ""), url: `facts.html#fact-${f.id}` })));
 
   // サイトマップ（公開版だけ）

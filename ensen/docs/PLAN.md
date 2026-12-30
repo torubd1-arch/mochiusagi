@@ -27,7 +27,7 @@
 
 ```
 ensen/
-  data/            歴史データ（1件1ファイル）と meta/（都道府県・公開URL・勢力図の年代）
+  data/            歴史データ（1件1ファイル）と meta/（都道府県・公開URL・勢力図の年の範囲）
   scripts/         build / validate / status / new / approve / import-stations / check-links / serve
     lib/           data（読み込み）schema（定義）validate（検証）model（関係の計算）html（部品）pages（各ページ）build（全体）
   assets/          css / js / img / vendor（Leaflet）

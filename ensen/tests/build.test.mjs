@@ -156,3 +156,16 @@ test("approve：条件を満たさない項目は公開にならず元にもど�
   execFileSync("node", [path.join(ROOT, "scripts/approve.mjs"), "warlord:mihon-jiro", "--by", "テスト", "--data", d], { stdio: "pipe" });
   assert.equal(JSON.parse(fs.readFileSync(path.join(d, "warlords/mihon-jiro.json"), "utf8")).status, "published");
 });
+
+test("路線図：全駅が線につながり、支線は枝分かれする駅に結ばれる", () => {
+  const dir = out();
+  buildSite({ root: ROOT, dataDir: path.join(ROOT, "data"), outDir: dir, quiet: true });
+  const d = JSON.parse(read(dir, "data/route-map.json"));
+  const used = new Set(d.lines.flatMap((l) => l.paths.flat()));
+  assert.equal(used.size, d.stations.length);
+  const dist = (a, b) => Math.hypot(d.stations[a].x - d.stations[b].x, d.stations[a].y - d.stations[b].y) / 9; // 約km
+  for (const l of d.lines) for (const p of l.paths) for (let i = 1; i < p.length; i++) assert.ok(dist(p[i - 1], p[i]) < 12, `${l.n}: ${d.stations[p[i - 1]].n}〜${d.stations[p[i]].n} が離れすぎ（支線は branches に書く）`);
+  const hanwa = d.lines.find((l) => l.id === "jr-hanwa");
+  assert.deepEqual(hanwa.paths[1].map((i) => d.stations[i].n), ["東羽衣", "鳳"]);
+  assert.ok(read(dir, "index.html").includes("route-map.html") && read(dir, "line/jr-kishin.html").includes("route-map.html?line=jr-kishin"));
+});

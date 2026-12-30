@@ -32,7 +32,7 @@
 | 種類（フォルダ） | 内容 | 主な項目 |
 |---|---|---|
 | `stations` | 鉄道駅（会社ごとの駅） | name, kana, lines[], prefecture, municipality, lat, lng, coord_source, old_province?, old_district?, catchcopy?, featured? |
-| `railway_lines` | 鉄道路線 | name, company, company_id, color?, prefectures[], stations[]（駅順）, data_source |
+| `railway_lines` | 鉄道路線 | name, company, company_id, color?, prefectures[], stations[]（駅順。支線は後ろに続けて並べる）, branches?[{start=支線の最初の駅, joins=支線の最後の駅がつながる駅}]（路線図の線に使う）, loop?（環状線）, data_source |
 | `warlords` | 武将 | name, kana, aliases[], born, died, birthplace, factions[], lords[], titles[], residences[], career[], personality[], achievements[], footsteps[], portrait?, sources[] |
 | `castles` | 城・城跡 | name, kana, aliases[], address, lat, lng, castle_type, built, builder, abandoned, lords[], role[], current_state, remains, remains_exist, images[], sources[] |
 | `battles` | 合戦 | name, kana, aliases[], start, end, place, sides[{name, commanders[]}], background[], course[], result[], aftermath[], sources[] |
@@ -47,7 +47,7 @@
 | `relations` | データ間の関係 | edges[{from, to, type, note?, certainty?, sources[]}] |
 | `sources` | 史料・出典 | title, author, publisher, url, kind, priority（A/B/C）, accessed, checked, closed_on・closed_url（確認後に公開が終わった資料。リンクを外して「ネットでの公開は終了」と出す） |
 | `images` | 画像 | file, caption, rights_holder, license, source_url, ai_generated |
-| `meta/` | 設定 | prefectures.json（都道府県と旧国）, site.json（公開URL）, map_years.json（勢力図の年代） |
+| `meta/` | 設定 | prefectures.json（都道府県と旧国）, site.json（公開URL）, map_years.json（勢力図の年。いちばん古い年と新しい年が範囲になる） |
 
 ### 武将の足跡（warlords.footsteps）
 
@@ -65,7 +65,7 @@
 { "warlord": "warlord:...", "name": "（武将データが無い場合の名前）", "faction": "faction:...", "from": 1574, "to": 1579, "period": "天正2〜7年", "sources": [...] }
 ```
 
-`faction` と `from`/`to` があると、勢力図でその年の城の色になります。
+`from`/`to` があると、勢力図にその年の城主として出ます。`faction` があればその勢力の色、なければ「そのほかの城主」の色です。
 
 ### 関係の種類（relations.edges.type）
 

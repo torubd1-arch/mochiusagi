@@ -257,12 +257,8 @@ button { font: inherit; }
 .map-box.big { height: 62vh; min-height: 360px; }
 .map-fallback { padding: 16px; color: var(--ink-2); font-size: .9rem; }
 .map-credit { font-size: .75rem; color: var(--ink-2); text-align: right; margin: 0 0 8px; }
-.year-switch { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 8px; scrollbar-width: none; }
-.year-switch button { flex-shrink: 0; padding: 8px 12px; min-height: 40px; border: 1px solid var(--ink); background: var(--card); border-radius: 4px; cursor: pointer; font-family: var(--serif); font-weight: 700; }
-.year-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 .map-layers { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .9rem; margin-bottom: 4px; }
 .map-layers label { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; }
-.year-info { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; margin-top: 10px; font-size: .92rem; }
 .legend-rules { padding-left: 1.2em; font-size: .9rem; }
 .sw { display: inline-block; width: 22px; height: 12px; margin-right: 6px; vertical-align: middle; border: 2px solid var(--red); background: rgba(155, 34, 38, .35); }
 .sw.dashed { border-style: dashed; background: rgba(155, 34, 38, .12); }
@@ -316,3 +312,55 @@ mark { background: #ffe39a; color: inherit; padding: 0 1px; }
 .stops h3 { margin: 0 0 4px; }
 .stops p { margin: 0 0 8px; }
 .stop-no { width: 32px; height: 32px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 700; }
+
+/* ===== 路線図 ===== */
+.rm-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.rm-search { position: relative; display: flex; flex: 3 1 0; min-width: 0; }
+.rm-search input { flex: 1; min-width: 0; font-size: 16px; padding: 8px 10px; border: 1px solid var(--ink); border-radius: 4px 0 0 4px; background: #fff; color: var(--ink); }
+.rm-search button { min-height: 44px; }
+.rm-search > button { padding: 0 14px; border: 0; background: var(--red); color: #fff; border-radius: 0 4px 4px 0; font-weight: 700; cursor: pointer; }
+#rm-list { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; margin: 0; padding: 0; list-style: none; background: #fff; box-shadow: 0 4px 14px rgba(43, 38, 34, .25); }
+#rm-list li.note { padding: 10px; }
+#rm-list button { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; text-align: left; padding: 8px 10px; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--ink); cursor: pointer; }
+#rm-list span { font-size: .78rem; color: var(--ink-2); }
+#rm-line { flex: 2 1 0; min-width: 0; min-height: 44px; font-size: 16px; padding: 0 8px; border: 1px solid var(--ink); border-radius: 4px; background: #fff; color: var(--ink); }
+.rm-areas { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; }
+.rm-areas button, .map-factions button { flex: none; min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 20px; background: var(--card); color: var(--ink); cursor: pointer; }
+.rm-box { height: 60vh; min-height: 340px; background: var(--card); }
+.rm-box canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.rm-zoom { position: absolute; right: 8px; top: 8px; display: grid; gap: 6px; }
+.rm-zoom button { width: 44px; height: 44px; font-size: 1.3rem; line-height: 1; border: 1px solid var(--ink); border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; }
+.rm-legend { font-size: .85rem; margin: 6px 0; }
+.rm-legend span { display: inline-block; width: 12px; height: 12px; margin-right: 5px; border: 2px solid var(--ink); border-radius: 50%; vertical-align: -1px; }
+.rm-legend .d1 { background: var(--red); }
+.rm-legend .d0 { background: var(--card); }
+.map-stage { position: relative; }
+.rm-panel { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 900; max-width: 420px; max-height: 60%; overflow-y: auto; padding: 10px 14px; background: var(--card); border: 1px solid var(--ink); border-radius: 8px; box-shadow: 0 4px 14px rgba(43, 38, 34, .25); }
+.rm-panel:empty { display: none; }
+.rm-close { float: right; width: 44px; height: 44px; margin: -8px -12px 0 4px; border: 0; background: none; color: var(--ink); font-size: 1.4rem; cursor: pointer; }
+.rm-panel p { margin: 0 0 8px; }
+.rm-panel > :last-child { margin-bottom: 0; }
+.rm-name { font-family: var(--serif); font-size: 1.2rem; font-weight: 700; }
+.rm-name .badge { margin-left: 8px; }
+.rm-lines { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .9rem; }
+.rm-lines a { padding-left: 8px; border-left: 6px solid var(--lc); }
+.rm-all { margin-top: 12px; }
+.rm-all summary { cursor: pointer; min-height: 44px; }
+.rm-areas button[aria-pressed="true"], .map-factions button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+/* ===== 勢力図 ===== */
+.map-year-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.map-year-row button { flex: none; width: 44px; height: 44px; border: 1px solid var(--ink); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
+.map-year-row output { flex: none; min-width: 5.2em; text-align: center; font-family: var(--serif); font-size: 1.35rem; font-weight: 700; }
+.map-year-row input { flex: 1; min-width: 0; height: 44px; accent-color: var(--red); }
+.map-factions { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; min-height: 44px; }
+.map-factions .sw { display: inline-block; border: 0; width: 14px; height: 14px; margin-right: 6px; border-radius: 50%; vertical-align: -2px; }
+.fm { display: grid; place-items: center; width: 28px; height: 28px; border: 2px solid #fff; border-radius: 50%; color: #fff; font: 700 14px/1 var(--sans); box-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
+.fm.is-small { width: 20px; height: 20px; margin: 4px; border-width: 1px; font-size: 11px; }
+.fm.is-picked { outline: 3px solid var(--gold); }
+.fm-none { width: 12px; height: 12px; margin: 8px; background: #8a8478; }
+.leaflet-tooltip.fm-name { padding: 0 4px; border: 0; background: rgba(255, 250, 240, .88); box-shadow: none; color: var(--ink); font: 700 13px/18px var(--sans); }
+.leaflet-tooltip.fm-name::before { display: none; }
+.map-go { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+.map-stage details { margin-bottom: 8px; }
+.map-stage summary { cursor: pointer; }
+.map-stage details ul { margin: 4px 0; padding-left: 1.3em; font-size: .9rem; }
