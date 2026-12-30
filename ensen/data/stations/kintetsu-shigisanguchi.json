@@ -1,0 +1,17 @@
+{
+  "id": "kintetsu-shigisanguchi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "信貴山口",
+  "kana": "しぎさんぐち",
+  "lines": [
+    "line:kintetsu-shigi"
+  ],
+  "prefecture": "大阪府",
+  "municipality": "八尾市",
+  "lat": 34.620103,
+  "lng": 135.642357,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "河内国",
+  "catchcopy": "ケーブルカーの上に、信貴山城の出城"
+}

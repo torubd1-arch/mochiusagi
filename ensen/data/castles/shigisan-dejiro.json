@@ -1,0 +1,38 @@
+{
+  "id": "shigisan-dejiro",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "信貴山城の出城跡（高安山）",
+  "kana": "しぎさんじょうのでじろあと",
+  "address": "大阪府八尾市（高安山）",
+  "lat": 34.61693,
+  "lng": 135.657542,
+  "castle_type": "山城",
+  "remains": "発掘で建物や土器などが見つかっている",
+  "remains_exist": "不明",
+  "role": [
+    {
+      "p": "高安山は標高488m。西に大阪平野、東に大和平野を見わたせ、昔から河内と大和を結ぶ大事な場所だった。",
+      "sources": [
+        {
+          "source": "yao-takayasuyama-map"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代、東の信貴山城を支える出城があったと考えられている。建物や土器などが見つかっている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "yao-takayasuyama-map"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は高安山の山頂（国土地理院の地名検索）で、出城跡の位置ではない。だれがいつ築いたかは、読めた資料に書かれていない。飛鳥時代の高安城とは別のもの。",
+  "sources": [
+    {
+      "source": "yao-takayasuyama-map"
+    }
+  ]
+}
