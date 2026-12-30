@@ -1,7 +1,7 @@
 {
   "id": "kyokoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "教興寺の戦い",
   "kana": "きょうこうじのたたかい",
   "start": "永禄5年（1562）5月20日",
@@ -29,6 +29,12 @@
       "p": "3月の久米田の戦いで三好実休を討ち取った畠山高政は、高屋城を取り返し、三好長慶のいる飯盛城を囲んだ。",
       "sources": [
         {
+          "source": "daito-iimori-2021"
+        },
+        {
+          "source": "kishiwada-m100-tatakai"
+        },
+        {
           "source": "wp-kyokoji-battle"
         }
       ]
@@ -38,6 +44,9 @@
     {
       "p": "三好方は阿波や摂津の兵を集めて反撃に出た。畠山方の陣で火が上がると、長慶の軍も飯盛城から出て挟み撃ちにした。湯川直光が討ち死にし、紀州勢は総崩れになった。",
       "sources": [
+        {
+          "source": "shijonawate-iimori-yasumi"
+        },
         {
           "source": "wp-kyokoji-battle"
         }
@@ -71,6 +80,16 @@
     },
     {
       "source": "yao-kyokoji"
+    },
+    {
+      "source": "kishiwada-m100-tatakai"
+    },
+    {
+      "source": "daito-iimori-2021"
+    },
+    {
+      "source": "shijonawate-iimori-yasumi"
     }
-  ]
+  ],
+  "notes": "久米田で実休が討たれたことは岸和田市、飯盛城の籠城は大東市、畠山方の敗北は四條畷市の資料で確かめた。戦いのくわしい経過の出典は Wikipedia だけ。"
 }

@@ -1,7 +1,7 @@
 {
   "id": "jr-yamatokoizumi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-yamatokoizumi",
   "catchcopy": "筒井順慶のふるさとと、片桐家の城",
   "body": [
@@ -45,6 +45,9 @@
       "h": "茶人大名の城",
       "p": "駅の北西には{{castle:koizumi}}がありました。{{warlord:katagiri-katsumoto}}の弟、貞隆が入り、小泉藩として明治まで続きます。2代藩主の貞昌は、茶道の石州流を開いた人です。",
       "sources": [
+        {
+          "source": "koriyama-koizumi"
+        },
         {
           "source": "wp-koizumi-jo"
         }

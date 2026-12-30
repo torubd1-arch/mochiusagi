@@ -11,6 +11,9 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "pref-nara-hisahide-haka"
+        },
+        {
           "source": "wp-matsunaga-hisahide"
         },
         {

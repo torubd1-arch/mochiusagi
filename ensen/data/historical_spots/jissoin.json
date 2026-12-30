@@ -1,7 +1,7 @@
 {
   "id": "jissoin",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "実相院",
   "kana": "じっそういん",
   "kind": "寺院",
@@ -10,12 +10,16 @@
   "lng": 135.781483,
   "background": [
     {
-      "p": "もとは京都の町なかにあったが、文明6年（1474）、{{battle:onin-no-ran}}をのがれて岩倉へ移った。",
+      "p": "もとは京都の町なかにあったが、{{battle:onin-no-ran}}のころ、岩倉へ移った。文明6年（1474）とも、文正2年（1467）ごろともいわれる。",
       "sources": [
+        {
+          "source": "omu-iwakura"
+        },
         {
           "source": "wp-jissoin"
         }
-      ]
+      ],
+      "certainty": "theory"
     },
     {
       "p": "寛永年間（1624〜1644）、{{warlord:ashikaga-yoshiaki}}の孫にあたる義尊が寺に入った。",
@@ -34,6 +38,10 @@
     },
     {
       "source": "kyoto-kanko-jissoin"
+    },
+    {
+      "source": "omu-iwakura"
     }
-  ]
+  ],
+  "notes": "岩倉へ移った年は、大阪府立大学の論文が文正2年（1467）ごろ、Wikipedia が文明6年（1474）とする。"
 }

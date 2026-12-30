@@ -1,7 +1,7 @@
 {
   "id": "natsuka-masaie",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "長束正家",
   "kana": "なつかまさいえ",
   "born": "永禄5年（1562）",
@@ -30,6 +30,12 @@
       "p": "慶長5年（1600）の関ヶ原の戦いでは西軍につき、南宮山に陣を置いたが戦えずに敗走した。水口の城へもどったところを東軍に囲まれ、城を出て自害した。",
       "sources": [
         {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "koka-minakuchi-leaflet"
+        },
+        {
           "source": "wp-natsuka-masaie"
         },
         {
@@ -47,6 +53,9 @@
     },
     {
       "source": "wp-mizukuchi-okayama"
+    },
+    {
+      "source": "koka-minakuchi-leaflet"
     }
   ]
 }

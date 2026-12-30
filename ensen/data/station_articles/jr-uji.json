@@ -52,6 +52,9 @@
       "p": "宇治のお茶は、天下人にも愛されました。天正2年（1574）には信長が茶摘みを見物し、{{warlord:toyotomi-hideyoshi}}はほかの土地の人が「宇治茶」と名乗って売ることを禁じています。",
       "sources": [
         {
+          "source": "kyoto-ujicha-rekishi"
+        },
+        {
           "source": "wp-ujicha"
         }
       ]

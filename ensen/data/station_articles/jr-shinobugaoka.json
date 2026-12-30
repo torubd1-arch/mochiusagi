@@ -1,7 +1,7 @@
 {
   "id": "jr-shinobugaoka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-shinobugaoka",
   "catchcopy": "将軍秀忠が陣を置いた、キリシタンの丘",
   "body": [
@@ -22,6 +22,9 @@
       "h": "信仰の拠点",
       "p": "城主の結城氏はキリシタンで、岡山は、三箇や砂とならぶ河内のキリシタンの拠点になりました。",
       "sources": [
+        {
+          "source": "crd-sanga"
+        },
         {
           "source": "wp-shinobugaoka-jinja"
         },

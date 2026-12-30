@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-sakurai",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-sakurai",
   "catchcopy": "豊臣秀長がおそれた鎌足のたたり",
   "body": [
@@ -9,6 +9,9 @@
       "h": "僧兵のいた山",
       "p": "桜井の駅から南へ5kmほど山に入ると、藤原鎌足をまつる{{spot:tanzan-jinja}}があります。昔は妙楽寺という寺で、多くの僧兵をかかえていました。",
       "sources": [
+        {
+          "source": "nara-hidenaga-11"
+        },
         {
           "source": "wp-tanzan-jinja"
         }
@@ -19,6 +22,12 @@
       "p": "天正13年（1585）、{{warlord:toyotomi-hidenaga}}が大和に入るとき、寺は武器を差し出すよう命じられます。さらに寺そのものを{{castle:koriyama}}の城下へ移すことになり、天正16年（1588）には、秀長の病が治るようにと鎌足の像も運ばれました。",
       "sources": [
         {
+          "source": "koriyama-jo-hozon"
+        },
+        {
+          "source": "aij-tanzan"
+        },
+        {
           "source": "wp-tanzan-jinja"
         }
       ]
@@ -27,6 +36,12 @@
       "h": "山へ帰った像",
       "p": "ところが秀長の体調はさらに悪くなり、郡山城の中が音を立てて揺れるなど、不思議なことが続いたといいます。鎌足のたたりだとおそれられ、天正18年（1590）の12月に像は山へ戻されました。秀長が亡くなったのは、その翌月です。",
       "sources": [
+        {
+          "source": "aij-tanzan"
+        },
+        {
+          "source": "nara-hidenaga-11"
+        },
         {
           "source": "wp-tanzan-jinja"
         },

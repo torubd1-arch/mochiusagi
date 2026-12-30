@@ -1,7 +1,7 @@
 {
   "id": "ohmi-taga-taisha-mae",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-taga-taisha-mae",
   "catchcopy": "秀吉が母の長生きを願った社",
   "body": [
@@ -11,18 +11,28 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "taga-taisha-about"
+        },
+        {
           "source": "wp-taga-taisha"
         }
       ]
     },
     {
       "h": "太閤橋の年",
-      "p": "境内の「太閤橋」は、秀吉の名でよばれていますが、寛永15年（1638）につくられたものです。",
+      "p": "境内の「太閤橋」は、神社では、秀吉がおさめた米をもとにつくられたと伝えています。いっぽう、神社の大改修が終わった寛永15年（1638）につくられたともいわれます。",
       "sources": [
+        {
+          "source": "taga-bunkazai"
+        },
+        {
+          "source": "taga-taisha-about"
+        },
         {
           "source": "wp-taga-taisha"
         }
-      ]
+      ],
+      "certainty": "theory"
     },
     {
       "h": "二度焼かれた敏満寺",

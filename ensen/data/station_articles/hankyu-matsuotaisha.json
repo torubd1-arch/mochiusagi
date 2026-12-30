@@ -1,7 +1,7 @@
 {
   "id": "hankyu-matsuotaisha",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-matsuotaisha",
   "catchcopy": "秀吉が守った、松尾の社の土地",
   "body": [
@@ -27,6 +27,9 @@
       "h": "山の上の城",
       "p": "駅の北西の嵐山の頂には、{{castle:arashiyama}}がありました。永正4年（1507）ごろ、香西元長が立てこもる準備をした城です。",
       "sources": [
+        {
+          "source": "koka-joukaku-forum"
+        },
         {
           "source": "wp-arashiyama-jo"
         }

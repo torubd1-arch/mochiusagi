@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-ikoma",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-ikoma",
   "catchcopy": "茶筅の里を治めた鷹山氏",
   "body": [
@@ -10,18 +10,28 @@
       "p": "生駒市の北、高山は茶筅づくりで知られる里です。戦国時代、ここには鷹山氏という武士がいて、山城を構えていました。",
       "sources": [
         {
+          "source": "ikoma-takayama"
+        },
+        {
           "source": "wp-takayama-shi"
         }
       ]
     },
     {
       "h": "国境で生きる",
-      "p": "鷹山氏は、応仁の乱では{{warlord:hatakeyama-yoshinari}}の側につき、のちには細川氏や畠山氏のもとで河内や南山城にも手を広げます。しかし天文22年（1553）、当主の弘頼が畠山家の争いのなかで自害しました。",
+      "p": "鷹山氏は、応仁の乱では{{warlord:hatakeyama-yoshinari}}の側につき、のちには細川氏や畠山氏のもとで河内や南山城にも手を広げます。しかし天文22年（1553）、当主の弘頼が畠山家の争いのなかで命を落とします。自害したとも、高屋城で謀殺されたともいわれます。",
       "sources": [
+        {
+          "source": "daito-iimori-2021"
+        },
+        {
+          "source": "ikoma-takayama"
+        },
         {
           "source": "wp-takayama-shi"
         }
-      ]
+      ],
+      "certainty": "theory"
     },
     {
       "h": "松永久秀の侵攻",

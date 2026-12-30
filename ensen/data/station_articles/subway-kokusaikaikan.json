@@ -1,21 +1,25 @@
 {
   "id": "subway-kokusaikaikan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:subway-kokusaikaikan",
   "catchcopy": "応仁の乱をのがれた寺と、信長に追われた領主",
   "body": [
     {
       "h": "岩倉へのがれた寺",
-      "p": "駅の北の岩倉には、{{battle:onin-no-ran}}の火をのがれて、京都の町なかから寺が移ってきました。{{spot:jissoin}}もその一つで、文明6年（1474）に移っています。",
+      "p": "駅の北の岩倉には、{{battle:onin-no-ran}}の火をのがれて、京都の町なかから寺が移ってきました。{{spot:jissoin}}もその一つで、文明6年（1474）とも、文正2年（1467）ごろともいわれます。",
       "sources": [
+        {
+          "source": "omu-iwakura"
+        },
         {
           "source": "wp-jissoin"
         },
         {
           "source": "wp-iwakura-kyoto"
         }
-      ]
+      ],
+      "certainty": "theory"
     },
     {
       "h": "焼けた神社",

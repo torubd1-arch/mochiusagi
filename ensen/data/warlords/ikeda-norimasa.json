@@ -1,7 +1,7 @@
 {
   "id": "ikeda-norimasa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "池田教正",
   "kana": "いけだのりまさ",
   "aliases": [
@@ -26,6 +26,12 @@
     {
       "p": "天正元年（1573）に織田軍を若江城へ引き入れ、その後は野間康久・多羅尾綱知と城を預かって「若江三人衆」と呼ばれた。若江と八尾に教会を建てた。",
       "sources": [
+        {
+          "source": "crd-sanga"
+        },
+        {
+          "source": "hiroshima-miyoshi"
+        },
         {
           "source": "wp-ikeda-norimasa"
         }
@@ -55,6 +61,12 @@
     },
     {
       "source": "pref-osaka-miyoshi"
+    },
+    {
+      "source": "hiroshima-miyoshi"
+    },
+    {
+      "source": "crd-sanga"
     }
   ]
 }

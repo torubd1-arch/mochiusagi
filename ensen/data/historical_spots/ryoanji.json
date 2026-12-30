@@ -1,7 +1,7 @@
 {
   "id": "ryoanji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "龍安寺",
   "kana": "りょうあんじ",
   "kind": "寺院",
@@ -32,6 +32,9 @@
       "p": "いまの方丈は、織田信長の弟の信包が慶長11年（1606）に建てた塔頭の建物を移したもの。",
       "sources": [
         {
+          "source": "kyoto-ryoanji"
+        },
+        {
           "source": "wp-ryoanji"
         }
       ]
@@ -45,6 +48,10 @@
     },
     {
       "source": "kyoto-komafuda-ryoanji"
+    },
+    {
+      "source": "kyoto-ryoanji"
     }
-  ]
+  ],
+  "notes": "焼けた年は、Wikipedia が応仁2年、妙心寺の年表が応仁元年とする。いまの方丈は、京都市も慶長11年の西源院の建物を移したものとする。"
 }

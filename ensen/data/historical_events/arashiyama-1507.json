@@ -1,7 +1,7 @@
 {
   "id": "arashiyama-1507",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1507,
   "date_text": "永正4年（1507）",
   "title": "香西元長が嵐山城で籠城の準備をする",
@@ -11,6 +11,9 @@
     "castle:arashiyama"
   ],
   "sources": [
+    {
+      "source": "takamatsu-u-sanuki2"
+    },
     {
       "source": "wp-arashiyama-jo"
     }

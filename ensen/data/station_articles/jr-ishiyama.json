@@ -1,7 +1,7 @@
 {
   "id": "jr-ishiyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-ishiyama",
   "catchcopy": "瀬田の橋を落として、光秀を止めた山岡景隆",
   "body": [
@@ -19,8 +19,11 @@
     },
     {
       "h": "信長が架けた大橋",
-      "p": "天正3年（1575）、{{warlord:oda-nobunaga}}は瀬田城主の{{warlord:yamaoka-kagetaka}}らに命じ、両側に欄干のある長さ約324mの橋を架けさせました。『信長公記』は、旅人のためにもなる橋だと書いています。",
+      "p": "天正3年（1575）、{{warlord:oda-nobunaga}}は瀬田城主の{{warlord:yamaoka-kagetaka}}らに命じ、両側に欄干のある長さ180間（およそ324〜350m）の橋を架けさせました。『信長公記』は、旅人のためにもなる橋だと書いています。",
       "sources": [
+        {
+          "source": "otsu-kanko-seta"
+        },
         {
           "source": "wp-seta-karahashi"
         }
@@ -43,12 +46,16 @@
     },
     {
       "h": "いまの唐橋",
-      "p": "秀吉が架け直したとき、いまの場所に、大小2つの橋が並ぶ形になったとされます。",
+      "p": "いまの場所に、大小2つの橋が並ぶ形になったのは、秀吉が架け直したときとも、信長のときともいわれます。",
       "sources": [
+        {
+          "source": "mlit-seta"
+        },
         {
           "source": "wp-seta-karahashi"
         }
-      ]
+      ],
+      "certainty": "theory"
     }
   ],
   "reviewed_by": "サイト管理者",

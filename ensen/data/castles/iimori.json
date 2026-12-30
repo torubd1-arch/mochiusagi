@@ -93,6 +93,12 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "daito-iimori-2024"
+        },
+        {
+          "source": "shijonawate-iimori"
+        },
+        {
           "source": "wp-iimoriyama-jo"
         }
       ]
@@ -139,6 +145,9 @@
     },
     {
       "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "daito-iimori-2024"
     }
   ]
 }

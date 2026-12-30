@@ -1,7 +1,7 @@
 {
   "id": "ishiyama-kassen",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "石山合戦と本願寺の足あと",
   "lead": "織田信長と大坂の本願寺が足かけ11年にわたって争った石山合戦。始まりの野田城から、各地の寺内町、和睦のあと本願寺が移り住んだ町まで、駅から訪ねられる13か所でたどります。",
   "subject": "battle:ishiyama-kassen",
@@ -46,6 +46,9 @@
       "approx": true,
       "note": "戦いのきっかけになった城です。元亀元年（1570）、三好三人衆がここと福島に立てこもり、信長が大軍で攻めました。その最中の9月、東の本願寺が織田軍に攻めかかります。城の跡は残らず、町の中に石碑があります。",
       "sources": [
+        {
+          "source": "osaka-noda-jo"
+        },
         {
           "source": "wp-noda-jo"
         },
@@ -107,6 +110,9 @@
       "station": "station:kintetsu-wakaeiwata",
       "note": "天王寺砦があぶないと聞いた信長が、京都から100騎ほどで駆けつけた城です。ここで兵を集め、2日後に砦の救援に向かいました。城は町の下に埋まり、地上に跡は残っていません。",
       "sources": [
+        {
+          "source": "crd-tennoji-kassen"
+        },
         {
           "source": "wp-tennoji-1576"
         },
@@ -249,6 +255,9 @@
       "p": "天正4年（1576）、本願寺は毛利氏と結び、また兵を挙げました。織田軍は本願寺を囲み、5月3日に木津を攻めますが、逆に押し返されて大将の塙直政（原田直政）が討ち死にします。天王寺砦に残った{{warlord:akechi-mitsuhide}}たちも囲まれました。",
       "sources": [
         {
+          "source": "nara-shishi-kinsei"
+        },
+        {
           "source": "wp-ishiyama-kassen"
         },
         {
@@ -259,6 +268,9 @@
     {
       "p": "5月7日、信長は3,000ほどの兵で1万5,000の本願寺勢に攻めかかり、砦の味方を救い出しました。信長はこのとき、足に鉄砲の傷を負ったといいます。このあと本願寺は城にこもり、信長は{{warlord:sakuma-nobumori}}に囲みを任せました。",
       "sources": [
+        {
+          "source": "crd-tennoji-kassen"
+        },
         {
           "source": "wp-tennoji-1576"
         },

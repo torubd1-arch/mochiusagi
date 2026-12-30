@@ -34,6 +34,9 @@
       "p": "二上山の城にいた長政は、高屋城から出た軍と戦い、北へ移りながらぶつかります。そこへ{{warlord:miyoshi-masanaga}}らの三好軍が横から攻めかかり、長政の軍は崩れました。",
       "sources": [
         {
+          "source": "daito-kizawa-koen"
+        },
+        {
           "source": "wp-taiheiji-battle"
         }
       ]
@@ -42,6 +45,9 @@
       "h": "三好長慶の時代へ",
       "p": "この戦いには若い{{warlord:miyoshi-nagayoshi}}も加わっていました。父の元長を死に追いやった一人を倒し、長慶は力を伸ばしていきます。",
       "sources": [
+        {
+          "source": "daito-kizawa-koen"
+        },
         {
           "source": "wp-taiheiji-battle"
         },

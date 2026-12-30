@@ -1,7 +1,7 @@
 {
   "id": "fujiidera-tera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "葛井寺",
   "kana": "ふじいでら",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "西国三十三所の札所。明応2年（1493）、畠山氏の争いで多くの建物が焼けた。",
       "sources": [
+        {
+          "source": "fujiidera-kannon"
+        },
         {
           "source": "wp-fujiidera-temple"
         }

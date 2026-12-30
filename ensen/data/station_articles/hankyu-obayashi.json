@@ -1,7 +1,7 @@
 {
   "id": "hankyu-obayashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-obayashi",
   "catchcopy": "村重の反乱で焼けた、武庫川ぞいの寺",
   "body": [
@@ -11,6 +11,9 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "takarazuka-nishinomiya-kaido"
+        },
+        {
           "source": "wp-heirinji-takarazuka"
         }
       ]
@@ -19,6 +22,12 @@
       "h": "巻きこまれた寺",
       "p": "天正6年（1578）、有岡城の{{warlord:araki-murashige}}が{{warlord:oda-nobunaga}}にそむくと、この寺も戦いに巻きこまれて焼けました。再興は江戸時代になってからです。",
       "sources": [
+        {
+          "source": "takarazuka-shakagatani"
+        },
+        {
+          "source": "takarazuka-nishinomiya-kaido"
+        },
         {
           "source": "wp-heirinji-takarazuka"
         }

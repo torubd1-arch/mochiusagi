@@ -1,7 +1,7 @@
 {
   "id": "onin-no-ran",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "応仁の乱を歩く",
   "lead": "京都の町を焼き、戦国時代の入り口になった11年の大乱。始まりの神社の森から、東軍と西軍の本拠、激戦の橋、焼けた寺、焼け残ったお堂、そして乱の終わりを告げた南の城まで、駅から訪ねられる17か所でたどります。",
   "subject": "battle:onin-no-ran",
@@ -159,6 +159,9 @@
       "station": "station:jr-hanazono",
       "note": "石庭で有名なこの寺は、東軍の大将の細川勝元が建てた寺でした。そのため西軍に攻められ、応仁2年（1468）に焼けました。",
       "sources": [
+        {
+          "source": "myoshinji-history"
+        },
         {
           "source": "wp-ryoanji"
         }

@@ -58,6 +58,12 @@
       "p": "9月14日、高次は説得を受け入れ、翌15日の朝に城を出た。関ヶ原で東西両軍がぶつかったのは、まさにその日だった。",
       "sources": [
         {
+          "source": "rekihaku-rekishi4"
+        },
+        {
+          "source": "miidera-takatsugu"
+        },
+        {
           "source": "wp-otsu-battle"
         },
         {
@@ -88,6 +94,12 @@
     },
     {
       "source": "rekihaku-note09"
+    },
+    {
+      "source": "miidera-takatsugu"
+    },
+    {
+      "source": "rekihaku-rekishi4"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "nankai-shiomibashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-shiomibashi",
   "catchcopy": "留守の砦を落とされた「橙武者」",
   "body": [
@@ -27,6 +27,9 @@
       "h": "名誉を取りもどす戦い",
       "p": "兼相は「橙武者」とあざけられました。半年後の{{battle:domyoji}}で、兼相は奮戦して討ち死にします。",
       "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
         {
           "source": "wp-bakurofuchi"
         },

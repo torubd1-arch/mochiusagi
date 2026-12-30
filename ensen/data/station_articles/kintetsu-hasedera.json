@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-hasedera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-hasedera",
   "catchcopy": "根来を追われた僧がたどり着いた寺",
   "body": [
@@ -9,6 +9,9 @@
       "h": "舞台の観音堂",
       "p": "駅の北、谷をはさんだ山の中腹に{{spot:hasedera-yamato}}があります。舞台造りの本堂で知られる観音の寺です。",
       "sources": [
+        {
+          "source": "nara-hidenaga-11"
+        },
         {
           "source": "wp-hasedera"
         }
@@ -18,6 +21,9 @@
       "h": "根来から長谷へ",
       "p": "天正13年（1585）、{{warlord:toyotomi-hideyoshi}}の紀州攻めで根来寺が焼かれました。追われた僧の専誉は、天正16年（1588）に長谷寺へ入ります。ここから真言宗豊山派が生まれました。",
       "sources": [
+        {
+          "source": "nara-hidenaga-11"
+        },
         {
           "source": "wp-hasedera"
         }

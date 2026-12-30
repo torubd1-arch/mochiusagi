@@ -1,7 +1,7 @@
 {
   "id": "ohmi-yokaichi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-yokaichi",
   "catchcopy": "六角氏、最後の城へ",
   "body": [
@@ -33,6 +33,9 @@
       "h": "大阪に残った名前",
       "p": "天正元年（1573）9月、鯰江城は{{warlord:shibata-katsuie}}らに攻められて落ちました。城の名は、城主の子が移り住んだという大阪の「鯰江」にも残っています。",
       "sources": [
+        {
+          "source": "shiga-guide2"
+        },
         {
           "source": "wp-namazue-jo"
         }

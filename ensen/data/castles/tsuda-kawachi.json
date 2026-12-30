@@ -1,7 +1,7 @@
 {
   "id": "tsuda-kawachi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "津田城",
   "kana": "つだじょう",
   "address": "大阪府枚方市津田（国見山）",
@@ -17,6 +17,9 @@
       "p": "河内・大和・山城の境に近い、標高286mの国見山にあった山城。土塁や平らな場所が残る。",
       "sources": [
         {
+          "source": "hirakata-tsuda"
+        },
+        {
           "source": "wp-tsudajo"
         }
       ]
@@ -24,6 +27,12 @@
     {
       "p": "永禄11年（1568）1月、三好三人衆の側から{{warlord:matsunaga-hisahide}}の側へ寝返ったと、奈良の僧の日記にある。同じ月に{{warlord:miyoshi-yoshitsugu}}が入った。",
       "sources": [
+        {
+          "source": "shijonawate-iimori-yasumi"
+        },
+        {
+          "source": "neyagawa-nenpyo"
+        },
         {
           "source": "wp-tsudajo"
         }
@@ -34,13 +43,25 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "hirakata-tsuda"
+        },
+        {
           "source": "wp-tsudajo"
         }
       ]
     }
   ],
-  "notes": "座標は Wikipedia の記事による。城主とされる津田氏は確かな史料で確認できないため、城主の欄には入れていない。",
+  "notes": "座標は Wikipedia の記事による。城主とされる津田氏は確かな史料で確認できないため、城主の欄には入れていない。場所と伝承、もとの史料を疑う説があることは枚方市の資料で確かめた。松永久秀の側についたことは寝屋川市の年表にあり、1月5日に津田主水が応じたとする。四條畷市の資料は、同じ年の11月に久秀が奪い返したとする。",
   "sources": [
+    {
+      "source": "shijonawate-iimori-yasumi"
+    },
+    {
+      "source": "neyagawa-nenpyo"
+    },
+    {
+      "source": "hirakata-tsuda"
+    },
     {
       "source": "wp-tsudajo"
     }

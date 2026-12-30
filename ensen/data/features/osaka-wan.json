@@ -1,7 +1,7 @@
 {
   "id": "osaka-wan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "大坂湾の戦い",
   "lead": "毛利の水軍が本願寺へ兵糧を運び、九鬼嘉隆が大砲をのせた大船で待ち受けた大坂湾。石山合戦から大坂冬の陣まで、海をめぐる戦いの舞台を、駅から12か所でたどります。",
   "intro": [
@@ -36,6 +36,9 @@
       "note": "大坂湾に近い、川と湿地に囲まれた城です。元亀元年（1570）、三好三人衆がここと福島に立てこもり、信長と戦いました（{{battle:noda-fukushima}}）。44年後の大坂冬の陣でも、このあたりに豊臣方の水軍がいました。",
       "sources": [
         {
+          "source": "osaka-noda-jo"
+        },
+        {
           "source": "wp-noda-jo"
         },
         {
@@ -66,6 +69,12 @@
       "approx": true,
       "note": "本願寺へ兵糧を運ぶ、海の入口です。天正4年（1576）は毛利方が勝ち、天正6年（1578）は九鬼嘉隆の大船が立ちはだかりました。大正駅のすぐそばを、いまも木津川が流れています。",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
+        {
+          "source": "wakayama-saika-guide"
+        },
         {
           "source": "wp-kizugawaguchi-1576"
         },
@@ -127,6 +136,9 @@
       "station": "station:hanshin-motomachi",
       "note": "信長にそむいた村重方の、最後の城です。天正8年（1580）7月に落ち、大坂湾の北の岸も織田方のものになりました。跡は花隈公園になっています。",
       "sources": [
+        {
+          "source": "itami-arioka-4"
+        },
         {
           "source": "wp-hanakuma-jo"
         }
@@ -211,6 +223,9 @@
       "p": "{{battle:kizugawaguchi-1576}}で毛利方が使ったのが、火薬の武器の焙烙火矢です。織田方の大船は焼かれ、真鍋氏など、和泉の海の武士が多く討ち死にしました。兵糧は、本願寺に届きます。",
       "sources": [
         {
+          "source": "wakayama-saika-guide"
+        },
+        {
           "source": "wp-kizugawaguchi-1576"
         },
         {
@@ -222,6 +237,9 @@
       "h": "九鬼嘉隆の大船",
       "p": "敗れた信長は、志摩の{{warlord:kuki-yoshitaka}}に大船6隻を造らせました。大砲を積み、伊勢から紀伊半島を回って大坂へ向かいます。途中で雑賀の船が囲みましたが、鉄砲を撃って寄せつけませんでした。",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
         {
           "source": "wp-kizugawaguchi-1578"
         }

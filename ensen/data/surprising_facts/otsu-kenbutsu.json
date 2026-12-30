@@ -1,7 +1,7 @@
 {
   "id": "otsu-kenbutsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "大津城の戦いは、弁当を持って見物する人がいた",
   "body": "関ヶ原の戦いの直前、{{battle:otsu-jo}}の大砲の音は京都まで届きました。弁当と水筒を持って見物に行く人までいたといいます。",
   "refs": [
@@ -11,6 +11,9 @@
   ],
   "certainty": "tradition",
   "sources": [
+    {
+      "source": "miidera-takatsugu"
+    },
     {
       "source": "wp-otsu-jo"
     }

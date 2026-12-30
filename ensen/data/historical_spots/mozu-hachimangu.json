@@ -1,7 +1,7 @@
 {
   "id": "mozu-hachimangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "百舌鳥八幡宮",
   "kana": "もずはちまんぐう",
   "kind": "神社",
@@ -13,14 +13,20 @@
       "p": "戦国時代の戦乱や大坂夏の陣で被害を受けた神社。このとき鐘が幕府軍に持ち去られ、今は滋賀県長浜市の寺にあるという。",
       "sources": [
         {
+          "source": "sakai-bonsho"
+        },
+        {
           "source": "wp-mozu-hachimangu"
         }
       ]
     }
   ],
   "visitable": true,
-  "notes": "座標は Wikipedia の記事による。戦国時代の記述の出典は Wikipedia だけ。",
+  "notes": "座標は Wikipedia の記事による。「万代八幡宮」の銘のある鐘が長浜市の勝福寺にあることは、堺市の梵鐘リストで確かめた。持ち去られたいきさつの出典は Wikipedia だけ。",
   "sources": [
+    {
+      "source": "sakai-bonsho"
+    },
     {
       "source": "wp-mozu-hachimangu"
     }

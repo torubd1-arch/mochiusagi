@@ -31,6 +31,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "kobe-chuoku-ayumi"
+        },
+        {
           "source": "wp-hanakuma-jo"
         }
       ]
@@ -50,6 +53,9 @@
       "p": "城主は荒木元清とも大河原具雅ともいわれ、資料によって異なる。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "kobe-chuoku-ayumi"
+        },
         {
           "source": "wp-hanakuma-jo"
         }
@@ -74,5 +80,5 @@
       "source": "itami-arioka-2"
     }
   ],
-  "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できず、Wikipedia（優先度C）のみ。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園） 2026-12-06：神戸市中央区『中央区のあゆみ』と神戸市立中央図書館「KOBEの本棚」第72号を出典に追加（本文は未変更）。"
+  "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できていない。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園） 2026-12-06：神戸市中央区『中央区のあゆみ』と神戸市立中央図書館「KOBEの本棚」第72号を出典に追加（本文は未変更）。落城の月は、伊丹市が天正8年7月、神戸市中央区が2月とする。築城は神戸市中央区が天正2年、または永禄11年とする。"
 }

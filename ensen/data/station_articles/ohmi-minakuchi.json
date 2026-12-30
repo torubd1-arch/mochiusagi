@@ -1,7 +1,7 @@
 {
   "id": "ohmi-minakuchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-minakuchi",
   "catchcopy": "豊臣の奉行たちが治めた山の城",
   "body": [
@@ -36,6 +36,12 @@
       "h": "帰ってきた正家",
       "p": "慶長5年（1600）、正家は関ヶ原の戦いで西軍につき、戦えないまま敗れます。水口の城へもどりましたが、東軍に囲まれ、城を出たあとに自害しました。",
       "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "koka-minakuchi-leaflet"
+        },
         {
           "source": "wp-natsuka-masaie"
         },

@@ -1,7 +1,7 @@
 {
   "id": "wakae",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "若江城",
   "kana": "わかえじょう",
   "address": "大阪府東大阪市若江南町・若江本町付近",
@@ -63,6 +63,9 @@
       "p": "同じ年の11月、織田方の佐久間信盛に攻められ、重臣が敵を引き入れて義継は自害した。その後は織田方の城となり、天正4年（1576）には信長が入って本願寺攻めの指揮をとった。",
       "sources": [
         {
+          "source": "hiroshima-miyoshi"
+        },
+        {
           "source": "wp-wakae-jo"
         },
         {
@@ -91,6 +94,10 @@
     },
     {
       "source": "wp-ikeda-norimasa"
+    },
+    {
+      "source": "hiroshima-miyoshi"
     }
-  ]
+  ],
+  "notes": "若江三人衆が信長についたことは、広島県立文書館の図録で確かめた。"
 }

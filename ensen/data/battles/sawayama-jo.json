@@ -52,6 +52,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "shiga-bunkazai-sawayama-2009"
+        },
+        {
           "source": "wp-sawayama-battle"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "id": "sanda",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三田城",
   "kana": "さんだじょう",
   "address": "兵庫県三田市屋敷町・天神",
@@ -95,6 +95,9 @@
       "p": "山崎氏、有馬氏、松平氏のあと、寛永10年（1633）に九鬼氏が入り、陣屋をかまえて明治まで治めた。",
       "sources": [
         {
+          "source": "toba-kuki-pdf"
+        },
+        {
           "source": "wp-sanda-jo"
         }
       ]
@@ -113,6 +116,9 @@
     },
     {
       "source": "wp-arima-toyouji"
+    },
+    {
+      "source": "toba-kuki-pdf"
     }
   ]
 }

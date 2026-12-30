@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-wakaeiwata",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-wakaeiwata",
   "catchcopy": "三好氏の本家が絶えた若江城",
   "body": [
@@ -33,6 +33,9 @@
       "h": "重臣の裏切り",
       "p": "その年の11月、{{warlord:sakuma-nobumori}}の軍が押し寄せます。重臣の{{warlord:ikeda-norimasa}}らが敵を城に引き入れ、義継は自害しました（{{battle:wakae-1573}}）。",
       "sources": [
+        {
+          "source": "hiroshima-miyoshi"
+        },
         {
           "source": "wp-wakae-jo"
         },

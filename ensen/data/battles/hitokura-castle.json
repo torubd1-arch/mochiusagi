@@ -64,6 +64,9 @@
       "p": "長政はこのあと晴元と対立を深め、翌年の太平寺の戦いで討ち死にする。",
       "sources": [
         {
+          "source": "kashiwara-setsumeiban"
+        },
+        {
           "source": "wp-shiokawa-kunimitsu"
         }
       ]
@@ -79,6 +82,9 @@
     },
     {
       "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "kashiwara-setsumeiban"
     }
   ]
 }

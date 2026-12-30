@@ -1,7 +1,7 @@
 {
   "id": "myoshinji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "妙心寺",
   "kana": "みょうしんじ",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "応仁の乱で応仁元年（1467）に焼け、文明9年（1477）に再興された禅寺。",
       "sources": [
+        {
+          "source": "myoshinji-history"
+        },
         {
           "source": "wp-myoshinji"
         }
@@ -53,6 +56,9 @@
     },
     {
       "source": "kyotonavi-akechi"
+    },
+    {
+      "source": "myoshinji-history"
     }
   ]
 }

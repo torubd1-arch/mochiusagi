@@ -1,7 +1,7 @@
 {
   "id": "susukida-kanesuke",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "薄田兼相",
   "kana": "すすきだかねすけ",
   "died": "慶長20年（1615）5月6日",
@@ -33,6 +33,9 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "osaka-info-sanada-course"
+        },
+        {
           "source": "wp-susukida-kanesuke"
         }
       ]
@@ -44,6 +47,9 @@
     },
     {
       "source": "kashiwara-tamate"
+    },
+    {
+      "source": "osaka-info-sanada-course"
     }
   ]
 }

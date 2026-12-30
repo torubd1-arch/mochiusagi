@@ -1,7 +1,7 @@
 {
   "id": "anrakujuin",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "安楽寿院",
   "kana": "あんらくじゅいん",
   "kind": "寺院",
@@ -24,6 +24,9 @@
       "p": "近衛天皇の陵になっている多宝塔は、慶長11年（1606）に豊臣秀頼が片桐且元を奉行として建て直した。",
       "sources": [
         {
+          "source": "kunaicho-konoe"
+        },
+        {
           "source": "wp-anrakujuin"
         }
       ]
@@ -37,6 +40,10 @@
     },
     {
       "source": "kyoto-fushimi-azuchi"
+    },
+    {
+      "source": "kunaicho-konoe"
     }
-  ]
+  ],
+  "notes": "近衛天皇の陵が多宝塔であることは、宮内庁のページで確かめた。秀頼による再建の出典は Wikipedia だけ。"
 }

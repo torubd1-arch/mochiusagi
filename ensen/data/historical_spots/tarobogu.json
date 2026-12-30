@@ -1,7 +1,7 @@
 {
   "id": "tarobogu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "太郎坊宮（阿賀神社）",
   "kana": "たろうぼうぐう（あがじんじゃ）",
   "kind": "神社",
@@ -12,6 +12,9 @@
     {
       "p": "赤神山の中腹にある、天狗の「太郎坊」が守ると伝わる神社。",
       "sources": [
+        {
+          "source": "higashiomi-taro"
+        },
         {
           "source": "wp-tarobogu"
         }
@@ -30,7 +33,11 @@
   "visitable": true,
   "sources": [
     {
+      "source": "higashiomi-taro"
+    },
+    {
       "source": "wp-tarobogu"
     }
-  ]
+  ],
+  "notes": "天狗の太郎坊が守るという言い伝えは、東近江市の資料で確かめた。永禄11年の焼失の出典は Wikipedia だけ。"
 }

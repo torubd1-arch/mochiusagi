@@ -1,7 +1,7 @@
 {
   "id": "katano",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "交野城（私部城）",
   "kana": "かたのじょう（きさべじょう）",
   "address": "大阪府交野市私部6丁目",
@@ -55,18 +55,30 @@
       "p": "元亀2年（1571）、右近は{{warlord:matsunaga-hisahide}}に奈良へ呼び出され、自害に追いこまれた。久秀はすぐに城を攻めたが、落とせない。翌年の攻撃も、柴田勝家や佐久間信盛らの援軍に退けられた。",
       "sources": [
         {
+          "source": "katano-bunkazai-6"
+        },
+        {
+          "source": "neyagawa-nenpyo"
+        },
+        {
           "source": "wp-katanojo"
         }
       ]
     }
   ],
-  "notes": "築かれた時期には、信長が京都に入る前とする説と、後とする説がある。",
+  "notes": "築かれた時期には、信長が京都に入る前とする説と、後とする説がある。右近の自害と久秀の城攻めは、交野市の計画で確かめた。奈良へ呼び出された話と翌年の援軍の顔ぶれの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "katano-kisabejo"
     },
     {
       "source": "wp-katanojo"
+    },
+    {
+      "source": "neyagawa-nenpyo"
+    },
+    {
+      "source": "katano-bunkazai-6"
     }
   ]
 }

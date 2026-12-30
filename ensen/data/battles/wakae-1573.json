@@ -42,6 +42,12 @@
       "p": "11月、信長は佐久間信盛に若江城を攻めさせた。義継の重臣だった池田教正・野間康久・多羅尾綱知は、織田軍を城の中へ引き入れた。",
       "sources": [
         {
+          "source": "neyagawa-nenpyo"
+        },
+        {
+          "source": "hiroshima-miyoshi"
+        },
+        {
           "source": "wp-ikeda-norimasa"
         },
         {
@@ -63,7 +69,7 @@
       ]
     }
   ],
-  "notes": "Wikipedia と八尾市の資料による。合戦の詳しい日付は諸説あり、月までにした。",
+  "notes": "若江三人衆が信長方についたことは、広島県立文書館の図録で確かめた。ほかは Wikipedia と八尾市の資料による。合戦の詳しい日付は諸説あり、月までにした。",
   "sources": [
     {
       "source": "wp-wakae-jo"
@@ -79,6 +85,12 @@
     },
     {
       "source": "nara-shishi-kinsei"
+    },
+    {
+      "source": "hiroshima-miyoshi"
+    },
+    {
+      "source": "neyagawa-nenpyo"
     }
   ]
 }

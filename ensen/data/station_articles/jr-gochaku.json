@@ -47,6 +47,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "hyogo-sarayashiki"
+        },
+        {
           "source": "wp-gochaku-jo"
         },
         {

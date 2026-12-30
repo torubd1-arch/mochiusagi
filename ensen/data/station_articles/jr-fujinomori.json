@@ -1,7 +1,7 @@
 {
   "id": "jr-fujinomori",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-fujinomori",
   "catchcopy": "伏見城を築くため、神々が引っ越した町",
   "body": [
@@ -9,6 +9,9 @@
       "h": "城に場所をゆずった神社",
       "p": "駅の北西約500mに{{spot:fujinomori-jinja}}があります。境内の七宮社は、{{warlord:toyotomi-hideyoshi}}が{{castle:fushimi}}を築くとき、その場所にあった七つの社を移したものといいます。",
       "sources": [
+        {
+          "source": "fujinomori-keidai"
+        },
         {
           "source": "wp-fujinomori-jinja"
         }

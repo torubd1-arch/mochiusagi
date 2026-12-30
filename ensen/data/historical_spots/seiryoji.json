@@ -1,7 +1,7 @@
 {
   "id": "seiryoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "清凉寺（嵯峨釈迦堂）",
   "kana": "せいりょうじ（さがしゃかどう）",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "応仁の乱で焼け、文明13年（1481）に再興された。慶長7年（1602）には豊臣秀頼が本堂を建て直したが、のちの火事で焼けている。",
       "sources": [
+        {
+          "source": "kyoto-arc-leaflet282"
+        },
         {
           "source": "wp-seiryoji"
         }
@@ -43,6 +46,10 @@
     },
     {
       "source": "kyoto-komafuda-seiryoji"
+    },
+    {
+      "source": "kyoto-arc-leaflet282"
     }
-  ]
+  ],
+  "notes": "応仁の乱での焼失、秀頼の再建、寛永14年の火事での焼失は、京都市考古資料館の資料で確かめた。"
 }

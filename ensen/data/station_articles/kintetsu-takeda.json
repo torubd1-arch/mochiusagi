@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-takeda",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-takeda",
   "catchcopy": "伏見城を倒した地震と、秀頼の多宝塔",
   "body": [
@@ -21,6 +21,9 @@
       "h": "秀頼が建て直した塔",
       "p": "塔の一つは、慶長11年（1606）に{{warlord:toyotomi-hideyori}}が多宝塔として建て直しました。天皇のお墓が多宝塔になっているのは、とても珍しい例です。",
       "sources": [
+        {
+          "source": "kunaicho-konoe"
+        },
         {
           "source": "wp-anrakujuin"
         }
