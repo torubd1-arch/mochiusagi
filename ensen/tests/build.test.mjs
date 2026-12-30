@@ -6,6 +6,8 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { buildSite, normalize } from "../scripts/lib/build.mjs";
 import { checkLinks } from "../scripts/lib/links.mjs";
+import { usedSources } from "../scripts/lib/pages.mjs";
+import { esc, isPublicSource } from "../scripts/lib/html.mjs";
 import { ROOT, FIXTURE, tmpFixture, edit } from "./helpers.mjs";
 
 const out = () => fs.mkdtempSync(path.join(os.tmpdir(), "ensen-site-"));
@@ -52,6 +54,24 @@ test("駅ページに記事・年表・武将・城・合戦・史跡・意外�
   assert.ok(html.includes("同じ見本家の領地")); // 歴史的に関係の深い駅
   assert.ok(/駅から約\d+m/.test(html));       // 直線距離
   assert.ok(html.includes("見本市史（テスト用）"));
+});
+
+test("公的な資料へ直接進めるリンクが、ページの先頭・段落の下・出典・資料の一覧に出る", () => {
+  const dir = out();
+  const { model } = buildSite({ root: ROOT, dataDir: FIXTURE, outDir: dir, quiet: true });
+  const used = usedSources(model);
+  assert.ok(used.length > 0);
+  const list = read(dir, "sources.html");
+  for (const { s, pages } of used) {
+    assert.ok(isPublicSource(s) && s.url);
+    assert.ok(list.includes(`href="${esc(s.url)}"`), s.id);
+    const html = read(dir, pages[0].url);
+    assert.ok(html.includes('class="src-band"') && html.includes('class="src-btn"') && html.includes('id="sources"'), pages[0].url);
+  }
+  assert.ok(read(dir, "index.html").includes("sources.html"));
+  // 百科事典は「公的な資料」として見せない
+  assert.equal(isPublicSource({ kind: "百科事典", priority: "C" }), false);
+  assert.ok(!list.includes("wikipedia.org"));
 });
 
 test("出典のない駅は「未調査」と表示し、歴史を作らない", () => {

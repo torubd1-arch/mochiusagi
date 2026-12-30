@@ -2,7 +2,7 @@
 import { refOf } from "./data.mjs";
 import {
   esc, layout, makeCtx, section, dl, fmtKm, emptyNote, statusBadge, certaintyBadge,
-  SITE_NAME, CATCHCOPY, TYPE_LABEL,
+  SITE_NAME, CATCHCOPY, TYPE_LABEL, isPublicSource, isPdf, pathOf,
 } from "./html.mjs";
 import { CERTAINTY_LABEL } from "./html.mjs";
 import { distanceKm } from "./model.mjs";
@@ -123,6 +123,12 @@ export function pageIndex(model) {
   <h2>このサイトについて</h2>
   ${[...INTRO_PARAGRAPHS.slice(0, 2), SITE_CONCEPT].map((p) => `<p>${esc(p)}</p>`).join("")}
   <p class="more"><a href="about.html">続きを読む</a></p>
+</section>
+
+<section class="block src-home">
+  <h2>もとの資料を、自分の目で</h2>
+  <p>このサイトの出典は、自治体・博物館・寺社などがネットで公開している資料<b>${usedSources(model).length}件</b>へ直接つながっています。気になった話は、ぜひもとの資料も開いてみてください。</p>
+  <p><a class="btn" href="sources.html">資料から探す</a></p>
 </section>
 
 <section class="block">
@@ -345,7 +351,7 @@ ${s.visible_now ? `<p>${esc(s.visible_now)}</p>` : ""}</article>`;
 }
 
 function factList(ctx, facts) {
-  return `<div class="facts">${facts.map((f) => `<article class="fact" id="fact-${esc(f.id)}"><h3>${esc(f.title)}${certaintyBadge(f.certainty)}${statusBadge(f, ctx)}</h3><p>${ctx.text(f.body)}${ctx.cite(f.sources)}</p>
+  return `<div class="facts">${facts.map((f) => `<article class="fact" id="fact-${esc(f.id)}"><h3>${esc(f.title)}${certaintyBadge(f.certainty)}${statusBadge(f, ctx)}</h3><p>${ctx.text(f.body)}${ctx.cite(f.sources)}</p>${ctx.sourceLinks(f.sources)}
 <p class="refs">${(f.refs || []).map((r) => ctx.model.get(r) ? ctx.link(r) : "").filter(Boolean).join("　")}</p></article>`).join("")}</div>`;
 }
 
@@ -599,11 +605,12 @@ export function pagesFeature(model) {
     const groups = [];
     for (const p of paras) { if (p.h || !groups.length) groups.push({ h: p.h || "くわしく", ps: [] }); groups[groups.length - 1].ps.push({ ...p, h: undefined }); }
     const toc = [["stops", "巡る場所"], ...groups.map((g, i) => [`part-${i + 1}`, g.h]), ["sources", "出典"]];
-    const intro = ctx.paras(f.intro);
+    const shown = new Set();
+    const intro = ctx.paras(f.intro, shown);
     const stopHtml = `${mapBox(ctx, "feature-map", stops.map((s) => ({ lat: s.place.lat, lng: s.place.lng, name: `${s.n}. ${s.place.name}`, kind: (s.ref.startsWith("castle:") ? "castle" : "other"), n: s.n, url: ctx.href(s.ref) })), { numbered: true, height: 340 })}
 <ol class="stops">${stops.map((s) => `<li><span class="stop-no" aria-hidden="true">${s.n}</span><div><h3>${ctx.link(s.ref)}</h3>
 <p class="meta">降りる駅：${ctx.link(s.station, s.st.name + "駅")}${s.approx ? "（位置はおおよそ）" : `（直線距離で${esc(fmtKm(distanceKm(s.st, s.place)))}）`}　${gsiLink(s.place)}</p>
-<p>${certaintyBadge(s.certainty)}${ctx.text(s.note)}${ctx.cite(s.sources)}</p>
+<p>${certaintyBadge(s.certainty)}${ctx.text(s.note)}${ctx.cite(s.sources)}</p>${ctx.sourceLinks(s.sources)}
 ${s.place.visible_now || s.place.current_state ? `<p class="now"><b>いま見られるもの</b>　${esc(s.place.visible_now || s.place.current_state)}</p>` : ""}</div></li>`).join("")}</ol>
 ${f.access_note ? `<p class="note">${esc(f.access_note)}</p>` : ""}`;
     const subject = f.subject && model.get(f.subject);
@@ -615,7 +622,7 @@ ${f.published_on ? `<p class="meta">公開 ${esc(f.published_on)}${f.updated && 
 <section class="block">${intro}${subject ? `<p class="more">${ctx.link(f.subject, subject.name + (f.subject.startsWith("warlord:") ? "の足跡・年表を見る" : "のページを見る"))}</p>` : ""}</section>
 <nav class="feature-toc" aria-label="目次"><h2>目次</h2><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></nav>
 ${section("stops", "巡る場所", stopHtml)}
-${groups.map((g, i) => section(`part-${i + 1}`, g.h, ctx.paras(g.ps))).join("\n")}
+${groups.map((g, i) => section(`part-${i + 1}`, g.h, ctx.paras(g.ps, shown))).join("\n")}
 ${section("other-features", "ほかの特集", others.length ? `<div class="cards">${others.map((x) => featureCard(ctx, x)).join("")}</div>` : "")}
 ${ctx.sourcesSection(model.collectSources(f).map((s) => s.id))}`;
     return { path, html: layout(ctx, { path, title: f.title, description: clip(f.lead), article: true, body, breadcrumbs: [[ctx.root + "features.html", "特集"], [null, f.title]], scripts: [ctx.root + "assets/js/minimap.js"] }) };
@@ -664,6 +671,56 @@ export function pageSearch(model) {
   return { path: "search.html", html: layout(ctx, { path: "search.html", title: "検索", noindex: true, body, breadcrumbs: [[null, "検索"]], scripts: ["assets/js/search.js"] }) };
 }
 
+// ===== もとの資料 =====
+const SOURCE_GROUPS = [
+  ["自治体・教育委員会", ["自治体", "教育委員会", "自治体史"]], ["博物館・資料館", ["博物館"]],
+  ["国の機関・大学・研究機関", ["国立機関", "大学・研究機関", "研究者"]], ["寺社", ["寺社"]], ["そのほか", []],
+];
+// 公開中のページで使っている公的な資料と、それを使っているページ
+const usedCache = new WeakMap();
+export function usedSources(model) {
+  if (usedCache.has(model)) return usedCache.get(model);
+  const used = new Map();
+  for (const c of ["features", "station_articles", "castles", "historical_spots", "battles", "warlords"]) {
+    for (const rec of c === "features" ? model.features() : model.list(c)) {
+      const st = c === "station_articles" ? model.get(rec.station) : null;
+      if (c === "station_articles" && !st) continue;
+      const page = { url: pathOf(st ? rec.station : refOf(rec)), name: st ? stationTitle(model, st) : rec.name || rec.title };
+      for (const s of model.collectSources(rec)) {
+        if (!isPublicSource(s) || !s.url) continue;
+        if (!used.has(s.id)) used.set(s.id, { s, pages: [] });
+        used.get(s.id).pages.push(page);
+      }
+    }
+  }
+  const list = [...used.values()];
+  usedCache.set(model, list);
+  return list;
+}
+
+export function pageSources(model) {
+  const ctx = makeCtx(model, 0);
+  const all = usedSources(model);
+  const groupOf = (s) => { const i = SOURCE_GROUPS.findIndex(([, k]) => k.includes(s.kind)); return i < 0 ? SOURCE_GROUPS.length - 1 : i; };
+  const link = (p) => `<a href="${esc(p.url)}">${esc(p.name)}</a>`;
+  const item = ({ s, pages }) => `<li><a class="src-open" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}${isPdf(s) ? "（PDF）" : ""}</a>
+<p class="note">使っているページ：${pages.slice(0, 4).map(link).join("、")}${pages.length > 4 ? ` ほか${pages.length - 4}件` : ""}</p></li>`;
+  const groups = SOURCE_GROUPS.map(([label], gi) => {
+    const byPub = new Map();
+    for (const x of all) if (groupOf(x.s) === gi) byPub.set(x.s.publisher, [...(byPub.get(x.s.publisher) || []), x]);
+    const pubs = [...byPub].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
+    const n = pubs.reduce((k, [, v]) => k + v.length, 0);
+    return { id: `kind-${gi + 1}`, label, n, html: pubs.map(([p, v]) => `<details class="src-pubs"><summary>${esc(p)}<span class="why">（${v.length}件）</span></summary><ul>${v.sort((a, b) => b.pages.length - a.pages.length).map(item).join("")}</ul></details>`).join("") };
+  }).filter((g) => g.n);
+  const body = `<h1>もとの資料から探す</h1>
+<p class="lead">このサイトが使っている、自治体・博物館・寺社などの公開資料${all.length}件の一覧です。資料の名前を押すと、発行元のページが開きます。</p>
+<div class="src-filter" hidden><label for="src-q">発行元・資料の名前・駅や城の名前で絞りこむ</label><input type="search" id="src-q" placeholder="例：八尾市、山城、大坂の陣"><p class="note" id="src-count" aria-live="polite"></p></div>
+<nav class="toc" aria-label="もくじ">${groups.map((g) => `<a href="#${g.id}">${esc(g.label)}</a>`).join("")}</nav>
+${groups.map((g) => section(g.id, `${g.label}（${g.n}件）`, g.html)).join("\n")}
+<p class="note">Wikipedia などの百科事典は、この一覧に入れていません。各ページの「出典」で確認できます。資料のページは、発行元の都合で移動したり公開が終わったりすることがあります。</p>`;
+  return { path: "sources.html", html: layout(ctx, { path: "sources.html", title: "もとの資料から探す", description: `関西の戦国史を伝える、自治体・博物館・寺社などの公開資料${all.length}件の一覧。発行元ごとに、資料のページへ直接進めます。`, body, breadcrumbs: [[null, "もとの資料"]], scripts: ["assets/js/sources.js"] }) };
+}
+
 // ===== このサイトについて =====
 export function pageAbout(model) {
   const ctx = makeCtx(model, 0);
@@ -675,7 +732,7 @@ ${INTRO_PARAGRAPHS.map((p) => `<p>${esc(p)}</p>`).join("")}
 <section class="block" id="policy"><h2>編集方針</h2><ul>
 <li>記事とデータの作成には生成AIを利用しています。生成AIが自治体・博物館・寺社の公式サイトや Wikipedia などの公開資料を読んで下書きし、運営者が内容の一覧と確認点を見て承認してから公開します。AIの知識だけで歴史を書くことはせず、実際に読んだ資料を出典として記載します。</li>
 <li>すべての記述について、もとの資料との照合が完了しているわけではありません。</li>
-<li>公的機関や公式サイトの資料を優先しますが、Wikipedia のみを出典とする記述もあります。各ページの「出典」で確認できます。</li>
+<li>公的機関や公式サイトの資料を優先しますが、Wikipedia のみを出典とする記述もあります。各ページの「出典」で確認できます。使っている公的な資料は<a href="sources.html">もとの資料の一覧</a>から直接読めます。</li>
 <li>伝承と史実を区別し、諸説ある場合はその旨を記します。推測は推測と明記します。</li>
 <li>資料が見つからない地域は「未調査」とし、架空の歴史は作りません。</li>
 <li>他サイトの文章は転載せず、確認できた事実を独自の文章で整理しています。</li>

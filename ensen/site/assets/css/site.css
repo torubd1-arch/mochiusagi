@@ -196,10 +196,44 @@ button { font: inherit; }
 .fact { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--gold); padding: 12px 14px; border-radius: 6px; box-shadow: var(--shadow); }
 .fact h3 { margin: 0 0 .3em; }
 .fact .refs { font-size: .85rem; }
-.sources { margin-top: 36px; font-size: .88rem; }
-.sources ol { padding-left: 1.6em; }
-.sources li { margin: .3em 0; overflow-wrap: anywhere; }
-.sources li:target { background: #fff3c4; }
+/* 出典：もとの資料へ直接進めるようにする */
+.src-btn { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6em; max-width: 100%; padding: 7px 12px; border: 1px solid var(--green); border-radius: 6px; background: #fff; color: var(--green); text-decoration: none; font-size: .86rem; line-height: 1.5; overflow-wrap: anywhere; }
+.src-btn .pub { font-weight: 700; }
+.src-btn .ttl::after, .src-open::after, .src-title a::after { content: "↗"; font-weight: 700; margin-left: .3em; }
+.src-btn:hover { background: var(--green); color: #fff; }
+.src-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: -.3em 0 1.3em; }
+.src-label { font-size: .78rem; color: var(--ink-2); }
+.src-band { margin: 14px 0; padding: 12px 14px; background: #edf3ea; border: 1px solid #b9cdb8; border-left: 6px solid var(--green); border-radius: 6px; }
+.src-band p { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
+.src-band .src-links { margin-top: 8px; gap: 8px; }
+.src-all { font-size: .88rem; }
+.sources { margin-top: 36px; padding: 16px; background: #edf3ea; border: 1px solid #b9cdb8; border-radius: 8px; }
+.sources h2 { margin-top: 0; }
+.sources, .src-list li { scroll-margin-top: 120px; }
+.src-list { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 8px; }
+.src-list li { position: relative; display: flex; gap: 10px; padding: 10px 12px; background: #fff; border: 1px solid #b9cdb8; border-radius: 6px; overflow-wrap: anywhere; }
+.src-list li > div { min-width: 0; }
+.src-list li p { margin: 0; }
+.src-list li:target { background: #fff3c4; }
+.src-list li.has-link:hover { border-color: var(--green); box-shadow: var(--shadow); }
+.src-list .src-title a::before { content: ""; position: absolute; inset: 0; }
+.src-no { flex: none; color: var(--ink-2); font-size: .85rem; }
+.src-pub { font-size: .85rem; }
+.src-title { font-weight: 700; }
+.pdf { font-size: .7rem; margin-left: .5em; padding: 0 5px; border: 1px solid var(--line); border-radius: 3px; color: var(--ink-2); }
+.src-list.sub { gap: 4px; }
+.src-list.sub li { padding: 6px 10px; font-size: .85rem; background: transparent; border-color: var(--line); }
+.src-list.sub .src-title { font-weight: 400; }
+.src-home { padding: 16px; background: #edf3ea; border: 1px solid #b9cdb8; border-radius: 8px; }
+.src-home h2 { margin-top: 0; }
+.src-filter { margin: 12px 0; }
+.src-filter label { display: block; font-weight: 700; margin-bottom: 4px; }
+.src-filter input { width: 100%; max-width: 480px; min-height: 44px; padding: 8px 12px; font-size: 1rem; border: 1px solid var(--ink); border-radius: 4px; background: #fff; }
+.src-pubs { border: 1px solid var(--line); border-radius: 6px; background: var(--card); margin: 6px 0; }
+.src-pubs summary { padding: 10px 14px; cursor: pointer; font-weight: 700; }
+.src-pubs ul { margin: 0; padding: 0 14px 10px 2em; }
+.src-pubs li { margin: .6em 0; overflow-wrap: anywhere; }
+.src-pubs li .note { margin: 0; }
 
 /* 能力値 */
 .params { margin: 8px 0; }
