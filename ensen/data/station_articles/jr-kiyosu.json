@@ -1,6 +1,6 @@
 {
   "id": "jr-kiyosu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kiyosu",
   "catchcopy": "信長が桶狭間へ出陣し、秀吉が主役になった城",
@@ -73,5 +73,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-ogaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-ogaki",
   "catchcopy": "西軍の本拠地、関ヶ原前夜の大垣城",
@@ -62,5 +62,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

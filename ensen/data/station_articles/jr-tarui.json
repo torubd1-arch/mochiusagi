@@ -1,6 +1,6 @@
 {
   "id": "jr-tarui",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-tarui",
   "catchcopy": "竹中半兵衛のふるさとと、焼けた南宮大社",
@@ -75,5 +75,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

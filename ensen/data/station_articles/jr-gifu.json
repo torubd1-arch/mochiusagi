@@ -1,6 +1,6 @@
 {
   "id": "jr-gifu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-gifu",
   "catchcopy": "道三が開き、信長が名づけた城下町",
@@ -77,5 +77,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

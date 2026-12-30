@@ -1,6 +1,6 @@
 {
   "id": "jr-hozumi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-hozumi",
   "catchcopy": "小早川の家老が生まれた城と、墨俣の一夜城",
@@ -60,5 +60,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

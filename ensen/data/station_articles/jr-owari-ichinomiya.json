@@ -1,6 +1,6 @@
 {
   "id": "jr-owari-ichinomiya",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-owari-ichinomiya",
   "catchcopy": "信長の尾張統一、浮野の合戦",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

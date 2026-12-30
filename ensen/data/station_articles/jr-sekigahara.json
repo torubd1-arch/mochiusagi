@@ -1,6 +1,6 @@
 {
   "id": "jr-sekigahara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-sekigahara",
   "catchcopy": "慶長5年9月15日、天下分け目の一日",
@@ -76,5 +76,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

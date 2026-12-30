@@ -1,6 +1,6 @@
 {
   "id": "jr-nishi-gifu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-nishi-gifu",
   "catchcopy": "長良川の湊と、不意をついた渡河戦",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

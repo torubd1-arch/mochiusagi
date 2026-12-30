@@ -1,6 +1,6 @@
 {
   "id": "jr-biwajima",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-biwajima",
   "catchcopy": "信長と弟が争った、稲生の戦い",
@@ -58,5 +58,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

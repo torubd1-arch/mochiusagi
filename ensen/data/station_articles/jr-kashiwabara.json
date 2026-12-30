@@ -1,6 +1,6 @@
 {
   "id": "jr-kashiwabara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kashiwabara",
   "catchcopy": "近江と美濃の境目、浅井の城と京極氏の墓",
@@ -39,5 +39,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
