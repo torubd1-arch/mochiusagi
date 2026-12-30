@@ -145,6 +145,7 @@ ${companies.map((c) => `<section class="block"><h2>${esc(c)}</h2><div class="lin
 }
 
 // 路線図の印の形は、描く側（route-map.js）の ICON をそのまま使う
+export const WASHI_NOTE = "路線図の背景の和紙と山水の絵は、AI生成のイメージイラストです。特定の場所や実際の地形を表すものではありません。";
 export const ROUTE_ICONS = Object.fromEntries([...fs.readFileSync(new URL("../../assets/js/route-map.js", import.meta.url), "utf8").matchAll(/^ {4}([ctsb]): "(M[^"]+)"/gm)].map((m) => [m[1], m[2]]));
 
 // 路線図から探す（図は assets/js/route-map.js が描く。動かないときも下の一覧から進める）
@@ -165,7 +166,7 @@ export function pageRouteMap(model) {
   <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
   <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div>
 <ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li>${mark(ROUTE_ICONS.c)}城</li><li>${mark(ROUTE_ICONS.t)}寺</li><li>${mark(ROUTE_ICONS.s)}神社</li><li>${mark(ROUTE_ICONS.b)}古戦場</li><li><i class="dw"></i>海・湖・川</li></ul>
-<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。まわりの山や松の絵は飾りです。</p>
+<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
 <details class="rm-all"><summary>路線の一覧（${lines.length}路線）</summary><ul class="list">${lines.map((l) => `<li>${ctx.link("line:" + l.id, l.company + " " + l.name)}</li>`).join("")}</ul></details>`;
   return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], bodyClass: "rm-page", scripts: ["assets/js/route-map.js"] }) };
 }
@@ -704,7 +705,7 @@ ${contact ? `<p><a class="btn" href="${esc(contact)}" target="_blank" rel="noope
 <li>トップページの勢力図の海岸線：<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン）</li>
 <li>トップページの勢力図の湖：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-v2_2.html" target="_blank" rel="noopener">「国土数値情報（湖沼データ）」（国土交通省）</a>を加工して作成。湖岸は現代のものです。</li>
 <li>路線図の海岸線・湖・川：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-2021.html" target="_blank" rel="noopener">「国土数値情報（土地利用細分メッシュデータ）」（国土交通省）</a>の令和3年版（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>）を加工して作成。約100mの升目から線を取り出したもので、現代の地形です。</li>
-<li>路線図のまわりの山や松の絵は飾りで、実際の地形を表すものではありません。</li>
+<li>${esc(WASHI_NOTE)}</li>
 <li>見出しとメニューの文字：Noto Serif JP（SIL Open Font License 1.1）</li></ul></section>
 <section class="block"><h2>プライバシー</h2><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></section>`;
   return { path: "about.html", html: layout(ctx, { path: "about.html", title: "このサイトについて・編集方針", description: "ぶらり沿線戦国史の目的と編集方針。記事の作り方、生成AIの使い方、出典の選び方、地図とデータの利用条件を説明します。", body, breadcrumbs: [[null, "このサイトについて"]] }) };

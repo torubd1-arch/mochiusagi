@@ -189,6 +189,7 @@ test("路線図：地形・城は駅と同じ位置の計算で、位置のあ�
   const html = read(dir, "route-map.html");
   assert.equal(html.match(/<svg viewBox="-11/g).length, 4); // 凡例の印
   assert.ok(html.includes("今のもので、戦国時代とはちがう") && html.includes('value="co:阪急電鉄"') && read(dir, "about.html").includes("L03-b-2021"));
+  for (const p of ["route-map.html", "about.html"]) assert.ok(read(dir, p).includes("和紙と山水の絵は、AI生成のイメージイラストです")); // 背景の説明
   assert.ok(read(dir, "index.html").includes("map-thumb is-washi"));
   assert.ok(!fs.existsSync(path.join(dir, "design")) && !fs.existsSync(path.join(dir, "assets/img/rail-B.png"))); // 見本は配らない
 });
