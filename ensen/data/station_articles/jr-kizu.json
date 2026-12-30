@@ -1,7 +1,7 @@
 {
   "id": "jr-kizu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kizu",
   "catchcopy": "大和の入口を守る二つの城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "自分で焼いた城",
       "p": "木津は、京と奈良を結ぶ道が木津川を渡るところです。駅の南東に、この地の木津氏の城、{{castle:kizu}}がありました。康正3年（1457）、{{warlord:hatakeyama-yoshinari}}に攻められた木津氏が、みずから城を焼いています。",
       "sources": [
+        {
+          "source": "ocu-kizu"
+        },
         {
           "source": "wp-kizu-jo"
         }
@@ -28,6 +31,9 @@
       "p": "川の近くの山には、南山城で最大級の{{castle:kaseyama}}が残ります。永禄2年（1559）に大和へ入った{{warlord:matsunaga-hisahide}}が、北の守りとして手を入れたとみられています。",
       "certainty": "inference",
       "sources": [
+        {
+          "source": "kizugawa-kaseyama-kengaku"
+        },
         {
           "source": "wp-kaseyama-jo"
         }

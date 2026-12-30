@@ -1,7 +1,7 @@
 {
   "id": "jr-settsu-tonda",
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "station": "station:jr-settsu-tonda",
   "catchcopy": "寺内町として栄えた富田で、将軍が誕生した",
   "body": [
@@ -22,6 +22,9 @@
       "p": "天文元年（1532）の一向宗弾圧で、富田の道場や寺内町の門徒の家々は残らず焼き払われたと伝えられます。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
         {
           "source": "wp-kyogyoji-takatsuki"
         }

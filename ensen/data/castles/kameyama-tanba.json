@@ -1,7 +1,7 @@
 {
   "id": "kameyama-tanba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "丹波亀山城",
   "kana": "たんばかめやまじょう",
   "address": "京都府亀岡市荒塚町内丸",
@@ -50,6 +50,9 @@
       "to": 1621,
       "period": "慶長14年（1609）〜元和7年（1621）",
       "sources": [
+        {
+          "source": "kameoka-kameyama"
+        },
         {
           "source": "wp-kameyama-jo-tanba"
         }

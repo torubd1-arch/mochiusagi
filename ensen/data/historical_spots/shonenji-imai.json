@@ -1,7 +1,7 @@
 {
   "id": "shonenji-imai",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "称念寺（今井御坊）と今井町",
   "kana": "しょうねんじといまいちょう",
   "kind": "寺院",
@@ -12,6 +12,12 @@
     {
       "p": "本願寺の道場がもとになった寺。永禄年間、堀と土塁で囲んだ寺内町の今井がこの寺を中心につくられた。",
       "sources": [
+        {
+          "source": "bunka-shonenji"
+        },
+        {
+          "source": "pref-nara-shonenji"
+        },
         {
           "source": "wp-shonenji-kashihara"
         },

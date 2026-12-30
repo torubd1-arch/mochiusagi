@@ -251,6 +251,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "crd-tekkosen"
+        },
+        {
           "source": "wp-tekkosen"
         },
         {
@@ -263,6 +266,12 @@
       "p": "天正6年（1578）11月6日、{{battle:kizugawaguchi-1578}}が起こります。九鬼嘉隆は敵を引きつけ、大将の船に大砲を撃ちこんだといいます。『信長公記』は織田方の勝利と書きますが、毛利方の記録では、船は木津に着いていました。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
+        {
+          "source": "crd-kizugawa-kuki"
+        },
         {
           "source": "wp-kizugawaguchi-1578"
         }

@@ -1,7 +1,7 @@
 {
   "id": "toichi-tokatsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "十市遠勝",
   "kana": "とおちとおかつ",
   "died": "永禄12年（1569）10月24日",
@@ -20,6 +20,12 @@
     {
       "p": "松永久秀の大和侵攻に押されて従い、娘のおなへを人質に出した。永禄12年（1569）の死後、家中は松永派と筒井派に割れた。",
       "sources": [
+        {
+          "source": "kashihara-toichi"
+        },
+        {
+          "source": "narakosen-tsutsui"
+        },
         {
           "source": "wp-toichi-tokatsu"
         },

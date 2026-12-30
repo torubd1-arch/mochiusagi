@@ -1,7 +1,7 @@
 {
   "id": "honnoji-yamazaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "本能寺の変と山崎の戦い",
   "lead": "明智光秀が織田信長を討ち、羽柴秀吉に敗れて命を落とすまで、わずか11日。愛宕山での連歌の会から、本能寺、安土、天王山のふもと、そして光秀の最期の地まで、駅から訪ねられる15か所でたどります。",
   "subject": "battle:honnoji-no-hen",
@@ -364,6 +364,9 @@
       "certainty": "theory",
       "p": "安土にいた秀満は坂本城に戻りますが、囲まれて自害しました。重臣の{{warlord:saito-toshimitsu}}は近江の堅田で捕らえられ、京都の六条河原で処刑されます。安土城の天主が焼けた原因には諸説あり、秀満が火を付けたとも、信長の子の信雄が焼いたともいわれます。",
       "sources": [
+        {
+          "source": "shiga-guide1"
+        },
         {
           "source": "wp-akechi-hidemitsu"
         },

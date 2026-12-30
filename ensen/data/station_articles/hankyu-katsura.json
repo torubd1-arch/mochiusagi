@@ -1,7 +1,7 @@
 {
   "id": "hankyu-katsura",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "station": "station:hankyu-katsura",
   "catchcopy": "光秀に味方して勢力を失った革嶋氏の館",
   "body": [
@@ -27,6 +27,9 @@
       "h": "秀吉の猶子が築いた離宮",
       "p": "桂川のほとりの桂離宮は、はじめ{{warlord:toyotomi-hideyoshi}}の猶子になった八条宮智仁親王が基礎を築いたものです。",
       "sources": [
+        {
+          "source": "kyoto-navi-katsura-rikyu"
+        },
         {
           "source": "wp-katsura-rikyu"
         }

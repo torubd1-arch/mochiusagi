@@ -1,7 +1,7 @@
 {
   "id": "takatori",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "高取城",
   "kana": "たかとりじょう",
   "address": "奈良県高市郡高取町高取",
@@ -19,6 +19,9 @@
       "name": "越智氏",
       "period": "戦国時代",
       "sources": [
+        {
+          "source": "takatori-jo-nenpyo"
+        },
         {
           "source": "wp-takatori-jo"
         }

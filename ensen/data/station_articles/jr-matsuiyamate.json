@@ -10,6 +10,9 @@
       "p": "駅の北西約3kmに{{spot:horagatoge}}があります。山城と河内の境で、東高野街道が通っていました。",
       "sources": [
         {
+          "source": "hirakata-horagatoge"
+        },
+        {
           "source": "wp-horagatoge"
         }
       ]

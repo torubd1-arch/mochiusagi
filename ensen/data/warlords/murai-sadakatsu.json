@@ -1,7 +1,7 @@
 {
   "id": "murai-sadakatsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "村井貞勝",
   "kana": "むらいさだかつ",
   "died": "天正10年（1582）6月2日",
@@ -12,6 +12,9 @@
     {
       "p": "織田信長に古くから仕え、行政の腕を買われた武将。永禄12年（1569）には、足利義昭の二条の御所を造る奉行をつとめた。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-kyunijo"
+        },
         {
           "source": "wp-murai-sadakatsu"
         }

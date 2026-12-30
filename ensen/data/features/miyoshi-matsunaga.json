@@ -159,6 +159,9 @@
       "note": "長慶の死の翌年、永禄8年（1565）5月、跡継ぎの{{warlord:miyoshi-yoshitsugu}}らが将軍の{{warlord:ashikaga-yoshiteru}}をここで討ちました（{{battle:eiroku-no-hen}}）。久秀はこの場におらず、加わったのは息子の久通です。",
       "sources": [
         {
+          "source": "kyoto-ishibumi-buei"
+        },
+        {
           "source": "wp-nijo-gosho"
         },
         {
@@ -187,6 +190,9 @@
       "station": "station:subway-kitaoji",
       "note": "同じ年、義継が養父の長慶のために建てた、大徳寺の塔頭です。長慶の肖像画が伝わり、千利休の墓もここにあります。",
       "sources": [
+        {
+          "source": "kyoto-komafuda-jukoin"
+        },
         {
           "source": "wp-jukoin"
         }
@@ -310,6 +316,9 @@
       "p": "ところが、一存、実休に続いて、永禄6年（1563）には一人息子の義興が22歳で亡くなります。翌年、長慶は弟の冬康を飯盛城に呼んで殺し、自分もまもなく病で世を去りました。43歳でした。冬康を殺したわけは、久秀の告げ口のせいとも、跡継ぎの義継のじゃまになると考えたためともいわれます。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "shijonawate-iimori-yasumi"
+        },
         {
           "source": "wp-miyoshi-nagayoshi"
         }

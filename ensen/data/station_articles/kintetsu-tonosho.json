@@ -31,6 +31,12 @@
       "p": "翌日には河内の津田へ向かい、{{warlord:miyoshi-yoshitsugu}}の{{castle:wakae}}に入りました。",
       "sources": [
         {
+          "source": "myoshinji-kouen"
+        },
+        {
+          "source": "higashiosaka-imamukashi"
+        },
+        {
           "source": "wp-makishima-battle"
         },
         {

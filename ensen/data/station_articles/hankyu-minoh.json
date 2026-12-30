@@ -20,6 +20,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "minoh-chusonjikyo"
+        },
+        {
           "source": "wp-ryuanji-minoh"
         }
       ]

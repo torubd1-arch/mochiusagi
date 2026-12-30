@@ -21,6 +21,9 @@
       "period": "元亀4年（1573）7月まで",
       "sources": [
         {
+          "source": "kyoto-ujicha-rekishi"
+        },
+        {
           "source": "wp-makishima-battle"
         }
       ]
@@ -32,6 +35,9 @@
       "to": 1573,
       "period": "元亀4年（1573）7月（立てこもる）",
       "sources": [
+        {
+          "source": "kyoto-ujicha-rekishi"
+        },
         {
           "source": "wp-makishima-battle"
         }

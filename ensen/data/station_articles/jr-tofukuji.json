@@ -1,7 +1,7 @@
 {
   "id": "jr-tofukuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-tofukuji",
   "catchcopy": "関ヶ原のはかりごとが伝わる寺",
   "body": [
@@ -28,6 +28,9 @@
       "h": "秀吉の妹の寺",
       "p": "塔頭の南明院は、{{warlord:toyotomi-hideyoshi}}の妹で、{{warlord:tokugawa-ieyasu}}の妻になった朝日姫の菩提寺です。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-asahihime"
+        },
         {
           "source": "wp-tofukuji"
         }

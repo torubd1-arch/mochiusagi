@@ -1,7 +1,7 @@
 {
   "id": "ogo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "淡河城",
   "kana": "おうごじょう",
   "address": "兵庫県神戸市北区淡河町淡河",
@@ -29,6 +29,9 @@
       "to": 1601,
       "period": "天正7年（1579）ごろ〜慶長6年（1601）",
       "sources": [
+        {
+          "source": "crd-ogo-jo"
+        },
         {
           "source": "wp-ogo-jo"
         },

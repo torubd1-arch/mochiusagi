@@ -43,6 +43,9 @@
       "p": "駅の南東の古市は、応仁の乱のころに活躍した{{warlord:furuichi-choin}}の本拠です。武将でありながら、茶の湯の名人としても知られました。",
       "sources": [
         {
+          "source": "crd-juko-kokoronofumi"
+        },
+        {
           "source": "wp-furuichi-choin"
         }
       ]

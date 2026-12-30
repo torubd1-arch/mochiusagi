@@ -20,6 +20,9 @@
       "period": "大坂冬の陣",
       "sources": [
         {
+          "source": "osaka-tennoji-keikan"
+        },
+        {
           "source": "wp-sanadamaru"
         }
       ]

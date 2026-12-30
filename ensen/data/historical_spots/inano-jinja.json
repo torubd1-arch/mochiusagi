@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "inano-jinja",
   "name": "猪名野神社（有岡城 岸の砦跡）",
   "kana": "いなのじんじゃ",
@@ -20,6 +20,9 @@
     {
       "p": "猪名野神社の境内には有岡城最北端の「岸の砦」が築かれ、境内は有岡城跡の一部として国の史跡に指定されている。本殿の裏から境内西側にかけて土塁が残る。",
       "sources": [
+        {
+          "source": "itami-ariokajo"
+        },
         {
           "source": "wp-inano-jinja"
         }

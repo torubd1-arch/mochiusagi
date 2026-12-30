@@ -1,7 +1,7 @@
 {
   "id": "otsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "大津城",
   "kana": "おおつじょう",
   "address": "滋賀県大津市浜大津",
@@ -21,6 +21,9 @@
       "to": 1600,
       "period": "文禄4年（1595）〜慶長5年（1600）",
       "sources": [
+        {
+          "source": "rekihaku-otsu-takatsugu"
+        },
         {
           "source": "wp-otsu-jo"
         }

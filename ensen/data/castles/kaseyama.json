@@ -1,7 +1,7 @@
 {
   "id": "kaseyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鹿背山城",
   "kana": "かせやまじょう",
   "address": "京都府木津川市鹿背山",
@@ -26,6 +26,9 @@
     {
       "p": "南山城で最大級の山城。文明11年（1479）の記録に木津氏の関わりがうかがえ、もとは木津氏の出城だったと推測されている。",
       "sources": [
+        {
+          "source": "kizugawa-kaseyama-kengaku"
+        },
         {
           "source": "wp-kaseyama-jo"
         }

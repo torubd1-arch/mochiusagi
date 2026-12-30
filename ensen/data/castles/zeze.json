@@ -1,7 +1,7 @@
 {
   "id": "zeze",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "膳所城",
   "kana": "ぜぜじょう",
   "address": "滋賀県大津市本丸町（膳所城跡公園）",
@@ -24,6 +24,12 @@
       "from": 1601,
       "period": "慶長6年（1601）〜",
       "sources": [
+        {
+          "source": "rekihaku-note09"
+        },
+        {
+          "source": "rekihaku-128"
+        },
         {
           "source": "wp-zeze-jo"
         }

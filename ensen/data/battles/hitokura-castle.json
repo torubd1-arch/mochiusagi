@@ -30,6 +30,12 @@
       "p": "塩川氏は、滅ぼされた細川高国と縁つづきだった。細川晴元は、三好長慶らに塩川氏の一庫城を攻めさせた。",
       "sources": [
         {
+          "source": "daito-kizawa-koen"
+        },
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
           "source": "wp-yamashita-jo"
         },
         {
@@ -53,6 +59,9 @@
     {
       "p": "長政らの軍が伊丹城に集まると、三好軍は囲みを解き、9月29日に越水城へ退いた。",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
         {
           "source": "wp-yamashita-jo"
         }

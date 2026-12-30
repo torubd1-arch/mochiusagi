@@ -72,6 +72,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "kyoto-toshi20-fushimi"
+        },
+        {
           "source": "wp-fushimi-battle"
         }
       ]

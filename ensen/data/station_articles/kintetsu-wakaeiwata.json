@@ -61,6 +61,9 @@
       "p": "城は町の下に埋まっていて、地上に遺構はありません。発掘で大きな堀や建物の跡が見つかっています。",
       "sources": [
         {
+          "source": "osaka-info-wakae"
+        },
+        {
           "source": "wp-wakae-jo"
         }
       ]

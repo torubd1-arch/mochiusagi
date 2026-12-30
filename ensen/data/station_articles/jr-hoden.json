@@ -23,6 +23,12 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "kakogawa-jorakuji"
+        },
+        {
+          "source": "miki-tsukejiro"
+        },
+        {
           "source": "wp-kanki-jo"
         }
       ]

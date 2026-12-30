@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "honshoji-tonda",
   "name": "本照寺（富田御坊）",
   "kana": "ほんしょうじ",
@@ -24,6 +24,9 @@
       "p": "富田では天文元年（1532）の一向宗弾圧で、道場や寺内町の門徒の家々が焼き払われたと伝えられる。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
         {
           "source": "wp-kyogyoji-takatsuki"
         }

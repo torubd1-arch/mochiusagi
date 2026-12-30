@@ -31,6 +31,9 @@
       "p": "駅の北には、三好政長の{{castle:enami}}があったと考えられています。天文18年（1549）の{{battle:eguchi}}で政長が討たれ、子の政勝は城を捨てて逃げました。",
       "sources": [
         {
+          "source": "osaka-joto-noe"
+        },
+        {
           "source": "wp-enami-jo"
         }
       ]
