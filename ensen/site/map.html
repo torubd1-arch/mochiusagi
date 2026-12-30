@@ -34,26 +34,25 @@
     </form>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">メニュー</button>
   </div>
-  <nav class="site-nav" id="site-nav"><div class="wrap"><a href="features.html">特集</a><a href="lines.html">路線</a><a href="prefectures.html">都道府県</a><a href="map.html">勢力図・地図</a><a href="warlords.html">武将</a><a href="castles.html">城</a><a href="battles.html">合戦</a><a href="spots.html">史跡</a><a href="facts.html">意外な事実</a><a href="sources.html">もとの資料</a></div></nav>
+  <nav class="site-nav" id="site-nav"><div class="wrap"><a href="features.html">特集</a><a href="route-map.html">路線図</a><a href="lines.html">路線</a><a href="prefectures.html">都道府県</a><a href="map.html">勢力図・地図</a><a href="warlords.html">武将</a><a href="castles.html">城</a><a href="battles.html">合戦</a><a href="spots.html">史跡</a><a href="facts.html">意外な事実</a><a href="sources.html">もとの資料</a></div></nav>
 </header>
 <main class="wrap main">
 <nav class="crumbs" aria-label="パンくず"><a href="index.html">トップ</a> › <span>勢力図</span></nav>
 <h1>戦国時代の勢力図</h1>
-<p class="lead">現代の地図に、駅・城・史跡と、年代ごとの勢力を重ねて表示します。境界は出典のある範囲だけを描き、推定は点線、不明な所は塗りません。</p>
-<div class="year-switch" role="group" aria-label="年代"><button type="button" data-year="1467" aria-pressed="true">1467年</button><button type="button" data-year="1500" aria-pressed="false">1500年</button><button type="button" data-year="1550" aria-pressed="false">1550年</button><button type="button" data-year="1560" aria-pressed="false">1560年</button><button type="button" data-year="1570" aria-pressed="false">1570年</button><button type="button" data-year="1578" aria-pressed="false">1578年</button><button type="button" data-year="1580" aria-pressed="false">1580年</button><button type="button" data-year="1590" aria-pressed="false">1590年</button><button type="button" data-year="1600" aria-pressed="false">1600年</button><button type="button" data-year="1615" aria-pressed="false">1615年</button></div>
-<div class="map-layers" role="group" aria-label="表示">
-  <label><input type="checkbox" data-layer="station" checked> 駅</label>
-  <label><input type="checkbox" data-layer="castle" checked> 城</label>
-  <label><input type="checkbox" data-layer="spot" checked> 史跡</label>
-  <label><input type="checkbox" data-layer="territory" checked> 勢力範囲</label>
+<p class="lead">年を動かすと、城の色（城主の勢力）が変わります。城を押すと、城主が分かります。</p>
+<div class="map-years">
+  <div class="map-year-row"><button type="button" data-step="-1" aria-label="1年前">◀</button><output id="map-year-text" for="map-year">　</output><button type="button" data-step="1" aria-label="1年後">▶</button><input type="range" id="map-year" min="1467" max="1615" step="1" aria-label="年"></div>
 </div>
-<div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div>
+<div id="map-factions" class="map-factions" role="group" aria-label="勢力でしぼる"></div>
+<div class="map-stage"><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
 <p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
-<div id="year-info" class="year-info" aria-live="polite"></div>
+<div class="map-layers" role="group" aria-label="地図に足すもの"><label><input type="checkbox" id="map-unknown"> 城主を確かめられていない城</label><label><input type="checkbox" id="map-stations"> 駅</label><label><input type="checkbox" id="map-spots"> 史跡</label></div>
+<section class="block"><h2>このころのできごと</h2><div id="map-events"></div></section>
 <section class="block"><h2>表示のきまり</h2><ul class="legend-rules">
-<li><span class="sw solid"></span>出典のある勢力範囲</li><li><span class="sw dashed"></span>推定の範囲（点線・うすい色）</li><li><span class="sw hatched"></span>勢力が争っていた範囲</li>
-<li>城の色：その年の城主の勢力（調査済みのものだけ）。灰色は不明</li>
-<li>市町村の境界を戦国時代の境界としては使いません</li></ul></section>
+<li>色のついた丸は、その年の城主を資料で確かめた城です。丸の字は、勢力の名前の1文字目です。</li>
+<li>城主の勢力がはっきりしない城は「他」と表示します。</li>
+<li>色のない場所は、だれもいなかったのではなく、まだ確かめられていない場所です。</li>
+<li>城の位置には、地区の代表点を使ったものがあります。</li></ul></section>
 
 </main>
 <footer class="site-footer">
