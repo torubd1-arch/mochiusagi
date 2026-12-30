@@ -1,0 +1,26 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "mukomachi-1592",
+  "year": 1592,
+  "date_text": "天正20年（1592）8月",
+  "title": "向日町がつくられる",
+  "description": "{{warlord:maeda-geni}}が、{{spot:muko-jinja}}の門前の西国街道ぞいに町をつくることを定めた。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:maeda-geni",
+    "spot:muko-jinja",
+    "station:jr-mukomachi"
+  ],
+  "sources": [
+    {
+      "source": "bunka-geni"
+    },
+    {
+      "source": "muko-geni"
+    },
+    {
+      "source": "muko-nenpyo"
+    }
+  ]
+}

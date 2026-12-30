@@ -1,0 +1,51 @@
+{
+  "id": "ichiyanagi-naosue",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "一柳直末",
+  "kana": "ひとつやなぎなおすえ",
+  "died": "天正18年（1590）",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "早くから豊臣秀吉に仕えた武将。三木合戦に加わり、播磨国に領地を得た。",
+      "sources": [
+        {
+          "source": "wp-ichiyanagi-naosue"
+        }
+      ]
+    },
+    {
+      "p": "三木合戦のあと、秀吉の命令で豊地城（いまの兵庫県小野市）を取り壊した。",
+      "sources": [
+        {
+          "source": "ono-keikaku-1"
+        }
+      ]
+    },
+    {
+      "p": "天正18年（1590）、小田原攻めの山中城の戦いで討ち死にした。弟の直盛の子孫が、のちに小野藩主となった。",
+      "sources": [
+        {
+          "source": "wp-ichiyanagi-naosue"
+        },
+        {
+          "source": "ono-keikaku-1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-ichiyanagi-naosue"
+    },
+    {
+      "source": "ono-keikaku-1"
+    },
+    {
+      "source": "ono-dobuku"
+    }
+  ]
+}

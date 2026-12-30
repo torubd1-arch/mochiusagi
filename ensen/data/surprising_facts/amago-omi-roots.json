@@ -1,0 +1,20 @@
+{
+  "id": "amago-omi-roots",
+  "status": "review",
+  "updated": "2026-12-30",
+  "title": "出雲の尼子氏のふるさとは、近江の駅",
+  "body": "山陰で毛利氏と争った戦国大名の尼子氏は、近江の「尼子」（{{castle:amago-omi}}）が名字のふるさとです。京極道誉の孫がここで尼子を名乗り、その次男が出雲へ下りました。",
+  "refs": [
+    "castle:amago-omi",
+    "station:ohmi-amago"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "koura-amago"
+    },
+    {
+      "source": "wp-amago-shi"
+    }
+  ]
+}

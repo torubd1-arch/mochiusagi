@@ -1,0 +1,30 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "mashita-tenmangu",
+  "name": "味舌天満宮",
+  "kana": "ましたてんまんぐう",
+  "kind": "神社",
+  "address": "大阪府摂津市三島3-9",
+  "lat": 34.77852,
+  "lng": 135.55315,
+  "background": [
+    {
+      "p": "いまの社殿は、織田有楽斎（長益）の五男・尚長が寛永12年（1635）に建てたもの。尚長は味舌で生まれた。",
+      "sources": [
+        {
+          "source": "settsu-mashita"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿と摂社八幡神社本殿（大阪府指定文化財）。らんかんの飾りに尚長の名と年が刻まれている",
+  "sources": [
+    {
+      "source": "settsu-mashita"
+    },
+    {
+      "source": "wp-mashita-tenmangu"
+    }
+  ]
+}

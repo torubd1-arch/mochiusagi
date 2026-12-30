@@ -1,0 +1,21 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "oka-1580",
+  "year": 1580,
+  "date_text": "天正8年（1580）10月",
+  "title": "岡弥二郎が自害させられる",
+  "description": "{{castle:oka-yamato}}の城主・岡弥二郎が自害し、大和の国人・岡氏は滅びた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:oka-yamato"
+  ],
+  "sources": [
+    {
+      "source": "kashiba-oka"
+    },
+    {
+      "source": "wp-oka-kunitaka"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "nagata-kenchi-1594",
+  "year": 1594,
+  "date_text": "文禄3年（1594）",
+  "title": "長田で太閤検地が行われる",
+  "description": "秀吉の直轄領になっていた長田の村々で検地が行われた。東尻池村の検地帳がいまも残る。",
+  "certainty": "fact",
+  "refs": [
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "nagata-history"
+    }
+  ]
+}

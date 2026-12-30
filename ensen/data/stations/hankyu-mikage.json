@@ -1,7 +1,7 @@
 {
   "id": "hankyu-mikage",
-  "status": "unresearched",
-  "updated": "2026-12-02",
+  "status": "review",
+  "updated": "2026-12-30",
   "name": "御影",
   "kana": "みかげ",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.72457,
   "lng": 135.251875,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "駅前に立つ「御影城趾」の碑"
 }

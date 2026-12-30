@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "oyama-1508",
+  "year": 1508,
+  "date_text": "永正5年（1508）",
+  "title": "中沢日向守が討たれ、大山荘が終わりに向かう",
+  "description": "{{castle:oyama-tamba}}の中沢氏の日向守が討ち死にした。代官の職が波多野氏に移ることになり、村人たちは東寺に訴えた。",
+  "certainty": "fact",
+  "refs": [
+    "castle:oyama-tamba"
+  ],
+  "sources": [
+    {
+      "source": "sasayama-oyama"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hankyu-mikage",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:hankyu-mikage",
+  "catchcopy": "駅前に立つ「御影城趾」の碑",
+  "body": [
+    {
+      "h": "駅前が城だった",
+      "p": "駅の北側の広場に「御影城趾」の碑があります。赤松円心の家臣だった平野忠勝の{{castle:mikage-hirano|城}}があったとされる場所です。南北朝時代の城で、くわしい記録は残っていません。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    },
+    {
+      "h": "地名が覚えている",
+      "p": "駅の周りには「城之前」「大手筋」などの地名が残っています。西は石屋川、東はがけと湿地。地形を使って守った城だったと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    },
+    {
+      "h": "戦国時代の子孫",
+      "p": "永正2年（1505）、平野秀満は、近くの寺を先祖の忠勝をまつる寺に改めました。いまの{{spot:chushoji-mikage}}です。",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    }
+  ]
+}

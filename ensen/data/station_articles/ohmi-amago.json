@@ -1,0 +1,54 @@
+{
+  "id": "ohmi-amago",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:ohmi-amago",
+  "catchcopy": "戦国大名・尼子氏のふるさと",
+  "body": [
+    {
+      "h": "名字が生まれた場所",
+      "p": "山陰の戦国大名・尼子氏の名字は、この「尼子」から生まれました。正平2年（1347）ごろ、京極道誉の孫の高久がここに城を築き、地名を名字にしたのです。",
+      "sources": [
+        {
+          "source": "koura-amago"
+        },
+        {
+          "source": "wp-amago-shi"
+        }
+      ]
+    },
+    {
+      "h": "出雲へ行った次男",
+      "p": "高久の長男は近江に残り、次男の持久が出雲へ下りました。出雲の尼子氏はやがて守護の京極氏に代わって大名となり、大内氏や毛利氏と争います。",
+      "sources": [
+        {
+          "source": "koura-amago"
+        },
+        {
+          "source": "wp-amago-shi"
+        }
+      ]
+    },
+    {
+      "h": "見つかった城の跡",
+      "p": "近江の尼子氏は戦乱で城を落とされ、姿を消しました。昭和63年（1988）に土塁と堀の跡が見つかり、いまは駅の近くの{{castle:amago-omi|土塁公園}}になっています。",
+      "sources": [
+        {
+          "source": "koura-amago"
+        }
+      ]
+    },
+    {
+      "h": "藤堂高虎も同じ町から",
+      "p": "城づくりの名人{{warlord:todo-takatora}}も、同じ甲良町の藤堂村の出身です。{{spot:takatora-koen}}に像が立っています。",
+      "sources": [
+        {
+          "source": "shiga-takatora"
+        },
+        {
+          "source": "koura-takatora"
+        }
+      ]
+    }
+  ]
+}

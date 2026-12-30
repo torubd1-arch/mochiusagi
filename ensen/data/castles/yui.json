@@ -1,0 +1,39 @@
+{
+  "id": "yui",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "油井城",
+  "kana": "ゆいじょう",
+  "address": "兵庫県丹波篠山市油井",
+  "lat": 35.00767,
+  "lng": 135.14484,
+  "castle_type": "不明",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "酒井氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "sasayama-keikaku-1"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は住所から求めた地区の代表点で、城の正確な位置ではない。",
+  "role": [
+    {
+      "p": "戦国時代に多紀郡で力をもった国人の一つ、酒井氏の城。",
+      "sources": [
+        {
+          "source": "sasayama-keikaku-1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "sasayama-keikaku-1"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "toyochi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "豊地城",
+  "kana": "といちじょう",
+  "address": "兵庫県小野市中谷町",
+  "lat": 34.881751,
+  "lng": 135.014843,
+  "castle_type": "平城",
+  "abandoned": "天正8年（1580）、三木合戦のあと",
+  "current_state": "南側に高さ約5mの土塁が残る。",
+  "remains": "土塁・堀跡",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "依藤氏",
+      "period": "室町〜戦国時代",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        }
+      ]
+    },
+    {
+      "name": "別所重棟",
+      "faction": "faction:bessho",
+      "period": "三木合戦のころ",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        },
+        {
+          "source": "ono-keikaku-1"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia「豊地城」による。",
+  "role": [
+    {
+      "p": "東条川ぞいの段丘の上に、東西約400m・南北約200mに広がる平城。東・西・北の三方を川に区切られている。赤松氏の有力な家臣、依藤氏の城だった。",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        }
+      ]
+    },
+    {
+      "p": "享禄3年（1530）、別所村治と柳本賢治の大軍に攻められたが、依藤氏はこれを退けた。このとき攻められた城は、近くの小沢城だったとする見方もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        },
+        {
+          "source": "wp-toyochi-jo"
+        }
+      ]
+    },
+    {
+      "p": "のちに別所重棟の持ち城となり、三木合戦のあと、羽柴秀吉の命令で一柳直末が城を取り壊した。",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        },
+        {
+          "source": "ono-keikaku-1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ono-toyochi"
+    },
+    {
+      "source": "ono-keikaku-1"
+    },
+    {
+      "source": "wp-toyochi-jo"
+    }
+  ]
+}

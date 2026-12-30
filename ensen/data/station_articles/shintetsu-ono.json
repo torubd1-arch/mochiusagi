@@ -1,0 +1,54 @@
+{
+  "id": "shintetsu-ono",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:shintetsu-ono",
+  "catchcopy": "秀吉の胴服が伝わる、一柳家の町",
+  "body": [
+    {
+      "h": "秀吉からもらった服",
+      "p": "駅の近くの{{spot:ono-kokokan}}に、桃山時代の胴服があります。黄色い布に牡丹と蓮の模様。小野藩主の一柳家に伝わったもので、{{warlord:ichiyanagi-naosue}}が豊臣秀吉からもらったものとされています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ono-dobuku"
+        }
+      ]
+    },
+    {
+      "h": "城をこわした男",
+      "p": "直末は秀吉のもとで三木合戦を戦いました。合戦のあと、秀吉に命じられて取り壊したのが、市の東部にある{{castle:toyochi}}です。別所重棟の城で、いまも高さ約5mの土塁が残っています。",
+      "sources": [
+        {
+          "source": "ono-toyochi"
+        },
+        {
+          "source": "ono-keikaku-1"
+        },
+        {
+          "source": "wp-ichiyanagi-naosue"
+        }
+      ]
+    },
+    {
+      "h": "武士が農民になった",
+      "p": "{{battle:miki-kassen}}で別所氏についた小野の武士たちは、戦いのあと刀を置き、農民になったと伝えられています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ono-keikaku-4"
+        }
+      ]
+    },
+    {
+      "h": "そろばんの町の始まり",
+      "p": "小野の名産・播州そろばんも、三木合戦がきっかけといわれます。大津へ逃げた人が、そこで作り方を習って帰ってきたという話です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ono-keikaku-1"
+        }
+      ]
+    }
+  ]
+}

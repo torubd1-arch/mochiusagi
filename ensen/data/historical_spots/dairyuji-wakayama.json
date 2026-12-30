@@ -1,0 +1,29 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "dairyuji-wakayama",
+  "name": "大立寺",
+  "kana": "だいりゅうじ",
+  "kind": "寺院",
+  "address": "和歌山県和歌山市橋向丁",
+  "lat": 34.22762,
+  "lng": 135.18471,
+  "background": [
+    {
+      "p": "太田城の大手門が、何度か場所を移したのち、戦後にこの寺へ移されたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        }
+      ]
+    }
+  ],
+  "visible_now": "太田城の大手門と伝わる門",
+  "notes": "座標は住所から求めた町の代表点。",
+  "sources": [
+    {
+      "source": "wakayama-saika-guide"
+    }
+  ]
+}

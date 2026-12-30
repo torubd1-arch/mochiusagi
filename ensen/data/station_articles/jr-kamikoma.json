@@ -1,0 +1,42 @@
+{
+  "id": "jr-kamikoma",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kamikoma",
+  "catchcopy": "国一揆の村が、堀ごと残る",
+  "body": [
+    {
+      "h": "堀に囲まれた村",
+      "p": "駅の西に「大里」とよばれる集落があります。長さ約600m、幅約300mの村を、ぐるりと堀が囲んでいます（{{castle:koma|狛城・上狛環濠集落}}）。",
+      "sources": [
+        {
+          "source": "kizugawa-kanko-yamashiro"
+        }
+      ]
+    },
+    {
+      "h": "国人・狛氏",
+      "p": "村を治めたのは、国人の狛氏でした。文明17年（1485）に始まった山城国一揆では、上狛も舞台の一つになります。畠山氏の軍勢を追い出し、国人と農民が8年にわたって南山城を治めた一揆です。",
+      "sources": [
+        {
+          "source": "kizugawa-kanko-yamashiro"
+        },
+        {
+          "source": "seika-ikki"
+        }
+      ]
+    },
+    {
+      "h": "信長の時代",
+      "p": "狛氏は、信長が山城を治めた時代にも、領地を認められています。村の西福寺には、狛秀綱の肖像画が伝わっています。",
+      "sources": [
+        {
+          "source": "todai-horyuji"
+        },
+        {
+          "source": "kizugawa-keikaku-shiryo"
+        }
+      ]
+    }
+  ]
+}

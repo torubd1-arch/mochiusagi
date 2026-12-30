@@ -1,7 +1,7 @@
 {
   "id": "ohmi-toriimoto",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "review",
+  "updated": "2026-12-30",
   "name": "鳥居本",
   "kana": "とりいもと",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 35.284775,
   "lng": 136.283035,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "近江国"
+  "old_province": "近江国",
+  "catchcopy": "石田三成の家臣たちが住んだ谷"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "koma-daimyo-village",
+  "status": "review",
+  "updated": "2026-12-30",
+  "title": "堀に囲まれた村が、そのまま残る町",
+  "body": "木津川市の{{castle:koma|上狛}}には、長さ約600mの集落を堀で囲んだ形が、いまも残っています。山城国一揆の舞台になった村の一つです。",
+  "refs": [
+    "castle:koma",
+    "station:jr-kamikoma"
+  ],
+  "certainty": "fact",
+  "sources": [
+    {
+      "source": "kizugawa-kanko-yamashiro"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "status": "review",
+  "updated": "2026-12-30",
+  "id": "matsubara-hachiman-himeji",
+  "name": "松原八幡神社",
+  "kana": "まつばらはちまんじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県姫路市白浜町甲399",
+  "lat": 34.785519,
+  "lng": 134.706189,
+  "background": [
+    {
+      "p": "天平宝字7年（763）に宇佐八幡宮から分けてまつられたのが始まりとされる。秋の祭りは「灘のけんか祭り」とよばれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himeji-fc-shirahama"
+        }
+      ]
+    },
+    {
+      "p": "三木合戦のとき、別所方と羽柴方の両方から味方になるよう求められたが、態度をはっきりさせず、怒った別所方に焼き討ちされたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himeji-fc-shirahama"
+        }
+      ]
+    },
+    {
+      "p": "秀吉は神社を別の土地へ移すよう命じたが、黒田官兵衛が願い出て残された。天正12年（1584）の復興では、官兵衛が拝殿を寄付したと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himeji-fc-shirahama"
+        }
+      ]
+    }
+  ],
+  "visible_now": "延宝7年（1679）に建てられたという楼門、市の保存樹のイチョウ",
+  "notes": "座標は Wikipedia「松原八幡神社」による。",
+  "sources": [
+    {
+      "source": "himeji-fc-shirahama"
+    },
+    {
+      "source": "wp-matsubara-hachiman"
+    }
+  ]
+}

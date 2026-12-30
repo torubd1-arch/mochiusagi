@@ -1,0 +1,36 @@
+{
+  "id": "sanyo-shikama",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:sanyo-shikama",
+  "catchcopy": "輝政の運河の土から生まれた、水軍の島",
+  "body": [
+    {
+      "h": "姫路城と海を結ぶ計画",
+      "p": "飾磨は、昔「飾磨津」とよばれた港町です。姫路藩主の{{warlord:ikeda-terumasa}}は、{{castle:himeji}}の城下とこの港を運河で結ぼうとしました。",
+      "sources": [
+        {
+          "source": "himeji-fc-shikama"
+        }
+      ]
+    },
+    {
+      "h": "失敗しても、土は使う",
+      "p": "運河は失敗に終わりますが、輝政は掘った土で川の河口を埋め立てました。いまの{{spot:mukaijima-shikama|向島}}です。ここに船の役所と水軍を置いたといいます。",
+      "sources": [
+        {
+          "source": "himeji-fc-shikama"
+        }
+      ]
+    },
+    {
+      "h": "何に備えたのか",
+      "p": "当時、大坂にはまだ豊臣秀頼がいました。輝政の水軍は、大坂の豊臣方や西国の大名に備えるものだったとされています。役所の跡には碑が立っています。",
+      "sources": [
+        {
+          "source": "himeji-fc-shikama"
+        }
+      ]
+    }
+  ]
+}
