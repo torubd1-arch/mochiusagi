@@ -1,0 +1,17 @@
+{
+  "id": "jr-niino",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "新野",
+  "kana": "にいの",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神河町",
+  "lat": 35.05023,
+  "lng": 134.75258,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "「商売を続けてよい」秀吉が市場に立てた札"
+}

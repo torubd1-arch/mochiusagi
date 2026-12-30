@@ -1,0 +1,17 @@
+{
+  "id": "jr-teramae",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "寺前",
+  "kana": "てらまえ",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "神河町",
+  "lat": 35.065303,
+  "lng": 134.7432,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "「口の城」と「奥の城」、二つでひとつ"
+}

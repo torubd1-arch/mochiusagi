@@ -1,0 +1,53 @@
+{
+  "id": "otagaki-terunobu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "太田垣輝延",
+  "kana": "おおたがきてるのぶ",
+  "residences": [
+    "castle:takeda-tajima"
+  ],
+  "career": [
+    {
+      "p": "但馬の{{castle:takeda-tajima}}の、太田垣氏としては最後の城主。山名氏の重臣だった。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "wp-otagaki-terunobu"
+        }
+      ]
+    },
+    {
+      "p": "{{spot:ikuno-ginzan}}の経営をめぐり、主君の{{warlord:yamana-suketoyo}}と争った。",
+      "sources": [
+        {
+          "source": "wp-otagaki-terunobu"
+        }
+      ]
+    },
+    {
+      "p": "毛利氏に付いて織田方と戦った。天正5年（1577）に城を失い、天正7年に取りもどしたが、翌年また攻め落とされた。",
+      "sources": [
+        {
+          "source": "wp-otagaki-terunobu"
+        },
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "asago-takeda-rekishi"
+    },
+    {
+      "source": "asago-hidenaga"
+    },
+    {
+      "source": "wp-otagaki-terunobu"
+    }
+  ]
+}

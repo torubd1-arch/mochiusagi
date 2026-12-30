@@ -1,0 +1,17 @@
+{
+  "id": "jr-wadayama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "和田山",
+  "kana": "わだやま",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "朝来市",
+  "lat": 35.341397,
+  "lng": 134.85136,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "但馬国",
+  "catchcopy": "寺を守るために、秀吉からもらった札"
+}

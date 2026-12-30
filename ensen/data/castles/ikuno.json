@@ -1,0 +1,61 @@
+{
+  "id": "ikuno",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "生野城",
+  "kana": "いくのじょう",
+  "address": "兵庫県朝来市生野町口銀谷",
+  "lat": 35.164825,
+  "lng": 134.788956,
+  "castle_type": "不明",
+  "built": "天文11年（1542）",
+  "builder": "山名祐豊",
+  "remains_exist": "不明",
+  "current_state": "江戸時代に代官所が置かれた場所は、いまの生野小学校。",
+  "lords": [
+    {
+      "warlord": "warlord:yamana-suketoyo",
+      "period": "天文11年（1542）から",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "但馬の守護{{warlord:yamana-suketoyo}}が、銀山を手に入れるために生野へ進出し、築いた城。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代は代官所として、明治のはじめは生野県の庁舎として使われ、大正時代に取りはらわれた。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    },
+    {
+      "p": "平成6年の代官所跡の発掘で、日本で最も古い銀の製錬の跡が見つかった。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "asago-ikuno-ginzan"
+    },
+    {
+      "source": "rekihaku-ikuno-daikansho"
+    }
+  ],
+  "notes": "座標は生野町口銀谷の代表点。ふもとの役所の跡を指す。山の上の城の位置は確かめていない。"
+}

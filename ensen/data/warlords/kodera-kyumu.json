@@ -1,0 +1,50 @@
+{
+  "id": "kodera-kyumu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "小寺休夢",
+  "kana": "こでらきゅうむ",
+  "aliases": [
+    "黒田休夢",
+    "小寺高友",
+    "黒田高友"
+  ],
+  "residences": [
+    "spot:zuiganji"
+  ],
+  "career": [
+    {
+      "p": "{{warlord:kuroda-mototaka}}の弟で、{{warlord:kuroda-yoshitaka|黒田官兵衛}}の叔父。和歌や茶の湯にすぐれた。",
+      "sources": [
+        {
+          "source": "himejikanko-shirakuni"
+        }
+      ]
+    },
+    {
+      "p": "僧になって{{spot:zuiganji}}の地蔵院に住み、有明の峰に小さな城を築いたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "himejikanko-shirakuni"
+        }
+      ]
+    },
+    {
+      "p": "のちに{{warlord:toyotomi-hideyoshi}}の話し相手（御伽衆）になり、九州攻めにも加わった。",
+      "sources": [
+        {
+          "source": "himejikanko-shirakuni"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "himejikanko-shirakuni"
+    },
+    {
+      "source": "wp-kodera-kyumu"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "jr-hase",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-hase",
+  "catchcopy": "但馬への道をにらんだ、赤松氏の最前線",
+  "body": [
+    {
+      "h": "大山城",
+      "p": "駅の東に{{castle:oyama-kamikawa|大山城}}があります。貞治元年（1362）に赤松直頼が築いたと伝えられる山城です。但馬の山名氏が北から攻めてくるのに備えた、最前線の城でした。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kamikawa-takaramono"
+        }
+      ]
+    },
+    {
+      "h": "秀吉軍の通り道",
+      "p": "天正5年（1577）、羽柴秀吉の軍は市川にそって北へ進みます。粟賀から大山を通り、真弓峠を越えて生野に入り、{{castle:takeda-tajima}}を落としました。",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    },
+    {
+      "h": "もう一つの小さな城",
+      "p": "大山城の南には、二重の堀切をもつ小さな城の跡があります。地元では、{{warlord:toyotomi-hidenaga|羽柴秀長}}が但馬を攻めたときに築いたのではないかと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "kamikawa-takaramono"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

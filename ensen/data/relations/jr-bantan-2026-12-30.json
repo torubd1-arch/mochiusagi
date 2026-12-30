@@ -1,0 +1,163 @@
+{
+  "id": "jr-bantan-2026-12-30",
+  "status": "published",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:jr-tohori",
+      "to": "spot:zuiganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-mizoguchi",
+      "to": "castle:tsuneya",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-fukusaki",
+      "to": "castle:kasugayama-fukusaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-amaji",
+      "to": "castle:tani-ichikawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-amaji",
+      "to": "castle:sekayama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tsurui",
+      "to": "castle:inariyama-ichikawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-teramae",
+      "to": "castle:teramae",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hase",
+      "to": "castle:oyama-kamikawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ikuno",
+      "to": "castle:ikuno",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ikuno",
+      "to": "spot:ikuno-ginzan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nii",
+      "to": "castle:iwasu",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-takeda",
+      "to": "castle:takeda-tajima",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "castle:takeda-tajima",
+      "type": "besieged",
+      "note": "天正5年（1577）と天正8年（1580）に攻め落とし、城代にもなった",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "castle:iwasu",
+      "type": "besieged",
+      "note": "天正5年（1577）、竹田城より先に落とした",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    },
+    {
+      "from": "warlord:ogino-naomasa",
+      "to": "castle:takeda-tajima",
+      "type": "besieged",
+      "note": "丹波の黒井城から急に攻め、うばい取った",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "from": "warlord:yamana-sozen",
+      "to": "castle:takeda-tajima",
+      "type": "built",
+      "note": "家臣の太田垣氏に築かせたと伝えられる",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "from": "warlord:yamana-suketoyo",
+      "to": "castle:ikuno",
+      "type": "built",
+      "note": "天文11年（1542）、銀山を手に入れるために築いた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:kasugayama-fukusaki",
+      "type": "besieged",
+      "note": "天正6年（1578）の播磨攻めで落とした",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "fukusaki-ogura"
+        }
+      ]
+    },
+    {
+      "from": "warlord:bessho-nagaharu",
+      "to": "spot:zuiganji",
+      "type": "besieged",
+      "note": "天正元年（1573）に攻め、寺が焼けた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "himeji-masuisan"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kodera-kyumu",
+      "to": "warlord:kuroda-yoshitaka",
+      "type": "other",
+      "note": "叔父とおい",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "himejikanko-shirakuni"
+        }
+      ]
+    }
+  ]
+}

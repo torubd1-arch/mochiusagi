@@ -1,0 +1,37 @@
+{
+  "id": "iwasu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "岩州城",
+  "kana": "いわすじょう",
+  "aliases": [
+    "岩洲城"
+  ],
+  "address": "兵庫県朝来市山口",
+  "lat": 35.222057,
+  "lng": 134.81044,
+  "castle_type": "不明",
+  "remains_exist": "不明",
+  "role": [
+    {
+      "p": "天正5年（1577）、播磨から但馬へ攻めこんだ羽柴軍が、{{castle:takeda-tajima}}より先に落とした城。",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        },
+        {
+          "source": "kyoto-ikuno-ginzan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "asago-hidenaga"
+    },
+    {
+      "source": "kyoto-ikuno-ginzan"
+    }
+  ],
+  "notes": "座標は朝来市山口の代表点。正確な城跡の位置ではない。"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "jr-ikuno",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-ikuno",
+  "catchcopy": "戦国大名がほしがった、銀の山",
+  "body": [
+    {
+      "h": "銀をめざした守護",
+      "p": "天文11年（1542）、{{spot:ikuno-ginzan}}で本格的な採掘が始まります。但馬の守護{{warlord:yamana-suketoyo}}は、銀山を手に入れるために生野へ進出し、{{castle:ikuno}}を築きました。石見銀山の技術も取り入れたとされます。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        },
+        {
+          "source": "bunka-ikuno-keikan"
+        }
+      ]
+    },
+    {
+      "h": "家臣にうばわれる",
+      "p": "ところが、祐豊の家臣で{{castle:takeda-tajima}}の城主だった太田垣氏が、銀山を治める権利をうばいます。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "10日で18の城",
+      "p": "永禄12年（1569）、{{warlord:toyotomi-hideyoshi|木下秀吉}}が但馬に攻めこみました。生野から山名氏の本拠の此隅山城まで、10日間で18の城が落ちたと、『益田家什書』という文書に書かれています。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の銀山に",
+      "p": "天正8年（1580）ごろ、銀山は秀吉のものになったとみられます。そのあとも徳川氏の直轄の山として栄えました。平成6年には、代官所の跡から日本で最も古い銀の製錬の跡が見つかっています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "kyoto-ikuno-ginzan"
+        },
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

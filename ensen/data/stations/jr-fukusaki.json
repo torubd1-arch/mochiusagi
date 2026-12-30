@@ -1,0 +1,17 @@
+{
+  "id": "jr-fukusaki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "福崎",
+  "kana": "ふくさき",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "福崎町",
+  "lat": 34.961045,
+  "lng": 134.751045,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "南北と東西の道が出会う、戦の通り道"
+}

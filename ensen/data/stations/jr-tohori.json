@@ -1,0 +1,17 @@
+{
+  "id": "jr-tohori",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "砥堀",
+  "kana": "とほり",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "姫路市",
+  "lat": 34.86642,
+  "lng": 134.724875,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "官兵衛の叔父がいた山寺と、別所の兵火"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tawaraguchi-1441",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1441,
+  "date_text": "嘉吉元年（1441）",
+  "title": "田原口で赤松氏が山名氏に敗れる",
+  "description": "嘉吉の乱で、{{warlord:yamana-sozen|山名持豊}}らが但馬から粟賀へ攻めこみ、田原口（福崎町）で赤松氏の軍を破った。",
+  "refs": [
+    "station:jr-fukusaki",
+    "warlord:yamana-sozen"
+  ],
+  "sources": [
+    {
+      "source": "kamikawa-shiryohen"
+    },
+    {
+      "source": "fukusaki-keikaku"
+    }
+  ],
+  "certainty": "fact"
+}

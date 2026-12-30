@@ -1,0 +1,30 @@
+{
+  "id": "jr-mizoguchi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-mizoguchi",
+  "catchcopy": "早くから瓦を使っていた、恒屋氏の山城",
+  "body": [
+    {
+      "h": "恒屋氏の城",
+      "p": "駅の北西の恒屋に、{{castle:tsuneya}}の跡があります。赤松氏の家臣、恒屋氏が住んだ山城です。長禄2年（1458）ごろに築かれたという説があります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "himeji-tsuneya"
+        }
+      ]
+    },
+    {
+      "h": "山の上の瓦",
+      "p": "山の頂上を平らに削り、土塁や空堀で守りを固めました。城跡からは古い瓦が見つかっています。全国でも早い時期に、瓦を使った建物が建っていたことが分かります。",
+      "sources": [
+        {
+          "source": "himeji-tsuneya"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}
