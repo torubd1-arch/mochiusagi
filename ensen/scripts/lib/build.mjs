@@ -49,13 +49,56 @@ function searchIndex(model) {
   return items;
 }
 
+// 位置をはっきり確かめていないもの（町の代表点・およその位置など）は、路線図に出さない
+const VAGUE = /代表点|目安|住所検索|住所から|およそ|およその|おおよそ|概算|推定|推測|不明|近く|付近|あたり|周辺|ふもと|候補|大字|となり|とは限らない|ではない|確かめて(?:いない|いません)|確かめられ|確認できな|駅の位置|駅からの|小学校|公園の位置|仮の/;
+export const placeKnown = (x) => !(x.notes || "").split(/(?<=。)/).some((s) => /座標|位置/.test(s) && VAGUE.test(s));
+
+// 路線図の下じき（海岸線・湖・川・旧国名・城や史跡）。駅と同じ計算で平面に直す
+export function routeBaseData(model, { west, north }) {
+  const X = (lng) => Math.round((lng - west) * 820), Y = (lat) => Math.round((north - lat) * 1000);
+  const t = model.db.meta.terrain;
+  const flat = (pts) => { // 1つ前の点との差で並べて、小さくする
+    const out = [];
+    let px = 0, py = 0;
+    for (const [lng, lat] of pts) {
+      const x = X(lng), y = Y(lat);
+      if (out.length && x === px && y === py) continue;
+      out.push(x - px, y - py); px = x; py = y;
+    }
+    return out;
+  };
+  const kindOf = { 城跡: "c", 寺院: "t", 神社: "s", 古戦場: "b" };
+  const all = JSON.stringify([model.list("stations"), model.list("battles"), model.list("warlords"), model.list("historical_events"), model.list("relations")]);
+  const rank = (ref) => all.split(`"${ref}"`).length - 1; // ほかのページから何回よばれるか
+  const site = (type, x, k) => ({ t: k, n: x.name, x: X(x.lng), y: Y(x.lat), u: pathOf(`${type}:${x.id}`), s: k === "c" ? x.castle_type || x.kind : x.kind, r: rank(`${type}:${x.id}`) + (x.lords || []).length });
+  const sites = [
+    ...model.list("castles").filter(placeKnown).map((c) => ({ ...site("castle", c, "c"), s: c.castle_type === "不明" ? "城" : c.castle_type })),
+    ...model.list("historical_spots").filter((s) => kindOf[s.kind] && placeKnown(s)).map((s) => site("spot", s, kindOf[s.kind])),
+  ].sort((a, b) => (b.t === "c") - (a.t === "c") || b.r - a.r || (a.u < b.u ? -1 : 1));
+  // 旧国名は、その国にあった駅の場所にだけ置く（国境は引かない）
+  const byProv = {};
+  for (const s of model.list("stations")) if (s.old_province) (byProv[s.old_province] ||= []).push([X(s.lng), Y(s.lat)]);
+  const mid = (a) => [...a].sort((p, q) => p - q)[a.length >> 1];
+  const provinces = Object.entries(byProv).map(([n, p]) => {
+    const cx = mid(p.map((q) => q[0])), cy = mid(p.map((q) => q[1]));
+    return { n: n.replace(/国$/, ""), p: p.sort((a, b) => Math.hypot(a[0] - cx, a[1] - cy) - Math.hypot(b[0] - cx, b[1] - cy)).flat() };
+  });
+  return {
+    ...(t && { bounds: [X(t.bounds[0]), Y(t.bounds[3]), X(t.bounds[2]), Y(t.bounds[1])], land: t.land.map(flat), lakes: t.lakes.map(flat), rivers: t.rivers.map((r) => ({ w: r.w, p: flat(r.p) })) }),
+    sites, provinces,
+  };
+}
+
+// 駅の位置を平面に直すときの、左上のすみ
+export const mapOrigin = (model) => ({ west: Math.min(...model.list("stations").map((s) => s.lng)), north: Math.max(...model.list("stations").map((s) => s.lat)) });
+
 // 路線図のデータ。駅の位置を平面に直し、支線の手前で線を切る
 export function routeMapData(model) {
   const lines = model.list("railway_lines");
   const refs = [...new Set(lines.flatMap((l) => l.stations))].filter((r) => model.get(r));
   const at = new Map(refs.map((r, i) => [r, i]));
   const sts = refs.map((r) => model.get(r));
-  const west = Math.min(...sts.map((s) => s.lng)), north = Math.max(...sts.map((s) => s.lat));
+  const { west, north } = mapOrigin(model);
   const round = (n) => Math.round(n * 10) / 10;
   return {
     stations: sts.map((s, i) => {
@@ -126,11 +169,11 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   }
   if (cloudflare) db.meta.site = { ...db.meta.site, host_name: "Cloudflare Pages（Cloudflare, Inc.）" };
   const model = buildModel(db, { preview });
-  const routeMap = routeMapData(model), map = mapData(model);
+  const routeMap = routeMapData(model), routeBase = routeBaseData(model, mapOrigin(model)), map = mapData(model);
   // 特集の画像は、assets/img/features/<特集のid>.webp（jpg・png も可）を置くだけで出る
   model.featureImage = (id) => ["webp", "jpg", "png"].map((x) => `assets/img/features/${id}.${x}`).find((f) => fs.existsSync(path.join(root, f))) || "";
   const pages = [
-    pageIndex(model, { routeMap, map }), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), P.pageRouteMap(model), ...P.pagesLine(model),
+    pageIndex(model, { routeMap, routeBase, map }), P.pagePrefectures(model), ...P.pagesPref(model), P.pageLines(model), P.pageRouteMap(model), ...P.pagesLine(model),
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
     ...P.pageFeatures(model), ...P.pagesFeature(model),
@@ -152,6 +195,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
   json("search-index.json", searchIndex(model));
   json("map.json", map);
   json("route-map.json", routeMap);
+  json("route-map-base.json", routeBase);
   json("today.json", todayList(model));
   json("facts.json", model.list("surprising_facts").map((f) => ({ id: f.id, title: f.title, body: plainText(model, f.body), url: `facts.html#fact-${f.id}` })));
 

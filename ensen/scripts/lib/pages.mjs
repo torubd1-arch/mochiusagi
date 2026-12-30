@@ -1,3 +1,4 @@
+import fs from "node:fs";
 // 各ページの生成。データから HTML を作る（ページごとの手書き HTML は使わない）。
 import "../../assets/js/faction-rules.js"; // 勢力図の決まり（globalThis.FactionRules）
 import { refOf } from "./data.mjs";
@@ -143,6 +144,10 @@ ${companies.map((c) => `<section class="block"><h2>${esc(c)}</h2><div class="lin
   return { path: "lines.html", html: layout(ctx, { path: "lines.html", title: "路線一覧", description: clip(`沿線の戦国時代の歴史を路線から探せます。${model.list("railway_lines").map((l) => l.name).join("・")}など。`), body, breadcrumbs: [[null, "路線"]] }) };
 }
 
+// 路線図の印の形は、描く側（route-map.js）の ICON をそのまま使う
+export const WASHI_NOTE = "路線図の背景の和紙と山水の絵は、AI生成のイメージイラストです。特定の場所や実際の地形を表すものではありません。";
+export const ROUTE_ICONS = Object.fromEntries([...fs.readFileSync(new URL("../../assets/js/route-map.js", import.meta.url), "utf8").matchAll(/^ {4}([ctsb]): "(M[^"]+)"/gm)].map((m) => [m[1], m[2]]));
+
 // 路線図から探す（図は assets/js/route-map.js が描く。動かないときも下の一覧から進める）
 export function pageRouteMap(model) {
   const ctx = makeCtx(model, 0);
@@ -150,21 +155,20 @@ export function pageRouteMap(model) {
   const companies = [...new Set(lines.map((l) => l.company))];
   const stations = model.list("stations");
   const prefs = (model.db.meta.prefectures || []).map((p) => p.name).filter((n) => stations.some((s) => s.prefecture === n));
-  const area = (v, t) => `<button type="button" data-area="${esc(v)}">${esc(t)}</button>`;
-  const body = `<h1>路線図から探す</h1>
-<p class="lead">指で動かし、広げられます。駅を押すと、戦国史へ進めます。</p>
+  const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
+  const mark = (d) => `<svg viewBox="-11 -11 22 22" aria-hidden="true"><path fill-rule="evenodd" d="${d}"/></svg>`;
+  const body = `<div class="rm-head"><h1>路線図から探す</h1><select id="rm-area" aria-label="地域へ動かす">${opt("", "全体")}${lines.some((l) => l.loop) ? opt("loop", "大阪の中心") : ""}${prefs.map((p) => opt(p, p)).join("")}</select>
 <div class="rm-tools">
-  <form id="rm-form" class="rm-search" role="search"><input type="search" id="rm-q" placeholder="駅名" aria-label="駅名で路線図を動かす" autocomplete="off"><button type="submit">さがす</button><ul id="rm-list"></ul></form>
-  <select id="rm-line" aria-label="路線をえらぶ"><option value="">すべての路線</option>${companies.map((c) => `<optgroup label="${esc(c)}">${lines.filter((l) => l.company === c).map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join("")}</optgroup>`).join("")}</select>
-</div>
-<div class="rm-areas" role="group" aria-label="地域へ動かす">${area("", "全体")}${lines.some((l) => l.loop) ? area("loop", "大阪の中心") : ""}${prefs.map((p) => area(p, p)).join("")}</div>
-<div id="route-map" class="map-box rm-box" data-src="data/route-map.json"><canvas tabindex="0" role="img" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
+  <form id="rm-form" class="rm-search" role="search"><button type="submit" aria-label="さがす"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button><input type="search" id="rm-q" placeholder="駅名で検索" aria-label="駅名で路線図を動かす" autocomplete="off"><ul id="rm-list"></ul></form>
+  <select id="rm-line" aria-label="路線をえらぶ"><option value="">すべての路線</option>${companies.map((c) => `<optgroup label="${esc(c)}">${opt("co:" + c, c)}${lines.filter((l) => l.company === c).map((l) => opt(l.id, l.name)).join("")}</optgroup>`).join("")}</select>
+</div></div>
+<div id="route-map" class="map-box rm-box" data-src="data/route-map.json" data-base="data/route-map-base.json"><canvas tabindex="0" role="application" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます。Enter でまん中の駅を選び、Esc で閉じます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
   <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
   <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div>
-<p class="rm-legend"><span class="d1"></span>記事のある駅　<span class="d0"></span>まだ記事のない駅</p>
-<p class="note">駅の位置をもとにした図です。駅と駅の間はまっすぐな線で結んでいて、実際の線路の形とはちがいます。</p>
+<ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li>${mark(ROUTE_ICONS.c)}城</li><li>${mark(ROUTE_ICONS.t)}寺</li><li>${mark(ROUTE_ICONS.s)}神社</li><li>${mark(ROUTE_ICONS.b)}古戦場</li><li><i class="dw"></i>海・湖・川</li></ul>
+<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
 <details class="rm-all"><summary>路線の一覧（${lines.length}路線）</summary><ul class="list">${lines.map((l) => `<li>${ctx.link("line:" + l.id, l.company + " " + l.name)}</li>`).join("")}</ul></details>`;
-  return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], scripts: ["assets/js/route-map.js"] }) };
+  return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], bodyClass: "rm-page", scripts: ["assets/js/route-map.js"] }) };
 }
 
 export function pagesLine(model) {
@@ -700,6 +704,8 @@ ${contact ? `<p><a class="btn" href="${esc(contact)}" target="_blank" rel="noope
 <li>${esc(HERO_NOTE)}</li>
 <li>トップページの勢力図の海岸線：<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン）</li>
 <li>トップページの勢力図の湖：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-v2_2.html" target="_blank" rel="noopener">「国土数値情報（湖沼データ）」（国土交通省）</a>を加工して作成。湖岸は現代のものです。</li>
+<li>路線図の海岸線・湖・川：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-2021.html" target="_blank" rel="noopener">「国土数値情報（土地利用細分メッシュデータ）」（国土交通省）</a>の令和3年版（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>）を加工して作成。約100mの升目から線を取り出したもので、現代の地形です。</li>
+<li>${esc(WASHI_NOTE)}</li>
 <li>見出しとメニューの文字：Noto Serif JP（SIL Open Font License 1.1）</li></ul></section>
 <section class="block"><h2>プライバシー</h2><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></section>`;
   return { path: "about.html", html: layout(ctx, { path: "about.html", title: "このサイトについて・編集方針", description: "ぶらり沿線戦国史の目的と編集方針。記事の作り方、生成AIの使い方、出典の選び方、地図とデータの利用条件を説明します。", body, breadcrumbs: [[null, "このサイトについて"]] }) };
