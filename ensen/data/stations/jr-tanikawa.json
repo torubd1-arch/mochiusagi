@@ -1,7 +1,7 @@
 {
   "id": "jr-tanikawa",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "review",
+  "updated": "2026-12-30",
   "name": "谷川",
   "kana": "たにかわ",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 35.08279,
   "lng": 135.049895,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "丹波国"
+  "old_province": "丹波国",
+  "catchcopy": "明智軍に落とされ、石垣の城に生まれ変わる"
 }

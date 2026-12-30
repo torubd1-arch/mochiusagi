@@ -1,0 +1,19 @@
+{
+  "id": "kaifukiyama-1568",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1568,
+  "date_text": "永禄11年（1568）",
+  "title": "越智氏の貝吹山城が落ちる",
+  "description": "織田信長方の松永氏との合戦に越智氏が敗れ、{{castle:kaifukiyama-ochi}}が落ちた。",
+  "refs": [
+    "castle:kaifukiyama-ochi",
+    "warlord:matsunaga-hisahide"
+  ],
+  "sources": [
+    {
+      "source": "kashihara-yamajiro"
+    }
+  ],
+  "certainty": "fact"
+}

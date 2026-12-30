@@ -23,6 +23,9 @@
         },
         {
           "source": "wp-takasago-jinja"
+        },
+        {
+          "source": "takasago-shiwa-14"
         }
       ]
     },
@@ -35,6 +38,15 @@
         },
         {
           "source": "wp-takasago-jinja"
+        }
+      ]
+    },
+    {
+      "h": "帰らなかった船乗りたち",
+      "p": "駅の南西約600mの{{spot:jurinji-takasago}}に、「九十六人溺死霊」と刻まれた石の塔があります。慶長2年（1597）、{{warlord:toyotomi-hideyoshi|秀吉}}の2度目の朝鮮出兵に、高砂から船乗り100人が集められました。寺の位牌には、96人が亡くなり、帰ったのは4人だけだったと記されています。",
+      "sources": [
+        {
+          "source": "takasago-shiwa-21"
         }
       ]
     }

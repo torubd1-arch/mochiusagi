@@ -1,0 +1,36 @@
+{
+  "id": "shima-jinja",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "志磨神社",
+  "kana": "しまじんじゃ",
+  "kind": "神社",
+  "address": "和歌山県和歌山市中之島677",
+  "lat": 34.24026,
+  "lng": 135.18047,
+  "background": [
+    {
+      "p": "天正13年（1585）、羽柴秀吉の紀州攻めの戦乱で社殿を失った。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-800"
+        }
+      ]
+    },
+    {
+      "p": "寛永5年（1628）に再興され、延宝6年（1678）に今の本殿が建てられた。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-800"
+        }
+      ]
+    }
+  ],
+  "visible_now": "延宝6年（1678）の本殿（県の文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-800"
+    }
+  ]
+}

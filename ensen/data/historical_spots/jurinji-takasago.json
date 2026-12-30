@@ -1,0 +1,36 @@
+{
+  "id": "jurinji-takasago",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "十輪寺",
+  "kana": "じゅうりんじ",
+  "kind": "寺院",
+  "address": "兵庫県高砂市高砂町横町1074",
+  "lat": 34.74726,
+  "lng": 134.79985,
+  "background": [
+    {
+      "p": "本堂の脇に、秀吉の朝鮮出兵で亡くなった船乗り96人を供養する石の塔がある。享保15年（1730）に寺の僧が建てた。",
+      "sources": [
+        {
+          "source": "takasago-shiwa-21"
+        }
+      ]
+    },
+    {
+      "p": "寺の位牌には、慶長2年（1597）に高砂から船乗り100人が集められ、96人が陸の戦場で亡くなり、船の番をした4人だけが帰ったと記されている。",
+      "sources": [
+        {
+          "source": "takasago-shiwa-21"
+        }
+      ]
+    }
+  ],
+  "visible_now": "「九十六人溺死霊」と刻まれた宝篋印塔",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "takasago-shiwa-21"
+    }
+  ]
+}

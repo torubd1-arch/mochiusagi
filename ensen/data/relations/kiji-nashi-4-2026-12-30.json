@@ -1,0 +1,138 @@
+{
+  "id": "kiji-nashi-4-2026-12-30",
+  "status": "review",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:jr-tanikawa",
+      "to": "castle:iwao-tamba",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-shijimi",
+      "to": "spot:gayain",
+      "type": "nearby"
+    },
+    {
+      "from": "station:shintetsu-midorigaoka",
+      "to": "spot:gayain",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-senriyama",
+      "to": "spot:saidera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-minamisenri",
+      "to": "spot:saidera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kishibe",
+      "to": "spot:kishibe-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kii-nakanoshima",
+      "to": "spot:shima-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nate",
+      "to": "spot:nate-hachiman",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-sumadera",
+      "to": "spot:sumadera",
+      "type": "nearby"
+    },
+    {
+      "from": "station:hankyu-okamoto",
+      "to": "spot:okamoto-bairin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-settsu-motoyama",
+      "to": "spot:okamoto-bairin",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-wakigami",
+      "to": "castle:kaifukiyama-ochi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-daifuku",
+      "to": "castle:kaiju",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-sakurai",
+      "to": "castle:kaiju",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-iwade",
+      "to": "spot:arata-jinja-iwade",
+      "type": "nearby"
+    },
+    {
+      "from": "station:sanyo-takasago",
+      "to": "spot:jurinji-takasago",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:iwao-tamba",
+      "type": "other",
+      "note": "天正7年（1579）、明智軍の丹波攻めで落城",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "tamba-iwao-jo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:oda-nagamasu",
+      "to": "castle:kaiju",
+      "type": "other",
+      "note": "子の長政が陣屋を構えた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "sakurai-rekishi-kinsei"
+        },
+        {
+          "source": "wp-shibamura-han"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:shima-jinja",
+      "type": "other",
+      "note": "紀州攻めの戦乱で社殿が失われた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-800"
+        }
+      ]
+    },
+    {
+      "from": "warlord:ikeda-terumasa",
+      "to": "spot:gayain",
+      "type": "other",
+      "note": "江戸時代の初めに信仰し、再建を助けた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "miki-gayain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "takasago-1597",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1597,
+  "date_text": "慶長2年（1597）",
+  "title": "高砂の船乗り96人が朝鮮で亡くなる",
+  "description": "秀吉の2度目の朝鮮出兵に高砂から100人の船乗りが集められ、96人が亡くなったと、{{spot:jurinji-takasago}}の位牌に記されている。",
+  "refs": [
+    "spot:jurinji-takasago",
+    "warlord:toyotomi-hideyoshi"
+  ],
+  "sources": [
+    {
+      "source": "takasago-shiwa-21"
+    }
+  ],
+  "certainty": "fact"
+}

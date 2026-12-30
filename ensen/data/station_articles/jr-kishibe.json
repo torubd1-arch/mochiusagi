@@ -1,0 +1,40 @@
+{
+  "id": "jr-kishibe",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kishibe",
+  "catchcopy": "地元の一族が建て直した、色あざやかな本殿",
+  "body": [
+    {
+      "h": "まっすぐ続く参道",
+      "p": "岸辺駅の北西約1.2kmに{{spot:kishibe-jinja}}があります。亀岡街道から北へ300mほどのまっすぐな参道が続く、吉志部の五つの村の神社でした。",
+      "sources": [
+        {
+          "source": "suita-kishibe"
+        }
+      ]
+    },
+    {
+      "h": "戦乱と再建",
+      "p": "応仁の乱で社殿がすべて焼け、その後に建て直されたと伝わります。慶長15年（1610）に本殿を建て直した吉志家次と一和の兄弟は、{{warlord:miyoshi-nagayoshi}}の孫だという話もあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kishibe-jinja"
+        }
+      ]
+    },
+    {
+      "h": "府内でただ一つの形",
+      "p": "この本殿は、柱の間が七つ並ぶ、大阪府でただ一つの形です。有力な大名に頼らず、地元の力で建てたものとみられています。平成20年（2008）には火事の被害にあっています。",
+      "sources": [
+        {
+          "source": "suita-kishibe"
+        },
+        {
+          "source": "wp-kishibe-jinja"
+        }
+      ]
+    }
+  ]
+}

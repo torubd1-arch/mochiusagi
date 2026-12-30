@@ -1,0 +1,37 @@
+{
+  "id": "arata-jinja-iwade",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "荒田神社",
+  "kana": "あらたじんじゃ",
+  "kind": "神社",
+  "address": "和歌山県岩出市森237",
+  "lat": 34.27242,
+  "lng": 135.30879,
+  "background": [
+    {
+      "p": "羽柴秀吉による天正年間の兵火で、社殿が焼けたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-493"
+        }
+      ]
+    },
+    {
+      "p": "今の本殿は17世紀の前期に建て直されたもの。紀州出身の幕府の大工、平内正信が送った板札が残る。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-493"
+        }
+      ]
+    }
+  ],
+  "visible_now": "17世紀前期の本殿（県の文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-493"
+    }
+  ]
+}

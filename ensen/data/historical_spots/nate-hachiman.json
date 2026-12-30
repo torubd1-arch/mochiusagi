@@ -1,0 +1,37 @@
+{
+  "id": "nate-hachiman",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "名手八幡神社",
+  "kana": "なてはちまんじんじゃ",
+  "kind": "神社",
+  "address": "和歌山県紀の川市穴伏463",
+  "lat": 34.2767,
+  "lng": 135.44528,
+  "notes": "位置は紀の川市穴伏の代表点。",
+  "background": [
+    {
+      "p": "名手庄という荘園の11か村を守る神社。天正の兵火で焼け、江戸時代に復興した。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-524"
+        }
+      ]
+    },
+    {
+      "p": "三つ並ぶ本殿のうち、丹生神社は17世紀の中ごろの建物と考えられている。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-524"
+        }
+      ]
+    }
+  ],
+  "visible_now": "三つ並んだ本殿（県の文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "wakayama-bunkazai-524"
+    }
+  ]
+}

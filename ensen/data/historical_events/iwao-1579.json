@@ -1,0 +1,19 @@
+{
+  "id": "iwao-1579",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1579,
+  "date_text": "天正7年（1579）",
+  "title": "丹波の岩尾城が落ちる",
+  "description": "明智軍の丹波攻めで、和田師季の守る{{castle:iwao-tamba}}が落ちた。",
+  "refs": [
+    "castle:iwao-tamba",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "tamba-iwao-jo"
+    }
+  ],
+  "certainty": "fact"
+}

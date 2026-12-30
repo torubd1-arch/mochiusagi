@@ -1,0 +1,36 @@
+{
+  "id": "jr-wakigami",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-wakigami",
+  "catchcopy": "松永に敗れた、越智氏の山城",
+  "body": [
+    {
+      "h": "貝吹山の城",
+      "p": "駅の北東約3kmに、標高210mほどの貝吹山があります。頂上の{{castle:kaifukiyama-ochi}}は、大和の国衆（地元の武士）、越智氏の山城でした。",
+      "sources": [
+        {
+          "source": "kashihara-yamajiro"
+        }
+      ]
+    },
+    {
+      "h": "大和の一方の旗頭",
+      "p": "越智氏は高取町の越智に館を構え、{{castle:takatori}}や御所市の玉手城も持っていました。いちばん栄えたのは、応仁の乱の前後です。",
+      "sources": [
+        {
+          "source": "kashihara-yamajiro"
+        }
+      ]
+    },
+    {
+      "h": "永禄11年の落城",
+      "p": "戦国時代には何度も戦場になったようです。永禄11年（1568）、信長の側についた松永氏との合戦に敗れ、貝吹山は落城しました。いまも山頂に、平らな場所とくずれた石垣が残っています。",
+      "sources": [
+        {
+          "source": "kashihara-yamajiro"
+        }
+      ]
+    }
+  ]
+}

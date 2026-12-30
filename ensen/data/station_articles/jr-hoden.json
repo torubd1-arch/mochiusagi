@@ -60,6 +60,16 @@
           "source": "takasago-hoden"
         }
       ]
+    },
+    {
+      "h": "大垣へ行った鐘",
+      "p": "生石神社の名を刻んだ応永26年（1419）の鐘が、岐阜県大垣市の安楽寺にあります。関ヶ原の戦いで大谷吉継が陣鐘に使い、{{warlord:tokugawa-ieyasu}}が寺に寄進したという説がありますが、移った理由は今も謎です。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "takasago-shiwa-12"
+        }
+      ]
     }
   ],
   "reviewed_by": "サイト管理者",

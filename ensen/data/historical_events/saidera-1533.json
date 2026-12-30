@@ -1,0 +1,18 @@
+{
+  "id": "saidera-1533",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1533,
+  "date_text": "天文2年（1533）",
+  "title": "一向一揆の騒ぎで佐井寺が焼ける",
+  "description": "摂津国を巻きこんだ一向一揆の騒ぎで、{{spot:saidera}}の建物に火が移った。",
+  "refs": [
+    "spot:saidera"
+  ],
+  "sources": [
+    {
+      "source": "suita-saidera"
+    }
+  ],
+  "certainty": "fact"
+}

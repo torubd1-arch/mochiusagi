@@ -1,7 +1,7 @@
 {
   "id": "jr-kishibe",
-  "status": "unresearched",
-  "updated": "2026-12-03",
+  "status": "review",
+  "updated": "2026-12-30",
   "name": "岸辺",
   "kana": "きしべ",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.776935,
   "lng": 135.541325,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "地元の一族が建て直した、色あざやかな本殿"
 }

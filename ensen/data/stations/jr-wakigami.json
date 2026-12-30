@@ -1,7 +1,7 @@
 {
   "id": "jr-wakigami",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "review",
+  "updated": "2026-12-30",
   "name": "掖上",
   "kana": "わきがみ",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.452485,
   "lng": 135.763065,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "大和国"
+  "old_province": "大和国",
+  "catchcopy": "松永に敗れた、越智氏の山城"
 }
