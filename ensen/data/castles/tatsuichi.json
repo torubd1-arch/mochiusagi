@@ -1,7 +1,7 @@
 {
   "id": "tatsuichi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "辰市城",
   "kana": "たついちじょう",
   "address": "奈良県奈良市東九条町",
@@ -29,6 +29,9 @@
       "p": "元亀2年（1571）、筒井順慶が松永久秀に対抗するために急いで築かせた城。家臣の井戸良弘が築き、7月に完成したとされる。",
       "sources": [
         {
+          "source": "narakosen-tsutsui"
+        },
+        {
           "source": "wp-tatsuichi-jo"
         }
       ]
@@ -37,15 +40,21 @@
       "p": "8月4日、攻めてきた久秀の軍を順慶方が打ち破った。この戦いのほかに城の記録はなく、いつまで使われたかはわからない。",
       "sources": [
         {
+          "source": "narakosen-tsutsui"
+        },
+        {
           "source": "wp-tatsuichi-jo"
         }
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "順慶方が辰市に城を築き、8月4日に久秀の軍を破ったことは、奈良工業高等専門学校の論文で確かめた。論文が引く当時の日記では、築いたのは8月初めである。井戸良弘が7月に完成させたことの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-tatsuichi-jo"
+    },
+    {
+      "source": "narakosen-tsutsui"
     }
   ]
 }

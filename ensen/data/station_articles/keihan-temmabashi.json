@@ -1,7 +1,7 @@
 {
   "id": "keihan-temmabashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:keihan-temmabashi",
   "catchcopy": "秀吉の大坂城と、川向こうの天満本願寺",
   "body": [
@@ -25,6 +25,9 @@
       "h": "川向こうの天満本願寺",
       "p": "川の向こう岸、今の造幣局のあたりには{{spot:tenma-honganji}}がありました。天正13年（1585）、秀吉が土地を寄進して顕如を呼び戻し、本願寺を建てさせたものです。6年後、本願寺は京都へ移りました。",
       "sources": [
+        {
+          "source": "aij-tenma-honganji"
+        },
         {
           "source": "wp-tenma-honganji"
         }

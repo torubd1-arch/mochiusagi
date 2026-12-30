@@ -1,7 +1,7 @@
 {
   "id": "kanki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "神吉城",
   "kana": "かんきじょう",
   "address": "兵庫県加古川市東神吉町神吉（常楽寺）",
@@ -31,6 +31,9 @@
       "p": "赤松氏の一族・神吉氏の城。三木合戦では城主の神吉頼定が別所氏についた。",
       "sources": [
         {
+          "source": "kakogawa-jorakuji"
+        },
+        {
           "source": "wp-kanki-jo"
         }
       ]
@@ -40,15 +43,21 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "kakogawa-jorakuji"
+        },
+        {
           "source": "wp-kanki-jo"
         }
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "天正6年に大軍に囲まれ、頼定が討ち死にして落城したことは、加古川観光協会の解説で確かめた。城兵の数は、同じ解説の中でも二千と千に分かれる。月日と叔父の寝返りの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kanki-jo"
+    },
+    {
+      "source": "kakogawa-jorakuji"
     }
   ]
 }

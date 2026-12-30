@@ -56,6 +56,9 @@
       "p": "柳本・三好方が勝ち、高国は将軍足利義晴を連れて近江の坂本へ逃れた。",
       "sources": [
         {
+          "source": "kyodai-imatani"
+        },
+        {
           "source": "wp-katsuragawara"
         }
       ]
@@ -71,13 +74,16 @@
       ]
     }
   ],
-  "notes": "大永7年に波多野氏と柳本賢治が高国を京都から追ったことは、丹波篠山市の資料で確かめた。陣の配置や経過の出典は Wikipedia だけ。三好政長の参加は出陣の記述による。",
+  "notes": "大永7年に波多野氏と柳本賢治が高国を京都から追ったことは、丹波篠山市の資料で確かめた。将軍と高国が近江へ逃れたことは、京都大学の論文にもある。陣の配置や経過の出典は Wikipedia だけ。三好政長の参加は出陣の記述による。",
   "sources": [
     {
       "source": "wp-katsuragawara"
     },
     {
       "source": "sasayama-yakami-gaiyou"
+    },
+    {
+      "source": "kyodai-imatani"
     }
   ]
 }

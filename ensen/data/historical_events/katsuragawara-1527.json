@@ -1,7 +1,7 @@
 {
   "id": "katsuragawara-1527",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "year": 1527,
   "date_text": "大永7年（1527）2月",
   "title": "桂川原の戦い",
@@ -12,6 +12,9 @@
     "spot:katsuragawara-senshoji"
   ],
   "sources": [
+    {
+      "source": "kyodai-imatani"
+    },
     {
       "source": "wp-katsuragawara"
     }

@@ -1,7 +1,7 @@
 {
   "id": "jr-kakogawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kakogawa",
   "catchcopy": "播磨の運命を変えた「加古川評定」",
   "body": [
@@ -9,6 +9,9 @@
       "h": "糟屋氏の城",
       "p": "加古川駅の西、いまの称名寺のあたりに{{castle:kakogawa}}がありました。鎌倉時代から続く糟屋氏の城です。",
       "sources": [
+        {
+          "source": "kakogawa-shomyoji"
+        },
         {
           "source": "wp-kakogawa-jo"
         }
@@ -19,6 +22,9 @@
       "p": "天正5年（1577）、播磨へ入った{{warlord:toyotomi-hideyoshi}}は、この城に播磨の城主たちを集め、毛利攻めの相談をしました。三木城からは、城主の叔父の別所吉親が出席します。吉親が家の手柄を長々と語り、秀吉の機嫌を損ねたため、怒って帰った吉親が別所氏を離反させたと伝えられます。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "kakogawa-shomyoji"
+        },
         {
           "source": "wp-kakogawa-jo"
         }
@@ -38,6 +44,9 @@
       "h": "七本槍になった城主",
       "p": "加古川城主の{{warlord:kasuya-takenori}}は秀吉につき、賤ヶ岳の戦いで「七本槍」の一人に数えられました。しかし関ヶ原の戦いで西軍について領地を失い、城も元和元年（1615）に取り壊されました。",
       "sources": [
+        {
+          "source": "kakogawa-shomyoji"
+        },
         {
           "source": "wp-kasuya-takenori"
         },

@@ -1,7 +1,7 @@
 {
   "id": "yodo-1573",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1573,
   "date_text": "天正元年（1573）8月2日",
   "title": "石成友通が淀で討ち死にする",
@@ -13,6 +13,9 @@
     "warlord:hosokawa-fujitaka"
   ],
   "sources": [
+    {
+      "source": "takatsuki-genki4"
+    },
     {
       "source": "wp-yodo-kojo"
     },

@@ -1,7 +1,7 @@
 {
   "id": "shiokawa-nagamitsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "塩川長満",
   "kana": "しおかわながみつ",
   "factions": [
@@ -14,6 +14,9 @@
     {
       "p": "塩川国満の子とされる。永禄11年（1568）、上洛した織田信長に従った。",
       "sources": [
+        {
+          "source": "omu-miyoshi-settsu"
+        },
         {
           "source": "wp-shiokawa-nagamitsu"
         }
@@ -48,6 +51,9 @@
   "sources": [
     {
       "source": "wp-shiokawa-nagamitsu"
+    },
+    {
+      "source": "omu-miyoshi-settsu"
     }
   ]
 }

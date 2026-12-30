@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "tenma-honganji",
   "name": "天満本願寺跡",
   "kana": "てんまほんがんじあと",
@@ -21,6 +21,9 @@
       "p": "天正19年（1591）、秀吉から京都の堀川六条に寺地を与えられて移った（いまの西本願寺）。",
       "sources": [
         {
+          "source": "aij-tenma-honganji"
+        },
+        {
           "source": "wp-tenma-honganji"
         }
       ]
@@ -31,7 +34,10 @@
   "sources": [
     {
       "source": "wp-tenma-honganji"
+    },
+    {
+      "source": "aij-tenma-honganji"
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。座標は Wikipedia の記事による。発掘調査報告書（大阪市文化財協会）は未読。"
+  "notes": "天正19年に京都へ移ったことは、日本建築学会の論文の要旨で確かめた。寺地と造営の出典は Wikipedia だけ。座標は Wikipedia の記事による。発掘調査報告書（大阪市文化財協会）は未読。"
 }

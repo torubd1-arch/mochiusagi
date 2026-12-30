@@ -22,6 +22,9 @@
       "p": "8月4日、久秀の軍が攻めかかります。塀を倒し、堀に橋を架けて攻めましたが、周りの城から順慶の援軍が次々に着き、逆に打ち破られました（{{battle:tatsuichi}}）。",
       "sources": [
         {
+          "source": "narakosen-tsutsui"
+        },
+        {
           "source": "wp-tatsuichi-jo"
         }
       ]

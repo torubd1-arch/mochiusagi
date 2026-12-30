@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-iwaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-iwaki",
   "catchcopy": "城を追われた筒井順慶をかくまった布施氏",
   "body": [
@@ -15,9 +15,12 @@
       ]
     },
     {
-      "h": "逃げてきた順慶",
-      "p": "永禄8年（1565）11月、{{warlord:matsunaga-hisahide}}に{{castle:tsutsui}}を奪われた{{warlord:tsutsui-junkei}}が、この城へ逃れてきました。順慶はまだ10代です。",
+      "h": "城に入った順慶",
+      "p": "永禄8年（1565）11月、{{warlord:tsutsui-junkei}}がこの城に入りました。順慶はまだ10代です。{{warlord:matsunaga-hisahide}}に{{castle:tsutsui}}を奪われて逃れてきたとされますが、前から奪われていた城を取り返す足場にした、とみる研究もあります。",
       "sources": [
+        {
+          "source": "narakosen-tsutsui"
+        },
         {
           "source": "wp-tsutsui-junkei"
         },
@@ -34,6 +37,9 @@
       "p": "布施氏は久秀に人質を出していましたが、それでも順慶を迎え入れます。人質は翌月、処刑されました。",
       "sources": [
         {
+          "source": "narakosen-tsutsui"
+        },
+        {
           "source": "wp-fuse-jo"
         }
       ]
@@ -42,6 +48,9 @@
       "h": "反撃へ",
       "p": "順慶はここで力をたくわえ、翌年に筒井城を取り返しました。",
       "sources": [
+        {
+          "source": "narakosen-tsutsui"
+        },
         {
           "source": "wp-tsutsui-junkei"
         }

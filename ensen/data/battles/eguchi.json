@@ -57,6 +57,9 @@
       "p": "江口城は三方を川に囲まれた要害だったが、水路をふさがれると逃げ場がなかった。長慶は近江の六角氏の援軍が着く直前の6月24日に総攻撃をかけた。",
       "sources": [
         {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
           "source": "wp-eguchi-battle"
         }
       ]
@@ -78,6 +81,9 @@
       "p": "晴元の政権は崩れ、長慶が摂津を平定した。",
       "sources": [
         {
+          "source": "omu-miyoshi-settsu"
+        },
+        {
           "source": "wp-eguchi-battle"
         }
       ]
@@ -90,6 +96,9 @@
     },
     {
       "source": "wp-eguchi-battle"
+    },
+    {
+      "source": "omu-miyoshi-settsu"
     }
   ]
 }

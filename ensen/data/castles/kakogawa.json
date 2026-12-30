@@ -1,7 +1,7 @@
 {
   "id": "kakogawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "加古川城",
   "kana": "かこがわじょう",
   "address": "兵庫県加古川市加古川町本町（称名寺）",
@@ -35,6 +35,9 @@
       "p": "鎌倉時代から続く糟屋氏の城。天正5年（1577）、羽柴秀吉が播磨の諸城主を集め、毛利攻めの軍議を開いた（加古川評定）。",
       "sources": [
         {
+          "source": "kakogawa-shomyoji"
+        },
+        {
           "source": "wp-kakogawa-jo"
         }
       ]
@@ -57,13 +60,16 @@
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。別所氏の離反の理由は、三木市の新しい説明（秀吉方が八つの城を先に攻めた）とは異なる。",
+  "notes": "加古川評定と糟屋武則のことは、加古川観光協会の解説で確かめた。鎌倉時代からの城という点の出典は Wikipedia だけ。別所氏の離反の理由は、三木市の新しい説明（秀吉方が八つの城を先に攻めた）とは異なる。",
   "sources": [
     {
       "source": "wp-kakogawa-jo"
     },
     {
       "source": "wp-kasuya-takenori"
+    },
+    {
+      "source": "kakogawa-shomyoji"
     }
   ]
 }

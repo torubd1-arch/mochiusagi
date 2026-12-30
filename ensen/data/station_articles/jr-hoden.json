@@ -1,7 +1,7 @@
 {
   "id": "jr-hoden",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-hoden",
   "catchcopy": "2,000人で織田の大軍に立ち向かった神吉城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "別所氏についた神吉氏",
       "p": "宝殿駅の北東2kmほどに{{castle:kanki}}がありました。天正6年（1578）、城主の神吉頼定は、同じ赤松氏の一族である三木城の{{warlord:bessho-nagaharu}}につきます（{{battle:miki-kassen}}）。",
       "sources": [
+        {
+          "source": "kakogawa-jorakuji"
+        },
         {
           "source": "wp-kanki-jo"
         }
@@ -28,6 +31,9 @@
       "h": "落城の後",
       "p": "いま城の跡は常楽寺などになっていて、頼定の墓があります。北の志方城も、続いて8月に落ちました。",
       "sources": [
+        {
+          "source": "kakogawa-jorakuji"
+        },
         {
           "source": "wp-kanki-jo"
         },

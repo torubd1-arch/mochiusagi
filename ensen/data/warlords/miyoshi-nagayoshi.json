@@ -37,6 +37,9 @@
       "p": "天文23年（1554）から翌年にかけて、播磨の枝吉城（神戸市西区）を攻めた。籠城していた明石氏と和睦し、東播磨へ勢力を伸ばした。",
       "sources": [
         {
+          "source": "kobe-nishi-chusei"
+        },
+        {
           "source": "wp-edayoshi-jo"
         }
       ]
@@ -100,6 +103,9 @@
     },
     {
       "source": "ibaraki-miyake-kimura"
+    },
+    {
+      "source": "kobe-nishi-chusei"
     }
   ]
 }

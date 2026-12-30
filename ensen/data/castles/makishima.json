@@ -1,7 +1,7 @@
 {
   "id": "makishima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "槇島城",
   "kana": "まきしまじょう",
   "address": "京都府宇治市槇島町大幡",
@@ -54,6 +54,12 @@
       "p": "宇治川と巨椋池に囲まれた島に、豪族の真木島氏が築いた城。水に守られた南山城の要害だった。",
       "sources": [
         {
+          "source": "takatsuki-genki4"
+        },
+        {
+          "source": "ocu-makishima"
+        },
+        {
           "source": "wp-makishima-jo"
         },
         {
@@ -94,6 +100,12 @@
     },
     {
       "source": "uji-kawagishi"
+    },
+    {
+      "source": "takatsuki-genki4"
+    },
+    {
+      "source": "ocu-makishima"
     }
   ]
 }
