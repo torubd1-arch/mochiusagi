@@ -1,0 +1,60 @@
+{
+  "id": "jr-katata",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-katata",
+  "catchcopy": "湖を動かした町と、船からの鉄砲",
+  "body": [
+    {
+      "h": "湖の通行をにぎる町",
+      "p": "中世の堅田は、琵琶湖の船の行き来をにぎる町でした。湖の関所の一つを管理し、船を安全に通す権利も持っていました。力をつけた町は、自分たちで町を治めるようになります。",
+      "sources": [
+        {
+          "source": "rekihaku-theme1"
+        }
+      ]
+    },
+    {
+      "h": "侍の禅寺、町人の真宗",
+      "p": "地元の侍の「殿原衆」は禅宗を信じ、祥瑞寺が開かれました。商人や職人、農民の「全人衆」が集まったのは、真宗の{{spot:honpukuji-katata|本福寺}}などです。京を追われた蓮如も、一時ここを拠点にしました。",
+      "sources": [
+        {
+          "source": "rekihaku-theme1"
+        },
+        {
+          "source": "rekihaku-023"
+        }
+      ]
+    },
+    {
+      "h": "信長の水軍になる",
+      "p": "元亀元年（1570）、{{warlord:oda-nobunaga}}は堅田の町を攻め、支配下に置きました。それまで湖の勢力を従えた権力者はいませんでした。堅田の水軍はこのあと、信長のもとで湖の北の浦々を攻めています。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "h": "将軍の呼びかけで兵をあげる",
+      "p": "元亀4年（1573）2月、将軍{{warlord:ashikaga-yoshiaki}}の呼びかけで、{{castle:katata}}の人々が信長に反対して兵をあげます。信長の軍は29日に城へ向かい、攻め落としました。{{warlord:akechi-mitsuhide}}は、この戦いで死んだ家臣18人のために、{{spot:saikyoji}}へ米を寄進しています。",
+      "sources": [
+        {
+          "source": "otsu-kanko-mitsuhide-spot"
+        }
+      ]
+    },
+    {
+      "h": "湖に並んだ「囲船」",
+      "p": "軍記物の『明智軍記』は、攻め方をこう書きます。光秀は、まわりを楯でおおった「囲船」を城の沖に並べ、30余りの大鉄砲をいっせいに撃ちかけた、と。城の正確な場所は、いまも分かっていません。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "otsu-kanko-mitsuhide-spot"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

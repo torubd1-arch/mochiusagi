@@ -1,0 +1,20 @@
+{
+  "id": "katata-1573",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1573,
+  "date_text": "元亀4年（1573）2月29日",
+  "title": "堅田城が落ちる",
+  "description": "将軍足利義昭の呼びかけで兵をあげた{{castle:katata}}を、信長の軍が攻め落とした。",
+  "refs": [
+    "castle:katata",
+    "warlord:akechi-mitsuhide",
+    "warlord:ashikaga-yoshiaki"
+  ],
+  "sources": [
+    {
+      "source": "otsu-kanko-mitsuhide-spot"
+    }
+  ],
+  "certainty": "fact"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-kita-komatsu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "北小松",
+  "kana": "きたこまつ",
+  "lines": [
+    "line:jr-kosei"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "lat": 35.253293,
+  "lng": 135.97004,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "京を離れた将軍が、滝に名前をつけた"
+}

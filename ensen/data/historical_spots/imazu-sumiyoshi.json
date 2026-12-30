@@ -1,0 +1,39 @@
+{
+  "id": "imazu-sumiyoshi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "住吉神社（今津）",
+  "kana": "すみよしじんじゃ",
+  "kind": "神社",
+  "address": "滋賀県高島市今津町今津",
+  "lat": 35.398609,
+  "lng": 136.035156,
+  "background": [
+    {
+      "p": "湖の船と今津の町の守り神。弘安元年（1278）にむかえられたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        }
+      ]
+    },
+    {
+      "p": "天正11年（1583）、賤ヶ岳の戦いへ向かう{{warlord:toyotomi-hideyoshi}}が、湖を渡る無事を祈ったと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿の裏に、前田利家をまつる社がある。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "takashima-kanko-imazu"
+    }
+  ],
+  "notes": "座標は今津町今津の代表点。"
+}

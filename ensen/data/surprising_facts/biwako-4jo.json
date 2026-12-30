@@ -1,0 +1,18 @@
+{
+  "id": "biwako-4jo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "湖を囲んだ、信長の4つの城",
+  "body": "{{castle:sakamoto}}・長浜城・{{castle:azuchi}}・{{castle:omizo}}は、琵琶湖をほぼ同じ間隔で囲んでいます。どれも湖のそばにあり、港と街道をおさえる城でした。",
+  "refs": [
+    "castle:sakamoto",
+    "castle:azuchi",
+    "castle:omizo"
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    }
+  ],
+  "certainty": "fact"
+}

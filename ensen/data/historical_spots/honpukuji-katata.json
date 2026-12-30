@@ -1,0 +1,45 @@
+{
+  "id": "honpukuji-katata",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "本福寺（堅田）",
+  "kana": "ほんぷくじ",
+  "kind": "寺院",
+  "address": "滋賀県大津市本堅田一丁目",
+  "lat": 35.1112,
+  "lng": 135.919361,
+  "background": [
+    {
+      "p": "室町時代、3代目の住職の法住のころ、本願寺の蓮如がこの寺を拠点に教えを広めた。商人や職人、農民からなる「全人衆」の信仰を集めた。",
+      "sources": [
+        {
+          "source": "rekihaku-023"
+        },
+        {
+          "source": "rekihaku-theme1"
+        }
+      ]
+    },
+    {
+      "p": "応仁2年（1468）、堅田の町と寺は、比叡山延暦寺の攻撃で焼き払われた（堅田大責）。",
+      "sources": [
+        {
+          "source": "wp-honpukuji-otsu"
+        }
+      ]
+    }
+  ],
+  "visible_now": "堅田の町なかにある寺。本堂に寺の宝物を展示している。",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "rekihaku-023"
+    },
+    {
+      "source": "rekihaku-theme1"
+    },
+    {
+      "source": "wp-honpukuji-otsu"
+    }
+  ]
+}

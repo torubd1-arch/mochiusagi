@@ -1,0 +1,39 @@
+{
+  "id": "jr-kita-komatsu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-kita-komatsu",
+  "catchcopy": "京を離れた将軍が、滝に名前をつけた",
+  "body": [
+    {
+      "h": "将軍が名づけた滝",
+      "p": "北小松の山に、{{spot:yobai-no-taki}}があります。天文23年（1554）、13代将軍{{warlord:ashikaga-yoshiteru}}がここを訪れ、名前をつけたと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "rekihaku-232"
+        }
+      ]
+    },
+    {
+      "h": "朽木にいた将軍",
+      "p": "そのころ義輝は京にいませんでした。{{warlord:miyoshi-nagayoshi}}と争い、近江の朽木に身を寄せていたのです。「義藤」から「義輝」へ名を改めたのも、天文23年、朽木にいたときでした。",
+      "sources": [
+        {
+          "source": "wp-ashikaga-yoshiteru"
+        }
+      ]
+    },
+    {
+      "h": "滋賀でいちばんの落差",
+      "p": "滝は5つに分かれ、合わせた高さは76mあります。中でも大きな雄滝は約40mです。",
+      "sources": [
+        {
+          "source": "rekihaku-232"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

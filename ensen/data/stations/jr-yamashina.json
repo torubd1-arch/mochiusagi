@@ -1,11 +1,12 @@
 {
   "id": "jr-yamashina",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "山科",
   "kana": "やましな",
   "lines": [
-    "line:jr-biwako"
+    "line:jr-biwako",
+    "line:jr-kosei"
   ],
   "prefecture": "京都府",
   "municipality": "京都市山科区",

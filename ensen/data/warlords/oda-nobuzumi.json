@@ -1,0 +1,60 @@
+{
+  "id": "oda-nobuzumi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "織田信澄（津田信澄）",
+  "kana": "おだのぶずみ",
+  "died": "天正10年（1582）6月5日",
+  "factions": [
+    "faction:oda"
+  ],
+  "residences": [
+    "castle:omizo"
+  ],
+  "career": [
+    {
+      "p": "{{warlord:oda-nobunaga}}の弟、信勝の子。父は信長に討たれたが、信澄は助けられ、{{warlord:shibata-katsuie}}のもとで育った。",
+      "sources": [
+        {
+          "source": "wp-tsuda-nobuzumi"
+        }
+      ]
+    },
+    {
+      "p": "{{warlord:isono-kazumasa}}のあとをうけて高島郡を任され、新庄城（新旭）から移って、天正6年（1578）に{{castle:omizo}}を築いた。",
+      "sources": [
+        {
+          "source": "takashima-omizo"
+        },
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "wp-tsuda-nobuzumi"
+        }
+      ]
+    },
+    {
+      "p": "妻が{{warlord:akechi-mitsuhide}}の娘だったため、本能寺の変のあとに光秀の仲間と疑われ、大坂城で最期をとげた。",
+      "sources": [
+        {
+          "source": "shigabun-202"
+        },
+        {
+          "source": "wp-tsuda-nobuzumi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "shigabun-202"
+    },
+    {
+      "source": "wp-tsuda-nobuzumi"
+    }
+  ]
+}
