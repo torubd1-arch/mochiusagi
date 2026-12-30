@@ -1,6 +1,6 @@
 {
   "id": "jr-taki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-taki",
   "catchcopy": "川を掘りけずって開いた、加古川の舟の道",
@@ -54,5 +54,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-kugemura",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kugemura",
   "catchcopy": "「一番」の旗をかかげた、丹波の久下氏",
@@ -54,5 +54,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

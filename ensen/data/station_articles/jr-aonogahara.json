@@ -1,6 +1,6 @@
 {
   "id": "jr-aonogahara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-aonogahara",
   "catchcopy": "刀を置いて庄屋になった、小堀城の三枝氏",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

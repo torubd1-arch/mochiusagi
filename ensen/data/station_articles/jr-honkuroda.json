@@ -1,6 +1,6 @@
 {
   "id": "jr-honkuroda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-honkuroda",
   "catchcopy": "もう一つの、黒田官兵衛の生まれ故郷",
@@ -57,5 +57,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

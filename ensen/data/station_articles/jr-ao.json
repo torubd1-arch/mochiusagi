@@ -1,6 +1,6 @@
 {
   "id": "jr-ao",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-ao",
   "catchcopy": "台地の端に立つ、かねのつるべの城",
@@ -55,5 +55,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
