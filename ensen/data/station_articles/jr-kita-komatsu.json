@@ -1,6 +1,6 @@
 {
   "id": "jr-kita-komatsu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kita-komatsu",
   "catchcopy": "京を離れた将軍が、滝に名前をつけた",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

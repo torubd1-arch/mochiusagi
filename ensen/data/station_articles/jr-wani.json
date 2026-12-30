@@ -1,6 +1,6 @@
 {
   "id": "jr-wani",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-wani",
   "catchcopy": "越前へ向かう信長が、最初の夜に陣を置いた",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

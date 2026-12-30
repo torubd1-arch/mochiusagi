@@ -1,6 +1,6 @@
 {
   "id": "jr-makino",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-makino",
   "catchcopy": "海津の港を見下ろす、田屋氏の山城",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-adogawa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-adogawa",
   "catchcopy": "信長が泊まり、3年後に攻めた城",
@@ -69,5 +69,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

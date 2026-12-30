@@ -1,6 +1,6 @@
 {
   "id": "jr-katata",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-katata",
   "catchcopy": "湖を動かした町と、船からの鉄砲",
@@ -54,5 +54,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-nagahara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-nagahara",
   "catchcopy": "自分たちで村を治めた、湖の奥の菅浦",
@@ -45,5 +45,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

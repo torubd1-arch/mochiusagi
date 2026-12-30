@@ -1,6 +1,6 @@
 {
   "id": "jr-omi-imazu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-omi-imazu",
   "catchcopy": "秀吉が荷物を集めた港と、信長の分かれ道",
@@ -76,5 +76,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
