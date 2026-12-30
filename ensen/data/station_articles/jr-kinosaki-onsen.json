@@ -1,6 +1,6 @@
 {
   "id": "jr-kinosaki-onsen",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kinosaki-onsen",
   "catchcopy": "戦国の世も、湯の里の寺は記録を伝えた",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

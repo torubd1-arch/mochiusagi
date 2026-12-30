@@ -1,6 +1,6 @@
 {
   "id": "jr-yoka",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-yoka",
   "catchcopy": "越前朝倉氏のふるさとと、石垣の八木城",
@@ -48,5 +48,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

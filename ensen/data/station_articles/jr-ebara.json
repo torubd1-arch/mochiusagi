@@ -1,6 +1,6 @@
 {
   "id": "jr-ebara",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-ebara",
   "catchcopy": "川の漁師に届いた、秀長のお礼状",
@@ -45,5 +45,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

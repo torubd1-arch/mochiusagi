@@ -1,6 +1,6 @@
 {
   "id": "jr-yabu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-yabu",
   "catchcopy": "税なし、押し売り禁止の市場町",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

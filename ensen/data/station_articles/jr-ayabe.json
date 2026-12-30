@@ -1,6 +1,6 @@
 {
   "id": "jr-ayabe",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-ayabe",
   "catchcopy": "海の武将の孫が、山の町の殿様に",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

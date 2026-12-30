@@ -1,6 +1,6 @@
 {
   "id": "jr-kokufu",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kokufu",
   "catchcopy": "東の出石に、山名氏の二つの本拠",
@@ -55,5 +55,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

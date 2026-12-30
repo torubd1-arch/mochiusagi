@@ -1,6 +1,6 @@
 {
   "id": "jr-isa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-isa",
   "catchcopy": "寺の境内を、城の土塁がぐるりと囲む",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

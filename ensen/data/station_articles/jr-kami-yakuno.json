@@ -1,6 +1,6 @@
 {
   "id": "jr-kami-yakuno",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kami-yakuno",
   "catchcopy": "応仁の乱、丹波と但馬の国境の戦い",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "jr-wachi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-wachi",
   "catchcopy": "負けて逃げる光秀を助けた、山里の武士",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

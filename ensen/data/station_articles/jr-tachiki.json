@@ -1,6 +1,6 @@
 {
   "id": "jr-tachiki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-tachiki",
   "catchcopy": "「逃げた城主をさがせ」と命じられた武士の城",
@@ -24,5 +24,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
