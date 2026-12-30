@@ -1,7 +1,7 @@
 {
   "id": "himekoso-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "比売許曽神社",
   "kana": "ひめこそじんじゃ",
   "kind": "神社",
@@ -28,7 +28,7 @@
     }
   ],
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "Wikipedia のみ。座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "wp-himekoso"

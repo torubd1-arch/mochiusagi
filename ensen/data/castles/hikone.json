@@ -1,7 +1,7 @@
 {
   "id": "hikone",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "彦根城",
   "kana": "ひこねじょう",
   "address": "滋賀県彦根市金亀町",
@@ -56,5 +56,6 @@
     {
       "source": "hikone-mononofu"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「彦根城」の記事による。"
 }

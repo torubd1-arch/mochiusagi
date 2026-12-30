@@ -1,7 +1,7 @@
 {
   "id": "daikakuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "大覚寺（嵯峨）",
   "kana": "だいかくじ",
   "kind": "寺院",
@@ -39,5 +39,6 @@
     {
       "source": "kyotonavi-akechi"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「大覚寺」で確かめた。"
 }

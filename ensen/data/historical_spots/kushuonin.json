@@ -1,7 +1,7 @@
 {
   "id": "kushuonin",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "久修園院",
   "kana": "くしゅうおんいん",
   "kind": "寺院",
@@ -31,5 +31,6 @@
     {
       "source": "hirakata-shukaku"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「久修園院」の記事による。"
 }

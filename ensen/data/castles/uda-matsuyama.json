@@ -1,7 +1,7 @@
 {
   "id": "uda-matsuyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "宇陀松山城",
   "kana": "うだまつやまじょう",
   "address": "奈良県宇陀市大宇陀春日",
@@ -94,5 +94,6 @@
     {
       "source": "pref-nara-uda"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「宇陀松山城」の記事による。"
 }

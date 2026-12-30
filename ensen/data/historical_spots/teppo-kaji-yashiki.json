@@ -1,7 +1,7 @@
 {
   "id": "teppo-kaji-yashiki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鉄炮鍛冶屋敷（井上関右衛門家住宅）",
   "kana": "てっぽうかじやしき",
   "kind": "その他",
@@ -28,7 +28,7 @@
   ],
   "visible_now": "屋敷（堺市指定有形文化財）。2024年3月から公開",
   "visitable": true,
-  "notes": "建物は江戸時代のもの。戦国時代の鉄砲鍛冶の屋敷ではない。",
+  "notes": "建物は江戸時代のもの。戦国時代の鉄砲鍛冶の屋敷ではない。座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "sakai-tcb-teppo"

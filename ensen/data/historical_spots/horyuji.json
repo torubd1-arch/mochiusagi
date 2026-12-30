@@ -1,7 +1,7 @@
 {
   "id": "horyuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "法隆寺",
   "kana": "ほうりゅうじ",
   "kind": "寺院",
@@ -36,7 +36,7 @@
   ],
   "visible_now": "西院伽藍・夢殿など",
   "visitable": true,
-  "notes": "Wikipedia のみ。冬の陣の泊まりの日付は、寺の年表（Wikipedia）の10月16日が柏原市の記す行程（11月15日奈良）と合わないため、月までにした。",
+  "notes": "Wikipedia のみ。冬の陣の泊まりの日付は、寺の年表（Wikipedia）の10月16日が柏原市の記す行程（11月15日奈良）と合わないため、月までにした。座標は Wikipedia「法隆寺」の記事による。",
   "sources": [
     {
       "source": "wp-horyuji"

@@ -1,7 +1,7 @@
 {
   "id": "jurakudai",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "聚楽第",
   "kana": "じゅらくだい",
   "address": "京都府京都市上京区（堀川下立売の北西一帯）",
@@ -79,5 +79,6 @@
     {
       "source": "wp-jurakudai"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「聚楽第」の記事による。"
 }

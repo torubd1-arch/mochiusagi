@@ -1,7 +1,7 @@
 {
   "id": "wakaura-tenmangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "和歌浦天満宮",
   "kana": "わかうらてんまんぐう",
   "kind": "神社",
@@ -31,7 +31,7 @@
   ],
   "visible_now": "浅野幸長が再建した本殿と楼門",
   "visitable": true,
-  "notes": "文化財の名前は「天満神社」。",
+  "notes": "文化財の名前は「天満神社」。座標は国土地理院の地名情報「天満宮」で確かめた。",
   "sources": [
     {
       "source": "wakayama-bunkazai-357"

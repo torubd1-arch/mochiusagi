@@ -1,7 +1,7 @@
 {
   "id": "tokei-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鬪雞神社",
   "kana": "とうけいじんじゃ",
   "kind": "神社",
@@ -33,5 +33,6 @@
     {
       "source": "wakayama-bunkazai-850"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「南方曼陀羅の風景地鬪雞神社」で確かめた。"
 }

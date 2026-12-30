@@ -1,7 +1,7 @@
 {
   "id": "himeji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "姫路城",
   "kana": "ひめじじょう",
   "address": "兵庫県姫路市本町",
@@ -97,5 +97,6 @@
     {
       "source": "himeji-michi2"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「姫路城」の記事による。"
 }

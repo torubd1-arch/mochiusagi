@@ -1,7 +1,7 @@
 {
   "id": "koriyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "郡山城",
   "kana": "こおりやまじょう",
   "address": "奈良県大和郡山市城内町",
@@ -131,5 +131,6 @@
     {
       "source": "wp-toyotomi-hidenaga"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「郡山城 (大和国)」の記事による。"
 }

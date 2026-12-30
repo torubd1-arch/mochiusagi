@@ -1,7 +1,7 @@
 {
   "id": "chokoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "長光寺城",
   "kana": "ちょうこうじじょう",
   "address": "滋賀県近江八幡市長光寺町",
@@ -61,5 +61,6 @@
     {
       "source": "wp-chokoji-jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「長光寺城」の記事による。"
 }

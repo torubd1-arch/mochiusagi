@@ -1,7 +1,7 @@
 {
   "id": "kamaha",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鎌刃城",
   "kana": "かまはじょう",
   "address": "滋賀県米原市番場",
@@ -54,5 +54,6 @@
     {
       "source": "bunka-kamaha"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「鎌刃城跡」で確かめた。"
 }

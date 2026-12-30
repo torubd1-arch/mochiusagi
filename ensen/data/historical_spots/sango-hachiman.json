@@ -1,7 +1,7 @@
 {
   "id": "sango-hachiman",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三郷八幡神社",
   "kana": "さんごうはちまんじんじゃ",
   "kind": "神社",
@@ -30,5 +30,6 @@
     {
       "source": "wakayama-bunkazai-549"
     }
-  ]
+  ],
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

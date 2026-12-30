@@ -1,7 +1,7 @@
 {
   "id": "hiromura-teibo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "広村堤防",
   "kana": "ひろむらていぼう",
   "kind": "その他",
@@ -33,5 +33,6 @@
     {
       "source": "wakayama-bunkazai-596"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「広村堤防」で確かめた。"
 }

@@ -1,7 +1,7 @@
 {
   "id": "sumadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "須磨寺",
   "kana": "すまでら",
   "kind": "寺院",
@@ -47,5 +47,6 @@
     {
       "source": "sumadera-guide"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「須磨寺」で確かめた。"
 }

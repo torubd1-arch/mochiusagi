@@ -1,7 +1,7 @@
 {
   "id": "gochaku",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "御着城",
   "kana": "ごちゃくじょう",
   "address": "兵庫県姫路市御国野町御着",
@@ -73,5 +73,6 @@
     {
       "source": "wp-kodera-masamoto"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「御着城」の記事による。"
 }

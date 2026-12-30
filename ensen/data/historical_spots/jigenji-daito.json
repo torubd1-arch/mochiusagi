@@ -1,7 +1,7 @@
 {
   "id": "jigenji-daito",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "慈眼寺（野崎観音）",
   "kana": "じげんじ（のざきかんのん）",
   "kind": "寺院",
@@ -32,7 +32,7 @@
   ],
   "visible_now": "本堂、永仁2年（1294）の銘がある石造九重層塔",
   "visitable": true,
-  "notes": "飯盛山へ登るハイキングコースの入口でもある。寺の歴史は Wikipedia による。",
+  "notes": "飯盛山へ登るハイキングコースの入口でもある。寺の歴史は Wikipedia による。座標は国土地理院の地名情報「慈眼寺」で確かめた。",
   "sources": [
     {
       "source": "wp-jigenji-daito"

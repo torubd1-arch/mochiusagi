@@ -1,7 +1,7 @@
 {
   "id": "sasayama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "篠山城",
   "kana": "ささやまじょう",
   "address": "兵庫県丹波篠山市北新町",
@@ -62,5 +62,6 @@
     {
       "source": "sasayama-3shou"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「篠山城跡」で確かめた。"
 }

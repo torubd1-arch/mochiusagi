@@ -1,7 +1,7 @@
 {
   "id": "saikyoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "西教寺",
   "kana": "さいきょうじ",
   "kind": "寺院",
@@ -53,5 +53,6 @@
     {
       "source": "otsu-sakamoto-leaf"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「西教寺」で確かめた。"
 }

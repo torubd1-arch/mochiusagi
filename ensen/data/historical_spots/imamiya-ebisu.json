@@ -1,7 +1,7 @@
 {
   "id": "imamiya-ebisu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "今宮戎神社",
   "kana": "いまみやえびすじんじゃ",
   "kind": "神社",
@@ -22,7 +22,7 @@
     }
   ],
   "visitable": true,
-  "notes": "慶長年間という時期と、領地の寄付の出典は Wikipedia だけ。",
+  "notes": "慶長年間という時期と、領地の寄付の出典は Wikipedia だけ。座標は国土地理院の地名情報「今宮戎神社」で確かめた。",
   "sources": [
     {
       "source": "wp-imamiya-ebisu"

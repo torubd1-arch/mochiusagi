@@ -1,7 +1,7 @@
 {
   "id": "seigantoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "那智山青岸渡寺",
   "kana": "なちさんせいがんとじ",
   "kind": "寺院",
@@ -32,5 +32,6 @@
     {
       "source": "wakayama-bunkazai-789"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「青岸渡寺」で確かめた。"
 }

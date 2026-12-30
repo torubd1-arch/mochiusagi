@@ -1,7 +1,7 @@
 {
   "id": "chogosonshiji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "信貴山 朝護孫子寺",
   "kana": "しぎさん ちょうごそんしじ",
   "kind": "寺院",
@@ -38,5 +38,6 @@
     {
       "source": "wp-shigisan-battle"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「朝護孫子寺」の記事による。"
 }

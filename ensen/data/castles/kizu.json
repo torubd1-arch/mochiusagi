@@ -1,7 +1,7 @@
 {
   "id": "kizu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木津城",
   "kana": "きづじょう",
   "address": "京都府木津川市木津",
@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）の短い記事のみ。城の種別は「城山」という立地から平山城とした。",
+  "notes": "Wikipedia（優先度C）の短い記事のみ。城の種別は「城山」という立地から平山城とした。座標は Wikipedia「木津城 (山城国)」の記事による。",
   "sources": [
     {
       "source": "wp-kizu-jo"

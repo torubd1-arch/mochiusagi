@@ -1,7 +1,7 @@
 {
   "id": "eifukuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "叡福寺",
   "kana": "えいふくじ",
   "kind": "寺院",
@@ -28,7 +28,7 @@
   ],
   "visible_now": "聖霊殿（重要文化財）、聖徳太子墓",
   "visitable": true,
-  "notes": "焼けた年を、Wikipedia は天正2年（1574）とする。太子町の資料は年を書いていない。",
+  "notes": "焼けた年を、Wikipedia は天正2年（1574）とする。太子町の資料は年を書いていない。座標は Wikipedia「叡福寺」の記事による。",
   "sources": [
     {
       "source": "taishi-eifukuji"

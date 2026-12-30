@@ -1,7 +1,7 @@
 {
   "id": "shuonan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "酬恩庵（一休寺）",
   "kana": "しゅうおんあん（いっきゅうじ）",
   "kind": "寺院",
@@ -41,5 +41,6 @@
     {
       "source": "wp-shuonan"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「酬恩庵庭園」で確かめた。"
 }

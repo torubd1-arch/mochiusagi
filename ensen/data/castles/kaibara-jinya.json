@@ -1,7 +1,7 @@
 {
   "id": "kaibara-jinya",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "柏原陣屋",
   "kana": "かいばらじんや",
   "address": "兵庫県丹波市柏原町柏原683",
@@ -63,5 +63,6 @@
     {
       "source": "wp-kaibara-han"
     }
-  ]
+  ],
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

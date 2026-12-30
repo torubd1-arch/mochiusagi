@@ -1,7 +1,7 @@
 {
   "id": "sone-tenmangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "曽根天満宮",
   "kana": "そねてんまんぐう",
   "kind": "神社",
@@ -44,5 +44,6 @@
     {
       "source": "wp-sone-tenmangu"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「曽根天満宮」の記事による。"
 }

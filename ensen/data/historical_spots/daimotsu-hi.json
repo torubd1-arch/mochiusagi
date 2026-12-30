@@ -1,7 +1,7 @@
 {
   "id": "daimotsu-hi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "大物くずれの戦跡碑",
   "kana": "だいもつくずれのせんせきひ",
   "kind": "石碑",
@@ -30,5 +30,6 @@
     {
       "source": "amagasaki-kita-tosho-2022"
     }
-  ]
+  ],
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

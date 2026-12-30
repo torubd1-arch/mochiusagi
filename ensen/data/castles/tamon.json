@@ -1,7 +1,7 @@
 {
   "id": "tamon",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "多聞城",
   "kana": "たもんじょう",
   "address": "奈良県奈良市法蓮町",
@@ -70,7 +70,7 @@
       ]
     }
   ],
-  "notes": "取り壊しの時期は、松永久通の記事（天正4年8月〜翌年7月）による。",
+  "notes": "取り壊しの時期は、松永久通の記事（天正4年8月〜翌年7月）による。座標は Wikipedia「多聞城」の記事による。",
   "sources": [
     {
       "source": "pref-nara-tamon"

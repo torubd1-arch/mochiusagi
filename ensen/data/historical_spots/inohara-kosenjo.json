@@ -6,8 +6,8 @@
   "kana": "こうしんづか（いのうはらこせんじょうあと）",
   "kind": "古戦場",
   "address": "愛知県名古屋市西区名塚町1丁目",
-  "lat": 35.206039,
-  "lng": 136.888718,
+  "lat": 35.206108,
+  "lng": 136.890475,
   "background": [
     {
       "p": "弘治2年（1556）8月、織田信長が弟の信行を立てる柴田勝家らの軍を破った場所。",
@@ -41,5 +41,6 @@
     {
       "source": "nagoya-shonai-sansaku"
     }
-  ]
+  ],
+  "notes": "座標は OpenStreetMap（© OpenStreetMap contributors）の「稲生原古戦場跡」。"
 }
