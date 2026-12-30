@@ -1,0 +1,42 @@
+{
+  "id": "jr-aonogahara",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-aonogahara",
+  "catchcopy": "刀を置いて庄屋になった、小堀城の三枝氏",
+  "body": [
+    {
+      "h": "川ぞいの館",
+      "p": "駅の南に{{castle:kobori-ono}}がありました。一辺が100mを超える館で、室町時代に移ってきた三枝氏が、代々の城主をつとめたといいます。",
+      "sources": [
+        {
+          "source": "ono-keikaku-soan1"
+        },
+        {
+          "source": "ono-saegusa"
+        }
+      ]
+    },
+    {
+      "h": "別所氏とともに",
+      "p": "天正6年（1578）、{{castle:miki}}の{{warlord:bessho-nagaharu}}が織田信長にそむくと、三枝氏も別所氏の側につきました。{{battle:miki-kassen}}は2年近く続き、別所氏は滅びます。",
+      "sources": [
+        {
+          "source": "ono-keikaku-soan1"
+        },
+        {
+          "source": "ono-keikaku-4"
+        }
+      ]
+    },
+    {
+      "h": "城主から庄屋へ",
+      "p": "三枝氏は農民になりますが、江戸時代には河合中村の庄屋となり、加西・加東の53か村の支配をまかされました。家に伝わった約6,000点の古文書は、小野市の文化財です。",
+      "sources": [
+        {
+          "source": "ono-saegusa"
+        }
+      ]
+    }
+  ]
+}

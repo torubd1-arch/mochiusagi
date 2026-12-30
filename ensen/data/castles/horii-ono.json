@@ -1,0 +1,53 @@
+{
+  "id": "horii-ono",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "堀井城",
+  "kana": "ほりいじょう",
+  "address": "兵庫県小野市河合西町",
+  "lat": 34.89426,
+  "lng": 134.908447,
+  "castle_type": "館",
+  "current_state": "「堀井城跡ふれあい公園」になっている。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "赤松氏の家臣",
+      "period": "室町時代",
+      "sources": [
+        {
+          "source": "ono-horii-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "四方に堀と土塁をめぐらせた、中世の典型的な館の跡。赤松氏の家臣が住んだと考えられている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "ono-horii-jo"
+        }
+      ]
+    },
+    {
+      "p": "京都と姫路を結ぶ京街道が加古川と交わる大事な場所にあり、{{castle:kawai-ono}}・{{castle:kobori-ono}}とともに、赤松氏が東播磨を治める拠点だったとみられる。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "ono-horii-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は住所から求めた町の代表点で、城の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "ono-horii-jo"
+    },
+    {
+      "source": "ono-keikaku-soan1"
+    }
+  ]
+}

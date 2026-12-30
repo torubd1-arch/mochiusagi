@@ -1,0 +1,36 @@
+{
+  "id": "jr-kakogawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "JR加古川線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#2a9d8f",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:jr-kakogawa",
+    "station:jr-hioka",
+    "station:jr-kanno",
+    "station:jr-yakujin",
+    "station:jr-ichiba",
+    "station:jr-onomachi",
+    "station:jr-ao",
+    "station:jr-kawainishi",
+    "station:jr-aonogahara",
+    "station:jr-yashirocho",
+    "station:jr-takino",
+    "station:jr-taki",
+    "station:jr-nishiwakishi",
+    "station:jr-shin-nishiwaki",
+    "station:jr-hie",
+    "station:jr-nihon-heso-koen",
+    "station:jr-kurodasho",
+    "station:jr-honkuroda",
+    "station:jr-funamachiguchi",
+    "station:jr-kugemura",
+    "station:jr-tanikawa"
+  ],
+  "data_source": "JR西日本 加古川線の加古川〜谷川の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

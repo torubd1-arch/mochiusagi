@@ -1,0 +1,17 @@
+{
+  "id": "jr-takino",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "滝野",
+  "kana": "たきの",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加東市",
+  "lat": 34.941025,
+  "lng": 134.95492,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "何度も戦いに巻きこまれた「播磨高野」"
+}

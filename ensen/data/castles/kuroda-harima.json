@@ -1,0 +1,62 @@
+{
+  "id": "kuroda-harima",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "黒田城（播磨国）",
+  "kana": "くろだじょう",
+  "address": "兵庫県西脇市黒田庄町黒田",
+  "lat": 35.052273,
+  "lng": 135.009445,
+  "castle_type": "山城",
+  "current_state": "稲荷神社のある小さな山。城の跡とも見える地形はあるが、全体の形は分かっていない。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "黒田重光〜治隆（9代）",
+      "period": "観応2年（1351）〜戦国時代（荘厳寺の系図による）",
+      "sources": [
+        {
+          "source": "nishiwakikanko-keizu"
+        },
+        {
+          "source": "nishiwakikanko-shiryo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "播磨と丹波の境に近い山城で、黒田氏が代々住んだと伝わる。約600m離れた多田城が、ふだんの館だった。多田城の跡では、平成7年の発掘で堀や建物の跡が見つかっている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    },
+    {
+      "p": "荘厳寺の系図では、9代目の治隆のとき、川向かいの石原氏と丹波の赤井氏の連合軍に襲われて落城した。治隆は戦死し、黒田の本家は絶えたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-keizu"
+        },
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は黒田庄町黒田の代表点で、城の正確な位置ではない。城と一族の話は、江戸時代に奉納された系図と地元の伝承がもと。",
+  "sources": [
+    {
+      "source": "nishiwakikanko-yukari"
+    },
+    {
+      "source": "nishiwakikanko-keizu"
+    },
+    {
+      "source": "nishiwakikanko-shiryo"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "jr-kakogawa-2026-12-30",
+  "status": "review",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:jr-hioka",
+      "to": "spot:hioka-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hioka",
+      "to": "castle:kanki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hioka",
+      "to": "castle:noguchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yakujin",
+      "to": "spot:nikkosan-jorakuji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yakujin",
+      "to": "castle:nomura-kakogawa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ao",
+      "to": "castle:kanatsurube",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ao",
+      "to": "spot:taiko-watashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawainishi",
+      "to": "castle:kawai-ono",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawainishi",
+      "to": "castle:horii-ono",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawainishi",
+      "to": "castle:kanatsurube",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kawainishi",
+      "to": "spot:taiko-watashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-aonogahara",
+      "to": "castle:kobori-ono",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-aonogahara",
+      "to": "castle:kawai-ono",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yashirocho",
+      "to": "spot:saho-jinja",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-takino",
+      "to": "spot:komyoji-kato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-takino",
+      "to": "spot:toryunada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-taki",
+      "to": "spot:toryunada",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-taki",
+      "to": "spot:komyoji-kato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-nishiwakishi",
+      "to": "spot:isogami-nishiwaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-hie",
+      "to": "castle:hienzan",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kurodasho",
+      "to": "spot:hyozu-nishiwaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kurodasho",
+      "to": "castle:kita-shiroyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-honkuroda",
+      "to": "castle:kuroda-harima",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-honkuroda",
+      "to": "spot:shogonji-nishiwaki",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kugemura",
+      "to": "castle:kuge-tamba",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kugemura",
+      "to": "spot:sekiganji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tanikawa",
+      "to": "castle:kuge-tamba",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:akamatsu-mitsusuke",
+      "to": "castle:kawai-ono",
+      "type": "other",
+      "note": "嘉吉の乱のとき、将軍の首を持って立ち寄ったとされる",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "ono-kawai-jo"
+        },
+        {
+          "source": "ono-keikaku-soan1"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akamatsu-mitsusuke",
+      "to": "spot:ankokuji-kato",
+      "type": "other",
+      "note": "足利義教の首を運び、法要を営んだ",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "kato-isan"
+        }
+      ]
+    },
+    {
+      "from": "castle:kobori-ono",
+      "to": "battle:miki-kassen",
+      "type": "other",
+      "note": "城主の三枝氏が別所氏についた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "ono-keikaku-4"
+        }
+      ]
+    },
+    {
+      "from": "castle:nomura-kakogawa",
+      "to": "battle:miki-kassen",
+      "type": "other",
+      "note": "三木城を攻める拠点の一つだったと考えられている",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "from": "spot:nikkosan-jorakuji",
+      "to": "battle:miki-kassen",
+      "type": "burned",
+      "note": "三木攻めのとき、お堂も塔も焼けた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kuroda-yoshitaka",
+      "to": "spot:hyozu-nishiwaki",
+      "type": "other",
+      "note": "三木攻めの勝利を祈り、田を寄付したと伝わる",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-hyozu"
+        },
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kuroda-yoshitaka",
+      "to": "castle:kuroda-harima",
+      "type": "other",
+      "note": "荘厳寺の系図などは、この城の主の子とする。通説は姫路の黒田職隆の子",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishiwakikanko-shiryo"
+        },
+        {
+          "source": "nishiwakikanko-keizu"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "spot:sekiganji",
+      "type": "burned",
+      "note": "丹波攻めで焼けた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "wp-sekiganji"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:kuge-tamba",
+      "type": "other",
+      "note": "丹波攻めで久下氏が領主の地位を追われた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "wp-kuge-shi"
+        }
+      ]
+    }
+  ]
+}

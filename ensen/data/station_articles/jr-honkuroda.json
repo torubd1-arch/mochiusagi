@@ -1,0 +1,61 @@
+{
+  "id": "jr-honkuroda",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-honkuroda",
+  "catchcopy": "もう一つの、黒田官兵衛の生まれ故郷",
+  "body": [
+    {
+      "h": "二つの生誕地",
+      "p": "{{warlord:kuroda-yoshitaka|黒田官兵衛}}は姫路で生まれた、というのが通説です。ところが、江戸時代に福岡藩の調査などをまとめた『播磨古事』には、官兵衛は「多可郡黒田村の産」とあります。いまの西脇市黒田庄町黒田のことです。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishiwakikanko-shiryo"
+        },
+        {
+          "source": "nishiwakikanko-keizu"
+        }
+      ]
+    },
+    {
+      "h": "荘厳寺の系図",
+      "p": "{{spot:shogonji-nishiwaki}}の系図では、黒田氏は赤松氏の分かれで、{{castle:kuroda-harima|黒田城}}に代々住みました。官兵衛は8代目の重隆の子で、小寺職隆の養子になったといいます。ただし、ほかの史料との違いが大きく、系図の内容を疑う意見もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishiwakikanko-shiryo"
+        },
+        {
+          "source": "nishiwakikanko-keizu"
+        },
+        {
+          "source": "wp-kuroda-shigetaka"
+        }
+      ]
+    },
+    {
+      "h": "川に消えた母",
+      "p": "多田城が攻められたとき、家老が幼い官兵衛と母の於松を連れて加古川を渡りました。母は増えた水におぼれ、官兵衛だけが姫路へ逃れたといいます。その場所は「松ヶ瀬」とよばれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    },
+    {
+      "h": "黒田城の最後",
+      "p": "官兵衛の兄とされる治隆のとき、川向かいの石原氏と、丹波の赤井氏の連合軍が攻めてきました。治隆は戦死し、黒田の本家は絶えたと伝わります。通説では、官兵衛に兄はいません。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-keizu"
+        },
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    }
+  ]
+}

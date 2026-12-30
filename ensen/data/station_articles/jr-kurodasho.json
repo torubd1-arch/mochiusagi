@@ -1,0 +1,53 @@
+{
+  "id": "jr-kurodasho",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kurodasho",
+  "catchcopy": "官兵衛が勝利を祈った、茅葺きの拝殿",
+  "body": [
+    {
+      "h": "三木攻めの祈り",
+      "p": "{{warlord:toyotomi-hideyoshi|羽柴秀吉}}が{{castle:miki}}を攻めたとき、家臣の{{warlord:kuroda-yoshitaka|黒田官兵衛}}が、駅の近くの{{spot:hyozu-nishiwaki}}で勝利を祈り、明かりをともす費用にあてる田を寄付したと伝わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-hyozu"
+        },
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    },
+    {
+      "h": "桃山時代の拝殿",
+      "p": "茅葺きの拝殿は、天正19年（1591）に改築されたもの。安土桃山時代の建て方を残す貴重な建物で、官兵衛の奉納金で改築されたと伝わります。",
+      "sources": [
+        {
+          "source": "nishiwakikanko-hyozu"
+        },
+        {
+          "source": "nishiwaki-bunkazai"
+        }
+      ]
+    },
+    {
+      "h": "太閤の腰掛石",
+      "p": "岡の極楽寺には、秀吉が腰かけて軍を指図したという石があります。三木城を攻めるとき、秀吉はこのあたりに陣を置いたという言い伝えです。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    },
+    {
+      "h": "天目茶碗の出た城",
+      "p": "喜多には、15世紀に築かれた{{castle:kita-shiroyama}}がありました。中国製の天目茶碗などが見つかり、都とのつながりがうかがえます。",
+      "sources": [
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    }
+  ]
+}

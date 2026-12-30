@@ -1,0 +1,51 @@
+{
+  "id": "nomura-kakogawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "野村城（播磨国）",
+  "kana": "のむらじょう",
+  "address": "兵庫県加古川市八幡町野村",
+  "lat": 34.785465,
+  "lng": 134.924194,
+  "castle_type": "山城",
+  "current_state": "宗佐の八幡神社の北の尾根の上にある。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "野村氏",
+      "period": "三木合戦より前か",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "name": "宮部継潤（善祥房）",
+      "faction": "faction:toyotomi",
+      "period": "三木合戦のころ（一説）",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "もとは野村氏の城ともいわれる。一説には、羽柴秀吉の播磨攻めのとき、宮部善祥房が城主になった。三木城を攻める拠点の一つだったと考えられている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は、すぐ南の八幡神社の住所（八幡町野村580）から求めた目安で、城の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "kakogawa-rekibun"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nikkosan-jorakuji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "日光山常楽寺",
+  "kana": "にっこうさんじょうらくじ",
+  "kind": "寺院",
+  "address": "兵庫県加古川市上荘町井ノ口158",
+  "lat": 34.807808,
+  "lng": 134.913849,
+  "background": [
+    {
+      "p": "大化5年（649）に法道仙人が開いたといわれる、真言宗の寺。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "p": "天正年間、豊臣秀吉の三木攻めのときに、お堂も塔もすべて焼けた。延宝6年（1678）に再建された。",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    }
+  ],
+  "visible_now": "鎌倉〜室町時代の石の塔など",
+  "sources": [
+    {
+      "source": "kakogawa-rekibun"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "kawai-ono",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "河合城",
+  "kana": "かわいじょう",
+  "aliases": [
+    "堀殿城"
+  ],
+  "address": "兵庫県小野市新部町",
+  "lat": 34.882556,
+  "lng": 134.923944,
+  "castle_type": "平城",
+  "builder": "赤松氏（推測）",
+  "current_state": "昭和50年（1975）の田の整備で、地上の姿は失われた。",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "上月氏",
+      "period": "室町時代",
+      "sources": [
+        {
+          "source": "wp-kawai-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "加古川の西の平地にあった城。東西約400m・南北約300mもあり、東播磨で指折りの広さだった。まん中の「源氏屋敷」は、高さ約3mの土塁と、深さ約3mの堀に囲まれていた。",
+      "sources": [
+        {
+          "source": "ono-kawai-jo"
+        }
+      ]
+    },
+    {
+      "p": "規模の大きさなどから、播磨の守護の赤松氏が、東播磨の拠点として築いたと推測されている。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "ono-kawai-jo"
+        }
+      ]
+    },
+    {
+      "p": "嘉吉元年（1441）、将軍の足利義教を討った赤松満祐が、その首を持って立ち寄ったとされる。",
+      "sources": [
+        {
+          "source": "ono-kawai-jo"
+        },
+        {
+          "source": "ono-keikaku-soan1"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia「河合城」による。城主を上月氏とする出典は Wikipedia だけ。",
+  "sources": [
+    {
+      "source": "ono-kawai-jo"
+    },
+    {
+      "source": "ono-keikaku-soan1"
+    },
+    {
+      "source": "wp-kawai-jo"
+    }
+  ]
+}

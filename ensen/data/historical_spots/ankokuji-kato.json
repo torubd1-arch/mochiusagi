@@ -1,0 +1,50 @@
+{
+  "id": "ankokuji-kato",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "安国寺（足利義教の首塚）",
+  "kana": "あんこくじ",
+  "kind": "墓所",
+  "address": "兵庫県加東市新定851",
+  "lat": 34.887508,
+  "lng": 135.046295,
+  "background": [
+    {
+      "p": "暦応2年（1339）に建てられたと伝わる、足利家ゆかりの寺。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kato-isan"
+        },
+        {
+          "source": "kato-keikan"
+        }
+      ]
+    },
+    {
+      "p": "嘉吉の乱のとき、赤松満祐は将軍・足利義教の首をここへ運び、盛大な法要を営んだ。葬儀はそのあと、京都の等持院で行われた。",
+      "sources": [
+        {
+          "source": "kato-isan"
+        }
+      ]
+    },
+    {
+      "p": "本堂の裏の「義教の首塚」は、高さ約1.7mの石の塔。乱からほどなく、供養のために建てられたとされる。",
+      "sources": [
+        {
+          "source": "kato-isan"
+        }
+      ]
+    }
+  ],
+  "visible_now": "義教の首塚（宝篋印塔）",
+  "sources": [
+    {
+      "source": "kato-isan"
+    },
+    {
+      "source": "kato-keikan"
+    }
+  ]
+}

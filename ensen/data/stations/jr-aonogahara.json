@@ -1,0 +1,17 @@
+{
+  "id": "jr-aonogahara",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "青野ヶ原",
+  "kana": "あおのがはら",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "小野市",
+  "lat": 34.897305,
+  "lng": 134.927975,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "刀を置いて庄屋になった、小堀城の三枝氏"
+}

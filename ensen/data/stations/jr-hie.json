@@ -1,0 +1,17 @@
+{
+  "id": "jr-hie",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "比延",
+  "kana": "ひえ",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西脇市",
+  "lat": 34.988775,
+  "lng": 134.99574,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "官兵衛の母のふるさとともいわれる、比延山の城"
+}

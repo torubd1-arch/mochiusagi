@@ -1,0 +1,38 @@
+{
+  "id": "jr-nishiwakishi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-nishiwakishi",
+  "catchcopy": "城の西にあったから「西脇」？",
+  "body": [
+    {
+      "h": "町の名前と城",
+      "p": "「西脇」の名は、昔の都麻（つま）郷の西側だったから、または、室町時代にこの地を治めた城の西側だったから、という説が有力です。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "nishiwaki-gaiyo"
+        }
+      ]
+    },
+    {
+      "h": "土の中の館",
+      "p": "野村町の野村構居遺跡では、戦国時代の館の跡が見つかりました。外国から来た磁器や、うわぐすりをかけた焼き物も出ています。",
+      "sources": [
+        {
+          "source": "nishiwaki-zuroku"
+        }
+      ]
+    },
+    {
+      "h": "宝剣と大なまず",
+      "p": "板波町の{{spot:isogami-nishiwaki}}は、天文11年（1542）にいまの場所へ移されたと伝わります。その前に宝剣が盗まれ、野村と板波の村人が見つけたと思ったら、刀はなく大なまずがいました。罰をおそれて宝剣をさがすふりをしたのが、秋祭りの「なまずおさえ神事」の始まりとされます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-yashirocho",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "社町",
+  "kana": "やしろちょう",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加東市",
+  "lat": 34.92028,
+  "lng": 134.9346,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "焼けた神殿を、僧たちが建て直した門前町"
+}
