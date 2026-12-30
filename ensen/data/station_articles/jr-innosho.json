@@ -1,0 +1,40 @@
+{
+  "id": "jr-innosho",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-innosho",
+  "catchcopy": "守護の役所の町に、城が建つかもしれなかった",
+  "body": [
+    {
+      "h": "守護の役所",
+      "p": "鎌倉時代になると、美作国の政治の中心は院庄のあたりへ移りました。守護所が置かれたのが、いまの{{spot:innosho-yakata}}です。",
+      "sources": [
+        {
+          "source": "tsuyama-fuchi"
+        }
+      ]
+    },
+    {
+      "h": "後醍醐天皇の宿",
+      "p": "隠岐へ流される後醍醐天皇が、この館に泊まったと伝えられています。跡地の作楽神社は、後醍醐天皇をまつっています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "tsuyama-fuchi"
+        }
+      ]
+    },
+    {
+      "h": "止まった城づくり",
+      "p": "慶長8年（1603）に美作へ入った{{warlord:mori-tadamasa}}は、はじめ院庄に城を築こうとしたといわれます。ところが、城の場所をめぐって重臣の井戸宇右衛門と対立し、工事の場で討たせました。城の場所は、のちに津山へ変わります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-mori-tadamasa"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

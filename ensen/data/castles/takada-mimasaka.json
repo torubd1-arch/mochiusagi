@@ -1,0 +1,82 @@
+{
+  "id": "takada-mimasaka",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "高田城（美作国）",
+  "kana": "たかだじょう",
+  "aliases": [
+    "勝山城"
+  ],
+  "address": "岡山県真庭市勝山",
+  "lat": 35.0897,
+  "lng": 133.693125,
+  "castle_type": "山城",
+  "builder": "三浦氏",
+  "remains": "曲輪・堀切・櫓台の石垣",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:miura-sadakatsu",
+      "period": "永禄年間",
+      "sources": [
+        {
+          "source": "wp-miura-sadakatsu"
+        }
+      ]
+    },
+    {
+      "name": "三浦貞広",
+      "period": "元亀元年（1570）〜天正3年（1575）",
+      "sources": [
+        {
+          "source": "wp-miura-sadahiro"
+        },
+        {
+          "source": "wp-takadajo-mimasaka"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "戦国時代のはじめに、三浦氏が築いたとみられる。尼子氏や毛利氏と戦い、落城しては取り返すことをくり返した。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "okakan-katsuyama"
+        }
+      ]
+    },
+    {
+      "p": "天正年間に毛利氏と宇喜多氏の手に落ち、三浦氏は力を失った。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        }
+      ]
+    },
+    {
+      "p": "明和元年（1764）、別の三浦氏が2万3千石で入って城を直し、のちに勝山城と呼ばれた。",
+      "sources": [
+        {
+          "source": "okakan-katsuyama"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "okakan-katsuyama"
+    },
+    {
+      "source": "okakan-katsuyamajo"
+    },
+    {
+      "source": "okayama-tenka"
+    },
+    {
+      "source": "wp-takadajo-mimasaka"
+    }
+  ],
+  "notes": "座標は Wikipedia の記載。奪還の回数や年は資料によって違う。"
+}

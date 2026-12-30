@@ -1,0 +1,17 @@
+{
+  "id": "jr-tsuyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "津山",
+  "kana": "つやま",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "津山市",
+  "lat": 35.054505,
+  "lng": 134.003445,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国",
+  "catchcopy": "蘭丸の弟が「鶴山」を「津山」に変えた"
+}

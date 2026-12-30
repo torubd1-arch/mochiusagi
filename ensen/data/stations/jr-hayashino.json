@@ -1,0 +1,17 @@
+{
+  "id": "jr-hayashino",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "林野",
+  "kana": "はやしの",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "美作市",
+  "lat": 35.013928,
+  "lng": 134.151698,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国",
+  "catchcopy": "川の合流点に、300年つづいた城"
+}

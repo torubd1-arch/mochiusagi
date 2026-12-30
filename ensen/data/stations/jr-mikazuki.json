@@ -1,0 +1,17 @@
+{
+  "id": "jr-mikazuki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "三日月",
+  "kana": "みかづき",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "佐用町",
+  "lat": 34.984835,
+  "lng": 134.43535,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "上月城をめぐる陣と、3千石の領地"
+}

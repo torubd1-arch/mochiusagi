@@ -1,0 +1,65 @@
+{
+  "id": "fukuhara-sayo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "福原城",
+  "kana": "ふくはらじょう",
+  "aliases": [
+    "佐用城"
+  ],
+  "address": "兵庫県佐用郡佐用町福原",
+  "lat": 35.00354,
+  "lng": 134.3629,
+  "castle_type": "不明",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "福原則尚",
+      "period": "最後の城主。天正5年（1577）まで",
+      "sources": [
+        {
+          "source": "sayo-fukuhara"
+        },
+        {
+          "source": "sayo-fukuhara-kanbei"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "佐用範家が築き、のちに赤松氏の家臣の福原氏が受けついだと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sayo-fukuhara-kanbei"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）11月27日、{{warlord:toyotomi-hideyoshi}}が送った竹中半兵衛と{{warlord:kuroda-yoshitaka|小寺官兵衛}}に攻められ、1日で落城した。",
+      "sources": [
+        {
+          "source": "sayo-fukuhara"
+        }
+      ]
+    },
+    {
+      "p": "城跡には、城主をまつる福原霊社が建つ。「こうべさん」と呼ばれている。",
+      "sources": [
+        {
+          "source": "sayo-fukuhara"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "sayo-fukuhara"
+    },
+    {
+      "source": "sayo-fukuhara-kanbei"
+    }
+  ],
+  "notes": "座標は佐用町佐用の代表点（福原の地点は住所検索に無い）。正確な城跡の位置ではない。"
+}

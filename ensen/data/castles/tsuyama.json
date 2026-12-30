@@ -1,0 +1,60 @@
+{
+  "id": "tsuyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "津山城",
+  "kana": "つやまじょう",
+  "aliases": [
+    "鶴山城"
+  ],
+  "address": "岡山県津山市山下",
+  "lat": 35.0628,
+  "lng": 134.005,
+  "castle_type": "平山城",
+  "built": "慶長9年（1604）着手、元和2年（1616）完成",
+  "builder": "森忠政",
+  "abandoned": "明治時代",
+  "remains": "石垣。備中櫓は平成17年に復元",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:mori-tadamasa",
+      "period": "初代の藩主",
+      "sources": [
+        {
+          "source": "tsuyama-fuchi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "慶長8年（1603）に美作国を与えられた{{warlord:mori-tadamasa}}が、吉井川と宮川の合流点を見おろす鶴山を選んだ。翌年、「津山」と名を改めて工事を始めた。",
+      "sources": [
+        {
+          "source": "tsuyama-fuchi"
+        }
+      ]
+    },
+    {
+      "p": "工事の間も忠政は各地へ出かけ、完成したのは12年後の元和2年（1616）だった。天守は5層で、本丸には31棟の櫓が並んだ。",
+      "sources": [
+        {
+          "source": "tsuyama-fuchi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tsuyama-fuchi"
+    },
+    {
+      "source": "tsuyama-tadamasa"
+    },
+    {
+      "source": "wp-tsuyamajo"
+    }
+  ],
+  "notes": "座標は Wikipedia の記載。"
+}

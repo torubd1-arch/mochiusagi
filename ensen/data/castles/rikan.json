@@ -1,0 +1,82 @@
+{
+  "id": "rikan",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "利神城",
+  "kana": "りかんじょう",
+  "aliases": [
+    "雲突城"
+  ],
+  "address": "兵庫県佐用郡佐用町平福",
+  "lat": 35.04858,
+  "lng": 134.367874,
+  "castle_type": "山城",
+  "remains": "本丸・二の丸などの石垣、ふもとの屋敷跡",
+  "remains_exist": "あり",
+  "current_state": "石垣がくずれる危険があり、一般の入山は禁止。佐用山城ガイド協会のガイドツアーだけで登れる。",
+  "lords": [
+    {
+      "name": "別所氏",
+      "period": "16世紀",
+      "sources": [
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    },
+    {
+      "name": "池田由之",
+      "period": "慶長5年（1600）のあと、慶長14年（1609）まで",
+      "sources": [
+        {
+          "source": "sayo-rikan"
+        },
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "貞和5年（1349）に、赤松氏の一族の別所敦範が築いたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sayo-rikan"
+        },
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）、福原城と{{castle:kozuki}}が落ちたのを見て、{{warlord:toyotomi-hideyoshi}}の軍に降伏した。",
+      "sources": [
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いのあと、{{warlord:ikeda-terumasa}}のおいの池田由之が大きく造りかえた。山の上の三層の建物は、雲をつくように見えたので「雲突城」と呼ばれた。",
+      "sources": [
+        {
+          "source": "sayo-rikan"
+        },
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "sayo-rikan"
+    },
+    {
+      "source": "sayo-rikan-keikaku"
+    }
+  ],
+  "notes": "座標は佐用町平福の代表点。城主の石高は資料によって違う（2万3300石／2万2000石）。"
+}

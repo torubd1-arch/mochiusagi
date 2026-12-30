@@ -1,0 +1,55 @@
+{
+  "id": "jr-chugoku-katsuyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-chugoku-katsuyama",
+  "catchcopy": "落ちては取り返した、三浦氏の高田城",
+  "body": [
+    {
+      "h": "勝山の、もとの名の城",
+      "p": "町並みの背後の山に、{{castle:takada-mimasaka}}がありました。戦国時代のはじめに、三浦氏が築いたとみられる城です。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "okakan-katsuyama"
+        }
+      ]
+    },
+    {
+      "h": "何度も取り返す",
+      "p": "三浦氏は、出雲の尼子氏や、のちには毛利氏に攻められます。そのたびに城を落とされては、取り返しました。",
+      "sources": [
+        {
+          "source": "okakan-katsuyama"
+        }
+      ]
+    },
+    {
+      "h": "城を出た妻",
+      "p": "江戸時代の記録によると、城主の{{warlord:miura-sadakatsu}}は三村家親に攻められて自害し、妻は子を連れて備前へ逃れました。この女性はのちに{{warlord:ukita-naoie}}の妻となり、宇喜多秀家を産んだとされます。ただし、当時の文書では確かめられない部分もあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-takadajo-mimasaka"
+        },
+        {
+          "source": "wp-miura-sadakatsu"
+        }
+      ]
+    },
+    {
+      "h": "別の三浦氏の城下町",
+      "p": "城はその後、毛利氏と宇喜多氏の手に落ち、三浦氏はほろびました。江戸時代の明和元年（1764）、別の三浦氏が2万3千石で入り、城はのちに勝山城と呼ばれます。いまの町並みは、その城下町です。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        },
+        {
+          "source": "okakan-katsuyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

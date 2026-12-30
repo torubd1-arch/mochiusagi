@@ -1,0 +1,16 @@
+{
+  "id": "jr-nishi-kurisu",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "西栗栖",
+  "kana": "にしくりす",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "たつの市",
+  "lat": 34.952435,
+  "lng": 134.470595,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国"
+}

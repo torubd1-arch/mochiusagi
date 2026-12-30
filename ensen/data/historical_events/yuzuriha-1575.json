@@ -1,0 +1,18 @@
+{
+  "id": "yuzuriha-1575",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1575,
+  "date_text": "天正3年（1575）正月",
+  "title": "楪城が落ち、三村元範が討たれる",
+  "description": "備中兵乱で毛利方が{{castle:yuzuriha}}を攻め落とした。",
+  "refs": [
+    "castle:yuzuriha"
+  ],
+  "sources": [
+    {
+      "source": "okayama-sengoku3"
+    }
+  ],
+  "certainty": "fact"
+}

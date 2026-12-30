@@ -1,0 +1,41 @@
+{
+  "id": "jr-hayashino",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-hayashino",
+  "catchcopy": "川の合流点に、300年つづいた城",
+  "body": [
+    {
+      "h": "川と道をおさえる城",
+      "p": "{{castle:hayashino}}は、吉野川と梶並川が出会う所にある山城です。林野は、川の船と陸の道が集まる、物の行き来の中心地でした。城は南北朝時代から江戸時代のはじめまで、約300年使われました。",
+      "sources": [
+        {
+          "source": "okayama-hayashino"
+        }
+      ]
+    },
+    {
+      "h": "後藤氏の三星城",
+      "p": "近くの{{castle:mitsuboshi}}は、後藤氏の城です。城主の{{warlord:goto-katsumoto}}は、備前から美作へ攻めこむ{{warlord:ukita-naoie}}に抵抗しました。天正7年（1579）、城は落ち、後藤氏はほろびます。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        },
+        {
+          "source": "wp-goto-katsumoto"
+        }
+      ]
+    },
+    {
+      "h": "宇喜多氏の拠点に",
+      "p": "同じ天正7年のあと、林野城は宇喜多氏が美作の東を治める拠点になり、家臣の戸川秀安と岡市丞が置かれました。関ヶ原の戦いのあとは、小早川氏、森氏が城を受けつぎます。",
+      "sources": [
+        {
+          "source": "okayama-hayashino"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

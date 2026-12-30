@@ -1,0 +1,68 @@
+{
+  "id": "kozuki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "上月城",
+  "kana": "こうづきじょう",
+  "address": "兵庫県佐用郡佐用町上月",
+  "lat": 34.97556,
+  "lng": 134.32389,
+  "castle_type": "山城",
+  "abandoned": "天正6年（1578）の合戦より後",
+  "remains": "曲輪・堀切など",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:amago-katsuhisa",
+      "from": 1577,
+      "to": 1578,
+      "period": "天正5年（1577）12月〜天正6年（1578）7月",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "播磨・備前・美作の境にある山城。いつ、だれが築いたかは、はっきりしない。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）12月3日、{{warlord:toyotomi-hideyoshi}}が攻め落とし、{{warlord:amago-katsuhisa}}に預けた。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    },
+    {
+      "p": "翌年、毛利氏の大軍に囲まれ、7月5日に開城した。この合戦のあと、城が歴史の表舞台に出ることはなかった。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "sayo-kozuki"
+    },
+    {
+      "source": "sayo-kozuki-kanbei"
+    },
+    {
+      "source": "nishiharima-kozuki-map"
+    },
+    {
+      "source": "wp-kozukijo"
+    }
+  ],
+  "notes": "座標は Wikipedia の記載。天正5年の城主の名は、赤松政範、上月十郎景貞など諸説ある。"
+}

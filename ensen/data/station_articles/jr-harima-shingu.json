@@ -1,0 +1,38 @@
+{
+  "id": "jr-harima-shingu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-harima-shingu",
+  "catchcopy": "69人が果てた山を、尼子氏が本拠にした",
+  "body": [
+    {
+      "h": "古代と中世、二つの城",
+      "p": "新宮町の亀山の上には、{{castle:kinoyama}}があります。古代の山城の跡に、赤松則祐が1352年ごろから20年以上かけて、新しい城を整えました。",
+      "sources": [
+        {
+          "source": "nishiharima-kinoyama"
+        }
+      ]
+    },
+    {
+      "h": "嘉吉の乱の終わり",
+      "p": "嘉吉元年（1441）、赤松満祐は嘉吉の乱を起こし、幕府の軍に攻められます。満祐はこの山で、一族69人とともに自害しました。",
+      "sources": [
+        {
+          "source": "nishiharima-kinoyama"
+        }
+      ]
+    },
+    {
+      "h": "尼子氏の2年間",
+      "p": "城は100年近く荒れたままでした。天文7年（1538）、出雲の尼子晴久が播磨へ攻めこみ、ここを本拠地にします。2年後に尼子氏が引きあげると、城は使われなくなりました。",
+      "sources": [
+        {
+          "source": "nishiharima-kinoyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

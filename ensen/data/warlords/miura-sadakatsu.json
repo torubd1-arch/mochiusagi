@@ -1,0 +1,41 @@
+{
+  "id": "miura-sadakatsu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "三浦貞勝",
+  "kana": "みうらさだかつ",
+  "born": "天文12年（1543）",
+  "residences": [
+    "castle:takada-mimasaka"
+  ],
+  "career": [
+    {
+      "p": "美作の{{castle:takada-mimasaka}}の城主。父の三浦貞久のあとをついだ。",
+      "sources": [
+        {
+          "source": "wp-miura-sadakatsu"
+        }
+      ]
+    },
+    {
+      "p": "備中の三村家親に攻められ、城で自害したと伝えられる。亡くなった年は永禄7年と8年の説がある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-miura-sadakatsu"
+        },
+        {
+          "source": "wp-takadajo-mimasaka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-miura-sadakatsu"
+    },
+    {
+      "source": "wp-takadajo-mimasaka"
+    }
+  ]
+}
