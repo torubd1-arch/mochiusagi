@@ -1,6 +1,6 @@
 {
   "id": "jr-wadayama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-wadayama",
   "catchcopy": "寺を守るために、秀吉からもらった札",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

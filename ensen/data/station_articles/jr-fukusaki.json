@@ -1,6 +1,6 @@
 {
   "id": "jr-fukusaki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-fukusaki",
   "catchcopy": "南北と東西の道が出会う、戦の通り道",
@@ -48,5 +48,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

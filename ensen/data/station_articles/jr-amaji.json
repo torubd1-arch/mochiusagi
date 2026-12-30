@@ -1,6 +1,6 @@
 {
   "id": "jr-amaji",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-amaji",
   "catchcopy": "敵から見えない道と、10本の竪堀",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

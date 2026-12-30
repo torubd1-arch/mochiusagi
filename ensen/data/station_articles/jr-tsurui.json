@@ -1,6 +1,6 @@
 {
   "id": "jr-tsurui",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-tsurui",
   "catchcopy": "赤松円心の孫が築いた、標高433mの城",
@@ -25,5 +25,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

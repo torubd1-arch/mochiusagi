@@ -1,6 +1,6 @@
 {
   "id": "jr-niino",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-niino",
   "catchcopy": "「商売を続けてよい」秀吉が市場に立てた札",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

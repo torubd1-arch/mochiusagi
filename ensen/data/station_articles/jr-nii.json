@@ -1,6 +1,6 @@
 {
   "id": "jr-nii",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-nii",
   "catchcopy": "竹田城の前に落とされた、もう一つの城",
@@ -26,5 +26,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

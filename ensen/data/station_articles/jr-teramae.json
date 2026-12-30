@@ -1,6 +1,6 @@
 {
   "id": "jr-teramae",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-teramae",
   "catchcopy": "「口の城」と「奥の城」、二つでひとつ",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
