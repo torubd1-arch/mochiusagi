@@ -1,6 +1,6 @@
 {
   "id": "jr-kishibe",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kishibe",
   "catchcopy": "地元の一族が建て直した、色あざやかな本殿",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

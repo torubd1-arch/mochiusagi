@@ -1,6 +1,6 @@
 {
   "id": "jr-nishinomiyanajio",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-nishinomiyanajio",
   "catchcopy": "蓮如が来て始まった、紙の里",
@@ -36,5 +36,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

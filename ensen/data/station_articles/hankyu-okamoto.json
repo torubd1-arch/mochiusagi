@@ -1,6 +1,6 @@
 {
   "id": "hankyu-okamoto",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:hankyu-okamoto",
   "catchcopy": "「梅は岡本」、秀吉も見に来た？",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

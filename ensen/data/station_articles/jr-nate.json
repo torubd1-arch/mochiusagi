@@ -1,6 +1,6 @@
 {
   "id": "jr-nate",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-nate",
   "catchcopy": "天正の兵火で焼けた、名手庄の守り神",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

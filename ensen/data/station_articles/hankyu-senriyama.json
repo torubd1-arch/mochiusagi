@@ -1,6 +1,6 @@
 {
   "id": "hankyu-senriyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:hankyu-senriyama",
   "catchcopy": "板の裏に残った、一向一揆の火",
@@ -32,5 +32,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "sanyo-sumadera",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:sanyo-sumadera",
   "catchcopy": "秀頼が本堂を建て直した「須磨のお寺」",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
