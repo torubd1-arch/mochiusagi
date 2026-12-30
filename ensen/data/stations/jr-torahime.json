@@ -1,0 +1,17 @@
+{
+  "id": "jr-torahime",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "虎姫",
+  "kana": "とらひめ",
+  "lines": [
+    "line:jr-hokuriku"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "長浜市",
+  "lat": 35.424555,
+  "lng": 136.25739,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "小谷城の目の前に、信長が築いた城"
+}

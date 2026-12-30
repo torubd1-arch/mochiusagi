@@ -1,0 +1,52 @@
+{
+  "id": "tagamiyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "田上山城",
+  "kana": "たがみやまじょう",
+  "address": "滋賀県長浜市木之本町木之本",
+  "lat": 35.512486,
+  "lng": 136.23053,
+  "castle_type": "陣城",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "from": 1583,
+      "to": 1583,
+      "period": "天正11年（1583）",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "賤ヶ岳の戦いで、秀吉の弟の羽柴秀長が本陣を置いた城。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）には、小谷城を助けに来た朝倉義景もここに陣を置いたという。",
+      "sources": [
+        {
+          "source": "wp-ichijodani-battle"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-ichijodani-battle"
+    }
+  ],
+  "notes": "位置は木之本町木之本の代表点。"
+}

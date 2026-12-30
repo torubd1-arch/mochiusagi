@@ -1,0 +1,63 @@
+{
+  "id": "jr-tsuruga",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-tsuruga",
+  "catchcopy": "信長が引き返した金ヶ崎、大谷吉継の港町",
+  "body": [
+    {
+      "h": "金ヶ崎の退き口",
+      "p": "駅の北の{{castle:kanegasaki}}は、敦賀湾を見わたす山の城です。元亀元年（1570）4月、{{warlord:oda-nobunaga|織田信長}}は朝倉氏を攻め、この城を手に入れました。ところが、浅井長政がそむいたと知って急いで引き返します。{{warlord:toyotomi-hideyoshi|木下（豊臣）秀吉}}や{{warlord:akechi-mitsuhide}}が、最後尾で敵を防ぐ「しんがり」をつとめました（{{battle:kanegasaki-1570}}）。",
+      "sources": [
+        {
+          "source": "fukui-akechi-map"
+        },
+        {
+          "source": "fukuicom-kanegasaki"
+        }
+      ]
+    },
+    {
+      "h": "小豆の袋",
+      "p": "信長の妹のお市は、両端をひもで結んだ小豆の袋を兄の陣に届け、はさみうちの危険を知らせたといいます。ふもとの{{spot:kanegasakigu}}には、この袋の形のお守りがあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "tsuruga-kanegasakigu"
+        }
+      ]
+    },
+    {
+      "h": "信長と戦った氣比神宮",
+      "p": "{{spot:kehi-jingu}}の一族は朝倉氏に味方し、神兵や社僧を集めて天筒山の城に立てこもりました。戦いに敗れて神宮寺の建物は焼け、領地も失って、祭りも途絶えたといいます。",
+      "sources": [
+        {
+          "source": "kehi-jingu"
+        }
+      ]
+    },
+    {
+      "h": "大谷吉継の城下町",
+      "p": "秀吉の時代、駅の北西に{{castle:tsuruga}}が築かれ、天正17年（1589）から{{warlord:otani-yoshitsugu}}が城主になりました。石田三成とともに秀吉を支えた奉行です。城の礎石や、移された門が、今も町のお寺に残っています。",
+      "sources": [
+        {
+          "source": "fukui-otani-koen"
+        },
+        {
+          "source": "tsuruga-otani-course"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原に散った城主",
+      "p": "吉継は、友人の三成のために関ヶ原で戦い、命を落としました。菩提寺の{{spot:eishoji-tsuruga}}には、9年後の慶長14年（1609）に建てられた供養の石塔があり、毎年9月に供養祭が開かれています。",
+      "sources": [
+        {
+          "source": "tsuruga-otani-course"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

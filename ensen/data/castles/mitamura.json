@@ -1,0 +1,47 @@
+{
+  "id": "mitamura",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "三田村氏館",
+  "kana": "みたむらしやかた",
+  "address": "滋賀県長浜市三田町",
+  "lat": 35.420189,
+  "lng": 136.312714,
+  "castle_type": "館",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "三田村氏",
+      "faction": "faction:azai",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "kitabiwako-mitamura"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "京極氏、のちに浅井氏に仕えた三田村氏の屋敷。姉川の戦いでは、朝倉軍の大将、朝倉景建の本陣が置かれた。",
+      "sources": [
+        {
+          "source": "kitabiwako-mitamura"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "国の史跡。高さ2〜3メートルの土塁が残る。",
+  "sources": [
+    {
+      "source": "kitabiwako-mitamura"
+    },
+    {
+      "source": "shiga-100jo"
+    }
+  ],
+  "notes": "位置は三田町の代表点。"
+}

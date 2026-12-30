@@ -1,0 +1,101 @@
+{
+  "id": "shizugatake",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "賤ヶ岳の戦い",
+  "kana": "しずがたけのたたかい",
+  "start": "天正11年（1583）3月",
+  "end": "天正11年（1583）4月21日",
+  "place": "近江国 余呉湖のまわり（滋賀県長浜市木之本町・余呉町）",
+  "sides": [
+    {
+      "name": "羽柴秀吉",
+      "commanders": [
+        "warlord:toyotomi-hideyoshi",
+        "warlord:toyotomi-hidenaga",
+        "warlord:nakagawa-kiyohide",
+        "warlord:takayama-ukon",
+        "warlord:kuwayama-shigeharu",
+        "堀秀政"
+      ]
+    },
+    {
+      "name": "柴田勝家",
+      "commanders": [
+        "warlord:shibata-katsuie",
+        "warlord:sakuma-morimasa",
+        "warlord:maeda-toshiie"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "信長の死後、天下の主導権をにぎっていた秀吉と、織田家の重臣だった柴田勝家が対立し、余呉湖をはさんで南と北でにらみ合った。",
+      "sources": [
+        {
+          "source": "biwako-shizugatake"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "秀吉が大垣へ向かったすきに、勝家方の佐久間盛政が大岩山の砦を急に襲い、守っていた中川清秀を討ち取った。",
+      "sources": [
+        {
+          "source": "kitabiwako-oiwayama"
+        },
+        {
+          "source": "wp-shizugatake-battle"
+        }
+      ]
+    },
+    {
+      "p": "知らせを聞いた秀吉は、大垣から木之本までの50km強を約5時間で駆け戻った（美濃大返し）。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "p": "翌日の未明から秀吉軍が攻めかかり、柴田方は前田利家が退いたこともあって崩れた。加藤清正や福島正則など「賤ヶ岳の七本槍」の活躍が語りつがれている。",
+      "sources": [
+        {
+          "source": "wp-shizugatake-battle"
+        },
+        {
+          "source": "wp-maeda-toshiie"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "勝家は北ノ庄城へ逃れて自害し、秀吉は天下人への道を大きく進んだ。",
+      "sources": [
+        {
+          "source": "wp-shizugatake-battle"
+        }
+      ]
+    }
+  ],
+  "notes": "大岩山への攻撃が始まった日は、長浜市・滋賀県の観光サイトが4月20日の未明、Wikipedia が4月19日とする。",
+  "sources": [
+    {
+      "source": "biwako-shizugatake"
+    },
+    {
+      "source": "kitabiwako-oiwayama"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-shizugatake-battle"
+    },
+    {
+      "source": "wp-maeda-toshiie"
+    }
+  ]
+}

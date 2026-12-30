@@ -1,0 +1,46 @@
+{
+  "id": "azai-sukemasa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "浅井亮政",
+  "kana": "あざいすけまさ",
+  "died": "天文11年（1542）",
+  "factions": [
+    "faction:azai"
+  ],
+  "residences": [
+    "castle:odani"
+  ],
+  "career": [
+    {
+      "p": "京極氏に従う北近江の領主の一人だったが、京極家のあとつぎ争いの中で力をのばし、小谷城を築いて主君をしのぐ勢力になった。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "p": "天文3年（1534）、主君の京極高清・高延父子を、小谷城のふもとの清水谷の館に招いてもてなした。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "wp-azai-sukemasa"
+    },
+    {
+      "source": "nagahama-odani-plan"
+    }
+  ]
+}

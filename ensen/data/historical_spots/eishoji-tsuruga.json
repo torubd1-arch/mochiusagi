@@ -1,0 +1,28 @@
+{
+  "id": "eishoji-tsuruga",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "永賞寺",
+  "kana": "えいしょうじ",
+  "kind": "墓所",
+  "address": "福井県敦賀市栄新町",
+  "lat": 35.658566,
+  "lng": 136.07515,
+  "background": [
+    {
+      "p": "大谷吉継が今の場所に移し、自分の菩提寺とした寺。吉継の死から9年後の慶長14年（1609）に建てられた、供養の九重の石塔がある。",
+      "sources": [
+        {
+          "source": "tsuruga-otani-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "九重の石塔（敦賀市の文化財）",
+  "sources": [
+    {
+      "source": "tsuruga-otani-course"
+    }
+  ],
+  "notes": "位置は栄新町の代表点。"
+}

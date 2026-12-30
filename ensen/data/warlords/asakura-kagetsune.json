@@ -1,0 +1,26 @@
+{
+  "id": "asakura-kagetsune",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "朝倉景恒",
+  "kana": "あさくらかげつね",
+  "died": "元亀元年（1570）9月28日",
+  "factions": [
+    "faction:asakura"
+  ],
+  "career": [
+    {
+      "p": "元亀元年（1570）、金ヶ崎城で織田信長の大軍に攻められ、降伏のすすめを受けて城を開いた。一族から責められて永平寺に入り、同じ年に亡くなった。",
+      "sources": [
+        {
+          "source": "wp-asakura-kagetsune"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-asakura-kagetsune"
+    }
+  ]
+}

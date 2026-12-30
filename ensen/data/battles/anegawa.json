@@ -1,0 +1,97 @@
+{
+  "id": "anegawa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "姉川の戦い",
+  "kana": "あねがわのたたかい",
+  "aliases": [
+    "野村合戦",
+    "三田村合戦"
+  ],
+  "start": "元亀元年（1570）6月28日",
+  "place": "近江国 姉川の河原（滋賀県長浜市野村町・三田町）",
+  "sides": [
+    {
+      "name": "織田信長・徳川家康",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "warlord:tokugawa-ieyasu"
+      ]
+    },
+    {
+      "name": "浅井長政・朝倉景建",
+      "commanders": [
+        "warlord:azai-nagamasa",
+        "朝倉景建"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "浅井長政は信長の妹のお市を妻に迎えて同盟を結んでいたが、古くから親しい朝倉氏を信長が攻めたため、信長と敵対した。",
+      "sources": [
+        {
+          "source": "biwako-anegawa"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "信長は龍ヶ鼻に陣を置いて横山城を囲み、浅井・朝倉軍は姉川をはさんで向かい合った。朝倉軍の本陣は三田村氏館に置かれた。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "kitabiwako-mitamura"
+        }
+      ]
+    },
+    {
+      "p": "はじめは浅井・朝倉軍が優勢だったが、徳川軍の力戦で朝倉軍が後退し、織田軍も総攻撃に移って、浅井・朝倉軍は小谷城へ退いた。",
+      "sources": [
+        {
+          "source": "biwako-anegawa"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "両軍の戦死者は2,500人ともいわれ、「血原」「血川橋」という地名が激しい戦いを伝えている。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "biwako-anegawa"
+        }
+      ]
+    },
+    {
+      "p": "信長は横山城を手に入れたが、小谷城が落ちるまでには、さらに3年かかった。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "biwako-anegawa"
+        }
+      ]
+    }
+  ],
+  "notes": "兵の数は資料によって違う（長浜市の計画書は浅井・朝倉1万3千、観光サイトは浅井・朝倉1万8千と織田・徳川2万8千）ため、本文に書いていない。朝倉の大将の名は「景健」とも書く。",
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "biwako-anegawa"
+    },
+    {
+      "source": "kitabiwako-mitamura"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "asakura",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "朝倉氏",
+  "kana": "あさくらし",
+  "color": "#2f7f9a",
+  "description": "越前国の戦国大名。一乗谷を本拠とし、敦賀には一族を郡司として置いた。北近江の浅井氏と結んで織田信長と戦い、天正元年（1573）に滅びた。",
+  "sources": [
+    {
+      "source": "wp-asakura-yoshikage"
+    },
+    {
+      "source": "nagahama-odani-plan"
+    }
+  ]
+}

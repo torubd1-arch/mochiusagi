@@ -1,0 +1,19 @@
+{
+  "id": "odani-kyogoku-1534",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1534,
+  "date_text": "天文3年（1534）",
+  "title": "浅井亮政、主君の京極父子を小谷でもてなす",
+  "description": "{{warlord:azai-sukemasa}}が、主君の京極高清・高延父子を小谷城のふもと、清水谷の館に招いた。",
+  "refs": [
+    "warlord:azai-sukemasa",
+    "castle:odani"
+  ],
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    }
+  ],
+  "certainty": "fact"
+}

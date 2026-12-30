@@ -1,0 +1,17 @@
+{
+  "id": "jr-takatsuki-shiga",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "高月",
+  "kana": "たかつき",
+  "lines": [
+    "line:jr-hokuriku"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "長浜市",
+  "lat": 35.47066,
+  "lng": 136.237647,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "戦火から観音さまを守った村"
+}

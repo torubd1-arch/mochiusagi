@@ -1,0 +1,18 @@
+{
+  "id": "genbao-saihakken",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "陸軍も見つけられなかった玄蕃尾城",
+  "body": "{{castle:genbao}}の場所は長く分からなくなっていた。陸軍が賤ヶ岳の戦いを調べたときも見つからず、のちに地元の愛発小学校の先生が、刀根に伝わる話をたよりにさがし当てたという。",
+  "refs": [
+    "castle:genbao",
+    "station:jr-yogo",
+    "station:jr-shin-hikida"
+  ],
+  "certainty": "tradition",
+  "sources": [
+    {
+      "source": "fukui-sengoku-41"
+    }
+  ]
+}

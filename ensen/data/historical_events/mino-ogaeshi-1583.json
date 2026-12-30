@@ -1,0 +1,23 @@
+{
+  "id": "mino-ogaeshi-1583",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1583,
+  "date_text": "天正11年（1583）4月20日",
+  "title": "秀吉の美濃大返し",
+  "description": "大岩山の砦が落ちたと知った{{warlord:toyotomi-hideyoshi}}が、1万5千の兵を率いて、大垣から木之本までの50km強を約5時間で駆け戻ったという。",
+  "refs": [
+    "warlord:toyotomi-hideyoshi",
+    "battle:shizugatake",
+    "station:jr-kinomoto"
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "wp-shizugatake-battle"
+    }
+  ],
+  "certainty": "fact"
+}
