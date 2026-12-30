@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-shigisanguchi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:kintetsu-shigisanguchi",
   "catchcopy": "ケーブルカーの上に、信貴山城の出城",
@@ -48,5 +48,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -99,5 +99,4 @@ export default {
 
 - Wikipedia だけの記述を減らす・6回目（残り339か所。城主の欄なども含めた数え方。5回目は承認・公開済み）。確認できなかった話は `research/notes/wikipedia-dake-5.md` にあり、同じさがし方では調べ直さない。
 - 記事のない駅の続き（残り467駅。書かなかった駅と空振りの検索は `research/notes/kiji-nashi-4.md` と `kiji-nashi-5.md`。近くの駅と同じ話になる駅が多い）。
-- 近鉄信貴線（2駅・記事2本・城1）は**承認待ち**。くわしくは `research/notes/kintetsu-shigi.md`。
 - 新しい路線は JR湖西線がおすすめ（大溝城・堅田・清水山城など。読めた資料の URL は `research/notes/kintetsu-shigi.md`）。

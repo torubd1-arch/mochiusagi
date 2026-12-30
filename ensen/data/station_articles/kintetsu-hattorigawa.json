@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-hattorigawa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:kintetsu-hattorigawa",
   "catchcopy": "墓石に残る、河内のキリシタン「満所」",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
