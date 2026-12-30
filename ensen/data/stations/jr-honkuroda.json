@@ -1,0 +1,17 @@
+{
+  "id": "jr-honkuroda",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "本黒田",
+  "kana": "ほんくろだ",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "西脇市",
+  "lat": 35.052953,
+  "lng": 134.995947,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "もう一つの、黒田官兵衛の生まれ故郷"
+}

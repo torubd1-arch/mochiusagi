@@ -1,0 +1,24 @@
+{
+  "id": "honkuroda-kanbee-chichi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "官兵衛の「祖父」が父になる系図",
+  "body": "{{spot:shogonji-nishiwaki}}の系図では、{{warlord:kuroda-yoshitaka|黒田官兵衛}}の父は、通説で祖父とされる重隆。官兵衛は小寺職隆の養子になったと書かれている。江戸時代に福岡藩の調査をまとめた『播磨古事』も同じ疑問を記すが、通説は姫路の黒田職隆の子とし、系図の内容を疑う意見もある。",
+  "refs": [
+    "spot:shogonji-nishiwaki",
+    "warlord:kuroda-yoshitaka",
+    "station:jr-honkuroda"
+  ],
+  "certainty": "theory",
+  "sources": [
+    {
+      "source": "nishiwakikanko-shiryo"
+    },
+    {
+      "source": "nishiwakikanko-keizu"
+    },
+    {
+      "source": "wp-kuroda-shigetaka"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "toryunada",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "闘竜灘",
+  "kana": "とうりゅうなだ",
+  "kind": "その他",
+  "address": "兵庫県加東市上滝野",
+  "lat": 34.949242,
+  "lng": 134.959869,
+  "background": [
+    {
+      "p": "加古川の川底いっぱいに岩が広がる、舟の通り道でいちばんの難所。",
+      "sources": [
+        {
+          "source": "kato-isan"
+        },
+        {
+          "source": "kato-keikan"
+        }
+      ]
+    },
+    {
+      "p": "文禄3年（1594）から、阿江与助らが舟の道を整え、高瀬舟による舟運が始まった。ここでは荷物を積みかえる必要があり、岸に舟問屋や宿屋が並んだ。",
+      "sources": [
+        {
+          "source": "kato-isan"
+        }
+      ]
+    }
+  ],
+  "visible_now": "岩場と急流、舟着き場の跡",
+  "notes": "座標は上滝野の代表点。",
+  "sources": [
+    {
+      "source": "kato-isan"
+    },
+    {
+      "source": "kato-keikan"
+    },
+    {
+      "source": "kato-toryunada-course"
+    }
+  ]
+}

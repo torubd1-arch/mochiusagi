@@ -1,0 +1,17 @@
+{
+  "id": "jr-hioka",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "日岡",
+  "kana": "ひおか",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "lat": 34.778663,
+  "lng": 134.85718,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "兵火で記録を失った、安産の神様"
+}

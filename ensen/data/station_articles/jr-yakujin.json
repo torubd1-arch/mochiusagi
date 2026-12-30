@@ -1,0 +1,39 @@
+{
+  "id": "jr-yakujin",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-yakujin",
+  "catchcopy": "湯の山街道の渡し場と、三木攻めで焼けた寺",
+  "body": [
+    {
+      "h": "川を渡る湯の山街道",
+      "p": "駅の近くの国包は、有馬・三木から姫路へ向かう「湯の山街道」が加古川を渡る場所でした。舟の着く港でもあり、江戸時代には大工や宿屋、川船の宿などが並んでいます。",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "h": "すべて焼けた寺",
+      "p": "川向こうの井ノ口にある{{spot:nikkosan-jorakuji}}は、天正年間、{{warlord:toyotomi-hideyoshi|秀吉}}の三木攻めのときに、お堂も塔もすべて焼けました。再建されたのは、約100年後の延宝6年（1678）です。",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    },
+    {
+      "h": "秀吉方の城か",
+      "p": "駅の南東には{{castle:nomura-kakogawa|野村城}}の跡があります。もとは野村氏の城ともいわれますが、一説には、秀吉の家臣の宮部善祥房が城主になりました。{{castle:miki}}を攻める拠点の一つだったと考えられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kakogawa-rekibun"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

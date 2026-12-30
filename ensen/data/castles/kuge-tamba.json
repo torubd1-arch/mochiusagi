@@ -1,0 +1,48 @@
+{
+  "id": "kuge-tamba",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "久下城（玉巻城）",
+  "kana": "くげじょう",
+  "address": "兵庫県丹波市山南町玉巻",
+  "lat": 35.093117,
+  "lng": 135.049774,
+  "castle_type": "山城",
+  "current_state": "八幡山に跡が残る。",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "久下氏",
+      "period": "鎌倉時代〜天正年間",
+      "sources": [
+        {
+          "source": "wp-kuge-shi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "丹波の有力な武士、久下氏の城。もとは武蔵国（いまの埼玉県）の一族で、承久の乱のあと丹波へ移った。",
+      "sources": [
+        {
+          "source": "wp-kuge-shi"
+        }
+      ]
+    },
+    {
+      "p": "久下氏は明応の政変で将軍の足利義材につき、領地のほとんどを失った。最後は明智光秀の丹波攻めで、領主の地位を追われた。",
+      "sources": [
+        {
+          "source": "wp-kuge-shi"
+        }
+      ]
+    }
+  ],
+  "notes": "出典は Wikipedia だけ。座標は玉巻の代表点で、城の正確な位置ではない。",
+  "sources": [
+    {
+      "source": "wp-kuge-shi"
+    }
+  ]
+}

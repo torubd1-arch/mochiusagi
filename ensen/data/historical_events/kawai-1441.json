@@ -1,0 +1,27 @@
+{
+  "id": "kawai-1441",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1441,
+  "date_text": "嘉吉元年（1441）",
+  "title": "赤松満祐が将軍の首を持って播磨へ帰る",
+  "description": "将軍の足利義教を討った{{warlord:akamatsu-mitsusuke}}が、その首を持って{{castle:kawai-ono}}に立ち寄り、{{spot:ankokuji-kato}}で法要を営んだとされる。",
+  "refs": [
+    "castle:kawai-ono",
+    "spot:ankokuji-kato",
+    "warlord:akamatsu-mitsusuke",
+    "station:jr-kawainishi"
+  ],
+  "sources": [
+    {
+      "source": "ono-keikaku-4"
+    },
+    {
+      "source": "ono-kawai-jo"
+    },
+    {
+      "source": "kato-isan"
+    }
+  ],
+  "certainty": "fact"
+}

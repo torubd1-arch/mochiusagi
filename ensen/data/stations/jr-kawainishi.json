@@ -1,0 +1,17 @@
+{
+  "id": "jr-kawainishi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "河合西",
+  "kana": "かわいにし",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "小野市",
+  "lat": 34.878995,
+  "lng": 134.91937,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "将軍の首を持った赤松満祐が、立ち寄った城"
+}

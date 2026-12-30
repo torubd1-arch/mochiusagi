@@ -1,0 +1,17 @@
+{
+  "id": "jr-yakujin",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "厄神",
+  "kana": "やくじん",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "lat": 34.79454,
+  "lng": 134.906725,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "湯の山街道の渡し場と、三木攻めで焼けた寺"
+}

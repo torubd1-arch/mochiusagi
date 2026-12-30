@@ -1,0 +1,37 @@
+{
+  "id": "hioka-jinja",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "日岡神社",
+  "kana": "ひおかじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県加古川市加古川町大野1755",
+  "lat": 34.7805,
+  "lng": 134.860306,
+  "background": [
+    {
+      "p": "『播磨国風土記』にも「日岡の神」が出てくる古い神社。安産の神として知られる。",
+      "sources": [
+        {
+          "source": "wp-hioka-jinja"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）の兵火で、社殿と古い記録を失ったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-hioka-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "社殿（昭和46年の再建）",
+  "notes": "兵火の出典は Wikipedia だけ。",
+  "sources": [
+    {
+      "source": "wp-hioka-jinja"
+    }
+  ]
+}

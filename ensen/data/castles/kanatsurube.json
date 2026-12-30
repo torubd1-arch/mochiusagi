@@ -1,0 +1,80 @@
+{
+  "id": "kanatsurube",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "金鑵城",
+  "kana": "かなつるべじょう",
+  "address": "兵庫県小野市昭和町",
+  "lat": 34.878278,
+  "lng": 134.907194,
+  "castle_type": "山城",
+  "builder": "中村氏",
+  "current_state": "「金鑵城遺跡広場」として整備され、櫓・門・木の橋が復元されている。",
+  "remains": "土塁・堀切",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "中村氏",
+      "period": "室町〜戦国時代",
+      "sources": [
+        {
+          "source": "ono-keikaku-soan1"
+        },
+        {
+          "source": "wp-kanatsurube-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "赤松氏に仕えた中村氏の城とされる。青野ヶ原台地の端に築かれ、三方が崖で、残る西側は幅20m・深さ11mの堀切で守っていた。",
+      "sources": [
+        {
+          "source": "ono-keikaku-soan1"
+        },
+        {
+          "source": "ono-kanatsurube"
+        }
+      ]
+    },
+    {
+      "p": "入口の道は、一つ目の門を入ると直角に曲がる。攻めこんだ敵をここで止め、城の中から矢を射かけるしかけだった。",
+      "sources": [
+        {
+          "source": "ono-kanatsurube"
+        }
+      ]
+    },
+    {
+      "p": "名前は、城の井戸の水を「かねのつるべ」でくみ上げていたことによるとされる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ono-kanatsurube"
+        }
+      ]
+    },
+    {
+      "p": "天文年間（1532〜1555）に、同じ赤松氏の家臣の別府氏に滅ぼされたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kanatsurube-jo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は Wikipedia「金鑵城」による。堀切の深さは、小野市が11m、Wikipedia が9mとする。",
+  "sources": [
+    {
+      "source": "ono-kanatsurube"
+    },
+    {
+      "source": "ono-keikaku-soan1"
+    },
+    {
+      "source": "wp-kanatsurube-jo"
+    }
+  ]
+}

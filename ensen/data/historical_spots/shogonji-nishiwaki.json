@@ -1,0 +1,52 @@
+{
+  "id": "shogonji-nishiwaki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "荘厳寺",
+  "kana": "しょうごんじ",
+  "kind": "寺院",
+  "address": "兵庫県西脇市黒田庄町黒田1589",
+  "lat": 35.048889,
+  "lng": 135.016583,
+  "background": [
+    {
+      "p": "法道仙人が開いたと伝わる真言宗の寺。多宝塔と本堂は、兵庫県の指定文化財。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nishiwakikanko-yukari"
+        },
+        {
+          "source": "nishiwaki-bunkazai"
+        }
+      ]
+    },
+    {
+      "p": "文化6年（1809）ごろに奉納された「黒田家略系図」を持つ。黒田氏を赤松氏の分かれとし、官兵衛をこの地の黒田城主の子とする系図で、複製が見られる。",
+      "sources": [
+        {
+          "source": "nishiwakikanko-shiryo"
+        },
+        {
+          "source": "nishiwakikanko-yukari"
+        }
+      ]
+    }
+  ],
+  "visible_now": "多宝塔、黒田家略系図の複製",
+  "notes": "座標は Wikipedia「荘厳寺 (西脇市)」による。",
+  "sources": [
+    {
+      "source": "nishiwakikanko-yukari"
+    },
+    {
+      "source": "nishiwakikanko-shiryo"
+    },
+    {
+      "source": "nishiwaki-bunkazai"
+    },
+    {
+      "source": "wp-shogonji"
+    }
+  ]
+}

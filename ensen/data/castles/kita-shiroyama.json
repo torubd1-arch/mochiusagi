@@ -1,0 +1,38 @@
+{
+  "id": "kita-shiroyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "喜多・城山城",
+  "kana": "きた・しろやまじょう",
+  "address": "兵庫県西脇市黒田庄町喜多",
+  "lat": 35.030514,
+  "lng": 134.988998,
+  "castle_type": "山城",
+  "built": "15世紀",
+  "remains": "大小8つの郭",
+  "remains_exist": "不明",
+  "role": [
+    {
+      "p": "独立した丘を使った山城で、15世紀には築かれていた。山頂の主郭は直径約16m。岩を削り、反対側を埋め立てて平らにしていた。",
+      "sources": [
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    },
+    {
+      "p": "中国製の天目茶碗や、京都の品とつながりのある出土品があり、都との関わりがうかがえる。",
+      "sources": [
+        {
+          "source": "nishiwaki-keikan"
+        }
+      ]
+    }
+  ],
+  "notes": "城主は資料に書かれていない。座標は喜多の代表点で、城の正確な位置ではない。発掘のあとに城跡が残っているかは確かめられていない。",
+  "sources": [
+    {
+      "source": "nishiwaki-keikan"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "saho-jinja",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "佐保神社",
+  "kana": "さほじんじゃ",
+  "kind": "神社",
+  "address": "兵庫県加東市社777",
+  "lat": 34.91611,
+  "lng": 134.96472,
+  "background": [
+    {
+      "p": "北播磨で有数の神社。社の町は、この神社の門前町として発展した。",
+      "sources": [
+        {
+          "source": "katokanko-saho"
+        }
+      ]
+    },
+    {
+      "p": "戦国時代の争いで領地が荒れ、天文16年（1547）の火事で神殿をすべて失った。僧たちが寄付を集め、永禄7年（1564）に再建した。",
+      "sources": [
+        {
+          "source": "wp-saho-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本殿（延享4年〈1747〉の再建）",
+  "notes": "戦国時代の火事と再建の出典は Wikipedia だけ。",
+  "sources": [
+    {
+      "source": "katokanko-saho"
+    },
+    {
+      "source": "wp-saho-jinja"
+    }
+  ]
+}

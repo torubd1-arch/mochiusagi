@@ -1,0 +1,19 @@
+{
+  "id": "komyoji-1485",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1485,
+  "date_text": "文明17年（1485）",
+  "title": "光明寺が兵の宿になる",
+  "description": "赤松政則と山名政豊の戦いで、{{spot:komyoji-kato}}の3つの院と21の坊が、兵の宿に割り当てられた。",
+  "refs": [
+    "spot:komyoji-kato",
+    "station:jr-takino"
+  ],
+  "sources": [
+    {
+      "source": "kato-keikan"
+    }
+  ],
+  "certainty": "fact"
+}

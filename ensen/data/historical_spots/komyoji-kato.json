@@ -1,0 +1,44 @@
+{
+  "id": "komyoji-kato",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "五峰山光明寺",
+  "kana": "ごぶさんこうみょうじ",
+  "kind": "寺院",
+  "address": "兵庫県加東市光明寺433",
+  "lat": 34.948528,
+  "lng": 134.94725,
+  "background": [
+    {
+      "p": "「播磨高野」ともよばれる真言宗の寺。観応2年（1351）、足利尊氏と弟の直義が争った光明寺合戦の舞台になった。",
+      "sources": [
+        {
+          "source": "kato-keikan"
+        },
+        {
+          "source": "katokanko-komyoji"
+        }
+      ]
+    },
+    {
+      "p": "文明17年（1485）、赤松政則と山名政豊の戦いでは、寺の3つの院と21の坊が、兵の宿に割り当てられた。",
+      "sources": [
+        {
+          "source": "kato-keikan"
+        }
+      ]
+    }
+  ],
+  "visible_now": "光明寺合戦の本陣跡、播磨平野の眺め",
+  "sources": [
+    {
+      "source": "kato-keikan"
+    },
+    {
+      "source": "katokanko-komyoji"
+    },
+    {
+      "source": "wp-komyoji-kato"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "kobori-ono",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "小堀城",
+  "kana": "こぼりじょう",
+  "address": "兵庫県小野市河合中町",
+  "lat": 34.886556,
+  "lng": 134.928194,
+  "castle_type": "館",
+  "current_state": "土塁の一部と、出入口の跡が残る。",
+  "remains": "土塁・虎口",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "三枝氏",
+      "faction": "faction:bessho",
+      "to": 1580,
+      "period": "室町時代〜三木合戦",
+      "sources": [
+        {
+          "source": "ono-saegusa"
+        },
+        {
+          "source": "ono-keikaku-4"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "一辺が100mを超える館の城。室町時代にこの地へ移ってきた三枝氏が、代々の城主をつとめたという。",
+      "sources": [
+        {
+          "source": "ono-keikaku-soan1"
+        },
+        {
+          "source": "ono-saegusa"
+        }
+      ]
+    },
+    {
+      "p": "三枝氏は三木合戦で別所氏につき、戦いのあとは農民になったと伝えられる。江戸時代には河合中村の庄屋をつとめた。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ono-keikaku-4"
+        },
+        {
+          "source": "ono-saegusa"
+        }
+      ]
+    }
+  ],
+  "notes": "座標と、残っている遺構は Wikipedia「小堀城」による。",
+  "sources": [
+    {
+      "source": "ono-saegusa"
+    },
+    {
+      "source": "ono-keikaku-4"
+    },
+    {
+      "source": "ono-keikaku-soan1"
+    },
+    {
+      "source": "wp-kobori-jo"
+    }
+  ]
+}

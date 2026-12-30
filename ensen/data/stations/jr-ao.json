@@ -1,0 +1,17 @@
+{
+  "id": "jr-ao",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "粟生",
+  "kana": "あお",
+  "lines": [
+    "line:jr-kakogawa"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "小野市",
+  "lat": 34.85736,
+  "lng": 134.90957,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "台地の端に立つ、かねのつるべの城"
+}
