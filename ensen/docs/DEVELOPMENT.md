@@ -30,6 +30,9 @@
 | 外部サービスの受け口 | `data/meta/site.json` に値を入れたときだけ動く（下の表） |
 | トップページ | `scripts/lib/home.mjs`・`assets/css/home.css`。見本は `design/top-a/`。路線図・勢力図の小さな絵、収録数、「今日の一駅」はデータから自動で作る。見出しの言葉を変えたら `scripts/make-font.py` で字を作り直す |
 | ヘッダーとメニュー | 全ページ共通。項目は `scripts/lib/header.mjs` の `MENU` だけを直す |
+| 路線図（古地図風） | 見本と指示は `design/rail-b/`（サイトには配らない）。描画は `assets/js/route-map.js`、駅と路線は `route-map.json`、地形・城・史跡・旧国名は `route-map-base.json`（どちらも `scripts/lib/build.mjs` が作る）。和紙の背景は `assets/img/washi.webp`。訪問の記録など、個人の記録を残す機能は入れない |
+| 路線図の地形 | `data/meta/terrain.json`。`scripts/make-terrain.py` で作り直す。路線が東経132〜138度の外へのびたら範囲を広げる |
+| 路線図に出す城・史跡 | `notes` に「代表点」「およその位置」などと書いてあるものは出さない（`build.mjs` の `VAGUE`）。位置を確かめたら `notes` を直すと出る |
 | 勢力図の色の広がり | `assets/js/aura.js`。半径（km）・濃さ・うすくなり方・替わる速さは `assets/js/faction-rules.js` の `AURA` で変える。勢力図のページとトップの小さな絵の両方に効く |
 | 勢力図の小さな絵 | 勢力図のページと同じデータと決まり（`assets/js/faction-rules.js`）から、作るたびに描き直す。海岸線と湖は `data/meta/coastline.json` |
 | 点検 | `check-sites`（月1回）、`check-sources`（出典のリンク切れ）、`check-history`（年代などの矛盾） |

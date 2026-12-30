@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { buildSite, normalize } from "../scripts/lib/build.mjs";
+import { buildSite, normalize, placeKnown } from "../scripts/lib/build.mjs";
 import { checkLinks } from "../scripts/lib/links.mjs";
 import { usedSources } from "../scripts/lib/pages.mjs";
 import { esc, isPublicSource } from "../scripts/lib/html.mjs";
@@ -168,4 +168,27 @@ test("路線図：全駅が線につながり、支線は枝分かれする駅�
   const hanwa = d.lines.find((l) => l.id === "jr-hanwa");
   assert.deepEqual(hanwa.paths[1].map((i) => d.stations[i].n), ["東羽衣", "鳳"]);
   assert.ok(read(dir, "index.html").includes("route-map.html") && read(dir, "line/jr-kishin.html").includes("route-map.html?line=jr-kishin"));
+});
+
+test("路線図：地形・城は駅と同じ位置の計算で、位置のあいまいな城は出さない", () => {
+  const dir = out();
+  buildSite({ root: ROOT, dataDir: path.join(ROOT, "data"), outDir: dir, quiet: true });
+  const d = JSON.parse(read(dir, "data/route-map.json")), b = JSON.parse(read(dir, "data/route-map-base.json"));
+  const km = (p, q) => Math.hypot(p.x - q.x, p.y - q.y) / 9;
+  const st = d.stations.find((s) => s.n === "大阪城公園"), castle = b.sites.find((s) => s.n === "大坂城" || s.n === "大阪城");
+  assert.ok(castle && km(st, castle) < 1.5, "大坂城は大阪城公園駅のそば");
+  // 琵琶湖（いちばん大きい湖）のすぐ外に、大津駅や近江八幡駅がある
+  const rings = b.lakes.map((f) => { let x = 0, y = 0; const p = []; for (let i = 0; i < f.length; i += 2) p.push({ x: (x += f[i]), y: (y += f[i + 1]) }); return p; });
+  const near = (n) => Math.min(...rings.flat().map((p) => km(p, d.stations.find((s) => s.n === n))));
+  assert.ok(near("膳所") < 2 && near("奈良") > 20);
+  assert.ok(b.rivers.length > 100 && b.bounds[0] < 0 && d.stations.every((s) => s.x < b.bounds[2] && s.y < b.bounds[3]));
+  assert.equal(placeKnown({ notes: "座標は住所から求めた地区の代表点。" }), false);
+  assert.equal(placeKnown({ notes: "座標は石碑の位置。" }), true);
+  assert.ok(b.sites.every((s) => fs.existsSync(path.join(dir, s.u))), "城・史跡のリンク先がある");
+  assert.ok(b.provinces.some((p) => p.n === "摂津"));
+  const html = read(dir, "route-map.html");
+  assert.equal(html.match(/<svg viewBox="-11/g).length, 4); // 凡例の印
+  assert.ok(html.includes("今のもので、戦国時代とはちがう") && html.includes('value="co:阪急電鉄"') && read(dir, "about.html").includes("L03-b-2021"));
+  assert.ok(read(dir, "index.html").includes("map-thumb is-washi"));
+  assert.ok(!fs.existsSync(path.join(dir, "design")) && !fs.existsSync(path.join(dir, "assets/img/rail-B.png"))); // 見本は配らない
 });

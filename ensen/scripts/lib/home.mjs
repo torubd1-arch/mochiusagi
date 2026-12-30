@@ -2,7 +2,7 @@
 import { refOf } from "./data.mjs";
 import { esc, layout, makeCtx, emptyNote, statusBadge, pathOf, SITE_NAME, CATCHCOPY } from "./html.mjs";
 import "../../assets/js/faction-rules.js"; // 勢力図のページと同じ決まりを使う
-import { INTRO_PARAGRAPHS, SITE_CONCEPT, HERO_NOTE, usedSources, prefIdByName } from "./pages.mjs";
+import { INTRO_PARAGRAPHS, SITE_CONCEPT, HERO_NOTE, ROUTE_ICONS, usedSources, prefIdByName } from "./pages.mjs";
 import { plainText, clip } from "./seo.mjs";
 
 const rules = globalThis.FactionRules;
@@ -10,7 +10,7 @@ const W = 220, H = 160; // 地図の小さな図の大きさ
 const r1 = (n) => Math.round(n * 10) / 10;
 
 // 路線図の一部。いちばん多くの路線が集まる駅のまわりを切り出す
-export function routePreview({ stations, lines }) {
+export function routePreview({ stations, lines }, base = {}) {
   if (!stations.length) return "";
   const hub = stations.reduce((a, b) => (b.l.length > a.l.length ? b : a));
   const near = stations.map((s) => Math.max(Math.abs(s.x - hub.x) / W, Math.abs(s.y - hub.y) / H)).sort((a, b) => a - b);
@@ -23,15 +23,26 @@ export function routePreview({ stations, lines }) {
       return seen ? at[i].join(" ") : null;
     }).reduce((out, pt) => { if (pt === null) out.push([]); else out.at(-1).push(pt); return out; }, [[]])
       .filter((a) => a.length > 1).map((a) => "M" + a.join("L")).join("")).join("");
-    return d && `<path stroke="${esc(l.c)}" d="${d}"/>`;
-  }).join("");
+    return d && [`<path d="${d}"/>`, `<path stroke="${esc(l.c)}" d="${d}"/>`];
+  }).filter(Boolean);
+  // 海・湖・川と城も、路線図のページと同じデータから
+  const undelta = (f) => { const out = []; let x = 0, y = 0; for (let i = 0; i < f.length; i += 2) out.push([(x += f[i]), (y += f[i + 1])]); return out.map(([a, b]) => [(a - hub.x) * k + W / 2, (b - hub.y) * k + H / 2]); };
+  const area = (list = []) => list.map((f) => clipToBox(undelta(f))).filter((p) => p.length > 2).map((p) => "M" + p.map((q) => q.map(r1).join(" ")).join("L") + "Z").join("");
+  const rivers = (base.rivers || []).filter((r) => r.w > 0.15).map((r) => [r.w, undelta(r.p)]).filter(([, p]) => p.some((q) => inside(q, 10)))
+    .map(([w, p]) => `<path stroke-width="${r1(Math.max(1.2, Math.min(5, w * 9 * k)))}" d="M${p.map((q) => q.map(r1).join(" ")).join("L")}"/>`).join("");
+  const water = base.land ? `<path d="M0 0H${W}V${H}H0Z${area(base.land)}" fill="#8fbcc0" fill-opacity=".4" fill-rule="evenodd"/><path d="${area(base.lakes)}" fill="#8fbcc0" fill-opacity=".6"/><g fill="none" stroke="#8fbcc0" stroke-linejoin="round" stroke-linecap="round">${rivers}</g>` : "";
   // 重なる駅は1つの大きな丸にまとめる
   const dots = [];
   stations.map((s, i) => [s, at[i]]).filter(([, p]) => inside(p)).sort((a, b) => b[0].l.length - a[0].l.length).forEach(([s, p]) => {
     const same = dots.find((d) => Math.hypot(d.p[0] - p[0], d.p[1] - p[1]) < 11);
     if (same) same.n += s.l.length; else dots.push({ p, n: s.l.length });
   });
-  return `<svg class="map-thumb" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(hub.n)}駅のまわりの路線図"><g fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">${paths}</g><g fill="#fffaf0" stroke="#483931" stroke-width="2">${dots.map((d) => `<circle cx="${d.p[0]}" cy="${d.p[1]}" r="${d.n > 2 ? 7.5 : d.n > 1 ? 5.5 : 4}"/>`).join("")}</g></svg>`;
+  const castles = [];
+  for (const s of (base.sites || []).filter((x) => x.t === "c" && x.r >= 4)) {
+    const p = [r1((s.x - hub.x) * k + W / 2), r1((s.y - hub.y) * k + H / 2)];
+    if (inside(p, -10) && !dots.some((d) => Math.hypot(d.p[0] - p[0], d.p[1] - p[1]) < 15) && !castles.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 22)) castles.push(p);
+  }
+  return `<svg class="map-thumb is-washi" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(hub.n)}駅のまわりの路線図">${water}<g fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="#fffaf0" stroke-width="6.5">${paths.map((p) => p[0]).join("")}</g><g stroke-width="4">${paths.map((p) => p[1]).join("")}</g></g><g fill="#40362a" stroke="#fffaf0" stroke-width="2.5" paint-order="stroke">${castles.map((p) => `<path transform="translate(${p})" d="${ROUTE_ICONS.c}"/>`).join("")}</g><g fill="#fffaf0" stroke="#302920" stroke-width="2">${dots.map((d) => `<circle cx="${d.p[0]}" cy="${d.p[1]}" r="${d.n > 2 ? 7.5 : d.n > 1 ? 5.5 : 4}"/>`).join("")}</g></svg>`;
 }
 
 // 多角形を、図の枠で切り取る
@@ -95,7 +106,7 @@ function featureCards(ctx, list) {
   }).join("")}</div>`;
 }
 
-export function pageIndex(model, { routeMap, map }) {
+export function pageIndex(model, { routeMap, routeBase, map }) {
   const ctx = makeCtx(model, 0);
   const stations = model.list("stations");
   const researched = stations.filter((s) => model.stationResearched("station:" + s.id));
@@ -129,7 +140,7 @@ export function pageIndex(model, { routeMap, map }) {
 <div class="wrap">
 <ul class="home-stats">${counts.map(([k, v, h]) => `<li><a href="${h}"><span class="num">${v}</span><span class="lbl">${esc(k)}</span></a></li>`).join("")}</ul>
 
-${block("maps", "地図から探す", `<div class="map-cards">${mapCard("is-route", "route-map.html", "鉄道路線図", "いつもの駅をタップして、戦国へ。", "路線図をひらく", routePreview(routeMap))}${mapCard("is-faction", "map.html", "戦国勢力図", "年代ごとに城主の変化をたどる", "勢力図をひらく", faction?.svg || "")}</div>`)}
+${block("maps", "地図から探す", `<div class="map-cards">${mapCard("is-route", "route-map.html", "鉄道路線図", "いつもの駅をタップして、戦国へ。", "路線図をひらく", routePreview(routeMap, routeBase))}${mapCard("is-faction", "map.html", "戦国勢力図", "年代ごとに城主の変化をたどる", "勢力図をひらく", faction?.svg || "")}</div>`)}
 
 ${block("today", "今日の一駅", today ? `<article class="today-card" data-src="data/today.json"><p class="kick"><span data-k="l">${esc(today.l)}</span>　／　<span data-k="n">${esc(today.n)}</span></p><h3 data-k="c">${esc(today.c)}</h3><p data-k="p">${esc(today.p)}</p><a class="go" href="${esc(today.u)}">この駅の戦国史を読む</a></article>` : "")}
 
