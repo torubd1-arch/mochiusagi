@@ -16,6 +16,7 @@
 |---|---|---|
 | オリックスのやつ、Bs RADAR | オリックス・バファローズの情報集め（ローテーション・離脱理由・ニュース） | `bs-radar`（非公開） |
 | 菜園アプリ | わたしの菜園 | `watashi-no-saien` |
+| ぶらり、沿線戦国史、「次の沿線」「次の路線」 | ぶらり沿線戦国史の元データ・道具・手順書 | `burari-ensen`（非公開） |
 
 ## このリポジトリ（フォルダ）
 
@@ -26,7 +27,7 @@
 | テンパズル | `10game_2/` |
 | ひきざんラッシュ19 | `hikizan/` |
 | マイアプリ工房、工房 | `appkobo/` |
-| ぶらり、沿線戦国史 | `ensen/` |
+| ぶらり、沿線戦国史（公開ページの控えだけ） | `ensen/` |
 | 地球データバトル | `worlddata/` |
 | katarist（投資仮説の収集） | `katarist/` |
 | ぬいぐるみ村 | `nuigurumi/` |
@@ -44,5 +45,13 @@
 | フィッシング（Web／3DS） | `fishing/`、`fishing3ds/` |
 | わくわくほいくえん（3DS） | `hoikuen3ds/` |
 | りょうりマスター（3DS） | `ryouri3ds/` |
+
+## ぶらり沿線戦国史の作業を頼まれたら
+
+「次の沿線」「次の路線」「駅を足して」などは、このリポジトリでは作業しない。元データは `burari-ensen` にある。
+
+1. `burari-ensen` をセッションに追加（書きこみあり）して取得する。
+2. `burari-ensen` の `CLAUDE.md` と `docs/HANDOFF.md` を読み、その手順で進める。次の候補も `docs/HANDOFF.md` にある。
+3. ここの `ensen/site/` は自動で作った控え。手で直さず、公開のときに `burari-ensen` の `site/` から写す。
 
 開発の共通ルールは `.claude/skills/mochiusagi-dev/SKILL.md`。
