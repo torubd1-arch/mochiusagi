@@ -1,0 +1,50 @@
+{
+  "id": "higashinoyama",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "東野山城",
+  "kana": "ひがしのやまじょう",
+  "address": "滋賀県長浜市余呉町東野",
+  "lat": 35.553631,
+  "lng": 136.202545,
+  "castle_type": "陣城",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "堀秀政",
+      "from": 1583,
+      "to": 1583,
+      "period": "天正11年（1583）",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "tsuruga-jo-guide1"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "賤ヶ岳の戦いで、羽柴方の堀秀政が守った最前線の城。街道の反対側の堂木山砦と力を合わせ、北国街道をふさいだ。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "tsuruga-jo-guide1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "tsuruga-jo-guide1"
+    }
+  ],
+  "notes": "位置は余呉町東野の代表点。"
+}

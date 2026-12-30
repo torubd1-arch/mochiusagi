@@ -1,0 +1,63 @@
+{
+  "id": "jr-kinomoto",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kinomoto",
+  "catchcopy": "秀吉が5時間で駆け戻った、賤ヶ岳の本陣",
+  "body": [
+    {
+      "h": "二つの街道が出会う町",
+      "p": "{{spot:kinomoto-jizoin}}で知られる木之本では、北国街道と、美濃（岐阜県）のほうへ向かう北国脇往還が合わさります。賤ヶ岳の戦いで秀吉が駆け戻った道が、この北国脇往還です。",
+      "sources": [
+        {
+          "source": "shigabun-197"
+        },
+        {
+          "source": "kitabiwako-jizoin"
+        }
+      ]
+    },
+    {
+      "h": "秀吉と勝家の決戦",
+      "p": "天正11年（1583）、{{warlord:toyotomi-hideyoshi|羽柴（豊臣）秀吉}}と{{warlord:shibata-katsuie}}が、余呉湖のまわりの山に砦を並べてにらみ合いました（{{battle:shizugatake}}）。駅の北東の{{castle:tagamiyama}}には、秀吉の弟の{{warlord:toyotomi-hidenaga|秀長}}が本陣を置いています。",
+      "sources": [
+        {
+          "source": "biwako-shizugatake"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "美濃大返し",
+      "p": "秀吉が大垣（岐阜県）にいるすきに、勝家方が大岩山の砦を落としました。知らせを聞いた秀吉は、1万5千の兵と、大垣から木之本までの50km強を約5時間で駆け戻ったといいます。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "七本槍の山",
+      "p": "駅の西の{{castle:shizugatake-toride|賤ヶ岳}}では、加藤清正や福島正則たちが活躍し、「賤ヶ岳の七本槍」とたたえられました。山頂には戦いの碑が立っています。",
+      "sources": [
+        {
+          "source": "biwako-shizugatake"
+        },
+        {
+          "source": "wp-shizugatake-battle"
+        }
+      ]
+    },
+    {
+      "h": "焼けた地蔵院",
+      "p": "地蔵院には秀吉の本陣が置かれ、戦火で焼けてしまいました。慶長6年（1601）、豊臣秀頼の命を受けた{{warlord:katagiri-katsumoto}}が建て直しています。",
+      "sources": [
+        {
+          "source": "wp-kinomoto-jizoin"
+        }
+      ]
+    }
+  ]
+}

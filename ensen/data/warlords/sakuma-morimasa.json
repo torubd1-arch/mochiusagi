@@ -1,0 +1,45 @@
+{
+  "id": "sakuma-morimasa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "佐久間盛政",
+  "kana": "さくまもりまさ",
+  "aliases": [
+    "玄蕃允",
+    "鬼玄蕃"
+  ],
+  "died": "天正11年（1583）5月",
+  "career": [
+    {
+      "p": "柴田勝家の家臣。賤ヶ岳の戦いで行市山に陣を置き、大岩山の砦を急に襲って中川清秀を討ち取った。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "kitabiwako-oiwayama"
+        }
+      ]
+    },
+    {
+      "p": "敗れてつかまったあと、秀吉から家臣になるようさそわれたが断り、処刑されたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-sakuma-morimasa"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "kitabiwako-oiwayama"
+    },
+    {
+      "source": "wp-sakuma-morimasa"
+    }
+  ]
+}

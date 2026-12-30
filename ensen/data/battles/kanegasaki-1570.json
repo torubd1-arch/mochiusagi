@@ -1,0 +1,107 @@
+{
+  "id": "kanegasaki-1570",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "金ヶ崎の戦い（金ヶ崎の退き口）",
+  "kana": "かねがさきのたたかい",
+  "start": "元亀元年（1570）4月25日",
+  "end": "元亀元年（1570）4月末",
+  "place": "越前国 敦賀（福井県敦賀市）",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "warlord:toyotomi-hideyoshi",
+        "warlord:akechi-mitsuhide",
+        "warlord:ikeda-katsumasa"
+      ]
+    },
+    {
+      "name": "朝倉義景",
+      "commanders": [
+        "warlord:asakura-yoshikage",
+        "warlord:asakura-kagetsune"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "織田信長は、越前の朝倉義景を攻めるため、若狭の佐柿国吉城に入ってから敦賀へ進んだ。",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide4"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "4月25日に天筒山城が落ち、翌26日には朝倉景恒の守る金ヶ崎城も開城した。",
+      "sources": [
+        {
+          "source": "wp-kanegasaki-battle"
+        },
+        {
+          "source": "wp-asakura-kagetsune"
+        }
+      ]
+    },
+    {
+      "p": "信長が越前の中心の一乗谷へ進もうとしたとき、妹の夫である浅井長政がそむいたという知らせが届き、信長は急いで引き返した。",
+      "sources": [
+        {
+          "source": "fukui-akechi-map"
+        }
+      ]
+    },
+    {
+      "p": "敵を食い止めながら退く「しんがり」を、木下（豊臣）秀吉、明智光秀、池田勝正たちがつとめた。",
+      "sources": [
+        {
+          "source": "fukuicom-kanegasaki"
+        },
+        {
+          "source": "wp-kanegasaki-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "信長は近江の朽木谷を通って京へ戻り、同じ年の6月、姉川で浅井・朝倉軍と戦った。",
+      "sources": [
+        {
+          "source": "shiga-guide2"
+        },
+        {
+          "source": "biwako-anegawa"
+        }
+      ]
+    }
+  ],
+  "notes": "徳川家康がしんがりに加わったという話は、当時の史料では確かめられない（Wikipedia「金ヶ崎の戦い」）ため書いていない。",
+  "sources": [
+    {
+      "source": "tsuruga-jo-guide4"
+    },
+    {
+      "source": "fukui-akechi-map"
+    },
+    {
+      "source": "fukuicom-kanegasaki"
+    },
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "biwako-anegawa"
+    },
+    {
+      "source": "wp-kanegasaki-battle"
+    },
+    {
+      "source": "wp-asakura-kagetsune"
+    }
+  ]
+}

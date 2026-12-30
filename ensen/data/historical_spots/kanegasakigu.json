@@ -1,0 +1,29 @@
+{
+  "id": "kanegasakigu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "金崎宮",
+  "kana": "かねがさきぐう",
+  "kind": "神社",
+  "address": "福井県敦賀市金ケ崎町1-4",
+  "lat": 35.663246,
+  "lng": 136.07634,
+  "background": [
+    {
+      "p": "金ヶ崎城のふもとの神社。境内に、朝倉氏が治めたころの歴代の敦賀郡司をまつる朝倉神社がある。",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tsuruga-jo-guide2"
+    },
+    {
+      "source": "tsuruga-kanegasakigu"
+    }
+  ]
+}

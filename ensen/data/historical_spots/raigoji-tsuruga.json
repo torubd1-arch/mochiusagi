@@ -1,0 +1,28 @@
+{
+  "id": "raigoji-tsuruga",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "来迎寺",
+  "kana": "らいごうじ",
+  "kind": "寺院",
+  "address": "福井県敦賀市松島町",
+  "lat": 35.655224,
+  "lng": 136.058167,
+  "background": [
+    {
+      "p": "敦賀城の裏門を移したという中門と、城の腰高障子が残る。",
+      "sources": [
+        {
+          "source": "tsuruga-otani-course"
+        }
+      ]
+    }
+  ],
+  "visible_now": "中門",
+  "sources": [
+    {
+      "source": "tsuruga-otani-course"
+    }
+  ],
+  "notes": "位置は松島町の代表点。"
+}

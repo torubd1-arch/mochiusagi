@@ -1,0 +1,75 @@
+{
+  "id": "tsuruga",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "敦賀城",
+  "kana": "つるがじょう",
+  "address": "福井県敦賀市結城町",
+  "lat": 35.654181,
+  "lng": 136.065519,
+  "castle_type": "平城",
+  "built": "天正11年（1583）",
+  "builder": "蜂屋頼隆",
+  "abandoned": "元和2年（1616）",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "warlord": "warlord:hachiya-yoritaka",
+      "faction": "faction:toyotomi",
+      "from": 1583,
+      "to": 1589,
+      "period": "天正11年（1583）〜天正17年（1589）",
+      "sources": [
+        {
+          "source": "wp-tsuruga-jo"
+        },
+        {
+          "source": "wp-hachiya-yoritaka"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:otani-yoshitsugu",
+      "faction": "faction:toyotomi",
+      "from": 1589,
+      "to": 1600,
+      "period": "天正17年（1589）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "fukui-otani-koen"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "蜂屋頼隆が港町の敦賀に築いた城。続いて大谷吉継が城主になり、関ヶ原の戦いまで治めた。",
+      "sources": [
+        {
+          "source": "wp-tsuruga-jo"
+        },
+        {
+          "source": "fukui-otani-koen"
+        }
+      ]
+    }
+  ],
+  "current_state": "西小学校の前に案内の碑がある。真願寺に礎石、来迎寺に裏門を移したという中門が残る。",
+  "sources": [
+    {
+      "source": "tsuruga-otani-course"
+    },
+    {
+      "source": "fukui-otani-koen"
+    },
+    {
+      "source": "tsuruga-jo-guide2"
+    },
+    {
+      "source": "wp-tsuruga-jo"
+    },
+    {
+      "source": "wp-hachiya-yoritaka"
+    }
+  ]
+}

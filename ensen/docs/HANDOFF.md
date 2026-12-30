@@ -99,5 +99,5 @@ export default {
 
 - Wikipedia だけの記述を減らす・6回目（残り339か所。城主の欄なども含めた数え方。5回目は承認・公開済み）。確認できなかった話は `research/notes/wikipedia-dake-5.md` にあり、同じさがし方では調べ直さない。
 - 記事のない駅の続き（残り467駅。書かなかった駅と空振りの検索は `research/notes/kiji-nashi-4.md` と `kiji-nashi-5.md`。近くの駅と同じ話になる駅が多い）。
-- JR播但線（`research/notes/jr-bantan.md`）と JR姫新線は公開済み（`research/notes/jr-kishin.md`）。JR加古川線も公開済み（`research/notes/jr-kakogawa.md`）。JR山陰線（園部〜城崎温泉）も公開済み（`research/notes/jr-sanin.md`）。その次の新しい路線は未定。
+- JR播但線（`research/notes/jr-bantan.md`）と JR姫新線は公開済み（`research/notes/jr-kishin.md`）。JR加古川線も公開済み（`research/notes/jr-kakogawa.md`）。JR山陰線（園部〜城崎温泉）も公開済み（`research/notes/jr-sanin.md`）。JR北陸線（長浜〜敦賀）は承認待ち（`research/notes/jr-hokuriku.md`）。**その次の新しい路線は、名古屋・東京方面**（利用者の希望 2026-12-30。例：東海道線の米原から先）。
 - 文字が取れない画像の PDF は、`pdftoppm` で画像にすると読める。

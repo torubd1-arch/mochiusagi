@@ -1,0 +1,102 @@
+{
+  "id": "odani",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "小谷城",
+  "kana": "おだにじょう",
+  "address": "滋賀県長浜市湖北町伊部ほか",
+  "lat": 35.459359,
+  "lng": 136.277072,
+  "castle_type": "山城",
+  "built": "大永3〜5年（1523〜25）ごろ",
+  "builder": "浅井亮政",
+  "abandoned": "天正5年（1577）ごろ",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:azai-sukemasa",
+      "faction": "faction:azai",
+      "from": 1525,
+      "to": 1542,
+      "period": "大永年間〜天文11年（1542）",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:azai-hisamasa",
+      "faction": "faction:azai",
+      "from": 1542,
+      "to": 1560,
+      "period": "天文11年（1542）〜永禄3年（1560）",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:azai-nagamasa",
+      "faction": "faction:azai",
+      "from": 1560,
+      "to": 1573,
+      "period": "永禄3年（1560）〜天正元年（1573）",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hideyoshi",
+      "faction": "faction:oda",
+      "from": 1573,
+      "to": 1577,
+      "period": "天正元年（1573）〜天正5年（1577）ごろ",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "浅井亮政・久政・長政の三代が本拠とした山城。はじめは山のいちばん高い所の大嶽（おおずく）に築かれたとみられる。ふもとの清水谷には、浅井氏と家臣の屋敷があった。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "p": "天正元年（1573）、織田信長に攻められて落城し、浅井氏は滅びた。羽柴秀吉が入ったが、長浜城を築くと使われなくなった。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    }
+  ],
+  "current_state": "国の史跡。本丸や大広間などの曲輪、石垣、土塁が残る。",
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "shiga-100jo"
+    },
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "biwako-odani"
+    }
+  ],
+  "notes": "山の高さは資料によって違う（495m／435m）ため書いていない。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "jr-torahime",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-torahime",
+  "catchcopy": "小谷城の目の前に、信長が築いた城",
+  "body": [
+    {
+      "h": "にらみ合う二つの山",
+      "p": "駅の北の虎御前山には、元亀3年（1572）、{{warlord:oda-nobunaga|織田信長}}が築いた{{castle:toragozeyama}}がありました。向かいの山は、浅井長政の{{castle:odani}}です。古墳を削って曲輪にした城を、羽柴（豊臣）秀吉が守りました。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "ひと月足らずで完成",
+      "p": "工事は7月27日に始まり、8月のうちに出来上がりました。信長は南の{{castle:yokoyama}}との間にも砦を置いて、小谷城を攻める足がかりを固めます。小谷城が落ちると、城はすぐに壊されました。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "biwako-toragozeyama"
+        }
+      ]
+    },
+    {
+      "h": "姉川の戦い",
+      "p": "駅の東の姉川では、元亀元年（1570）6月28日に{{battle:anegawa}}がありました。織田・徳川軍が、浅井・朝倉軍を破った戦いです。{{spot:anegawa-kosenjo}}のあたりには「血原」「血川橋」という地名があり、{{castle:mitamura}}には朝倉軍の本陣が置かれました。",
+      "sources": [
+        {
+          "source": "biwako-anegawa"
+        },
+        {
+          "source": "kitabiwako-mitamura"
+        }
+      ]
+    },
+    {
+      "h": "虎姫という名",
+      "p": "昔、この山の泉のほとりに住む娘が旅の若者と結ばれ、体が蛇の子を15人も産んで、悲しんで淵に身を投げたといいます。娘の名が虎姫で、虎御前山の名の由来と伝えられています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "biwako-toragozeyama"
+        }
+      ]
+    }
+  ]
+}

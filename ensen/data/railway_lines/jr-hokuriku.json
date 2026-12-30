@@ -1,0 +1,25 @@
+{
+  "id": "jr-hokuriku",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "JR北陸線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#1f5fa8",
+  "prefectures": [
+    "滋賀県",
+    "福井県"
+  ],
+  "stations": [
+    "station:jr-nagahama",
+    "station:jr-torahime",
+    "station:jr-kawake",
+    "station:jr-takatsuki-shiga",
+    "station:jr-kinomoto",
+    "station:jr-yogo",
+    "station:jr-omi-shiotsu",
+    "station:jr-shin-hikida",
+    "station:jr-tsuruga"
+  ],
+  "data_source": "国土数値情報（鉄道データ 2024年度）国土交通省"
+}

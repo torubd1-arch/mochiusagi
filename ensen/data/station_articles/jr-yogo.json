@@ -1,0 +1,68 @@
+{
+  "id": "jr-yogo",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-yogo",
+  "catchcopy": "余呉湖をはさんで、秀吉と勝家の砦が並ぶ",
+  "body": [
+    {
+      "h": "湖のほとりの奇襲",
+      "p": "駅の南西に広がる余呉湖の東の大岩山は、秀吉方の{{warlord:nakagawa-kiyohide}}が守っていました。天正11年（1583）4月、勝家方の{{warlord:sakuma-morimasa}}がここを急に襲い、清秀は力尽きて討ち死にします（{{battle:shizugatake}}）。",
+      "sources": [
+        {
+          "source": "kitabiwako-oiwayama"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "赤く染まった湖",
+      "p": "戦いは2日足らずで終わりました。余呉湖は血で赤く染まったと語りつがれ、大岩山には清秀の墓があります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "biwako-shizugatake"
+        }
+      ]
+    },
+    {
+      "h": "街道をふさいだ砦",
+      "p": "駅の北の{{castle:higashinoyama}}は、秀吉方の堀秀政が守った最前線です。反対側の堂木山の砦と力を合わせ、勝家が南へ進む北国街道をふさぎました。",
+      "sources": [
+        {
+          "source": "shiga-100jo"
+        },
+        {
+          "source": "tsuruga-jo-guide1"
+        }
+      ]
+    },
+    {
+      "h": "勝家の本陣",
+      "p": "余呉の北、越前との境の山には、勝家の本陣だった{{castle:genbao}}があります。勝家が退いたあと手つかずで残り、土塁や堀が当時の姿をよくとどめています。",
+      "sources": [
+        {
+          "source": "fukui-sengoku-41"
+        },
+        {
+          "source": "shiga-100jo"
+        }
+      ]
+    },
+    {
+      "h": "身代わりになった兄弟",
+      "p": "勝家が逃げるとき、家臣の毛受勝照が「我こそは勝家」と名乗って敵を引きつけ、兄とともに討ち死にしたといいます。余呉町の{{spot:zenchoji}}は、この兄弟を供養する寺です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-menju-katsuteru"
+        },
+        {
+          "source": "kitabiwako-zenchoji"
+        }
+      ]
+    }
+  ]
+}

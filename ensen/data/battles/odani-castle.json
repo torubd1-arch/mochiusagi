@@ -1,0 +1,79 @@
+{
+  "id": "odani-castle",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "小谷城の戦い",
+  "kana": "おだにじょうのたたかい",
+  "start": "元亀3年（1572）7月",
+  "end": "天正元年（1573）9月1日",
+  "place": "近江国 小谷城（滋賀県長浜市湖北町伊部ほか）",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga",
+        "warlord:toyotomi-hideyoshi"
+      ]
+    },
+    {
+      "name": "浅井長政・朝倉義景",
+      "commanders": [
+        "warlord:azai-nagamasa",
+        "warlord:azai-hisamasa",
+        "warlord:asakura-yoshikage"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "信長は元亀3年7月に小谷城のふもとを焼き、すぐ前の虎御前山に城を築いた。朝倉義景は援軍として小谷山の大嶽に入った。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "天正元年8月8日、山本山城の阿閉氏が織田方につくと、信長は12日に大嶽と丁野山城を攻め落とし、越前へ退く朝倉軍を追って滅ぼした。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    },
+    {
+      "p": "27日、羽柴秀吉が本丸と小丸の間の京極丸を攻め落とし、長政と父の久政を切り離した。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "久政は切腹し、長政も9月1日に赤尾屋敷で自害して浅井氏は滅びた。お市と3人の娘は城を出て、信長のもとへ戻った。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "shiga-guide2"
+    }
+  ]
+}

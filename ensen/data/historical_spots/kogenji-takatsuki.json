@@ -1,0 +1,31 @@
+{
+  "id": "kogenji-takatsuki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "渡岸寺観音堂（向源寺）",
+  "kana": "どうがんじかんのんどう",
+  "kind": "寺院",
+  "address": "滋賀県長浜市高月町渡岸寺50",
+  "lat": 35.474611,
+  "lng": 136.23861,
+  "background": [
+    {
+      "p": "元亀元年（1570）の浅井・織田の戦いで堂が焼けたとき、住職や村人が観音像を土に埋めて守ったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kogenji"
+        }
+      ]
+    }
+  ],
+  "visible_now": "国宝の十一面観音立像",
+  "sources": [
+    {
+      "source": "kitabiwako-kogenji"
+    },
+    {
+      "source": "wp-kogenji"
+    }
+  ]
+}

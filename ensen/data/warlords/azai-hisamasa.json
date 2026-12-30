@@ -1,0 +1,40 @@
+{
+  "id": "azai-hisamasa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "浅井久政",
+  "kana": "あざいひさまさ",
+  "died": "天正元年（1573）",
+  "factions": [
+    "faction:azai"
+  ],
+  "residences": [
+    "castle:odani"
+  ],
+  "career": [
+    {
+      "p": "亮政の子で、長政の父。六角氏との戦いに敗れたが、村どうしの用水の争いを裁くなど、国の中の政治に力を入れた。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "p": "永禄3年（1560）に長政に家をゆずった。天正元年（1573）、小谷城の小丸で羽柴秀吉の軍に攻められ、切腹した。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "wp-azai-hisamasa"
+    }
+  ]
+}

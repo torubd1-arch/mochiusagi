@@ -1,0 +1,44 @@
+{
+  "id": "asakura-yoshikage",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "朝倉義景",
+  "kana": "あさくらよしかげ",
+  "born": "天文2年（1533）",
+  "died": "天正元年（1573）8月20日",
+  "factions": [
+    "faction:asakura"
+  ],
+  "career": [
+    {
+      "p": "越前の戦国大名。天文17年（1548）、父の死で16歳で家をつぎ、はじめは一族の朝倉宗滴に助けられて国を治めた。",
+      "sources": [
+        {
+          "source": "wp-asakura-yoshikage"
+        }
+      ]
+    },
+    {
+      "p": "浅井長政と結んで織田信長と戦ったが、天正元年（1573）、小谷城を助けに出て敗れ、一乗谷を追われて自害した。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "wp-asakura-yoshikage"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "jr-takatsuki-shiga",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-takatsuki-shiga",
+  "catchcopy": "戦火から観音さまを守った村",
+  "body": [
+    {
+      "h": "土に埋めた観音像",
+      "p": "駅の近くの{{spot:kogenji-takatsuki}}には、国宝の十一面観音立像があります。元亀元年（1570）、浅井と織田の戦いで堂が焼けたとき、住職の巧円と村の人たちは、像を土に埋めて守りました。翌年、浅井氏の家臣の井口氏が堂を建てたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kogenji"
+        }
+      ]
+    },
+    {
+      "h": "浅井氏と渡岸寺",
+      "p": "お寺のある「渡岸寺」は、このあたりの地名です。小谷城の{{warlord:azai-sukemasa}}が、渡岸寺次郎左衛門尉という武士の手柄をほめたという記録があり、早くから浅井氏に従う人がいたことが分かります。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "kitabiwako-kogenji"
+        }
+      ]
+    }
+  ]
+}

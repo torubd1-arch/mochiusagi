@@ -1,0 +1,27 @@
+{
+  "id": "zenchoji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "全長寺",
+  "kana": "ぜんちょうじ",
+  "kind": "寺院",
+  "address": "滋賀県長浜市余呉町池原885",
+  "lat": 35.559612,
+  "lng": 136.179352,
+  "background": [
+    {
+      "p": "賤ヶ岳の戦いで討ち死にした毛受（めんじゅ）兄弟を供養する寺。",
+      "sources": [
+        {
+          "source": "kitabiwako-zenchoji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kitabiwako-zenchoji"
+    }
+  ],
+  "notes": "位置は余呉町池原の代表点。「ぜんちょうじ」の読みは資料で確かめられず、仮に入れた。"
+}

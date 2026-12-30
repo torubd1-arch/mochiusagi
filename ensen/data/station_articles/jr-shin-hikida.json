@@ -1,0 +1,41 @@
+{
+  "id": "jr-shin-hikida",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-shin-hikida",
+  "catchcopy": "越前の入口を守った疋壇城",
+  "body": [
+    {
+      "h": "道の分かれ目の城",
+      "p": "疋田は、畿内と北陸を結ぶ道の要でした。ここにあった{{castle:hikida}}は、朝倉氏の家臣の疋壇氏が築いたと伝わり、何度も攻められては直されました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide2"
+        }
+      ]
+    },
+    {
+      "h": "刀根坂の大敗",
+      "p": "天正元年（1573）8月、小谷城を助けに行った{{warlord:asakura-yoshikage}}は、越前へ引きあげる途中、近江との境の刀根坂で信長軍に追いつかれて大敗しました（{{battle:tonezaka}}）。疋壇城もこのとき落城し、朝倉氏はまもなく滅びます。",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide2"
+        },
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    },
+    {
+      "h": "見つからなかった本陣",
+      "p": "東の県境の山の{{castle:genbao}}は、賤ヶ岳の戦いで{{warlord:shibata-katsuie}}が本陣とした城です。長く場所が分からず、陸軍が調べても見つかりませんでしたが、地元の小学校の先生が、刀根に伝わる話をたよりにさがし当てたといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "fukui-sengoku-41"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "tonezaka",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "刀根坂の戦い",
+  "kana": "とねざかのたたかい",
+  "aliases": [
+    "刀禰坂の戦い"
+  ],
+  "start": "天正元年（1573）8月13日",
+  "end": "天正元年（1573）8月14日",
+  "place": "近江国余呉から越前国刀根・敦賀にかけて",
+  "sides": [
+    {
+      "name": "織田信長",
+      "commanders": [
+        "warlord:oda-nobunaga"
+      ]
+    },
+    {
+      "name": "朝倉義景",
+      "commanders": [
+        "warlord:asakura-yoshikage",
+        "山崎吉家",
+        "斎藤龍興"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "小谷城の浅井長政を助けに来ていた朝倉義景は、山の上の大嶽の砦などを織田軍に落とされ、越前へ引きあげ始めた。",
+      "sources": [
+        {
+          "source": "nagahama-odani-plan"
+        },
+        {
+          "source": "shiga-guide2"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "織田軍はすぐに後を追い、近江と越前の境の刀根坂で追いついて朝倉軍を大敗させた。",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide2"
+        },
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "疋壇城も落ち、義景は一乗谷を捨てて逃れたが、8月20日に自害し、朝倉氏は滅びた。",
+      "sources": [
+        {
+          "source": "tsuruga-jo-guide2"
+        },
+        {
+          "source": "nagahama-odani-plan"
+        }
+      ]
+    }
+  ],
+  "notes": "朝倉方の死者を3,000人以上とするのは織田方の記録で、大げさな数の可能性がある（Wikipedia「一乗谷城の戦い」）ため書いていない。",
+  "sources": [
+    {
+      "source": "tsuruga-jo-guide2"
+    },
+    {
+      "source": "nagahama-odani-plan"
+    },
+    {
+      "source": "shiga-guide2"
+    },
+    {
+      "source": "wp-ichijodani-battle"
+    }
+  ]
+}

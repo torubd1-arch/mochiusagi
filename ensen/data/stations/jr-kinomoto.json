@@ -1,0 +1,17 @@
+{
+  "id": "jr-kinomoto",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "木ノ本",
+  "kana": "きのもと",
+  "lines": [
+    "line:jr-hokuriku"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "長浜市",
+  "lat": 35.50618,
+  "lng": 136.221585,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "秀吉が5時間で駆け戻った、賤ヶ岳の本陣"
+}
