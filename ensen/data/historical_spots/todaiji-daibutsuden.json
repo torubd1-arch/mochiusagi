@@ -1,7 +1,7 @@
 {
   "id": "todaiji-daibutsuden",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "東大寺 大仏殿",
   "kana": "とうだいじ だいぶつでん",
   "kind": "寺院",
@@ -38,5 +38,6 @@
     {
       "source": "wp-daibutsuden-battle"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「東大寺盧舎那仏像」の記事による。"
 }

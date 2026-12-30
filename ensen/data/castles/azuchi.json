@@ -1,7 +1,7 @@
 {
   "id": "azuchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "安土城",
   "kana": "あづちじょう",
   "address": "滋賀県近江八幡市安土町下豊浦",
@@ -58,5 +58,6 @@
     {
       "source": "shiga-azuchi450"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「安土城跡（特）」で確かめた。"
 }

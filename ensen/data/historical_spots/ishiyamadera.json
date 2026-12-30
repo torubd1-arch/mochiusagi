@@ -1,7 +1,7 @@
 {
   "id": "ishiyamadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "石山寺",
   "kana": "いしやまでら",
   "kind": "寺院",
@@ -28,7 +28,7 @@
   ],
   "visible_now": "戦いの火をまぬがれた本堂・多宝塔・鐘楼。本堂の礼堂は慶長7年（1602）の建築。",
   "visitable": true,
-  "notes": "大坂にあった石山本願寺とは別の寺。",
+  "notes": "大坂にあった石山本願寺とは別の寺。座標は Wikipedia「石山寺」の記事による。",
   "sources": [
     {
       "source": "ishiyamadera-history"

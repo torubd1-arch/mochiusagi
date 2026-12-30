@@ -1,7 +1,7 @@
 {
   "id": "konda-hachimangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "誉田八幡宮",
   "kana": "こんだはちまんぐう",
   "kind": "神社",
@@ -34,7 +34,7 @@
   ],
   "visible_now": "本殿・拝殿",
   "visitable": true,
-  "notes": "羽曳野市の資料は「戦国時代に兵火で焼失し、豊臣氏が再建したといわれる」とする。年や人の名は Wikipedia による。",
+  "notes": "羽曳野市の資料は「戦国時代に兵火で焼失し、豊臣氏が再建したといわれる」とする。年や人の名は Wikipedia による。座標は Wikipedia「誉田八幡宮」の記事による。",
   "sources": [
     {
       "source": "wp-konda-hachimangu"

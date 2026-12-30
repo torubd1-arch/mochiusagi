@@ -1,7 +1,7 @@
 {
   "id": "shoju-raikoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "聖衆来迎寺",
   "kana": "しょうじゅらいこうじ",
   "kind": "寺院",
@@ -39,5 +39,6 @@
     {
       "source": "shiga-guide1"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「聖衆来迎寺」で確かめた。"
 }

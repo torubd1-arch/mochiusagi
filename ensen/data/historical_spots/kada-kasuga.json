@@ -1,7 +1,7 @@
 {
   "id": "kada-kasuga",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "加太春日神社",
   "kana": "かだかすがじんじゃ",
   "kind": "神社",
@@ -32,5 +32,6 @@
     {
       "source": "wakayama-bunkazai-396"
     }
-  ]
+  ],
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

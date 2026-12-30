@@ -5,8 +5,8 @@
   "name": "曽根城",
   "kana": "そねじょう",
   "address": "岐阜県大垣市曽根町1丁目",
-  "lat": 35.403191,
-  "lng": 136.619614,
+  "lat": 35.403919,
+  "lng": 136.619772,
   "castle_type": "平城",
   "remains_exist": "一部あり",
   "current_state": "曽根城公園と華渓寺になっている。",
@@ -68,5 +68,6 @@
     {
       "source": "wp-inaba-yoshimichi"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「曽根城 (美濃国)」の記事による。"
 }

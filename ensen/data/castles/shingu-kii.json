@@ -1,12 +1,12 @@
 {
   "id": "shingu-kii",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "新宮城",
   "kana": "しんぐうじょう",
   "address": "和歌山県新宮市新宮",
-  "lat": 33.73281,
-  "lng": 135.9921,
+  "lat": 33.729917,
+  "lng": 135.992472,
   "castle_type": "平山城",
   "remains": "石垣",
   "remains_exist": "一部あり",
@@ -78,5 +78,6 @@
     {
       "source": "shingu-shimohonmachi"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「新宮城」の記事による。"
 }

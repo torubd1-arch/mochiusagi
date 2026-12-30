@@ -1,7 +1,7 @@
 {
   "id": "kameyama-kii",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "亀山城",
   "kana": "かめやまじょう",
   "address": "和歌山県御坊市湯川町丸山",
@@ -62,5 +62,6 @@
     {
       "source": "wakayama-kenmin-202611"
     }
-  ]
+  ],
+  "notes": "座標は亀山の山頂（国土地理院の地名情報「亀山」）で確かめた。"
 }

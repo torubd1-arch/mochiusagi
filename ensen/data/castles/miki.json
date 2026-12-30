@@ -1,7 +1,7 @@
 {
   "id": "miki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三木城",
   "kana": "みきじょう",
   "address": "兵庫県三木市上の丸町",
@@ -68,5 +68,6 @@
     {
       "source": "bunka-akashi-jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「三木城」の記事による。"
 }

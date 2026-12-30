@@ -1,7 +1,7 @@
 {
   "id": "fujinomori-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "藤森神社",
   "kana": "ふじのもりじんじゃ",
   "kind": "神社",
@@ -38,5 +38,6 @@
     {
       "source": "wp-fujinomori-jinja"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「藤森神社」で確かめた。"
 }

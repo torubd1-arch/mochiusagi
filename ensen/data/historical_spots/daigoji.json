@@ -1,7 +1,7 @@
 {
   "id": "daigoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "醍醐寺",
   "kana": "だいごじ",
   "kind": "寺院",
@@ -69,5 +69,6 @@
     {
       "source": "kyotonavi-hanami-gyoretsu"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「醍醐寺」の記事による。"
 }

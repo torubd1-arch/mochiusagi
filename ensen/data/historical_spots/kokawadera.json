@@ -1,7 +1,7 @@
 {
   "id": "kokawadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "粉河寺",
   "kana": "こかわでら",
   "kind": "寺院",
@@ -46,5 +46,6 @@
     {
       "source": "wakayama-museum-kishuzeme"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「粉河寺庭園」で確かめた。"
 }

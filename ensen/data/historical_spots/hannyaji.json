@@ -1,7 +1,7 @@
 {
   "id": "hannyaji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "般若寺",
   "kana": "はんにゃじ",
   "kind": "寺院",
@@ -23,7 +23,7 @@
   ],
   "visible_now": "楼門（国宝）・十三重石塔",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "Wikipedia のみ。座標は国土地理院の地名情報「般若寺」で確かめた。",
   "sources": [
     {
       "source": "wp-daibutsuden-battle"

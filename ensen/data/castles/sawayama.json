@@ -1,7 +1,7 @@
 {
   "id": "sawayama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "佐和山城",
   "kana": "さわやまじょう",
   "address": "滋賀県彦根市佐和山町・古沢町",
@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "notes": "三成の入城年は Wikipedia の説明（1591年に代官として、1595年に城主として）による。",
+  "notes": "三成の入城年は Wikipedia の説明（1591年に代官として、1595年に城主として）による。座標は Wikipedia「佐和山城」の記事による。",
   "sources": [
     {
       "source": "hikone-sawayama"

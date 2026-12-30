@@ -1,7 +1,7 @@
 {
   "id": "maruyama-nose",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "丸山城（能勢）",
   "kana": "まるやまじょう",
   "address": "大阪府豊能郡能勢町地黄",
@@ -81,5 +81,6 @@
     {
       "source": "wp-shiokawa-nagamitsu"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「丸山城 (摂津国能勢郡)」の記事による。"
 }

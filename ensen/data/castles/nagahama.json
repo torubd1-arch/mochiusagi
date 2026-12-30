@@ -1,7 +1,7 @@
 {
   "id": "nagahama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "長浜城",
   "kana": "ながはまじょう",
   "address": "滋賀県長浜市公園町（豊公園）",
@@ -98,5 +98,6 @@
     {
       "source": "shiga-course8"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「長浜城 (近江国)」の記事による。"
 }

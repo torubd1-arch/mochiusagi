@@ -1,7 +1,7 @@
 {
   "id": "tanjosan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "丹生山城",
   "kana": "たんじょうさんじょう",
   "address": "兵庫県神戸市北区山田町（丹生山）",
@@ -56,5 +56,6 @@
     {
       "source": "wp-tanjosan"
     }
-  ]
+  ],
+  "notes": "座標は丹生山の山頂（国土地理院の地名情報「丹生山」）で確かめた。"
 }

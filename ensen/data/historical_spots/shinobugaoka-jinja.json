@@ -1,7 +1,7 @@
 {
   "id": "shinobugaoka-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "忍陵神社（岡山城跡）",
   "kana": "しのぶがおかじんじゃ",
   "kind": "神社",
@@ -32,7 +32,7 @@
   ],
   "visible_now": "忍岡古墳の石室（大阪府の史跡）",
   "visitable": true,
-  "notes": "城の遺構は残っていない。",
+  "notes": "城の遺構は残っていない。座標は所在地の番地（国土地理院）で確かめた。",
   "sources": [
     {
       "source": "wp-shinobugaoka-jinja"

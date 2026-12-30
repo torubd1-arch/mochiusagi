@@ -1,7 +1,7 @@
 {
   "id": "mitsukuri",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "箕作城",
   "kana": "みつくりじょう",
   "address": "滋賀県東近江市五個荘山本町（箕作山）",
@@ -46,5 +46,6 @@
     {
       "source": "shiga-100jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「箕作城」の記事による。"
 }

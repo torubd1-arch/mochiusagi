@@ -1,13 +1,13 @@
 {
   "id": "kimiidera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "紀三井寺",
   "kana": "きみいでら",
   "kind": "寺院",
   "address": "和歌山県和歌山市紀三井寺1201",
-  "lat": 34.186176,
-  "lng": 135.190765,
+  "lat": 34.185124,
+  "lng": 135.190199,
   "background": [
     {
       "p": "770年に開かれたとされ、西国三十三所の第二番札所になっている寺。",
@@ -33,5 +33,6 @@
     {
       "source": "wakayama-toyotomi-ashiato"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「紀三井寺」。"
 }

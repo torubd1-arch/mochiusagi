@@ -1,7 +1,7 @@
 {
   "id": "kannoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "神呪寺（甲山大師）",
   "kana": "かんのうじ",
   "kind": "寺院",
@@ -32,5 +32,6 @@
     {
       "source": "wp-kannoji"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「神呪寺」の記事による。"
 }

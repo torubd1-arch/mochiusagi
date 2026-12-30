@@ -1,7 +1,7 @@
 {
   "id": "shigisan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "信貴山城",
   "kana": "しぎさんじょう",
   "address": "奈良県生駒郡平群町信貴山",
@@ -97,5 +97,6 @@
     {
       "source": "wp-shigisan-battle"
     }
-  ]
+  ],
+  "notes": "座標は信貴山の山頂（国土地理院の地名情報「信貴山」）で確かめた。"
 }

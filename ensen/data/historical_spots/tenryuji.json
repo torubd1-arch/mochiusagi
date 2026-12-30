@@ -1,7 +1,7 @@
 {
   "id": "tenryuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "天龍寺",
   "kana": "てんりゅうじ",
   "kind": "寺院",
@@ -49,5 +49,6 @@
     {
       "source": "tenryuji-about"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「天龍寺」で確かめた。"
 }

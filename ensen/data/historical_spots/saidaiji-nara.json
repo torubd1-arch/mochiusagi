@@ -1,7 +1,7 @@
 {
   "id": "saidaiji-nara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "西大寺",
   "kana": "さいだいじ",
   "kind": "寺院",
@@ -28,7 +28,7 @@
   ],
   "visible_now": "本堂の前に、東塔跡の土台と礎石",
   "visitable": true,
-  "notes": "戦国時代の被害は Wikipedia のみ。寺の公式サイトは、接続の証明書に不備があり読めていない。",
+  "notes": "戦国時代の被害は Wikipedia のみ。寺の公式サイトは、接続の証明書に不備があり読めていない。座標は国土地理院の地名情報「西大寺境内」で確かめた。",
   "sources": [
     {
       "source": "wp-saidaiji-nara"

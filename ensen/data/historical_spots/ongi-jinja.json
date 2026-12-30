@@ -1,7 +1,7 @@
 {
   "id": "ongi-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "恩智神社",
   "kana": "おんぢじんじゃ",
   "kind": "神社",
@@ -29,7 +29,7 @@
     }
   ],
   "visitable": true,
-  "notes": "戦国時代の被害は社伝。Wikipedia のみ。",
+  "notes": "戦国時代の被害は社伝。Wikipedia のみ。座標は国土地理院の地名情報「恩智神社」で確かめた。",
   "sources": [
     {
       "source": "wp-ongi-jinja"

@@ -1,7 +1,7 @@
 {
   "id": "hiyoshi-taisha",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "日吉大社",
   "kana": "ひよしたいしゃ",
   "kind": "神社",
@@ -39,5 +39,6 @@
     {
       "source": "otsu-rekibun-3"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「日吉大社」で確かめた。"
 }

@@ -1,7 +1,7 @@
 {
   "id": "akashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "明石城",
   "kana": "あかしじょう",
   "address": "兵庫県明石市明石公園",
@@ -57,5 +57,6 @@
     {
       "source": "wp-funage-jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「明石城」の記事による。"
 }

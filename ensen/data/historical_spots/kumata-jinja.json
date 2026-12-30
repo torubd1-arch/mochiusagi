@@ -1,7 +1,7 @@
 {
   "id": "kumata-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "杭全神社",
   "kana": "くまたじんじゃ",
   "kind": "神社",
@@ -34,7 +34,7 @@
   ],
   "visible_now": "本殿（重要文化財）・連歌所",
   "visitable": true,
-  "notes": "冬の陣で連歌所が焼けたことの出典は Wikipedia だけ。",
+  "notes": "冬の陣で連歌所が焼けたことの出典は Wikipedia だけ。座標は国土地理院の地名情報「杭全神社」で確かめた。",
   "sources": [
     {
       "source": "wp-kumata-jinja"

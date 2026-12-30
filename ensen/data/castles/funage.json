@@ -1,7 +1,7 @@
 {
   "id": "funage",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "船上城",
   "kana": "ふなげじょう",
   "address": "兵庫県明石市新明町",
@@ -80,5 +80,6 @@
     {
       "source": "wp-funage-jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「船上城」の記事による。"
 }

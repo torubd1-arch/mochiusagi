@@ -1,7 +1,7 @@
 {
   "id": "seianji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "盛安寺",
   "kana": "せいあんじ",
   "kind": "寺院",
@@ -34,5 +34,6 @@
     {
       "source": "rekihaku-048"
     }
-  ]
+  ],
+  "notes": "座標は所在地の番地（国土地理院）。"
 }

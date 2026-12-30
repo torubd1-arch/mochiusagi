@@ -1,7 +1,7 @@
 {
   "id": "negoroji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "根来寺",
   "kana": "ねごろじ",
   "kind": "寺院",
@@ -67,5 +67,6 @@
     {
       "source": "wakayama-toyotomi-ashiato"
     }
-  ]
+  ],
+  "notes": "座標は国土地理院の地名情報「根来寺境内」で確かめた。"
 }

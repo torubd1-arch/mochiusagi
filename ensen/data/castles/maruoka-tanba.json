@@ -1,7 +1,7 @@
 {
   "id": "maruoka-tanba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "余部丸岡城",
   "kana": "あまるべまるおかじょう",
   "address": "京都府亀岡市余部町古城（西岸寺）",
@@ -67,5 +67,6 @@
     {
       "source": "wp-obata-nagaaki"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「丸岡城 (丹波国)」の記事による。"
 }

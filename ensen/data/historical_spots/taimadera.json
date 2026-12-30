@@ -1,7 +1,7 @@
 {
   "id": "taimadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "當麻寺",
   "kana": "たいまでら",
   "kind": "寺院",
@@ -21,7 +21,7 @@
   ],
   "visible_now": "東塔・西塔（国宝）・庭園",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "Wikipedia のみ。座標は Wikipedia「当麻寺」の記事による。",
   "sources": [
     {
       "source": "wp-taimadera"

@@ -1,7 +1,7 @@
 {
   "id": "jio",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "地黄城（地黄陣屋）",
   "kana": "じおうじょう",
   "address": "大阪府豊能郡能勢町地黄",
@@ -73,5 +73,6 @@
     {
       "source": "wp-jio-jo"
     }
-  ]
+  ],
+  "notes": "座標は Wikipedia「地黄陣屋」の記事による。"
 }
