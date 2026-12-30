@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "id": "kennyo",
   "name": "顕如",
   "kana": "けんにょ",
@@ -11,6 +11,9 @@
     {
       "p": "石山本願寺の法主。元亀元年（1570）、三好三人衆が野田城・福島城に立てこもったのに呼応して、織田信長打倒の兵を挙げた。",
       "sources": [
+        {
+          "source": "osaka-noda-jo"
+        },
         {
           "source": "wp-noda-jo"
         }
@@ -54,6 +57,9 @@
     },
     {
       "source": "izumisano-koho-1908"
+    },
+    {
+      "source": "osaka-noda-jo"
     }
   ]
 }

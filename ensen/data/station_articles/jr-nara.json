@@ -1,7 +1,7 @@
 {
   "id": "jr-nara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-nara",
   "catchcopy": "松永久秀が大敗した辰市の戦い",
   "body": [
@@ -9,6 +9,9 @@
       "h": "急ごしらえの城",
       "p": "駅の南2.5kmほど、いまの東九条町に{{castle:tatsuichi}}がありました。元亀2年（1571）、{{warlord:tsutsui-junkei}}が、{{warlord:matsunaga-hisahide}}の{{castle:tamon}}と筒井城のあいだに、急いで築かせた城です。",
       "sources": [
+        {
+          "source": "nara-shishi-kinsei"
+        },
         {
           "source": "wp-tatsuichi-jo"
         }

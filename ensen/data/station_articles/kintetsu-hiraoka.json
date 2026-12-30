@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-hiraoka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-hiraoka",
   "catchcopy": "豊臣秀頼が建て直した河内一宮",
   "body": [
@@ -18,6 +18,9 @@
       "h": "秀頼の再建",
       "p": "天正年間、織田信長の軍との戦いで社殿が焼けました。慶長7年（1602）に本殿を建て直したのが{{warlord:toyotomi-hideyori}}です。秀頼が寄進した橋の擬宝珠や釣灯籠が、いまも伝わります。",
       "sources": [
+        {
+          "source": "hiraoka-keidai"
+        },
         {
           "source": "wp-hiraoka-jinja"
         }

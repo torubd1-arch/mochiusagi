@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-haibara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-haibara",
   "catchcopy": "高山右近が洗礼を受けた山の城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "松永方の山城",
       "p": "駅から南東へ3.5kmほどの山の上に、{{castle:sawa-uda}}がありました。永禄3年（1560）、{{warlord:matsunaga-hisahide}}がこの城を攻め落とし、家臣の高山飛騨守（友照）を城主にします。",
       "sources": [
+        {
+          "source": "pref-nara-sengoku"
+        },
         {
           "source": "wp-sawa-jo-uda"
         }

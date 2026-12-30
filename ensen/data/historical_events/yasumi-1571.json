@@ -1,7 +1,7 @@
 {
   "id": "yasumi-1571",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1571,
   "date_text": "元亀2年（1571）",
   "title": "安見右近が松永久秀に自害させられる",
@@ -13,6 +13,9 @@
     "castle:katano"
   ],
   "sources": [
+    {
+      "source": "katano-kisabejo"
+    },
     {
       "source": "wp-katanojo"
     }

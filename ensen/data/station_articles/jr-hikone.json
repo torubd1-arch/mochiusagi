@@ -1,7 +1,7 @@
 {
   "id": "jr-hikone",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-hikone",
   "catchcopy": "石田三成の佐和山城と、井伊家の彦根城",
   "body": [
@@ -33,6 +33,9 @@
       "h": "三成のいない城",
       "p": "慶長5年（1600）、関ヶ原で三成が敗れると、東軍はすぐに佐和山へ向かいました。父の正継や兄の正澄がわずかな兵で守りましたが、9月18日に城は落ち、一族の多くが命を絶ちます（{{battle:sawayama-jo}}）。",
       "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        },
         {
           "source": "wp-sawayama-battle"
         }

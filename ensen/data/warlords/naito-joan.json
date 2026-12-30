@@ -1,7 +1,7 @@
 {
   "id": "naito-joan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "内藤如安",
   "kana": "ないとうじょあん",
   "aliases": [
@@ -44,6 +44,9 @@
       "p": "のちに小西行長に仕え、文禄の役では明との講和の使者として北京へ行き、皇帝に会った。",
       "sources": [
         {
+          "source": "nantan-sengoku-map"
+        },
+        {
           "source": "wp-naito-joan"
         }
       ]
@@ -51,6 +54,9 @@
     {
       "p": "キリシタン追放令により、慶長19年（1614）に高山右近らとともにマニラへ追放された。寛永3年（1626）に亡くなった。",
       "sources": [
+        {
+          "source": "nantan-sengoku-map"
+        },
         {
           "source": "wp-naito-joan"
         }
@@ -66,6 +72,9 @@
     },
     {
       "source": "kameoka-no12"
+    },
+    {
+      "source": "nantan-sengoku-map"
     }
   ]
 }

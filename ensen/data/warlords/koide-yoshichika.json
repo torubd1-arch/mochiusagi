@@ -1,7 +1,7 @@
 {
   "id": "koide-yoshichika",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "小出吉親",
   "kana": "こいでよしちか",
   "born": "天正18年（1590）",
@@ -27,6 +27,9 @@
       "p": "はじめ宍人に住み、園部の陣屋と城下町ができるのを待って、元和7年（1621）に園部へ入った。",
       "sources": [
         {
+          "source": "nantan-sengoku-map"
+        },
+        {
           "source": "wp-sonobe-jo"
         }
       ]
@@ -41,6 +44,9 @@
     },
     {
       "source": "nantan-sonobe-400"
+    },
+    {
+      "source": "nantan-sengoku-map"
     }
   ]
 }

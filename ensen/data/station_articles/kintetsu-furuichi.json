@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-furuichi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-furuichi",
   "catchcopy": "天皇陵を取り込んだ河内守護の城",
   "body": [
@@ -48,6 +48,9 @@
       "h": "未完成の拝殿",
       "p": "駅の北には、応神天皇陵のそばに{{spot:konda-hachimangu}}があります。畠山氏の争いで焼け、慶長11年（1606）に{{warlord:toyotomi-hideyori}}が建て直しましたが、豊臣氏が滅び、拝殿の中は未完成のままになりました。",
       "sources": [
+        {
+          "source": "habikino-konda"
+        },
         {
           "source": "wp-konda-hachimangu"
         }

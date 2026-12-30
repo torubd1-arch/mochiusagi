@@ -1,7 +1,7 @@
 {
   "id": "jr-nijo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-nijo",
   "catchcopy": "家康と秀頼が向かい合った二条城",
   "body": [
@@ -18,6 +18,9 @@
       "h": "家康と秀頼の会見",
       "p": "慶長16年（1611）、家康はこの城の御殿で、大坂城の{{warlord:toyotomi-hideyori}}と会いました。3年後、二人は大坂の陣で戦うことになります。",
       "sources": [
+        {
+          "source": "rekihaku-himeji-nenpyo"
+        },
         {
           "source": "wp-nijo-jo"
         }
@@ -36,6 +39,12 @@
       "h": "もう一つの「二条城」",
       "p": "駅の北東約1.8kmには、これより古い{{castle:nijo-gosho}}がありました。将軍{{warlord:ashikaga-yoshiteru}}が永禄8年（1565）に討たれ（{{battle:eiroku-no-hen}}）、4年後に{{warlord:oda-nobunaga}}が将軍{{warlord:ashikaga-yoshiaki}}の御所を建てた場所です。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-kyunijo"
+        },
+        {
+          "source": "kyoto-ishibumi-buei"
+        },
         {
           "source": "wp-nijo-gosho"
         },

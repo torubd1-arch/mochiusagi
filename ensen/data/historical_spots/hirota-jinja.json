@@ -1,7 +1,7 @@
 {
   "id": "hirota-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "廣田神社",
   "kana": "ひろたじんじゃ",
   "kind": "神社",
@@ -23,6 +23,9 @@
     {
       "p": "神社はのちに水害のため、享保9年（1724）に徳川吉宗によって廣田山へ移された。昭和20年（1945）の空襲で社殿を失い、戦後、東側のいまの場所に移っている。",
       "sources": [
+        {
+          "source": "hirota-enkaku"
+        },
         {
           "source": "wp-hirota-jinja"
         }

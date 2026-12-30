@@ -1,7 +1,7 @@
 {
   "id": "kizugawaguchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木津川口",
   "kana": "きづがわぐち",
   "kind": "古戦場",
@@ -23,6 +23,12 @@
     {
       "p": "{{battle:ishiyama-kassen}}では、天正4年（1576）と天正6年（1578）に、毛利の水軍と織田の水軍がここで戦った。",
       "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
+        {
+          "source": "toba-kuki-pdf"
+        },
         {
           "source": "wp-kizugawaguchi-1576"
         },
@@ -51,6 +57,12 @@
     },
     {
       "source": "wp-kizugawaguchi-1578"
+    },
+    {
+      "source": "wakayama-saika-guide"
+    },
+    {
+      "source": "toba-kuki-pdf"
     }
   ]
 }

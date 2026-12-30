@@ -1,7 +1,7 @@
 {
   "id": "jr-umekojikyotonishi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-umekojikyotonishi",
   "catchcopy": "本願寺が京都へ戻り、花街が移ってきた地",
   "body": [
@@ -21,6 +21,9 @@
       "h": "秀吉の時代に始まる花街",
       "p": "駅の北には、京都でいちばん古い花街とされる{{spot:shimabara}}があります。天正17年（1589）に秀吉の許しで開かれた「二条柳町」が、場所を変えながら寛永18年（1641）にここへ移りました。",
       "sources": [
+        {
+          "source": "kyoto-komafuda-shimabara"
+        },
         {
           "source": "wp-shimabara-kyoto"
         }

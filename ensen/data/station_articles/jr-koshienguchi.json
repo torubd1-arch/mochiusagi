@@ -1,7 +1,7 @@
 {
   "id": "jr-koshienguchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-koshienguchi",
   "catchcopy": "越水城へ移った、瓦林氏のふるさと",
   "body": [
@@ -9,6 +9,9 @@
       "h": "越水城の支城",
       "p": "駅の北西約1.1kmの日野神社に、{{castle:kawarabayashi}}の碑があります。瓦林氏の城とされ、{{warlord:kawarabayashi-masayori}}が{{castle:koshimizu}}を築いて移ったあとは、その支城になったといいます。",
       "sources": [
+        {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
         {
           "source": "wp-kawarabayashi-jo"
         }

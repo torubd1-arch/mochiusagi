@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-katashimo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-katashimo",
   "catchcopy": "畿内を動かした木沢長政、最期の地",
   "body": [
@@ -9,6 +9,9 @@
       "h": "太平寺の戦い",
       "p": "駅の南東、ぶどう畑のある山のふもとが太平寺です。天文11年（1542）3月17日、このあたりで{{warlord:kizawa-nagamasa}}が討ち死にしました（{{battle:taiheiji}}）。",
       "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        },
         {
           "source": "wp-taiheiji-battle"
         }

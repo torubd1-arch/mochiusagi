@@ -1,7 +1,7 @@
 {
   "id": "tsutsui",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "筒井城",
   "kana": "つついじょう",
   "address": "奈良県大和郡山市筒井町",
@@ -33,6 +33,9 @@
     {
       "p": "興福寺の衆徒、筒井氏の本拠。永享元年（1429）には記録に現れる。筒井の集落を堀で囲む、東西約500m・南北約400mの平地の城だった。",
       "sources": [
+        {
+          "source": "koriyama-junkei"
+        },
         {
           "source": "wp-tsutsui-jo"
         }
@@ -67,6 +70,9 @@
     },
     {
       "source": "wp-tsutsui-junkei"
+    },
+    {
+      "source": "koriyama-junkei"
     }
   ]
 }

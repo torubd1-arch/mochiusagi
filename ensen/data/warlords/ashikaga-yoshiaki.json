@@ -1,7 +1,7 @@
 {
   "id": "ashikaga-yoshiaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "足利義昭",
   "kana": "あしかがよしあき",
   "died": "慶長2年（1597）8月",
@@ -39,6 +39,9 @@
       "p": "追われたあとも将軍をやめず、備後の鞆（広島県福山市）で毛利輝元に守られながら信長に対抗した。",
       "sources": [
         {
+          "source": "nantan-sengoku-map"
+        },
+        {
           "source": "wp-ashikaga-yoshiaki"
         }
       ]
@@ -61,6 +64,9 @@
     },
     {
       "source": "uji-kawagishi"
+    },
+    {
+      "source": "nantan-sengoku-map"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "nankai-tannowa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-tannowa",
   "catchcopy": "旧領の回復をかけて大坂方についた武士",
   "body": [
@@ -21,6 +21,9 @@
       "h": "秀次事件に巻きこまれる",
       "p": "淡輪氏の娘が{{warlord:toyotomi-hidetsugu}}の側室になっていたため、文禄4年（1595）の秀次の切腹に巻きこまれ、家は領地を失いました。",
       "sources": [
+        {
+          "source": "hannan-map-densho"
+        },
         {
           "source": "wp-tannowa-shigemasa"
         }

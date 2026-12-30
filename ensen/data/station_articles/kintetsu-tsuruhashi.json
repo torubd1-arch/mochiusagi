@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-tsuruhashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-tsuruhashi",
   "catchcopy": "本願寺攻めと大坂の陣、二つの戦いのあいだ",
   "body": [
@@ -18,6 +18,9 @@
       "h": "信繁の出城",
       "p": "それから約40年後、駅の西で新しい戦いが始まります。慶長19年（1614）の{{battle:osaka-fuyu}}で、{{warlord:sanada-nobushige}}が、大坂城の南に出城の{{castle:sanadamaru}}を築きました。",
       "sources": [
+        {
+          "source": "osaka-tennoji-keikan"
+        },
         {
           "source": "wp-sanadamaru"
         }

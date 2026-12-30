@@ -1,7 +1,7 @@
 {
   "id": "miki-michiaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三木通秋",
   "kana": "みきみちあき",
   "born": "天文3年（1534）",
@@ -11,6 +11,9 @@
       "p": "播磨の英賀城主で、熱心な本願寺の門徒。石山合戦では、兵430人と米3,000俵を本願寺へ送った。",
       "sources": [
         {
+          "source": "himeji-fc-aga"
+        },
+        {
           "source": "wp-miki-michiaki"
         }
       ]
@@ -18,6 +21,9 @@
     {
       "p": "三木合戦では毛利方につき、海から別所氏を助けた。天正8年（1580）に英賀城が落ちると九州へ逃れ、2年後に許されて英賀へもどった。",
       "sources": [
+        {
+          "source": "rekihaku-himeji-nenpyo"
+        },
         {
           "source": "wp-miki-michiaki"
         }
@@ -27,6 +33,12 @@
   "sources": [
     {
       "source": "wp-miki-michiaki"
+    },
+    {
+      "source": "himeji-fc-aga"
+    },
+    {
+      "source": "rekihaku-himeji-nenpyo"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "aga",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "英賀城",
   "kana": "あがじょう",
   "address": "兵庫県姫路市飾磨区英賀宮町ほか",
@@ -49,6 +49,9 @@
     {
       "p": "城主の{{warlord:miki-michiaki}}は本願寺と毛利氏に味方し、三木城の別所氏へ海から兵糧を送った。",
       "sources": [
+        {
+          "source": "himeji-fc-aga"
+        },
         {
           "source": "wp-miki-michiaki"
         },

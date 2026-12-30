@@ -1,7 +1,7 @@
 {
   "id": "jr-kashiwara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kashiwara",
   "catchcopy": "河内に入った徳川の大軍",
   "body": [
@@ -39,6 +39,9 @@
       "h": "さらに昔の戦い",
       "p": "駅の東の太平寺は、天文11年（1542）に{{warlord:kizawa-nagamasa}}が討ち死にした地です（{{battle:taiheiji}}）。",
       "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        },
         {
           "source": "wp-taiheiji-battle"
         }

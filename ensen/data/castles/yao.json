@@ -1,7 +1,7 @@
 {
   "id": "yao",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "八尾城",
   "kana": "やおじょう",
   "address": "大阪府八尾市本町（八尾神社付近とする説）",
@@ -30,6 +30,9 @@
       "p": "南北朝時代から戦国時代の末まで続いた城。本願寺との戦いのあと、若江城にいた池田教正らが移った。",
       "sources": [
         {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
           "source": "wp-yao-jo"
         },
         {
@@ -41,18 +44,24 @@
       "p": "教正はキリシタンで、天正9年（1581）には城下に800人のキリシタンがいたという。",
       "sources": [
         {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
           "source": "wp-ikeda-norimasa"
         }
       ]
     }
   ],
-  "notes": "位置は「西郷説」（八尾神社付近）と「八尾座説」（南本町など）の二つがある。座標は本町7丁目の代表点で、城の位置ではない。Wikipedia（優先度C）のみ。",
+  "notes": "位置は「西郷説」（八尾神社付近）と「八尾座説」（南本町など）の二つがある。座標は本町7丁目の代表点で、城の位置ではない。池田教正が八尾城主だったことは大阪府の資料にもある。移った時期や城の場所の説の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-yao-jo"
     },
     {
       "source": "wp-ikeda-norimasa"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

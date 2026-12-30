@@ -1,7 +1,7 @@
 {
   "id": "eiroku-no-hen",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "永禄の変",
   "kana": "えいろくのへん",
   "start": "永禄8年（1565）5月19日",
@@ -39,6 +39,9 @@
     {
       "p": "5月19日の朝、三好義継らの約1万の軍勢が「将軍に訴えたいことがある」と言って御所を囲み、やがて攻めこんだ。御所の堀と石垣はできていたが、門の扉はまだ完成していなかった。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-buei"
+        },
         {
           "source": "wp-eiroku-no-hen"
         },

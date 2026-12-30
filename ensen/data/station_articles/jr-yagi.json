@@ -1,7 +1,7 @@
 {
   "id": "jr-yagi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-yagi",
   "catchcopy": "マニラで亡くなった、キリシタン城主の城",
   "body": [
@@ -18,6 +18,9 @@
       "h": "松永久秀の弟",
       "p": "天文22年（1553）、当主の内藤国貞が戦死すると、{{warlord:matsunaga-hisahide}}の弟の長頼が城に入ります。のちに{{warlord:naito-sosho}}と名乗り、丹波の大部分をおさえましたが、永禄8年（1565）に討ち死にしました。",
       "sources": [
+        {
+          "source": "nantan-sengoku-map"
+        },
         {
           "source": "wp-matsunaga-nagayori"
         },
@@ -55,6 +58,9 @@
       "h": "海を渡った城主",
       "p": "ジョアンはのちに小西行長に仕え、文禄の役では使者として北京まで行きました。最後はキリシタン追放令で{{warlord:takayama-ukon}}とともにマニラへ送られ、そこで亡くなります。",
       "sources": [
+        {
+          "source": "nantan-sengoku-map"
+        },
         {
           "source": "wp-naito-joan"
         }

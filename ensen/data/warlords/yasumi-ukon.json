@@ -1,7 +1,7 @@
 {
   "id": "yasumi-ukon",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "安見右近",
   "kana": "やすみうこん",
   "died": "元亀2年（1571）",
@@ -9,6 +9,9 @@
     {
       "p": "交野の武将。飯盛城にいた安見宗房の一族とされる。はじめ{{warlord:matsunaga-hisahide}}の下にいたとみられ、永禄11年（1568）に信長が京都に入ると、足利義昭と信長の側についた。",
       "sources": [
+        {
+          "source": "katano-kisabejo"
+        },
         {
           "source": "wp-katanojo"
         }

@@ -1,7 +1,7 @@
 {
   "id": "shogakuji-1493",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1493,
   "date_text": "明応2年（1493）",
   "title": "畠山政長が正覚寺で自害する",
@@ -12,6 +12,9 @@
     "spot:shogakuji-hirano"
   ],
   "sources": [
+    {
+      "source": "osaka-hirano-masanaga"
+    },
     {
       "source": "wp-shogakuji-osaka"
     }

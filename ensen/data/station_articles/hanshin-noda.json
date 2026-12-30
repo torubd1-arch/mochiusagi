@@ -1,7 +1,7 @@
 {
   "id": "hanshin-noda",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-noda",
   "catchcopy": "駅の南東に、信長と戦った野田城があった",
   "body": [
@@ -9,6 +9,9 @@
       "h": "大物崩れの前の陣",
       "p": "野田駅から南東へ700mほどの玉川のあたりに、{{castle:noda}}がありました。享禄4年（1531）、細川高国と結んだ{{warlord:uragami-muramune}}が野田と福島に陣取ったときの砦が、もとになったと考えられています。このとき高国方は敗れ、村宗は戦死しました（{{battle:daimotsu-kuzure}}）。",
       "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        },
         {
           "source": "wp-noda-jo"
         },

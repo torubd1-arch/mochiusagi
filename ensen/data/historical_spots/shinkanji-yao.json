@@ -1,7 +1,7 @@
 {
   "id": "shinkanji-yao",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "真観寺",
   "kana": "しんかんじ",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "河内守護の畠山満家が開いた寺。永禄9年（1566）、三好長慶の死が公にされ、養子の義継がここで葬儀を行った。",
       "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        },
         {
           "source": "wp-shinkanji"
         },
@@ -43,6 +46,9 @@
     },
     {
       "source": "yao-haka"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

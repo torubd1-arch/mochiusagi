@@ -1,7 +1,7 @@
 {
   "id": "tannowa-shigemasa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "淡輪重政",
   "kana": "たんのわしげまさ",
   "aliases": [
@@ -15,6 +15,9 @@
     {
       "p": "和泉国淡輪（岬町）の武士の家に生まれた。家は豊臣秀次の事件に連座して領地を失い、重政は旧領の回復を目指して大坂の陣で豊臣方に加わった。",
       "sources": [
+        {
+          "source": "hannan-map-densho"
+        },
         {
           "source": "wp-tannowa-shigemasa"
         }
@@ -38,6 +41,9 @@
     },
     {
       "source": "wp-tannowa-shigemasa"
+    },
+    {
+      "source": "hannan-map-densho"
     }
   ]
 }

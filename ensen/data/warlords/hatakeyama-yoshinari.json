@@ -1,7 +1,7 @@
 {
   "id": "hatakeyama-yoshinari",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "畠山義就",
   "kana": "はたけやまよしなり（よしひろ）",
   "died": "延徳2年12月（1491年1月）",
@@ -13,6 +13,9 @@
       "p": "河内などの守護、畠山持国の子。いとこの政長と家督を争い、応仁の乱では西軍の主力として戦った。",
       "sources": [
         {
+          "source": "osaka-hirano-masanaga"
+        },
+        {
           "source": "wp-hatakeyama-yoshinari"
         }
       ]
@@ -20,6 +23,9 @@
     {
       "p": "文明9年（1477）、京から河内へ下って若江城などを落とし、幕府の追討を受けながらも河内を実力で治めた。",
       "sources": [
+        {
+          "source": "kyoto-toshi14-onin"
+        },
         {
           "source": "wp-hatakeyama-yoshinari"
         },
@@ -52,6 +58,12 @@
     },
     {
       "source": "seika-chusei"
+    },
+    {
+      "source": "osaka-hirano-masanaga"
+    },
+    {
+      "source": "kyoto-toshi14-onin"
     }
   ]
 }

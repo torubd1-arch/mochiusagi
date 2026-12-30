@@ -1,7 +1,7 @@
 {
   "id": "shigisan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "信貴山城の戦い",
   "kana": "しぎさんじょうのたたかい",
   "start": "天正5年（1577）10月5日",
@@ -30,6 +30,9 @@
     {
       "p": "8月、本願寺攻めの陣にいた松永久秀が、信長にそむいて信貴山城に立てこもった。信長は使いを送って理由を聞こうとしたが、久秀は応じなかった。",
       "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
         {
           "source": "wp-shigisan-battle"
         }
@@ -76,6 +79,9 @@
       "p": "茶釜「平蜘蛛」とともに爆死したという話は後の時代に生まれた俗説とされる。日記には、首が安土へ送られたとある。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "heguri-shigisan"
+        },
         {
           "source": "wp-shigisan-battle"
         }

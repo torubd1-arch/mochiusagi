@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-30",
   "id": "arioka-castle",
   "name": "有岡城の戦い",
   "kana": "ありおかじょうのたたかい",
@@ -33,6 +33,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "itami-arioka-2"
+        },
+        {
           "source": "wp-arioka-battle"
         }
       ]
@@ -54,6 +57,9 @@
       "p": "天正7年（1579）9月、村重は有岡城を出て尼崎城へ移った。有岡城はその後開城・落城した。落城の月日は資料によって記述が異なる。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "itami-arioka-2"
+        },
         {
           "source": "wp-arioka-battle"
         },
@@ -92,6 +98,9 @@
     {
       "source": "ikeda-wagamachi-136",
       "locator": "PDF p.6"
+    },
+    {
+      "source": "itami-arioka-2"
     }
   ]
 }

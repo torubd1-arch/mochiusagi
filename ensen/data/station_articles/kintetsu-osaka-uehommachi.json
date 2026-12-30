@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-osaka-uehommachi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-osaka-uehommachi",
   "catchcopy": "信長が、足をうたれながら救った砦",
   "body": [
@@ -37,6 +37,9 @@
       "p": "駅の北には、{{battle:osaka-fuyu}}で{{warlord:sanada-nobushige}}が築いた{{castle:sanadamaru}}があったと考えられています。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "osaka-tennoji-keikan"
+        },
         {
           "source": "wp-sanadamaru"
         }

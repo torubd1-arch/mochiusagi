@@ -1,7 +1,7 @@
 {
   "id": "hosokawa-takakuni",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "細川高国",
   "kana": "ほそかわたかくに",
   "born": "文明16年（1484）",
@@ -11,6 +11,9 @@
       "p": "室町幕府の管領。大永6年（1526）、家臣の香西元盛を自害させたことから、元盛の兄弟の波多野元清・柳本賢治が丹波で兵を挙げた。",
       "sources": [
         {
+          "source": "sasayama-yakami-gaiyou"
+        },
+        {
           "source": "wp-katsuragawara"
         }
       ]
@@ -18,6 +21,9 @@
     {
       "p": "大永7年（1527）2月、桂川原の戦いで敗れ、将軍足利義晴とともに近江の坂本へ逃れた。",
       "sources": [
+        {
+          "source": "sasayama-yakami-gaiyou"
+        },
         {
           "source": "wp-katsuragawara"
         }
@@ -47,6 +53,9 @@
     },
     {
       "source": "amagasaki-kita-tosho-2022"
+    },
+    {
+      "source": "sasayama-yakami-gaiyou"
     }
   ]
 }

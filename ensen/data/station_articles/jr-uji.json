@@ -1,7 +1,7 @@
 {
   "id": "jr-uji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-uji",
   "catchcopy": "室町幕府が終わった、川の中の城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "将軍が選んだ城",
       "p": "駅の北約1kmに{{castle:makishima}}がありました。宇治川と巨椋池に囲まれた、水の中の城です。元亀4年（1573）7月、将軍{{warlord:ashikaga-yoshiaki}}がここで{{warlord:oda-nobunaga}}に対して兵を挙げました。",
       "sources": [
+        {
+          "source": "uji-kawagishi"
+        },
         {
           "source": "wp-makishima-battle"
         },

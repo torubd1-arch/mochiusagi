@@ -1,7 +1,7 @@
 {
   "id": "hitokura-castle",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "一庫城の戦い",
   "kana": "ひとくらじょうのたたかい",
   "start": "天文10年（1541）8月〜9月",
@@ -43,6 +43,9 @@
       "p": "親戚の伊丹親興と三宅国村は、この攻撃は不当だと将軍に訴え、木沢長政に助けを求めた。",
       "sources": [
         {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
           "source": "wp-yamashita-jo"
         }
       ]
@@ -66,13 +69,16 @@
       ]
     }
   ],
-  "notes": "城主は、国満の父の政年だったとする記録もある。出典は Wikipedia のみ。",
+  "notes": "城主は、国満の父の政年だったとする記録もある。塩川氏が城に立てこもり、伊丹氏・三宅氏が木沢長政を頼って将軍に訴えたことは、茨木市の資料で確かめた。ほかの出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-yamashita-jo"
     },
     {
       "source": "wp-shiokawa-kunimitsu"
+    },
+    {
+      "source": "ibaraki-miyake-kimura"
     }
   ]
 }

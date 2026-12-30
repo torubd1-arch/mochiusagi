@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-tonosho",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-tonosho",
   "catchcopy": "京を追われた将軍が、宝物を奪われた道",
   "body": [
@@ -9,6 +9,9 @@
       "h": "敗れた将軍",
       "p": "駅の近くの枇杷庄は、将軍{{warlord:ashikaga-yoshiaki}}が落ちのびた道の途中です。元亀4年（1573）7月、義昭は{{castle:makishima}}で{{warlord:oda-nobunaga}}に敗れました（{{battle:makishima}}）。",
       "sources": [
+        {
+          "source": "uji-kawagishi"
+        },
         {
           "source": "wp-makishima-battle"
         }

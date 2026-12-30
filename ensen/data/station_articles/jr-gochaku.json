@@ -1,7 +1,7 @@
 {
   "id": "jr-gochaku",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-gochaku",
   "catchcopy": "黒田官兵衛の主君、小寺氏の城",
   "body": [
@@ -30,6 +30,9 @@
       "h": "主君の寝返り",
       "p": "ところが天正6年（1578）、摂津の{{warlord:araki-murashige}}が信長にそむくと、政職も毛利方へ寝返りました。説得に向かった官兵衛は、村重の有岡城に捕らえられてしまいます。",
       "sources": [
+        {
+          "source": "itami-arioka-2"
+        },
         {
           "source": "wp-kodera-masamoto"
         },

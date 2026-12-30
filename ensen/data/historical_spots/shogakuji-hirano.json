@@ -1,7 +1,7 @@
 {
   "id": "shogakuji-hirano",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "正覚寺（正覚寺城跡）",
   "kana": "しょうがくじ",
   "kind": "城跡",
@@ -12,6 +12,9 @@
     {
       "p": "明応2年（1493）、畠山政長と将軍足利義材が本陣を置いた地。京で細川政元が別の将軍を立てると味方が敵に回り、政長は自害、義材は捕らえられた。",
       "sources": [
+        {
+          "source": "osaka-hirano-masanaga"
+        },
         {
           "source": "wp-shogakuji-osaka"
         }
@@ -29,10 +32,13 @@
   ],
   "visible_now": "寺（現代の再興）・由来の碑",
   "visitable": true,
-  "notes": "Wikipedia のみ。座標は寺の位置。",
+  "notes": "大阪市平野区の解説は、政長は畠山義豊の逆襲で敗れたとし、京の政変には触れない。政変とのつながりの出典は Wikipedia だけ。座標は寺の位置。",
   "sources": [
     {
       "source": "wp-shogakuji-osaka"
+    },
+    {
+      "source": "osaka-hirano-masanaga"
     }
   ]
 }

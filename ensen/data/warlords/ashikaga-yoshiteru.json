@@ -1,7 +1,7 @@
 {
   "id": "ashikaga-yoshiteru",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "足利義輝",
   "kana": "あしかがよしてる",
   "born": "天文5年（1536）3月10日",
@@ -24,6 +24,9 @@
     {
       "p": "三好長慶と争って何度も京を離れ、近江の朽木で約5年を過ごした。永禄元年（1558）に京へ戻り、翌年から二条に新しい御所を築いた。",
       "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        },
         {
           "source": "wp-eiroku-no-hen"
         },
@@ -59,6 +62,9 @@
     },
     {
       "source": "kyoto-ishibumi-buei"
+    },
+    {
+      "source": "daito-iimori-plan-3"
     }
   ]
 }

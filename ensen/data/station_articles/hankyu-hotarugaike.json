@@ -1,7 +1,7 @@
 {
   "id": "hankyu-hotarugaike",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "station": "station:hankyu-hotarugaike",
   "catchcopy": "駅前に、豊臣家の重臣が開いた藩の陣屋があった",
   "body": [
@@ -18,6 +18,9 @@
       "h": "豊臣の家臣から大名へ",
       "p": "藩祖とされる{{warlord:aoki-kazushige}}は、羽柴秀吉に仕えて摂津国豊島郡などに所領を得、のちに豊臣秀頼のもとで七手組の頭を務めました。大坂冬の陣の和議のあと使者として駿府に赴き、京都に留め置かれたため、大坂落城のときは京都にいました。元和元年（1615）、徳川家康から旧領を認められ、麻田に陣屋を構えました。",
       "sources": [
+        {
+          "source": "toyonaka-asada"
+        },
         {
           "source": "wp-asada-han"
         },

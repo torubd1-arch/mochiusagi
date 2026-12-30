@@ -1,7 +1,7 @@
 {
   "id": "yamaoka-kagetaka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "山岡景隆",
   "kana": "やまおかかげたか",
   "factions": [
@@ -11,6 +11,9 @@
     {
       "p": "瀬田城（勢多城）を中心に近江南部を治めた武将。はじめ六角氏に属し、のちに織田信長に仕えた。天正3年（1575）には瀬田橋の架け替えの奉行をつとめた。",
       "sources": [
+        {
+          "source": "rekihaku-161"
+        },
         {
           "source": "wp-yamaoka-kagetaka"
         },
@@ -43,6 +46,9 @@
     },
     {
       "source": "kameoka-history2"
+    },
+    {
+      "source": "rekihaku-161"
     }
   ]
 }

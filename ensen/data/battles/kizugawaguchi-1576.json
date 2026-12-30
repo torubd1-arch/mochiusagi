@@ -1,7 +1,7 @@
 {
   "id": "kizugawaguchi-1576",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木津川口の戦い（第一次）",
   "kana": "きづがわぐちのたたかい（だいいちじ）",
   "start": "天正4年（1576）7月",
@@ -26,6 +26,9 @@
       "p": "{{battle:ishiyama-kassen}}で、{{warlord:oda-nobunaga}}は大坂の本願寺を囲んだ。毛利氏は、海から兵糧を運びこもうとした。",
       "sources": [
         {
+          "source": "wakayama-saika-guide"
+        },
+        {
           "source": "wp-kizugawaguchi-1576"
         }
       ]
@@ -35,6 +38,9 @@
     {
       "p": "7月13日から14日にかけて、毛利の水軍と雑賀衆が、木津川の河口で織田方の船と戦った。毛利方は、火薬を使う武器の焙烙火矢で、織田方の大船を焼いた。",
       "sources": [
+        {
+          "source": "wakayama-saika-guide"
+        },
         {
           "source": "wp-kizugawaguchi-1576"
         }
@@ -51,10 +57,13 @@
       ]
     }
   ],
-  "notes": "日付は、毛利方の報告書では7月13〜14日、『信長公記』では7月15日。Wikipedia のみ。",
+  "notes": "日付は、毛利方の報告書では7月13〜14日、『信長公記』では7月15日。雑賀衆の参加と焙烙火矢は、和歌山市の資料にもある。月日の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kizugawaguchi-1576"
+    },
+    {
+      "source": "wakayama-saika-guide"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "wakae-1573",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "若江城の戦い",
   "kana": "わかえじょうのたたかい",
   "start": "天正元年（1573）11月",
@@ -25,6 +25,9 @@
     {
       "p": "同じ年の7月、信長に敗れて京を追われた将軍足利義昭が、妹婿の三好義継を頼って若江城に入った。義昭はのちに堺へ移った。",
       "sources": [
+        {
+          "source": "nara-shishi-kinsei"
+        },
         {
           "source": "wp-wakae-jo"
         },
@@ -73,6 +76,9 @@
     },
     {
       "source": "yao-haka"
+    },
+    {
+      "source": "nara-shishi-kinsei"
     }
   ]
 }

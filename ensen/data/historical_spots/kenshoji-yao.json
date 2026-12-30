@@ -1,7 +1,7 @@
 {
   "id": "kenshoji-yao",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "顕証寺と久宝寺寺内町",
   "kana": "けんしょうじときゅうほうじじないまち",
   "kind": "寺院",
@@ -24,6 +24,9 @@
       "p": "天文10年（1541）ごろ、二重の堀と土塀をめぐらせ、碁盤の目に道を通した寺内町がつくられた。",
       "sources": [
         {
+          "source": "yao-mini-guide"
+        },
+        {
           "source": "wp-kenshoji"
         }
       ]
@@ -31,13 +34,16 @@
   ],
   "visible_now": "本堂・長屋門など。寺内町の町並み",
   "visitable": true,
-  "notes": "座標は久宝寺4丁目の代表点。木沢長政に焼かれたことや、堀を造った年の出典は Wikipedia だけ。",
+  "notes": "座標は久宝寺4丁目の代表点。木沢長政に焼かれたことや、二重の堀と土塀の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-kenshoji"
     },
     {
       "source": "yao-kyuhoji-machinami"
+    },
+    {
+      "source": "yao-mini-guide"
     }
   ]
 }

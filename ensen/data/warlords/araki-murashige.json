@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-30",
   "id": "araki-murashige",
   "name": "荒木村重",
   "kana": "あらきむらしげ",
@@ -37,6 +37,12 @@
     {
       "p": "天正6年（1578）に織田信長に反旗を翻し、有岡城に籠城した。翌天正7年に有岡城は落城した。その後は毛利氏のもとへ逃れ、のちに堺で茶人「道薫」として過ごしたとされる。",
       "sources": [
+        {
+          "source": "itami-arioka-2"
+        },
+        {
+          "source": "itami-arioka-4"
+        },
         {
           "source": "wp-araki-murashige"
         },
@@ -117,6 +123,12 @@
   "sources": [
     {
       "source": "wp-araki-murashige"
+    },
+    {
+      "source": "itami-arioka-2"
+    },
+    {
+      "source": "itami-arioka-4"
     }
   ]
 }

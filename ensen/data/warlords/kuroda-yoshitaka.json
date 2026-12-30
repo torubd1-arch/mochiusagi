@@ -1,7 +1,7 @@
 {
   "id": "kuroda-yoshitaka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "黒田孝高（官兵衛）",
   "kana": "くろだよしたか（かんべえ）",
   "aliases": [
@@ -31,6 +31,9 @@
       "p": "主君の小寺政職に、織田信長に従うよう勧めた。天正6年（1578）、信長にそむいた荒木村重の説得に向かい、有岡城に捕らえられた。",
       "sources": [
         {
+          "source": "itami-arioka-2"
+        },
+        {
           "source": "wp-kodera-masamoto"
         },
         {
@@ -59,6 +62,9 @@
     },
     {
       "source": "wp-miki-kassen"
+    },
+    {
+      "source": "itami-arioka-2"
     }
   ]
 }

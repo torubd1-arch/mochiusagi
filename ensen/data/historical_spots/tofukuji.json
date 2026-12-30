@@ -1,7 +1,7 @@
 {
   "id": "tofukuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "東福寺",
   "kana": "とうふくじ",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "文明2年（1470）、応仁の乱の戦火で塔頭のいくつかが焼けた。天正年間に豊臣秀吉が寺領を認め、再興した。",
       "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        },
         {
           "source": "wp-tofukuji"
         }

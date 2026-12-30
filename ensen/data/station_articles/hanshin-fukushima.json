@@ -1,7 +1,7 @@
 {
   "id": "hanshin-fukushima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-fukushima",
   "catchcopy": "石山合戦の始まりを告げた福島の砦",
   "body": [
@@ -9,6 +9,9 @@
       "h": "三好三人衆の砦",
       "p": "福島駅のあたりは、いまはビルの並ぶ町ですが、戦国時代には川と湿地に囲まれた要害でした。元亀元年（1570）7月、三好三人衆が福島と野田の砦を補強し、織田信長に対抗して立てこもります（{{battle:noda-fukushima}}）。『信長公記』によると、軍勢は8,000人ほどだったといいます。",
       "sources": [
+        {
+          "source": "osaka-noda-jo"
+        },
         {
           "source": "wp-noda-jo"
         },

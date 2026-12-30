@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "id": "takayama-ukon",
   "name": "高山右近",
   "kana": "たかやまうこん",
@@ -27,6 +27,9 @@
     {
       "p": "天正10年（1582）の山崎の戦いでは、中川清秀とともに羽柴秀吉方の先鋒を務めたとされる。",
       "sources": [
+        {
+          "source": "ibaraki-rekishi-chusei"
+        },
         {
           "source": "wp-takayama-ukon"
         },
@@ -61,6 +64,9 @@
     },
     {
       "source": "akashi-funage"
+    },
+    {
+      "source": "ibaraki-rekishi-chusei"
     }
   ]
 }

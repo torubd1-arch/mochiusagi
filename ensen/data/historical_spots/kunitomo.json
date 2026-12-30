@@ -1,7 +1,7 @@
 {
   "id": "kunitomo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "国友（鉄砲鍛冶の村）",
   "kana": "くにとも",
   "kind": "集落",
@@ -14,6 +14,9 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "kunitomo-museum"
+        },
+        {
           "source": "wp-kunitomo"
         }
       ]
@@ -21,6 +24,9 @@
     {
       "p": "姉川の戦いの後に村を手に入れた信長は、秀吉に命じて鉄砲づくりを伸ばした。大坂夏の陣のころには73軒の鉄砲鍛冶がいたという。",
       "sources": [
+        {
+          "source": "kunitomo-museum"
+        },
         {
           "source": "wp-kunitomo"
         }

@@ -1,7 +1,7 @@
 {
   "id": "ankokuji-ekei",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "安国寺恵瓊",
   "kana": "あんこくじえけい",
   "died": "慶長5年（1600）10月1日",
@@ -9,6 +9,9 @@
     {
       "p": "毛利氏と結びついた禅僧。若いころ東福寺に入り、のちに東福寺の住持にもなった。",
       "sources": [
+        {
+          "source": "kyotonavi-taikoan"
+        },
         {
           "source": "wp-ankokuji-ekei"
         }

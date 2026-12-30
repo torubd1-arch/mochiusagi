@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "id": "ikeda-tsuneoki",
   "name": "池田恒興",
   "kana": "いけだつねおき",
@@ -12,6 +12,9 @@
       "p": "織田信長の家臣。荒木村重方が最後の拠点とした花隈城を、子の元助・輝政らとともに攻め、天正8年（1580）に落城させた。",
       "sources": [
         {
+          "source": "kobe-honnotana-72"
+        },
+        {
           "source": "wp-hanakuma-jo"
         }
       ]
@@ -20,6 +23,9 @@
       "p": "花隈城の落城後に兵庫城を築き、花隈城は廃城になった。兵庫城の築城には花隈城の部材が使われたと伝えられる。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "kobe-honnotana-72"
+        },
         {
           "source": "wp-hanakuma-jo"
         }
@@ -40,6 +46,9 @@
     },
     {
       "source": "itami-arioka-4"
+    },
+    {
+      "source": "kobe-honnotana-72"
     }
   ]
 }

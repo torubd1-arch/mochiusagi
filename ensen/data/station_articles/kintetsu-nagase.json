@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-nagase",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-nagase",
   "catchcopy": "川の堤に伏せた長宗我部の兵",
   "body": [
@@ -9,6 +9,9 @@
       "h": "長瀬川の堤",
       "p": "駅の名のもとになった長瀬川は、{{battle:yao-wakae}}の舞台です。慶長20年（1615）5月6日、{{warlord:chosokabe-morichika}}は長瀬川の堤で藤堂高虎の軍を待ち構えました。",
       "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
         {
           "source": "wp-yao-wakae"
         }
@@ -18,6 +21,9 @@
       "h": "待ち伏せ",
       "p": "盛親は騎馬の武者も馬から下ろし、槍を持って堤の上に伏せさせます。藤堂軍が近づいたところで一斉に立ち上がって突き入り、大将格の藤堂高刑らを討ち取りました。戦場になったのは、駅より南の八尾のあたりです。",
       "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
         {
           "source": "wp-yao-wakae"
         }

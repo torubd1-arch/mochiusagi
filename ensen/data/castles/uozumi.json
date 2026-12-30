@@ -1,7 +1,7 @@
 {
   "id": "uozumi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "魚住城",
   "kana": "うおずみじょう",
   "address": "兵庫県明石市大久保町西島",
@@ -34,6 +34,9 @@
     {
       "p": "14世紀の中ごろに魚住氏が築いた城。三木合戦のとき、魚住頼治が毛利・別所方について、魚住町中尾付近から西島へ城を移した。",
       "sources": [
+        {
+          "source": "hyogo-densetsu-term"
+        },
         {
           "source": "wp-uozumi-jo"
         }

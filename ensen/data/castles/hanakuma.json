@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-06",
+  "updated": "2026-12-30",
   "id": "hanakuma",
   "name": "花隈城",
   "kana": "はなくまじょう",
@@ -39,6 +39,9 @@
       "p": "天正6年（1578）に村重が信長にそむくと、有岡城の支城として戦った。有岡城・尼崎城を失った村重方にとって、摂津で最後に残った城となった。",
       "sources": [
         {
+          "source": "itami-arioka-2"
+        },
+        {
           "source": "wp-hanakuma-jo"
         }
       ]
@@ -66,6 +69,9 @@
     },
     {
       "source": "kobe-honnotana-72"
+    },
+    {
+      "source": "itami-arioka-2"
     }
   ],
   "notes": "神戸市の資料（福徳寺・厳島神社の説明PDF）は閲覧できず、Wikipedia（優先度C）のみ。座標は OpenStreetMap（Nominatim）の検索結果による。（花隈公園） 2026-12-06：神戸市中央区『中央区のあゆみ』と神戸市立中央図書館「KOBEの本棚」第72号を出典に追加（本文は未変更）。"

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "sanadamaru",
   "name": "真田丸",
   "kana": "さなだまる",
@@ -29,6 +29,9 @@
     {
       "p": "慶長19年（1614）の大坂冬の陣で、豊臣方の真田信繁が大坂城の平野口の南に築いた出城。徳川方の前田利常・井伊直孝・松平忠直らの攻撃を退けたとされる。",
       "sources": [
+        {
+          "source": "osaka-tennoji-keikan"
+        },
         {
           "source": "wp-sanadamaru"
         }
@@ -67,6 +70,9 @@
     },
     {
       "source": "osaka-info-sanada-course"
+    },
+    {
+      "source": "osaka-tennoji-keikan"
     }
   ],
   "notes": "座標は Wikipedia の推定地（明星学園）。"

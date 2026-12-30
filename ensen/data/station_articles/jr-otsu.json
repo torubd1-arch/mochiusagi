@@ -1,7 +1,7 @@
 {
   "id": "jr-otsu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-otsu",
   "catchcopy": "関ヶ原の日まで戦った、湖の城",
   "body": [
@@ -18,6 +18,9 @@
       "h": "京極高次の籠城",
       "p": "慶長5年（1600）9月、西軍に加わっていた城主の{{warlord:kyogoku-takatsugu}}が、とつぜん東軍に寝返って城に立てこもりました。約3,000の兵に対し、押し寄せた西軍は約1万5000。{{battle:otsu-jo}}の始まりです。",
       "sources": [
+        {
+          "source": "rekihaku-note09"
+        },
         {
           "source": "wp-otsu-battle"
         }

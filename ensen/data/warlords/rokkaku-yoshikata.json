@@ -1,7 +1,7 @@
 {
   "id": "rokkaku-yoshikata",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "六角義賢（承禎）",
   "kana": "ろっかくよしかた（じょうてい）",
   "aliases": [
@@ -18,6 +18,9 @@
     {
       "p": "近江守護で観音寺城主。出家して承禎と名乗った。",
       "sources": [
+        {
+          "source": "shiga-kannonji"
+        },
         {
           "source": "wp-rokkaku-yoshikata"
         }

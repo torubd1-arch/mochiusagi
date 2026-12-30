@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "osaka-fuyu",
   "name": "大坂冬の陣",
   "kana": "おおさかふゆのじん",
@@ -35,6 +35,9 @@
       "p": "豊臣方の真田信繁は大坂城の南に出城「真田丸」を築き、攻め寄せた徳川方を退けたとされる。",
       "sources": [
         {
+          "source": "osaka-tennoji-keikan"
+        },
+        {
           "source": "wp-sanadamaru"
         }
       ]
@@ -59,6 +62,9 @@
     },
     {
       "source": "wp-sanadamaru"
+    },
+    {
+      "source": "osaka-tennoji-keikan"
     }
   ]
 }
