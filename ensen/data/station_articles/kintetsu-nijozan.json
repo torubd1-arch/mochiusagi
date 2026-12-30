@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-nijozan",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:kintetsu-nijozan",
   "catchcopy": "盆地を見わたし、のろしを待った岡氏の山城",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
