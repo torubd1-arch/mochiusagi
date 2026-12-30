@@ -1,6 +1,6 @@
 {
   "id": "jr-tsuyama",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-tsuyama",
   "catchcopy": "蘭丸の弟が「鶴山」を「津山」に変えた",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

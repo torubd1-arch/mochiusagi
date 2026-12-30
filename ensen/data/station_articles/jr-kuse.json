@@ -1,6 +1,6 @@
 {
   "id": "jr-kuse",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kuse",
   "catchcopy": "尾根に並ぶ、約250の兵の居場所",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

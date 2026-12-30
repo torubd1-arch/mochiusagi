@@ -1,6 +1,6 @@
 {
   "id": "jr-sayo",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-sayo",
   "catchcopy": "1日で落ちた福原城と、雲をつく利神城",
@@ -46,5 +46,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

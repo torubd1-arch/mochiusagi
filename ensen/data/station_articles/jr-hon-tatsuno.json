@@ -1,6 +1,6 @@
 {
   "id": "jr-hon-tatsuno",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-hon-tatsuno",
   "catchcopy": "戦国の城は、町を見おろす山の上",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

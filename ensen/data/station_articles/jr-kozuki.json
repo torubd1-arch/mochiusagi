@@ -1,6 +1,6 @@
 {
   "id": "jr-kozuki",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kozuki",
   "catchcopy": "2度落ちた、三つの国の境の城",
@@ -53,5 +53,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
