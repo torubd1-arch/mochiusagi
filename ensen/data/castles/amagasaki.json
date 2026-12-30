@@ -1,7 +1,7 @@
 {
   "id": "amagasaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "尼崎城",
   "kana": "あまがさきじょう",
   "address": "兵庫県尼崎市北城内・南城内",
@@ -49,6 +49,9 @@
     {
       "p": "荒木村重が有岡城から移った戦国時代の「尼崎城」は大物城（尼崎古城）のことで、この城とは場所が違う。",
       "sources": [
+        {
+          "source": "crd-amagasaki-kojo"
+        },
         {
           "source": "wp-amagasaki-jo"
         }

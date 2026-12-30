@@ -1,7 +1,7 @@
 {
   "id": "ryuanji-minoh",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "瀧安寺",
   "kana": "りゅうあんじ",
   "kind": "寺院",
@@ -21,6 +21,9 @@
       "p": "天正3年（1575）には、くじで当たりを決めてお守りを授ける「富会」が行われた。日本の宝くじの始まりとする見方もある。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "minoh-chusonjikyo"
+        },
         {
           "source": "wp-ryuanji-minoh"
         }

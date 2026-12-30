@@ -1,7 +1,7 @@
 {
   "id": "jukoin",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "聚光院",
   "kana": "じゅこういん",
   "kind": "寺院",
@@ -26,6 +26,9 @@
     {
       "p": "三好家三代や、三好実休、安宅冬康ら一族の位牌がある。長慶の肖像画（重要文化財）も伝わる。",
       "sources": [
+        {
+          "source": "kyoto-komafuda-jukoin"
+        },
         {
           "source": "wp-jukoin"
         }

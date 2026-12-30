@@ -1,7 +1,7 @@
 {
   "id": "eboshigata",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "烏帽子形城",
   "kana": "えぼしがたじょう",
   "address": "大阪府河内長野市喜多町",
@@ -29,6 +29,9 @@
     {
       "p": "天正12年（1584）、羽柴秀吉の命で、紀州攻めにそなえて岸和田城の中村一氏が直したとされる。",
       "sources": [
+        {
+          "source": "bunka-eboshigata"
+        },
         {
           "source": "wp-eboshigata-jo"
         }

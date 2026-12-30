@@ -1,7 +1,7 @@
 {
   "id": "mizukuchi-okayama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "水口岡山城",
   "kana": "みなくちおかやまじょう",
   "address": "滋賀県甲賀市水口町水口（古城山）",
@@ -35,6 +35,12 @@
       "period": "天正18年（1590）〜文禄4年（1595）",
       "sources": [
         {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "koka-minakuchi-leaflet"
+        },
+        {
           "source": "wp-mizukuchi-okayama"
         }
       ]
@@ -45,6 +51,12 @@
       "to": 1600,
       "period": "文禄4年（1595）〜慶長5年（1600）",
       "sources": [
+        {
+          "source": "bunka-mizukuchi"
+        },
+        {
+          "source": "koka-minakuchi-leaflet"
+        },
         {
           "source": "wp-mizukuchi-okayama"
         }

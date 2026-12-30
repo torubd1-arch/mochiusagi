@@ -11,6 +11,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
           "source": "wp-yamashita-jo"
         }
       ]

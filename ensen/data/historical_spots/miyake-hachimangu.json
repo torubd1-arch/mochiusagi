@@ -1,7 +1,7 @@
 {
   "id": "miyake-hachimangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三宅八幡宮",
   "kana": "みやけはちまんぐう",
   "kind": "神社",
@@ -12,6 +12,9 @@
     {
       "p": "{{battle:onin-no-ran}}で社殿がすべて焼けた。数十年後に、近くに住む人々の手で建て直された。",
       "sources": [
+        {
+          "source": "kyoto-navi-miyake-hachimangu"
+        },
         {
           "source": "wp-miyake-hachimangu"
         }

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "shoryuji",
   "name": "勝龍寺城",
   "kana": "しょうりゅうじじょう",
@@ -18,6 +18,9 @@
       "to": 1581,
       "period": "永禄11年（1568）ごろ〜天正9年（1581）",
       "sources": [
+        {
+          "source": "nagaokakyo-shoryuji"
+        },
         {
           "source": "wp-shoryuji-jo"
         }

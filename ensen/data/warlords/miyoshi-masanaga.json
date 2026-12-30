@@ -1,7 +1,7 @@
 {
   "id": "miyoshi-masanaga",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "name": "三好政長",
   "kana": "みよしまさなが",
   "aliases": [
@@ -37,6 +37,9 @@
     {
       "p": "茶人としても知られる。政長が持っていた刀は「宗三左文字」と呼ばれ、のちに今川義元や織田信長の手に渡ったとされる。",
       "sources": [
+        {
+          "source": "bunka-sosa-samonji"
+        },
         {
           "source": "wp-miyoshi-masanaga"
         }

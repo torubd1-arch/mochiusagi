@@ -193,6 +193,9 @@
       "note": "天正13年（1585）、秀吉が土地を寄進し、本願寺は大坂に戻りました。前の本願寺があった場所から見て、川の向こう側です。いまの造幣局のあたりで、地上に跡は残っていません。",
       "sources": [
         {
+          "source": "aij-tenma-honganji-1"
+        },
+        {
           "source": "wp-tenma-honganji"
         }
       ]
@@ -295,6 +298,12 @@
       "certainty": "theory",
       "p": "天正6年（1578）11月には、九鬼嘉隆が率いる大きな船が毛利の水軍を追い返しました。織田方の大勝利とされてきましたが、毛利方も勝ったと考えていて、そのあとも本願寺への助けは続いたことから、接戦だったとみる説があります。",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
+        {
+          "source": "crd-kizugawa-kuki"
+        },
         {
           "source": "wp-ishiyama-kassen"
         }

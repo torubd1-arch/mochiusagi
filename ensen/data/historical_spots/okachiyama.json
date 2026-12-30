@@ -1,7 +1,7 @@
 {
   "id": "okachiyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "御勝山（岡山）",
   "kana": "おかちやま",
   "kind": "古戦場",
@@ -12,6 +12,9 @@
     {
       "p": "もとは「岡山」と呼ばれた古墳。大坂冬の陣と夏の陣で、将軍の徳川秀忠が陣を置いた。",
       "sources": [
+        {
+          "source": "osaka-ikuno-shiseki"
+        },
         {
           "source": "wp-okachiyama-kofun"
         }

@@ -1,7 +1,7 @@
 {
   "id": "yamashita",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "山下城（一庫城）",
   "kana": "やましたじょう",
   "address": "兵庫県川西市山下（城山・向山）",
@@ -35,6 +35,9 @@
       "faction": "faction:shiokawa",
       "period": "戦国時代",
       "sources": [
+        {
+          "source": "daito-kizawa-koen"
+        },
         {
           "source": "wp-yamashita-jo"
         },
@@ -71,6 +74,12 @@
       "p": "天文10年（1541）に三好長慶らが攻めた「一庫城」は、この城のことだと考えられている。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
+          "source": "daito-kizawa-koen"
+        },
         {
           "source": "wp-yamashita-jo"
         }

@@ -20,6 +20,9 @@
       "period": "天正元年（1573）11月まで",
       "sources": [
         {
+          "source": "daito-iimori-plan-3"
+        },
+        {
           "source": "wp-wakae-jo"
         }
       ]
@@ -30,6 +33,9 @@
       "from": 1573,
       "period": "天正元年（1573）〜（若江三人衆の一人）",
       "sources": [
+        {
+          "source": "osaka-info-wakae"
+        },
         {
           "source": "wp-ikeda-norimasa"
         }
@@ -76,6 +82,12 @@
     {
       "p": "本願寺との戦いが終わった天正8年（1580）ごろに役目を終え、池田教正らは八尾城へ移ったとされる。",
       "sources": [
+        {
+          "source": "yao-lib-yao-jo"
+        },
+        {
+          "source": "osaka-info-wakae"
+        },
         {
           "source": "wp-wakae-jo"
         },

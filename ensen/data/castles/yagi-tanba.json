@@ -1,7 +1,7 @@
 {
   "id": "yagi-tanba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "八木城（丹波国）",
   "kana": "やぎじょう",
   "address": "京都府南丹市八木町八木・亀岡市宮前町神前",
@@ -23,6 +23,12 @@
       "to": 1565,
       "period": "天文22年（1553）〜永禄8年（1565）",
       "sources": [
+        {
+          "source": "kameoka-yagi"
+        },
+        {
+          "source": "nantan-sengoku-map"
+        },
         {
           "source": "wp-naito-joan"
         }

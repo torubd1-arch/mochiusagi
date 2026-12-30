@@ -1,7 +1,7 @@
 {
   "id": "enami",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "榎並城",
   "kana": "えなみじょう",
   "aliases": [
@@ -37,6 +37,9 @@
     {
       "p": "江口の戦いでは、政長の子の政勝が立てこもり、三好長慶方に囲まれた。政長が討ち死にすると、政勝は城を捨てて逃げた。",
       "sources": [
+        {
+          "source": "osaka-joto-noe"
+        },
         {
           "source": "wp-enami-jo"
         }

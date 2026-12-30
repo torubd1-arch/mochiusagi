@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "tonda-1532",
   "year": 1532,
   "date_text": "天文元年（1532）",
@@ -11,6 +11,9 @@
     "spot:honshoji-tonda"
   ],
   "sources": [
+    {
+      "source": "ibaraki-miyake-kimura"
+    },
     {
       "source": "wp-kyogyoji-takatsuki"
     }

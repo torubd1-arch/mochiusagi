@@ -1,7 +1,7 @@
 {
   "id": "fushimi-1598",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1598,
   "date_text": "慶長3年（1598）8月18日",
   "title": "豊臣秀吉が伏見城で亡くなる",
@@ -13,6 +13,12 @@
     "spot:toyokuni-jinja"
   ],
   "sources": [
+    {
+      "source": "mlit-toyokunibyo"
+    },
+    {
+      "source": "kyoto-toshi20-fushimi"
+    },
     {
       "source": "wp-fushimi-jo"
     },

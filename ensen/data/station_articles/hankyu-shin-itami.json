@@ -1,7 +1,7 @@
 {
   "id": "hankyu-shin-itami",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "station": "station:hankyu-shin-itami",
   "catchcopy": "有岡城の南の守り、鵯塚砦があった町",
   "body": [
@@ -18,6 +18,9 @@
       "h": "鵯塚砦",
       "p": "{{spot:hiyodorizuka}}は総構えの南端にあたり、伊丹7丁目（有岡小学校の南側）付近とされます。新伊丹駅から北東へ500mほどの場所です。",
       "sources": [
+        {
+          "source": "itami-ariokajo"
+        },
         {
           "source": "wp-itami-jo"
         }

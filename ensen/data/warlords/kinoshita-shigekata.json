@@ -1,7 +1,7 @@
 {
   "id": "kinoshita-shigekata",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木下重堅（荒木平太夫）",
   "kana": "きのしたしげかた",
   "aliases": [
@@ -39,6 +39,9 @@
     {
       "p": "因幡の若桜で2万石を領した。慶長5年（1600）の関ヶ原の戦いで西軍につき、11月に摂津の天王寺で切腹した。",
       "sources": [
+        {
+          "source": "tottori-wakasa-onigajo"
+        },
         {
           "source": "wp-kinoshita-shigekata"
         }

@@ -1,7 +1,7 @@
 {
   "id": "horagatoge",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "洞ヶ峠",
   "kana": "ほらがとうげ",
   "kind": "旧街道",
@@ -12,6 +12,9 @@
     {
       "p": "東高野街道が、山城と河内の境をこえる峠。どちらにつくか様子を見ることを「洞ヶ峠を決めこむ」という言葉の、もとになった場所。",
       "sources": [
+        {
+          "source": "hirakata-horagatoge"
+        },
         {
           "source": "wp-horagatoge"
         }

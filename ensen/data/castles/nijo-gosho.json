@@ -1,7 +1,7 @@
 {
   "id": "nijo-gosho",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "二条御所",
   "kana": "にじょうごしょ",
   "address": "京都府京都市上京区武衛陣町",
@@ -27,6 +27,9 @@
       "period": "永禄3年（1560）〜永禄8年（1565）",
       "sources": [
         {
+          "source": "kyoto-ishibumi-buei"
+        },
+        {
           "source": "wp-nijo-gosho"
         }
       ]
@@ -39,6 +42,9 @@
       "period": "永禄12年（1569）〜元亀4年（1573）",
       "sources": [
         {
+          "source": "kyoto-ishibumi-kyunijo"
+        },
+        {
           "source": "wp-nijo-jo"
         }
       ]
@@ -46,8 +52,11 @@
   ],
   "role": [
     {
-      "p": "将軍足利義輝が、永禄2年（1559）から斯波氏の屋敷跡に築いた御所。堀や石垣を備え、城のように守りを固めていった。",
+      "p": "将軍足利義輝が、永禄2年（1559）から斯波氏の屋敷跡に築いた御所。堀や石垣を備え、城のように守りを固めていった。京都市の石碑の案内は、天文16年（1547）にここへ義輝の館が築かれたとしており、始まりの年には違いがある。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-buei"
+        },
         {
           "source": "wp-nijo-gosho"
         }

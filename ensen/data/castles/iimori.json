@@ -17,6 +17,9 @@
       "period": "天文年間",
       "sources": [
         {
+          "source": "daito-iimori-plan-3"
+        },
+        {
           "source": "wp-iimoriyama-jo"
         }
       ]
@@ -25,6 +28,9 @@
       "name": "安見宗房",
       "period": "〜永禄3年（1560）",
       "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        },
         {
           "source": "wp-iimoriyama-jo"
         }

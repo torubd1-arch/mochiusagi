@@ -1,7 +1,7 @@
 {
   "id": "takaya",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "高屋城",
   "kana": "たかやじょう",
   "address": "大阪府羽曳野市古市5〜7丁目",
@@ -22,6 +22,9 @@
       "to": 1562,
       "period": "永禄元年（1558）〜永禄3年（1560）ごろ、永禄5年（1562）",
       "sources": [
+        {
+          "source": "shijonawate-iimori-yasumi"
+        },
         {
           "source": "wp-takaya-jo"
         }

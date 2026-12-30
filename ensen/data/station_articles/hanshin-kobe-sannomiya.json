@@ -1,7 +1,7 @@
 {
   "id": "hanshin-kobe-sannomiya",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-kobe-sannomiya",
   "catchcopy": "生田の森から花隈城を攻めた、若き池田輝政",
   "body": [
@@ -18,6 +18,9 @@
       "h": "花隈城の戦い",
       "p": "攻める相手は、{{warlord:araki-murashige}}方の最後の拠点となった{{castle:hanakuma}}です。輝政は父の{{warlord:ikeda-tsuneoki}}、兄の元助とともに戦い、城は落ちました（{{battle:hanakuma-castle}}）。",
       "sources": [
+        {
+          "source": "kobe-chuoku-ayumi"
+        },
         {
           "source": "wp-hanakuma-jo"
         },

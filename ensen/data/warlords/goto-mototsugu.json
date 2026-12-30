@@ -1,7 +1,7 @@
 {
   "id": "goto-mototsugu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "後藤基次（又兵衛）",
   "kana": "ごとうもとつぐ（またべえ）",
   "aliases": [
@@ -15,6 +15,9 @@
     {
       "p": "黒田家に仕えた後に浪人となり、大坂の陣で豊臣方の大将の一人になった。通称の又兵衛で知られる。",
       "sources": [
+        {
+          "source": "kashiwara-matabe-bumei"
+        },
         {
           "source": "wp-gotoh-mototsugu"
         }

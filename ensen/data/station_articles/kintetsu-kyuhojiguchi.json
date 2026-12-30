@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-kyuhojiguchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-kyuhojiguchi",
   "catchcopy": "二重の堀で囲まれた寺の町",
   "body": [
@@ -22,6 +22,9 @@
       "p": "天文3年（1534）、本願寺と武家が争うなかで、{{warlord:kizawa-nagamasa}}に焼かれたか、それに近い被害を受けます。翌年、蓮如の子の蓮淳が近江から来て寺を立て直しました。",
       "sources": [
         {
+          "source": "yao-lib-kyuhoji"
+        },
+        {
           "source": "wp-kenshoji"
         }
       ]
@@ -30,6 +33,12 @@
       "h": "堀で町を守る",
       "p": "天文10年（1541）ごろ、門徒たちは町のまわりに二重の堀と土塀をめぐらせました。寺が町を治める、守りの固い寺内町のできあがりです。",
       "sources": [
+        {
+          "source": "yao-lib-kyuhoji"
+        },
+        {
+          "source": "osaka-info-kyuhoji"
+        },
         {
           "source": "wp-kenshoji"
         }

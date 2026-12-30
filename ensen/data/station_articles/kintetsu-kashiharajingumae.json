@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-kashiharajingumae",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-kashiharajingumae",
   "catchcopy": "日本一高い山城、高取城へ",
   "body": [
@@ -40,8 +40,11 @@
     },
     {
       "h": "関ヶ原のころ",
-      "p": "慶長5年（1600）、城主が{{warlord:tokugawa-ieyasu}}に従って留守のあいだに石田三成の兵が攻めてきましたが、険しい山に守られて落ちませんでした。",
+      "p": "慶長5年（1600）、城主が{{warlord:tokugawa-ieyasu}}に従って留守のあいだに石田三成の兵が攻めてきましたが、険しい山に守られて落ちませんでした。高取町の年表は、攻めたのを松倉（松蔵）重政と書いています。",
       "sources": [
+        {
+          "source": "takatori-jo-nenpyo"
+        },
         {
           "source": "wp-takatori-jo"
         }

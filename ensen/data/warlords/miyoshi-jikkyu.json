@@ -1,7 +1,7 @@
 {
   "id": "miyoshi-jikkyu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三好実休",
   "kana": "みよしじっきゅう",
   "aliases": [
@@ -23,6 +23,9 @@
     {
       "p": "僧の日珖に帰依し、堺の別邸の土地を妙国寺のために寄進した。",
       "sources": [
+        {
+          "source": "sakai-tcb-myokokuji"
+        },
         {
           "source": "wp-miyoshi-jikkyu"
         }

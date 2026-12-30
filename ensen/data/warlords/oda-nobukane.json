@@ -1,7 +1,7 @@
 {
   "id": "oda-nobukane",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "織田信包",
   "kana": "おだのぶかね",
   "died": "慶長19年（1614）7月17日",
@@ -13,6 +13,9 @@
     {
       "p": "織田信長の弟。伊勢の津を治めたが、豊臣秀吉の時代に領地を取り上げられた。",
       "sources": [
+        {
+          "source": "tamba-kaibara-hanshu"
+        },
         {
           "source": "wp-oda-nobukane"
         }
@@ -35,6 +38,9 @@
     {
       "p": "その後は大坂城で豊臣秀頼を助け、慶長19年（1614）7月、大坂冬の陣の直前に城内で急死した。",
       "sources": [
+        {
+          "source": "tamba-kaibara-hanshu"
+        },
         {
           "source": "wp-oda-nobukane"
         }

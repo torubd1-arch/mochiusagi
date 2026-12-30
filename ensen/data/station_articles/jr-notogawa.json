@@ -1,7 +1,7 @@
 {
   "id": "jr-notogawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-notogawa",
   "catchcopy": "六角氏を支え、揺るがせた重臣たち",
   "body": [
@@ -9,6 +9,9 @@
       "h": "守護代・伊庭氏",
       "p": "能登川駅の周りは、近江守護・六角氏の重臣たちの本拠地でした。駅の西の伊庭は、守護代として大きな力を持った伊庭氏の地です。",
       "sources": [
+        {
+          "source": "shiga-kannonji"
+        },
         {
           "source": "wp-iba-sadataka"
         }
@@ -18,6 +21,9 @@
       "h": "主君と戦った重臣",
       "p": "伊庭貞隆は、長享元年（1487）に将軍{{warlord:ashikaga-yoshihisa}}が攻めてきたとき、国人たちをまとめて戦い、主君の{{warlord:rokkaku-takayori}}を守りました（{{battle:magari-no-jin}}）。しかし力を持ちすぎたためか、文亀2年（1502）には高頼に攻められ、逆に反撃して高頼を観音寺城から追い出しています。",
       "sources": [
+        {
+          "source": "rekihaku-hyogo-rokkaku-akamatsu"
+        },
         {
           "source": "wp-iba-sadataka"
         }

@@ -26,6 +26,9 @@
       "p": "郊外なら安全だったわけではありません。駅の東約1kmの{{spot:miyake-hachimangu}}は、同じ乱で社殿がすべて焼けました。",
       "sources": [
         {
+          "source": "kyoto-navi-miyake-hachimangu"
+        },
+        {
           "source": "wp-miyake-hachimangu"
         }
       ]

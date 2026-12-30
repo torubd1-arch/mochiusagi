@@ -21,6 +21,12 @@
       "period": "元和7年（1621）〜",
       "sources": [
         {
+          "source": "nantan-sengoku-map"
+        },
+        {
+          "source": "nantan-sonobe-400"
+        },
+        {
           "source": "wp-sonobe-jo"
         }
       ]

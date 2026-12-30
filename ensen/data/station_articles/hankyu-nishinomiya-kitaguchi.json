@@ -1,7 +1,7 @@
 {
   "id": "hankyu-nishinomiya-kitaguchi",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "station": "station:hankyu-nishinomiya-kitaguchi",
   "catchcopy": "瓦林氏の城があったとされる町",
   "body": [
@@ -20,6 +20,9 @@
       "p": "{{warlord:kawarabayashi-masayori}}が越水城を築いて移った後、瓦林城は越水城の支城になったとされます。元亀元年（1570）には篠原長房の奇襲で多くの城兵が討ち死にし、瓦林氏はこれを最後に滅んだと伝えられます（越水城での戦いとする説もあります）。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "nishinomiya-shoshi"
+        },
         {
           "source": "wp-kawarabayashi-jo"
         }

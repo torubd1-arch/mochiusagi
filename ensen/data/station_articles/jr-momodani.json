@@ -1,7 +1,7 @@
 {
   "id": "jr-momodani",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-momodani",
   "catchcopy": "将軍秀忠が、勝利を祝った山",
   "body": [
@@ -9,6 +9,9 @@
       "h": "将軍の陣",
       "p": "駅の南東約900mの{{spot:okachiyama}}は、もとは岡山と呼ばれた古墳です。大坂冬の陣と夏の陣で、将軍の徳川秀忠が陣を置きました。",
       "sources": [
+        {
+          "source": "osaka-ikuno-shiseki"
+        },
         {
           "source": "wp-okachiyama-kofun"
         }

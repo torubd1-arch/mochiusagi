@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "id": "toyotomi-hideyoshi",
   "name": "豊臣秀吉",
   "kana": "とよとみひでよし",
@@ -38,6 +38,9 @@
     {
       "p": "天正13年（1585）、天満に寺地を寄進して本願寺を呼び戻した（天満本願寺）。",
       "sources": [
+        {
+          "source": "aij-tenma-honganji-1"
+        },
         {
           "source": "wp-tenma-honganji"
         }

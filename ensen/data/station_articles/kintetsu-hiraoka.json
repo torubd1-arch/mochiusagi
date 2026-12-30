@@ -10,6 +10,9 @@
       "p": "駅の東側の山すそに、河内国の一宮{{spot:hiraoka-jinja}}があります。戦国時代、神職の水走氏は武士としても力を持っていました。",
       "sources": [
         {
+          "source": "hiraoka-history"
+        },
+        {
           "source": "wp-hiraoka-jinja"
         }
       ]
