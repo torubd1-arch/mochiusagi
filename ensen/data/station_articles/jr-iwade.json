@@ -1,7 +1,7 @@
 {
   "id": "jr-iwade",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-iwade",
   "catchcopy": "2700の坊が並んだ「都市」、根来寺",
   "body": [
@@ -41,6 +41,16 @@
         },
         {
           "source": "wakayama-bunkazai-487"
+        }
+      ]
+    },
+    {
+      "h": "焼けたと伝わる神社",
+      "p": "駅の北西約2.2kmの{{spot:arata-jinja-iwade}}も、秀吉の軍による天正年間の兵火で社殿が焼けたと伝わります。今の本殿は、17世紀の前期に建て直されたものです。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-493"
         }
       ]
     }

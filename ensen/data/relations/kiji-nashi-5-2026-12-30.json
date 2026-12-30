@@ -1,0 +1,27 @@
+{
+  "id": "kiji-nashi-5-2026-12-30",
+  "status": "published",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:kintetsu-nijozan",
+      "to": "castle:oka-yamato",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-kuramaguchi",
+      "to": "spot:dodobashi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:subway-kitaoji",
+      "to": "spot:daihoonji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:kintetsu-takayasu",
+      "to": "spot:mansho-bohi",
+      "type": "nearby"
+    }
+  ]
+}

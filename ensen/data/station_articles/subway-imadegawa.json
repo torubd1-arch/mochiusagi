@@ -1,7 +1,7 @@
 {
   "id": "subway-imadegawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:subway-imadegawa",
   "catchcopy": "「花の御所」が、応仁の乱の本陣になった",
   "body": [
@@ -16,7 +16,7 @@
     },
     {
       "h": "敵の本拠は、すぐ西",
-      "p": "応仁元年（1467）に{{battle:onin-no-ran}}が始まると、ここは{{warlord:hosokawa-katsumoto}}が率いる東軍の本拠になります。{{warlord:yamana-sozen}}の屋敷は西へ1kmもない所にあり、西軍の本拠でした（{{spot:yamana-sozen-tei}}）。西軍の陣のあった町が、いまの「西陣」です。",
+      "p": "応仁元年（1467）に{{battle:onin-no-ran}}が始まると、ここは{{warlord:hosokawa-katsumoto}}が率いる東軍の本拠になります。{{warlord:yamana-sozen}}の屋敷は西へ1kmもない所にあり、西軍の本拠でした（{{spot:yamana-sozen-tei}}）。西軍の陣のあった町が、いまの「西陣」です（{{spot:nishijin-hi}}）。",
       "sources": [
         {
           "source": "kyoto-arc-leaflet304"
@@ -29,6 +29,16 @@
     {
       "h": "相国寺の激戦",
       "p": "10月には、駅の北東の{{spot:shokokuji}}が決戦の場になりました。両軍とも大きな被害を出し、寺はほとんど焼けてしまいます。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
+        }
+      ]
+    },
+    {
+      "h": "川へ落ちた東軍",
+      "p": "駅の南西約800mの{{spot:ichijo-modoribashi}}では、攻められた東軍の兵や馬が、堀川へ数多く落ちたと伝わります。",
+      "certainty": "tradition",
       "sources": [
         {
           "source": "kyoto-arc-leaflet304"

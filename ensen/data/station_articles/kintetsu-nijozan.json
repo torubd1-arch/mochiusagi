@@ -1,0 +1,47 @@
+{
+  "id": "kintetsu-nijozan",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:kintetsu-nijozan",
+  "catchcopy": "盆地を見わたし、のろしを待った岡氏の山城",
+  "body": [
+    {
+      "h": "盆地を見わたす砦",
+      "p": "駅のある畑の山に、{{castle:oka-yamato}}の跡と伝わる砦が残っています。二上山からのびる丘の上を平らにし、深く切り通したつくりです。奈良盆地を一目で見わたせ、市は、大和の武士たちとのろしで連絡をとっていたと考えています。",
+      "sources": [
+        {
+          "source": "kashiba-hata"
+        }
+      ]
+    },
+    {
+      "h": "ふだんは村に住む武士",
+      "p": "岡氏のような武士は、いつもは村で農民とともに暮らし、戦になると山の砦を使いました。狐井や岡崎などの砦も見下ろせるので、一族の動きが手に取るように分かったといいます。",
+      "sources": [
+        {
+          "source": "kashiba-hata"
+        }
+      ]
+    },
+    {
+      "h": "水をめぐる戦い",
+      "p": "応仁の乱が始まるころ、岡氏は南の万歳氏と同じ{{warlord:hatakeyama-yoshinari}}の側でした。ところが延徳2年（1490）、田の水をめぐって争いになります。岡氏は高田氏や越智氏らの助けを得て、大勝しました。",
+      "sources": [
+        {
+          "source": "kashiba-oka"
+        }
+      ]
+    },
+    {
+      "h": "分かれた道",
+      "p": "戦国時代には、岡氏は{{warlord:matsunaga-hisahide}}、万歳氏は{{warlord:tsutsui-junkei}}の側について、また敵どうしになりました。",
+      "sources": [
+        {
+          "source": "kashiba-oka"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

@@ -98,4 +98,4 @@ export default {
 ## 次の候補（2026-12-30）
 
 - Wikipedia だけの記述を減らす・6回目（残り339か所。城主の欄なども含めた数え方。5回目は承認・公開済み）。確認できなかった話は `research/notes/wikipedia-dake-5.md` にあり、同じさがし方では調べ直さない。
-- 記事のない駅の続き（残り468駅。書かなかった駅と空振りの検索は `research/notes/kiji-nashi-4.md`。近くの駅と同じ話になる駅が多い）。
+- 記事のない駅の続き（残り467駅。書かなかった駅と空振りの検索は `research/notes/kiji-nashi-4.md` と `kiji-nashi-5.md`。近くの駅と同じ話になる駅が多い）。

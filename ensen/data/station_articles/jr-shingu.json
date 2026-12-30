@@ -1,13 +1,13 @@
 {
   "id": "jr-shingu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-shingu",
   "catchcopy": "新宮をまとめた堀内氏善と、海をのぞむ新宮城",
   "body": [
     {
       "h": "新宮の領主、堀内氏",
-      "p": "16世紀の中ごろ、新宮では堀内氏が力をのばしました。{{warlord:horiuchi-ujiyoshi}}は{{warlord:oda-nobunaga}}から領地を認められ、天正13年（1585）の{{battle:kishu-zeme-1585|紀州攻め}}では{{warlord:toyotomi-hideyoshi}}に降伏して、もとの領地を守りました。屋敷は今の全龍寺にあったとされます。",
+      "p": "16世紀の中ごろ、新宮では堀内氏が力をのばしました。{{warlord:horiuchi-ujiyoshi}}は{{warlord:oda-nobunaga}}から領地を認められ、天正13年（1585）の{{battle:kishu-zeme-1585|紀州攻め}}では{{warlord:toyotomi-hideyoshi}}に降伏して、もとの領地を守りました。屋敷は今の{{spot:horiuchi-yashiki|全龍寺}}にあったとされます。",
       "sources": [
         {
           "source": "shingu-shimohonmachi"
