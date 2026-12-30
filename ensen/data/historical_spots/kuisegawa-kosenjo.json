@@ -1,0 +1,28 @@
+{
+  "id": "kuisegawa-kosenjo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "杭瀬川古戦場",
+  "kana": "くいせがわこせんじょう",
+  "kind": "古戦場",
+  "address": "岐阜県大垣市笠木町",
+  "lat": 35.377502,
+  "lng": 136.598145,
+  "notes": "位置は笠木町の代表点。",
+  "background": [
+    {
+      "p": "関ヶ原の戦いの前日、西軍の島左近らが東軍の中村一栄の隊をさそい出し、伏兵で破った場所。",
+      "sources": [
+        {
+          "source": "gk-kuisegawa"
+        }
+      ]
+    }
+  ],
+  "visible_now": "近くの赤坂に、討ち死にした野一色頼母を葬った兜塚が残る。",
+  "sources": [
+    {
+      "source": "gk-kuisegawa"
+    }
+  ]
+}

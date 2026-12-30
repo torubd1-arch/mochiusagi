@@ -1,0 +1,63 @@
+{
+  "id": "yamauchi-kazutoyo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "山内一豊",
+  "kana": "やまうちかつとよ",
+  "died": "慶長10年（1605）9月20日",
+  "factions": [
+    "faction:toyotomi",
+    "faction:tokugawa"
+  ],
+  "residences": [
+    "castle:kuroda-owari",
+    "castle:nagahama"
+  ],
+  "career": [
+    {
+      "p": "岩倉城の織田氏の家老、山内盛豊の子。黒田城で生まれたとも、岩倉で生まれたともいわれる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        },
+        {
+          "source": "wp-yamauchi-kazutoyo"
+        }
+      ]
+    },
+    {
+      "p": "織田信長に岩倉を攻められて家を失い、のちに豊臣秀吉に仕えた。長浜城主、さらに掛川城主になる。",
+      "sources": [
+        {
+          "source": "wp-yamauchi-kazutoyo"
+        },
+        {
+          "source": "wp-ukino"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）、掛川城を家康に差し出すと真っ先に申し出た。関ヶ原の戦いのあとに土佐へ移り、土佐藩の初代になった。",
+      "sources": [
+        {
+          "source": "wp-yamauchi-kazutoyo"
+        },
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-yamauchi-kazutoyo"
+    },
+    {
+      "source": "wp-kuroda-jo-owari"
+    },
+    {
+      "source": "wp-ukino"
+    }
+  ]
+}

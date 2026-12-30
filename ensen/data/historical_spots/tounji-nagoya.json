@@ -1,0 +1,35 @@
+{
+  "id": "tounji-nagoya",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "東雲寺",
+  "kana": "とううんじ",
+  "kind": "寺院",
+  "address": "愛知県名古屋市西区中小田井",
+  "lat": 35.212543,
+  "lng": 136.877213,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "寺の言い伝えでは、明応元年（1492）に小田井城主の織田常寛が開いた。常寛の墓と、信長の守り役だった平手政秀の首塚がある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-shonai-sansaku"
+        },
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    }
+  ],
+  "visible_now": "織田常寛の墓、平手政秀の首塚。",
+  "sources": [
+    {
+      "source": "nagoya-shonai-sansaku"
+    },
+    {
+      "source": "wp-ino-battle"
+    }
+  ]
+}

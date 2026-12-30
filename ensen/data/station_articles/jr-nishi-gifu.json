@@ -1,0 +1,45 @@
+{
+  "id": "jr-nishi-gifu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-nishi-gifu",
+  "catchcopy": "長良川の湊と、不意をついた渡河戦",
+  "body": [
+    {
+      "h": "信長の孫が守った湊",
+      "p": "駅の北の鏡島には、長良川の湊がありました。岐阜城主の{{warlord:oda-hidenobu}}は、鏡島湊に特別な権利を与えて保護し、物の流れをおさえようとしました。秀信は{{warlord:oda-nobunaga}}の孫です。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    },
+    {
+      "h": "川をはさんだ河渡城",
+      "p": "川の向こうの河渡は、のちに中山道の渡し場になる所です。渡しの近くに{{castle:godo}}がありました。{{warlord:inaba-yoshimichi|稲葉一鉄}}がもとの城主を追い、子の貞通を住まわせたという記録があります。別の人が城主だったとする説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-godo-jo"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    },
+    {
+      "h": "合渡川の戦い",
+      "p": "慶長5年（1600）8月、東軍が岐阜へ攻めてくると、大垣の{{warlord:ishida-mitsunari}}は家臣の舞兵庫を河渡へ送りました。23日、{{warlord:todo-takatora}}・黒田長政・田中吉政らの東軍が川を渡って攻めかかります。不意をつかれた西軍は敗れて大垣城へ引き、岐阜城もこの日に落ちました（{{battle:godogawa}}）。",
+      "sources": [
+        {
+          "source": "gk-godogawa"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

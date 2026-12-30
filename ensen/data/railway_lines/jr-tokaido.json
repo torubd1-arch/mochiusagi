@@ -1,0 +1,33 @@
+{
+  "id": "jr-tokaido",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "JR東海道線（米原〜名古屋）",
+  "company": "JR東海",
+  "company_id": "jr-central",
+  "color": "#f77321",
+  "prefectures": [
+    "滋賀県",
+    "岐阜県",
+    "愛知県"
+  ],
+  "stations": [
+    "station:jr-maibara",
+    "station:jr-samegai",
+    "station:jr-omi-nagaoka",
+    "station:jr-kashiwabara",
+    "station:jr-sekigahara",
+    "station:jr-tarui",
+    "station:jr-ogaki",
+    "station:jr-hozumi",
+    "station:jr-nishi-gifu",
+    "station:jr-gifu",
+    "station:jr-kisogawa",
+    "station:jr-owari-ichinomiya",
+    "station:jr-inazawa",
+    "station:jr-kiyosu",
+    "station:jr-biwajima",
+    "station:jr-nagoya"
+  ],
+  "data_source": "国土数値情報（鉄道データ 2024年度）国土交通省"
+}

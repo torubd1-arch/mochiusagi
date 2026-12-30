@@ -1,0 +1,24 @@
+{
+  "id": "gifu-jo-teruma",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "もとの城主が攻めてきた岐阜城",
+  "body": "慶長5年（1600）に岐阜城を攻めた東軍には、9年前までこの城の主だった池田輝政がいた。城の造りをよく知る相手に攻められ、城は1日で落ちた。",
+  "refs": [
+    "castle:gifu",
+    "warlord:ikeda-terumasa",
+    "battle:gifu-jo-1600"
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-chiiki"
+    },
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "wp-gifu-battle-1600"
+    }
+  ],
+  "certainty": "fact"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "momokubari",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "桃配山（徳川家康最初陣跡）",
+  "kana": "ももくばりやま",
+  "kind": "古戦場",
+  "address": "岐阜県不破郡関ケ原町野上1424-1",
+  "lat": 35.365776,
+  "lng": 136.487732,
+  "background": [
+    {
+      "p": "徳川家康が最初に陣を置いた山。壬申の乱で勝った大海人皇子がここに陣を敷いたという言い伝えがあり、縁起をかついだといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "gk-momokubari"
+        }
+      ]
+    }
+  ],
+  "visible_now": "家康が使ったと伝わる腰掛石と机石。",
+  "sources": [
+    {
+      "source": "gk-momokubari"
+    },
+    {
+      "source": "bunka-sekigahara"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gifu-1567",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1567,
+  "date_text": "永禄10年（1567）",
+  "title": "信長、町の名を岐阜とする",
+  "description": "織田信長が稲葉山城を落として小牧山から移り、井口の町を岐阜と改めたとされる。",
+  "refs": [
+    "warlord:oda-nobunaga",
+    "castle:gifu"
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-seibi"
+    }
+  ],
+  "certainty": "fact"
+}

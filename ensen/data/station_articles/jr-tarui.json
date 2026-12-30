@@ -1,0 +1,81 @@
+{
+  "id": "jr-tarui",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-tarui",
+  "catchcopy": "竹中半兵衛のふるさとと、焼けた南宮大社",
+  "body": [
+    {
+      "h": "境目を守る菩提山城",
+      "p": "垂井の北西の山にある{{castle:bodaisan}}は、近江との境を守る城でした。天文13年（1544）、美濃の守護の土岐頼芸は、浅井氏と六角氏が攻め込まないよう、この城を守るように頼む書状を出しています。永禄元年（1558）に竹中重元が岩手氏を追い出し、翌年に城を築き直しました。",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    },
+    {
+      "h": "城を奪い、城を返す",
+      "p": "重元の子が{{warlord:takenaka-shigeharu|竹中半兵衛}}です。19歳で家を継ぎ、美濃の大名の{{warlord:saito-tatsuoki}}に仕えました。永禄7年（1564）2月、半兵衛は主君の居城の稲葉山城（{{castle:gifu}}）を、わずか18人で奪ったといわれます。城は8月に龍興へ返しました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "tarui-hanbei"
+        },
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    },
+    {
+      "h": "かくまわれた黒田長政",
+      "p": "のちに半兵衛は{{warlord:toyotomi-hideyoshi}}を助けます。{{warlord:kuroda-yoshitaka|黒田官兵衛}}が荒木村重の城から戻らなかったとき、信長は官兵衛の裏切りを疑い、人質の松寿丸を殺すよう命じました。半兵衛は、松寿丸を岩手の地にかくまいます。この子が後の黒田長政です。半兵衛は天正7年（1579）、播磨の三木の陣で病死しました。{{spot:zendoji}}に墓があります。",
+      "sources": [
+        {
+          "source": "tarui-hanbei"
+        },
+        {
+          "source": "gk-zendoji"
+        }
+      ]
+    },
+    {
+      "h": "動かなかった毛利の大軍",
+      "p": "関ヶ原の戦いでは、駅の南の{{spot:nangusan|南宮山}}に毛利秀元の大軍がいました。しかし、吉川広家が徳川方と「戦わない」という約束を交わしていたため、最後まで戦いに加わりません。",
+      "sources": [
+        {
+          "source": "gk-nangusan"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    },
+    {
+      "h": "焼けた一宮",
+      "p": "ふもとの{{spot:nangu-taisha}}は、この合戦で社殿がすべて焼けました。今の朱塗りの社殿は、寛永19年（1642）に将軍の徳川家光が建て直したものです。",
+      "sources": [
+        {
+          "source": "gk-nangu-taisha"
+        }
+      ]
+    },
+    {
+      "h": "竹中家のその後",
+      "p": "半兵衛の子の重門は、東軍の黒田長政の隊を案内して戦い、5千石の旗本として残りました。慶長13年（1608）に山城をやめ、ふもとに{{castle:takenaka-jinya}}を構えます。白壁の櫓門が今も立っています。",
+      "sources": [
+        {
+          "source": "tarui-hanbei"
+        },
+        {
+          "source": "tarui-bodaisan"
+        },
+        {
+          "source": "gk-takenaka-jinya"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

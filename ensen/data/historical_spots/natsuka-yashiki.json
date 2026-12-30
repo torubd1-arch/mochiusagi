@@ -1,0 +1,28 @@
+{
+  "id": "natsuka-yashiki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "長束正家邸跡",
+  "kana": "なつかまさいえていあと",
+  "kind": "その他",
+  "address": "愛知県稲沢市長束町",
+  "lat": 35.242031,
+  "lng": 136.810867,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "豊臣秀吉の五奉行の一人、長束正家の屋敷があった所。",
+      "sources": [
+        {
+          "source": "aichi-inaba"
+        }
+      ]
+    }
+  ],
+  "visible_now": "町の名に「長束」が残る。",
+  "sources": [
+    {
+      "source": "aichi-inaba"
+    }
+  ]
+}

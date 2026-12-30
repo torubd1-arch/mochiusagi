@@ -1,0 +1,28 @@
+{
+  "id": "sekigahara-kosenjo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "関ヶ原古戦場",
+  "kana": "せきがはらこせんじょう",
+  "kind": "古戦場",
+  "address": "岐阜県不破郡関ケ原町関ケ原",
+  "lat": 35.368523,
+  "lng": 136.464996,
+  "notes": "位置は大字関ケ原の代表点。",
+  "background": [
+    {
+      "p": "慶長5年（1600）9月15日の戦いの場所。東軍の福島正則が宇喜多秀家に挑んだ「開戦地」と、石田三成が最後に戦った笹尾山のふもとの「決戦地」が、国の史跡になっている。",
+      "sources": [
+        {
+          "source": "bunka-sekigahara"
+        }
+      ]
+    }
+  ],
+  "visible_now": "開戦地、決戦地、各武将の陣跡。",
+  "sources": [
+    {
+      "source": "bunka-sekigahara"
+    }
+  ]
+}

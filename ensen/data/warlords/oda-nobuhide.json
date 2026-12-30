@@ -1,0 +1,54 @@
+{
+  "id": "oda-nobuhide",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "織田信秀",
+  "kana": "おだのぶひで",
+  "died": "天文21年（1552）3月3日ごろ",
+  "factions": [
+    "faction:oda"
+  ],
+  "residences": [
+    "castle:nagono"
+  ],
+  "career": [
+    {
+      "p": "信長の父。尾張の守護代に仕える家の一つで、勝幡城を本拠にしていた。",
+      "sources": [
+        {
+          "source": "wp-oda-nobuhide"
+        },
+        {
+          "source": "aichinow-shobata"
+        }
+      ]
+    },
+    {
+      "p": "天文7年（1538）ごろに今川氏豊の那古野城を奪う。その後、古渡城を築いて移り、那古野城は信長に譲った。",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "p": "美濃へもたびたび攻め込んだ。天文17年（1548）に斎藤道三と仲直りし、信長は道三の娘の濃姫を妻にした。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagoyajo-zenshi"
+    },
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "wp-oda-nobuhide"
+    }
+  ]
+}

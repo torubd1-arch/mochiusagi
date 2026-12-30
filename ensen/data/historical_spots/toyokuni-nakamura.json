@@ -1,0 +1,28 @@
+{
+  "id": "toyokuni-nakamura",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "豊国神社（中村公園）",
+  "kana": "とよくにじんじゃ",
+  "kind": "神社",
+  "address": "愛知県名古屋市中村区中村町木下屋敷",
+  "lat": 35.173843,
+  "lng": 136.855453,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "豊臣秀吉をまつる神社。地元の人たちの発案で、明治18年（1885）にできた。まわりには秀吉と加藤清正の生誕地の碑がある。",
+      "sources": [
+        {
+          "source": "nagoya-nakamura-koen"
+        }
+      ]
+    }
+  ],
+  "visible_now": "神社、生誕地の碑、秀吉清正記念館。",
+  "sources": [
+    {
+      "source": "nagoya-nakamura-koen"
+    }
+  ]
+}

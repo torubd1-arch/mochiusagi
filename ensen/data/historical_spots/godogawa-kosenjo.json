@@ -1,0 +1,28 @@
+{
+  "id": "godogawa-kosenjo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "合渡川の戦い跡",
+  "kana": "ごうどがわのたたかいあと",
+  "kind": "古戦場",
+  "address": "岐阜県岐阜市河渡",
+  "lat": 35.410862,
+  "lng": 136.703583,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "慶長5年（1600）8月23日、東軍の黒田長政・田中吉政・藤堂高虎らが川を渡り、石田三成が送った舞兵庫の隊を破った場所。",
+      "sources": [
+        {
+          "source": "gk-godogawa"
+        }
+      ]
+    }
+  ],
+  "visible_now": "長良川の右岸。",
+  "sources": [
+    {
+      "source": "gk-godogawa"
+    }
+  ]
+}

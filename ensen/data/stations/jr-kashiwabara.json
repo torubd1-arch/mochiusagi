@@ -1,0 +1,17 @@
+{
+  "id": "jr-kashiwabara",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "柏原",
+  "kana": "かしわばら",
+  "lines": [
+    "line:jr-tokaido"
+  ],
+  "prefecture": "滋賀県",
+  "municipality": "米原市",
+  "lat": 35.344595,
+  "lng": 136.402325,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "近江国",
+  "catchcopy": "近江と美濃の境目、浅井の城と京極氏の墓"
+}

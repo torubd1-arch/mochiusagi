@@ -1,0 +1,90 @@
+{
+  "id": "ino",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "稲生の戦い",
+  "kana": "いのうのたたかい",
+  "aliases": [
+    "稲生原合戦"
+  ],
+  "start": "弘治2年（1556）8月24日",
+  "place": "尾張国 稲生原",
+  "sides": [
+    {
+      "name": "織田信長方",
+      "commanders": [
+        "織田信長",
+        "佐久間盛重",
+        "森可成"
+      ]
+    },
+    {
+      "name": "織田信行方",
+      "commanders": [
+        "柴田勝家",
+        "林通具"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "柴田勝家や林秀貞らは、信長の弟の信行（信勝）を織田家の跡継ぎに立てようとした。信長は名塚に砦を築いて備えた。",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "信長の兵は700人ほどで、信行方は1,700人だったという。はじめ信長方は柴田勢に押されたが、信長が大声で怒鳴ると柴田の兵は逃げ、続いて林勢を破ったと『信長公記』は伝える。",
+      "sources": [
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "信長が勝ち、尾張の統一へ大きく進んだ。",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "nagoya-shonai-sansaku"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "母のとりなしで、信行や柴田勝家らは許された。討ち死にした人は、住民が塚を造って葬ったといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ino-battle"
+        },
+        {
+          "source": "nagoya-shonai"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagoya-shonai"
+    },
+    {
+      "source": "nagoya-shonai-sansaku"
+    },
+    {
+      "source": "wp-ino-battle"
+    }
+  ]
+}

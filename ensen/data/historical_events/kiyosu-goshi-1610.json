@@ -1,0 +1,26 @@
+{
+  "id": "kiyosu-goshi-1610",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1610,
+  "date_text": "慶長15年（1610）",
+  "title": "清須越",
+  "description": "徳川家康が清須城をやめて名古屋城を築かせ、清須の町を寺社や町名ごと名古屋へ移した。",
+  "refs": [
+    "castle:kiyosu",
+    "castle:nagoya",
+    "warlord:tokugawa-ieyasu"
+  ],
+  "sources": [
+    {
+      "source": "kiyosu-shi-jo"
+    },
+    {
+      "source": "kiyosu-jinbutsu"
+    },
+    {
+      "source": "nagoyajo-gaiyo"
+    }
+  ],
+  "certainty": "fact"
+}

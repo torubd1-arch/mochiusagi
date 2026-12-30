@@ -1,0 +1,28 @@
+{
+  "id": "gongen-nozoki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "権現のぞき",
+  "kana": "ごんげんのぞき",
+  "kind": "その他",
+  "address": "岐阜県大垣市河間町4丁目45",
+  "lat": 35.380013,
+  "lng": 136.601456,
+  "background": [
+    {
+      "p": "大垣城の石田三成が、東軍の陣の岡山（勝山）を見張る望楼を立てた所という。このあたりは「権現のぞき」と呼ばれていたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "gk-gongen-nozoki"
+        }
+      ]
+    }
+  ],
+  "visible_now": "河間故郷桜堤の東側の下。",
+  "sources": [
+    {
+      "source": "gk-gongen-nozoki"
+    }
+  ]
+}

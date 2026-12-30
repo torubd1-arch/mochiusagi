@@ -1,0 +1,24 @@
+{
+  "id": "kiyosu-kaigi-1582",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1582,
+  "date_text": "天正10年（1582）6月27日",
+  "title": "清須会議",
+  "description": "本能寺の変のあと、織田家の重臣が清須城に集まり、信長の孫の三法師（織田秀信）を跡継ぎに決めた。",
+  "refs": [
+    "castle:kiyosu",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:shibata-katsuie",
+    "warlord:oda-hidenobu"
+  ],
+  "sources": [
+    {
+      "source": "kiyosu-jinbutsu"
+    },
+    {
+      "source": "wp-kiyosu-kaigi"
+    }
+  ],
+  "certainty": "fact"
+}

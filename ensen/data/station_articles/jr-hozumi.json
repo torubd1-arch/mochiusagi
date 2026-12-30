@@ -1,0 +1,66 @@
+{
+  "id": "jr-hozumi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-hozumi",
+  "catchcopy": "小早川の家老が生まれた城と、墨俣の一夜城",
+  "body": [
+    {
+      "h": "十七条城の林氏",
+      "p": "穂積駅のある瑞穂市には、{{castle:jushichijo}}がありました。享禄年間（1530年ごろ）から林氏の城です。ここで生まれた林正成は、稲葉家の養子になって稲葉正成と名乗り、{{warlord:kobayakawa-hideaki}}の家老になります。妻は、のちに春日局となるお福です。",
+      "sources": [
+        {
+          "source": "gk-jushichijo"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原の陰の説得",
+      "p": "関ヶ原の戦いでは、正成が秀秋を説き伏せて、東軍の味方につけたといわれています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "gk-jushichijo"
+        }
+      ]
+    },
+    {
+      "h": "墨俣の一夜城",
+      "p": "駅の南の墨俣は、長良川の渡し場でした。信長の美濃攻めのとき、木下藤吉郎、のちの{{warlord:toyotomi-hideyoshi}}が一夜で城を築いたと伝わります（{{castle:sunomata}}）。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ogaki-toyotomi-ten"
+        },
+        {
+          "source": "wp-sunomata-jo"
+        }
+      ]
+    },
+    {
+      "h": "一夜城は本当にあったのか",
+      "p": "『信長公記』には、永禄4年（1561）に信長が墨俣の砦を直させ、まもなく引き払ったと書かれています。だれに直させたかは書かれていません。くわしい築城の話をのせた古文書は、後の時代に作られたものだという意見も強く、結論は出ていません。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sunomata-jo"
+        }
+      ]
+    },
+    {
+      "h": "岐阜へ移された美江寺",
+      "p": "市内の美江寺には、奈良時代にできた観音の寺がありました。戦国時代に{{warlord:saito-dosan}}が寺を岐阜へ移し、地名だけが残ったといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "mizuho-mieji"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

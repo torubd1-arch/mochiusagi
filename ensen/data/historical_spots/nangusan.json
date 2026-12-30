@@ -1,0 +1,34 @@
+{
+  "id": "nangusan",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "南宮山（毛利秀元陣所）",
+  "kana": "なんぐうさん",
+  "kind": "古戦場",
+  "address": "岐阜県不破郡垂井町宮代",
+  "lat": 35.357922,
+  "lng": 136.522751,
+  "notes": "位置は大字宮代の点。陣所の展望台は標高404m。",
+  "background": [
+    {
+      "p": "関ヶ原の戦いで、西軍の毛利秀元が陣を置いた山。吉川広家が家康と通じていたため、毛利勢は戦いに加わらなかった。",
+      "sources": [
+        {
+          "source": "gk-nangusan"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ],
+  "visible_now": "南宮大社の裏から登るハイキングコース。",
+  "sources": [
+    {
+      "source": "gk-nangusan"
+    },
+    {
+      "source": "wp-sekigahara"
+    }
+  ]
+}

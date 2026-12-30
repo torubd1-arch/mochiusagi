@@ -1,0 +1,17 @@
+{
+  "id": "jr-nagoya",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "名古屋",
+  "kana": "なごや",
+  "lines": [
+    "line:jr-tokaido"
+  ],
+  "prefecture": "愛知県",
+  "municipality": "名古屋市中村区",
+  "lat": 35.17133,
+  "lng": 136.881661,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "尾張国",
+  "catchcopy": "信長の那古野城、秀吉と清正の中村"
+}

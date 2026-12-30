@@ -1,0 +1,83 @@
+{
+  "id": "kuisegawa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "杭瀬川の戦い",
+  "kana": "くいせがわのたたかい",
+  "start": "慶長5年（1600）9月14日",
+  "place": "美濃国 杭瀬川",
+  "sides": [
+    {
+      "name": "西軍",
+      "commanders": [
+        "島左近",
+        "蒲生備中",
+        "明石全登"
+      ]
+    },
+    {
+      "name": "東軍",
+      "commanders": [
+        "中村一栄",
+        "有馬豊氏"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "関ヶ原の戦いの前日、西軍は大垣城に、東軍は赤坂に集まってにらみ合っていた。",
+      "sources": [
+        {
+          "source": "gk-kuisegawa"
+        },
+        {
+          "source": "wp-kuisegawa"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "島左近らの約500人は、一隊を伏せておいて杭瀬川を渡り、中村一栄の隊を挑発した。出てきた敵を、負けたふりで引きよせ、伏兵で打ち破った。",
+      "sources": [
+        {
+          "source": "gk-kuisegawa"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "西軍の勝ち。中村家の家老の野一色頼母が討ち死にした。",
+      "sources": [
+        {
+          "source": "gk-kuisegawa"
+        },
+        {
+          "source": "wp-kuisegawa"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "その夜、西軍の主力は大垣城を出て関ヶ原へ向かった。",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gk-kuisegawa"
+    },
+    {
+      "source": "wp-kuisegawa"
+    },
+    {
+      "source": "wp-sekigahara"
+    }
+  ]
+}

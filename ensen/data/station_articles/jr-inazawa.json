@@ -1,0 +1,47 @@
+{
+  "id": "jr-inazawa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-inazawa",
+  "catchcopy": "清須より前の尾張の中心、下津城",
+  "body": [
+    {
+      "h": "尾張の守護所",
+      "p": "稲沢駅の北東にあった{{castle:orizu}}は、清須より前に、尾張の政治の中心だった城です。応永7年（1400）ごろ、守護の斯波義重が守護所を置いたといわれます。{{castle:kiyosu}}は、もとは下津城の別の城として建てられたとされます。",
+      "sources": [
+        {
+          "source": "wp-orizu-jo"
+        },
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    },
+    {
+      "h": "織田氏どうしの争いで焼ける",
+      "p": "応仁の乱のころ、守護代の織田氏は二つの家に分かれて争いました。文明8年（1476）、下津城は焼け落ちます。2年後に守護所は清須へ移り、敗れた織田敏広は岩倉城を築きました。岩倉の織田氏は、のちに浮野で信長と戦うことになります。",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        },
+        {
+          "source": "wp-orizu-jo"
+        },
+        {
+          "source": "wp-ukino"
+        }
+      ]
+    },
+    {
+      "h": "五奉行の長束正家",
+      "p": "駅の南西の長束町には、豊臣秀吉の五奉行の一人、{{warlord:natsuka-masaie}}の{{spot:natsuka-yashiki|屋敷があった}}とされます。",
+      "sources": [
+        {
+          "source": "aichi-inaba"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

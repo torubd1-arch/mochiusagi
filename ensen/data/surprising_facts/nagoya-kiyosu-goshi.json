@@ -1,0 +1,20 @@
+{
+  "id": "nagoya-kiyosu-goshi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "町ごと引っ越して、名古屋ができた",
+  "body": "尾張の中心は、もともと清須だった。慶長15年（1610）、徳川家康は名古屋城の築城に合わせて、清須の町を寺社や町名ごと名古屋へ移した。",
+  "refs": [
+    "castle:nagoya",
+    "castle:kiyosu"
+  ],
+  "sources": [
+    {
+      "source": "nagoyajo-gaiyo"
+    },
+    {
+      "source": "kiyosu-jinbutsu"
+    }
+  ],
+  "certainty": "fact"
+}

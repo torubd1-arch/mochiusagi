@@ -1,0 +1,79 @@
+{
+  "id": "jr-kiyosu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-kiyosu",
+  "catchcopy": "信長が桶狭間へ出陣し、秀吉が主役になった城",
+  "body": [
+    {
+      "h": "尾張の中心",
+      "p": "駅の南東の{{castle:kiyosu}}は、文明10年（1478）に守護所が移ってから、尾張の中心になりました。京や鎌倉へ向かう道と、伊勢へ向かう道が出会う所です。",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    },
+    {
+      "h": "信長、桶狭間へ",
+      "p": "弘治元年（1555）、{{warlord:oda-nobunaga}}は那古野城からここへ移りました。永禄3年（1560）、攻めてきた今川義元と戦うため、清須城から桶狭間へ出陣します。その後、本拠を小牧山、岐阜、安土へと移していきました。",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        },
+        {
+          "source": "kiyosu-jinbutsu"
+        },
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "h": "清須会議",
+      "p": "天正10年（1582）、本能寺の変で信長が討たれると、重臣たちがこの城に集まりました。跡継ぎは、信長の孫の三法師、のちの{{warlord:oda-hidenobu}}に決まります。話し合いを引っぱったのは{{warlord:toyotomi-hideyoshi}}で、{{warlord:shibata-katsuie}}の力は弱まりました。",
+      "sources": [
+        {
+          "source": "kiyosu-jinbutsu"
+        },
+        {
+          "source": "wp-kiyosu-kaigi"
+        }
+      ]
+    },
+    {
+      "h": "会議の筋書きには諸説",
+      "p": "信長の子の信雄と信孝が跡継ぎを争い、秀吉がそのすきに三法師を立てた、というのがよく知られた話です。一方で、三法師が継ぐことは初めから決まっていたとする研究もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kiyosu-kaigi"
+        }
+      ]
+    },
+    {
+      "h": "消えた六万人の町",
+      "p": "信長の次男の信雄は、東西1.6km、南北2.8kmもの大きな城に造り直しました。のちに{{warlord:fukushima-masanori}}らが城主になり、町は6万人でにぎわったといいます。慶長15年（1610）、{{warlord:tokugawa-ieyasu}}は{{castle:nagoya}}を築かせ、清須の町をまるごと名古屋へ移しました。「清須越」です。",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    },
+    {
+      "h": "今の清洲城",
+      "p": "今の天主閣は、平成元年（1989）に建てられたものです。もとの城は五条川の対岸にありました。古い天守の材木は、名古屋城の西北隅櫓に使われたといわれ、「清洲櫓」とも呼ばれています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        },
+        {
+          "source": "aichinow-kiyosu-jo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

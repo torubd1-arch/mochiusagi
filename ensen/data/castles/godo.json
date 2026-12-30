@@ -1,0 +1,40 @@
+{
+  "id": "godo",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "河渡城",
+  "kana": "ごうどじょう",
+  "address": "岐阜県岐阜市河渡",
+  "lat": 35.410862,
+  "lng": 136.703583,
+  "castle_type": "平城",
+  "remains_exist": "不明",
+  "notes": "位置は地区の代表点。",
+  "lords": [
+    {
+      "name": "稲葉貞通",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "wp-godo-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "長良川の渡し場のそばにあった城。『美濃明細記』によると、稲葉一鉄がもとの城主を追い、子の貞通を住まわせたという。安藤守就の子の定治が城主だったとする説もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-godo-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-godo-jo"
+    }
+  ]
+}

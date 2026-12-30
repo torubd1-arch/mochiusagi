@@ -1,0 +1,67 @@
+{
+  "id": "takekurabe",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "長比城",
+  "kana": "たけくらべじょう",
+  "address": "滋賀県米原市柏原",
+  "lat": 35.334671,
+  "lng": 136.398788,
+  "castle_type": "山城",
+  "remains_exist": "あり",
+  "remains": "土塁など",
+  "notes": "位置は大字柏原の代表点。城跡は岐阜県との境の野瀬山で、柏原駅から徒歩約70分。",
+  "lords": [
+    {
+      "name": "浅井氏",
+      "faction": "faction:azai",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "kitabiwako-takekurabe"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:oda-nobunaga",
+      "faction": "faction:oda",
+      "from": 1570,
+      "period": "元亀元年（1570）ごろ入城",
+      "sources": [
+        {
+          "source": "kitabiwako-takekurabe"
+        },
+        {
+          "source": "wp-takenaka-shigeharu"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "浅井氏が、近江と美濃の境にまたがる野瀬山に築いた城。境目を押さえる要所だった。織田信長もここに入っている。",
+      "sources": [
+        {
+          "source": "kitabiwako-takekurabe"
+        }
+      ]
+    },
+    {
+      "p": "元亀元年（1570）、竹中半兵衛が説き伏せて織田方に寝返らせたと、軍記『浅井三代記』は伝える。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-takenaka-shigeharu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kitabiwako-takekurabe"
+    },
+    {
+      "source": "wp-takenaka-shigeharu"
+    }
+  ]
+}
