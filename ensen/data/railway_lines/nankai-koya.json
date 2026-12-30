@@ -59,5 +59,11 @@
     "station:nankai-tsumori",
     "station:nankai-nishi-tengachaya"
   ],
+  "branches": [
+    {
+      "start": "station:nankai-shiomibashi",
+      "joins": "station:nankai-kishinosato-tamade"
+    }
+  ],
   "data_source": "国土数値情報（鉄道データ 2024年度）の駅。列車の運転に合わせて難波〜極楽橋の順にならべ、汐見橋〜西天下茶屋（汐見橋線）を最後に置いた"
 }

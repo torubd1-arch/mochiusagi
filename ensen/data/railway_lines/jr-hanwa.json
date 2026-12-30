@@ -48,5 +48,11 @@
     "station:jr-wakayama",
     "station:jr-higashi-hagoromo"
   ],
+  "branches": [
+    {
+      "start": "station:jr-higashi-hagoromo",
+      "joins": "station:jr-otori"
+    }
+  ],
   "data_source": "国土数値情報（鉄道データ 2024年度）の駅。天王寺〜和歌山の順にならべ、支線の東羽衣を最後に置いた"
 }

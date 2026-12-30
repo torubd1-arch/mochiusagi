@@ -37,6 +37,8 @@ export const SCHEMAS = {
     color: "string?",
     prefectures: "array",
     stations: "ref[]",
+    branches: "array?", // 支線：[{ start: 支線の最初の駅, joins: 支線の最後の駅がつながる駅 }]
+    loop: "boolean?",
     data_source: "string",
   },
   warlords: {

@@ -142,7 +142,7 @@ export function nav(ctx) {
   const r = ctx.root;
   const items = [
     ...(ctx.model.features().length ? [["features.html", "特集"]] : []),
-    ["lines.html", "路線"], ["prefectures.html", "都道府県"], ["map.html", "勢力図・地図"],
+    ["route-map.html", "路線図"], ["lines.html", "路線"], ["prefectures.html", "都道府県"], ["map.html", "勢力図・地図"],
     ["warlords.html", "武将"], ["castles.html", "城"], ["battles.html", "合戦"], ["spots.html", "史跡"],
     ["facts.html", "意外な事実"], ["sources.html", "もとの資料"],
   ];

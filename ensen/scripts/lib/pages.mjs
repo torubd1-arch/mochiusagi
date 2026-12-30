@@ -132,6 +132,12 @@ export function pageIndex(model) {
 </section>
 
 <section class="block">
+  <h2>路線図から探す</h2>
+  <p>指で動かせる路線図です。駅を押すと、その駅の戦国史へ進めます。</p>
+  <p><a class="btn" href="route-map.html">路線図をひらく</a></p>
+</section>
+
+<section class="block">
   <h2>路線から探す</h2>
   <div class="line-cards">${lines.map((l) => `<a class="line-card" href="line/${esc(l.id)}.html" style="--lc:${esc(l.color || "#9b2226")}"><span class="co">${esc(l.company)}</span><span class="nm">${esc(l.name)}</span><span class="ct">${l.stations.length}駅</span></a>`).join("")}</div>
   <p class="more"><a href="lines.html">すべての路線</a></p>
@@ -145,7 +151,7 @@ export function pageIndex(model) {
 </section>
 <section class="block">
   <h2>地図から探す・勢力図</h2>
-  <p>現代の駅と城・史跡を地図で見ながら、年代ごとの勢力を切り替えられます。</p>
+  <p>年を動かすと、城の色（城主の勢力）が変わる地図です。</p>
   <p><a class="btn" href="map.html">戦国勢力図をひらく</a></p>
 </section>
 </div>
@@ -210,11 +216,36 @@ export function pageLines(model) {
   const lines = model.list("railway_lines");
   const companies = [...new Set(lines.map((l) => l.company))];
   const body = `<h1>鉄道会社・路線から探す</h1>
+<p><a class="rm-link" href="route-map.html">路線図から探す</a></p>
 ${companies.map((c) => `<section class="block"><h2>${esc(c)}</h2><div class="line-cards">${lines.filter((l) => l.company === c).map((l) => {
     const r = l.stations.filter((s) => model.stationResearched(s)).length;
     return `<a class="line-card" href="line/${esc(l.id)}.html" style="--lc:${esc(l.color || "#9b2226")}"><span class="nm">${esc(l.name)}</span><span class="ct">${l.stations.length}駅・収録済み${r}駅</span></a>`;
   }).join("")}</div></section>`).join("")}`;
   return { path: "lines.html", html: layout(ctx, { path: "lines.html", title: "路線一覧", description: clip(`沿線の戦国時代の歴史を路線から探せます。${model.list("railway_lines").map((l) => l.name).join("・")}など。`), body, breadcrumbs: [[null, "路線"]] }) };
+}
+
+// 路線図から探す（図は assets/js/route-map.js が描く。動かないときも下の一覧から進める）
+export function pageRouteMap(model) {
+  const ctx = makeCtx(model, 0);
+  const lines = model.list("railway_lines");
+  const companies = [...new Set(lines.map((l) => l.company))];
+  const stations = model.list("stations");
+  const prefs = (model.db.meta.prefectures || []).map((p) => p.name).filter((n) => stations.some((s) => s.prefecture === n));
+  const area = (v, t) => `<button type="button" data-area="${esc(v)}">${esc(t)}</button>`;
+  const body = `<h1>路線図から探す</h1>
+<p class="lead">指で動かし、広げられます。駅を押すと、戦国史へ進めます。</p>
+<div class="rm-tools">
+  <form id="rm-form" class="rm-search" role="search"><input type="search" id="rm-q" placeholder="駅名" aria-label="駅名で路線図を動かす" autocomplete="off"><button type="submit">さがす</button><ul id="rm-list"></ul></form>
+  <select id="rm-line" aria-label="路線をえらぶ"><option value="">すべての路線</option>${companies.map((c) => `<optgroup label="${esc(c)}">${lines.filter((l) => l.company === c).map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join("")}</optgroup>`).join("")}</select>
+</div>
+<div class="rm-areas" role="group" aria-label="地域へ動かす">${area("", "全体")}${lines.some((l) => l.loop) ? area("loop", "大阪の中心") : ""}${prefs.map((p) => area(p, p)).join("")}</div>
+<div id="route-map" class="map-box rm-box" data-src="data/route-map.json"><canvas tabindex="0" role="img" aria-label="路線図。矢印キーで動かし、+ と - で大きさを変えます"></canvas><p class="map-fallback">路線図を読み込んでいます…</p>
+  <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
+  <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div>
+<p class="rm-legend"><span class="d1"></span>記事のある駅　<span class="d0"></span>まだ記事のない駅</p>
+<p class="note">駅の位置をもとにした図です。駅と駅の間はまっすぐな線で結んでいて、実際の線路の形とはちがいます。</p>
+<details class="rm-all"><summary>路線の一覧（${lines.length}路線）</summary><ul class="list">${lines.map((l) => `<li>${ctx.link("line:" + l.id, l.company + " " + l.name)}</li>`).join("")}</ul></details>`;
+  return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], scripts: ["assets/js/route-map.js"] }) };
 }
 
 export function pagesLine(model) {
@@ -236,6 +267,7 @@ export function pagesLine(model) {
     }).join("");
     const body = `<h1 class="line-title" style="--lc:${esc(line.color || "#9b2226")}"><span class="co">${esc(line.company)}</span>${esc(line.name)}</h1>
 <p class="lead">駅の順にたどりながら、沿線の戦国史を探索できます。「未調査」の駅は、出典を確認した歴史情報がまだない駅です（架空の歴史は載せません）。</p>
+<p><a class="rm-link" href="../route-map.html?line=${esc(line.id)}">この路線を路線図で見る</a></p>
 <ol class="route" style="--lc:${esc(line.color || "#9b2226")}">${rows}</ol>
 <p class="note">駅の並び：${esc(line.data_source)}</p>`;
     return { path: `line/${line.id}.html`, html: layout(ctx, { path: `line/${line.id}.html`, title: `${line.company} ${line.name}沿線の戦国史`, description: clip(`${line.company} ${line.name}（${line.stations.length}駅）の沿線に残る戦国時代の歴史。${line.stations.map((x) => model.get(x)).filter((x) => x && model.stationResearched("station:" + x.id)).map((x) => x.name).join("・")}など、駅ごとに城跡・合戦・武将を紹介します。`), body, breadcrumbs: [[ctx.root + "lines.html", "路線"], [null, line.name]] }) };
@@ -642,22 +674,22 @@ ${ctx.sourcesSection()}`;
 export function pageMap(model) {
   const ctx = makeCtx(model, 0);
   const years = model.db.meta.map_years || [1467, 1500, 1550, 1560, 1570, 1580, 1590, 1600, 1615];
+  const box = (id, text) => `<label><input type="checkbox" id="${id}"> ${text}</label>`;
   const body = `<h1>戦国時代の勢力図</h1>
-<p class="lead">現代の地図に、駅・城・史跡と、年代ごとの勢力を重ねて表示します。境界は出典のある範囲だけを描き、推定は点線、不明な所は塗りません。</p>
-<div class="year-switch" role="group" aria-label="年代">${years.map((y, i) => `<button type="button" data-year="${y}"${i === 0 ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${y}年</button>`).join("")}</div>
-<div class="map-layers" role="group" aria-label="表示">
-  <label><input type="checkbox" data-layer="station" checked> 駅</label>
-  <label><input type="checkbox" data-layer="castle" checked> 城</label>
-  <label><input type="checkbox" data-layer="spot" checked> 史跡</label>
-  <label><input type="checkbox" data-layer="territory" checked> 勢力範囲</label>
+<p class="lead">年を動かすと、城の色（城主の勢力）が変わります。城を押すと、城主が分かります。</p>
+<div class="map-years">
+  <div class="map-year-row"><button type="button" data-step="-1" aria-label="1年前">◀</button><output id="map-year-text" for="map-year">　</output><button type="button" data-step="1" aria-label="1年後">▶</button><input type="range" id="map-year" min="${Math.min(...years)}" max="${Math.max(...years)}" step="1" aria-label="年"></div>
 </div>
-<div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div>
+<div id="map-factions" class="map-factions" role="group" aria-label="勢力でしぼる"></div>
+<div class="map-stage"><div id="big-map" class="map-box big" data-src="data/map.json"><p class="map-fallback">地図を読み込んでいます…</p></div><div id="map-panel" class="rm-panel" aria-live="polite"></div></div>
 <p class="map-credit">地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（国土地理院）</p>
-<div id="year-info" class="year-info" aria-live="polite"></div>
+<div class="map-layers" role="group" aria-label="地図に足すもの">${box("map-unknown", "城主を確かめられていない城")}${box("map-stations", "駅")}${box("map-spots", "史跡")}</div>
+<section class="block"><h2>このころのできごと</h2><div id="map-events"></div></section>
 <section class="block"><h2>表示のきまり</h2><ul class="legend-rules">
-<li><span class="sw solid"></span>出典のある勢力範囲</li><li><span class="sw dashed"></span>推定の範囲（点線・うすい色）</li><li><span class="sw hatched"></span>勢力が争っていた範囲</li>
-<li>城の色：その年の城主の勢力（調査済みのものだけ）。灰色は不明</li>
-<li>市町村の境界を戦国時代の境界としては使いません</li></ul></section>`;
+<li>色のついた丸は、その年の城主を資料で確かめた城です。丸の字は、勢力の名前の1文字目です。</li>
+<li>城主の勢力がはっきりしない城は「他」と表示します。</li>
+<li>色のない場所は、だれもいなかったのではなく、まだ確かめられていない場所です。</li>
+<li>城の位置には、地区の代表点を使ったものがあります。</li></ul></section>`;
   return { path: "map.html", html: layout(ctx, { path: "map.html", title: "戦国時代の勢力図", description: "1467年から1615年まで、年代を切り替えて城主の勢力を見られる地図。駅・城・史跡の場所も表示します。", body, breadcrumbs: [[null, "勢力図"]], scripts: ["assets/js/leaflet-loader.js", "assets/js/map.js"], bodyClass: "map-page" }) };
 }
 
