@@ -1,0 +1,27 @@
+{
+  "id": "horikawa-amidaji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "阿弥陀寺跡（新旭）",
+  "kana": "あみだいじあと",
+  "kind": "その他",
+  "address": "滋賀県高島市新旭町旭（堀川）",
+  "lat": 35.364021,
+  "lng": 136.039383,
+  "background": [
+    {
+      "p": "{{warlord:oda-nobunaga}}を鉄砲で撃った杉谷善住坊が、かくれていたとされる寺。天正元年（1573）9月、{{warlord:isono-kazumasa}}に捕らえられた。",
+      "sources": [
+        {
+          "source": "takashima-kanko-amidaji"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takashima-kanko-amidaji"
+    }
+  ],
+  "notes": "座標は新旭町旭の代表点。"
+}

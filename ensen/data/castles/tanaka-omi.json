@@ -11,7 +11,8 @@
   "aliases": [
     "上寺城"
   ],
-  "remains_exist": "不明",
+  "remains": "堀切・土塁・武者隠し",
+  "remains_exist": "あり",
   "lords": [
     {
       "name": "田中氏",
@@ -19,6 +20,9 @@
       "sources": [
         {
           "source": "shiga-100jo-map"
+        },
+        {
+          "source": "takashima-kanko-tanaka"
         }
       ]
     }
@@ -36,18 +40,44 @@
       ]
     },
     {
-      "p": "3年後の元亀4年（1573）には、その信長に攻められた。{{warlord:akechi-mitsuhide}}が立てこもったこともある。",
+      "p": "3年後の元亀4年（1573）には、その信長に攻め落とされ、{{warlord:akechi-mitsuhide}}の支配を受けた。",
       "sources": [
         {
           "source": "bunka-shimizuyama"
         },
         {
+          "source": "takashima-kanko-tanaka"
+        }
+      ]
+    },
+    {
+      "p": "『米田文書』には、永禄9年（1566）に若いころの光秀が立てこもったとある。ただし諸説ある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "takashima-kanko-10days"
+        },
+        {
           "source": "shiga-100jo-map"
+        }
+      ]
+    },
+    {
+      "p": "主郭と推定される場所は標高220mで、ふもととの高さの差は約60m。堀切や土塁が残る。",
+      "sources": [
+        {
+          "source": "takashima-kanko-tanaka"
         }
       ]
     }
   ],
   "sources": [
+    {
+      "source": "takashima-kanko-tanaka"
+    },
+    {
+      "source": "takashima-kanko-10days"
+    },
     {
       "source": "shiga-100jo-map"
     },

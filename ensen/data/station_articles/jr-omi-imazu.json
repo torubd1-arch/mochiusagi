@@ -3,8 +3,39 @@
   "status": "review",
   "updated": "2026-12-30",
   "station": "station:jr-omi-imazu",
-  "catchcopy": "右は京、左は巡礼道。信長の分かれ道",
+  "catchcopy": "秀吉が荷物を集めた港と、信長の分かれ道",
   "body": [
+    {
+      "h": "秀吉が大事にした港",
+      "p": "今津は、北陸への道と湖の船、それに若狭への「九里半街道」が出会う港町です。{{warlord:toyotomi-hideyoshi}}は、若狭の小浜から近江へ送る荷物を、必ず今津で船に積むように命じました。",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        }
+      ]
+    },
+    {
+      "h": "戦いの前の祈り",
+      "p": "天正11年（1583）、賤ヶ岳の戦いへ向かう秀吉は、今津の{{spot:imazu-sumiyoshi|住吉神社}}で、湖を無事に渡れるよう祈ったと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        }
+      ]
+    },
+    {
+      "h": "前田家の宿になる",
+      "p": "文禄4年（1595）、秀吉は今津を前田利家に与えました。北陸から京へ行き来するときの、宿にするためです。今津は幕末まで加賀藩の領地でした。",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        },
+        {
+          "source": "takashima-kanko-daikansho"
+        }
+      ]
+    },
     {
       "h": "若狭へ抜ける道",
       "p": "今津の西の山あいに、保坂という集落があります。琵琶湖から若狭へ抜ける「九里半越え」の大事な場所で、朽木を通って京へ向かう道がここで分かれます。いまも{{spot:hozaka|道しるべの石}}が立っています。",

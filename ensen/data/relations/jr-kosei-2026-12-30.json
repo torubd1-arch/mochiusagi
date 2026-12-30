@@ -39,6 +39,16 @@
       "type": "nearby"
     },
     {
+      "from": "station:jr-shin-asahi",
+      "to": "spot:horikawa-amidaji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-omi-imazu",
+      "to": "spot:imazu-sumiyoshi",
+      "type": "nearby"
+    },
+    {
       "from": "station:jr-omi-imazu",
       "to": "spot:hozaka",
       "type": "nearby"
@@ -67,6 +77,29 @@
       "from": "station:jr-otsukyo",
       "to": "castle:usayama",
       "type": "nearby"
+    },
+    {
+      "from": "warlord:isono-kazumasa",
+      "to": "spot:horikawa-amidaji",
+      "type": "other",
+      "note": "天正元年（1573）9月に杉谷善住坊を捕らえた",
+      "sources": [
+        {
+          "source": "takashima-kanko-amidaji"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "spot:imazu-sumiyoshi",
+      "type": "other",
+      "note": "賤ヶ岳の戦いの前に祈ったと伝えられる",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takashima-kanko-imazu"
+        }
+      ]
     },
     {
       "from": "warlord:oda-nobuzumi",

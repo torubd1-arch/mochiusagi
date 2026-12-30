@@ -21,8 +21,11 @@
       ]
     },
     {
-      "p": "{{warlord:isono-kazumasa}}のあとをうけて高島郡を任され、天正6年（1578）に{{castle:omizo}}を築いた。",
+      "p": "{{warlord:isono-kazumasa}}のあとをうけて高島郡を任され、新庄城（新旭）から移って、天正6年（1578）に{{castle:omizo}}を築いた。",
       "sources": [
+        {
+          "source": "takashima-omizo"
+        },
         {
           "source": "shiga-guide2"
         },
