@@ -1,7 +1,7 @@
 {
   "id": "domyoji-tenmangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "道明寺天満宮",
   "kana": "どうみょうじてんまんぐう",
   "kind": "神社",
@@ -13,6 +13,9 @@
       "p": "天正3年（1575）、織田信長が高屋城の三好康長を攻めた戦いで、社殿や五重塔が焼けた。その年のうちに信長から寄進を受けた。",
       "sources": [
         {
+          "source": "kansai-u-domyoji"
+        },
+        {
           "source": "wp-domyoji-tenmangu"
         }
       ]
@@ -21,6 +24,9 @@
       "p": "豊臣秀吉からも天正11年（1583）と文禄3年（1594）に寄進を受けた。",
       "sources": [
         {
+          "source": "kansai-u-domyoji"
+        },
+        {
           "source": "wp-domyoji-tenmangu"
         }
       ]
@@ -28,10 +34,13 @@
   ],
   "visible_now": "社殿・梅園",
   "visitable": true,
-  "notes": "Wikipedia のみ。",
+  "notes": "天正3年に焼けたことと信長・秀吉の文書は、関西大学の図録で確かめた。元亀3年に焼けたとする記録もある。",
   "sources": [
     {
       "source": "wp-domyoji-tenmangu"
+    },
+    {
+      "source": "kansai-u-domyoji"
     }
   ]
 }

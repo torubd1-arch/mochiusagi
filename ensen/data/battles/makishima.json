@@ -40,6 +40,12 @@
       "p": "信長は、琵琶湖に造らせておいた大きな船で湖を渡り、すばやく京に入った。二条御所を開城させ、17日には宇治の五ヶ庄に陣を置く。",
       "sources": [
         {
+          "source": "takatsuki-genki4"
+        },
+        {
+          "source": "ocu-makishima"
+        },
+        {
           "source": "wp-makishima-battle"
         }
       ]
@@ -93,6 +99,12 @@
     },
     {
       "source": "shijonawate-momoyama"
+    },
+    {
+      "source": "takatsuki-genki4"
+    },
+    {
+      "source": "ocu-makishima"
     }
   ]
 }

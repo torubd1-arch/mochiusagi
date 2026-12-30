@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-takadashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-takadashi",
   "catchcopy": "4年囲まれ続けた高田城",
   "body": [
@@ -21,6 +21,9 @@
       "h": "4年の包囲",
       "p": "高田氏は、大和をめぐる争いで{{warlord:matsunaga-hisahide}}の側につきました。そのため{{warlord:tsutsui-junkei}}に味方する布施氏に攻められ、永禄8年（1565）ごろから4年にわたって城を囲まれます。",
       "sources": [
+        {
+          "source": "narakosen-tsutsui"
+        },
         {
           "source": "wp-takada-jo-yamato"
         }

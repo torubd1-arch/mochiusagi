@@ -1,12 +1,12 @@
 {
   "id": "tsutsui-1565",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1565,
   "date_text": "永禄8年（1565）11月18日",
-  "title": "筒井城が松永久秀に落とされる",
-  "description": "{{warlord:tsutsui-junkei}}は{{castle:tsutsui}}を追われ、{{castle:fuse-yamato}}に逃れた。",
-  "certainty": "fact",
+  "title": "筒井順慶が布施城へ入る",
+  "description": "{{warlord:tsutsui-junkei}}が{{castle:fuse-yamato}}に入った。松永久秀に{{castle:tsutsui}}を落とされて逃れたとされてきたが、城は永禄2年（1559）から松永方にあり、取り返す足場として入ったとみる研究もある。",
+  "certainty": "theory",
   "refs": [
     "warlord:tsutsui-junkei",
     "warlord:matsunaga-hisahide",
@@ -14,6 +14,9 @@
     "castle:fuse-yamato"
   ],
   "sources": [
+    {
+      "source": "narakosen-tsutsui"
+    },
     {
       "source": "wp-tsutsui-junkei"
     },

@@ -1,7 +1,7 @@
 {
   "id": "jr-kyobashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kyobashi",
   "catchcopy": "大坂城の北、秀吉が本願寺を呼んだ川べり",
   "body": [
@@ -18,6 +18,9 @@
       "h": "城のそばの本願寺",
       "p": "2年後、秀吉は城の北の対岸の天満に、本願寺を呼びもどします。{{spot:tenma-honganji}}は、駅の西の造幣局のあたりです。6年後には京都へ移され、いまの西本願寺になりました。",
       "sources": [
+        {
+          "source": "aij-tenma-honganji"
+        },
         {
           "source": "wp-tenma-honganji"
         }

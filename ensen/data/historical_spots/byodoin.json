@@ -1,7 +1,7 @@
 {
   "id": "byodoin",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "平等院",
   "kana": "びょうどういん",
   "kind": "寺院",
@@ -27,6 +27,12 @@
       "p": "元亀4年（1573）の槇島城の戦いでは、織田軍の一手がこの寺のあたりから宇治川を渡った。",
       "sources": [
         {
+          "source": "takatsuki-genki4"
+        },
+        {
+          "source": "ocu-makishima"
+        },
+        {
           "source": "wp-makishima-battle"
         }
       ]
@@ -46,6 +52,12 @@
     },
     {
       "source": "wp-makishima-battle"
+    },
+    {
+      "source": "takatsuki-genki4"
+    },
+    {
+      "source": "ocu-makishima"
     }
   ]
 }

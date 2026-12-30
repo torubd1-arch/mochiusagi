@@ -1,7 +1,7 @@
 {
   "id": "jr-nishi-akashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-nishi-akashi",
   "catchcopy": "三好長慶の大軍に囲まれた枝吉城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "2つの街道を押さえる城",
       "p": "西明石駅の東、明石川に近い台地に{{castle:edayoshi}}がありました。明石郡に勢力を持つ明石氏の城で、山陽道と、明石と三木を結ぶ街道が交わる要所でした。",
       "sources": [
+        {
+          "source": "kobe-nishi-chusei"
+        },
         {
           "source": "wp-edayoshi-jo"
         }

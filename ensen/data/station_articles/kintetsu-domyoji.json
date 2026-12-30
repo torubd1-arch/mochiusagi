@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-domyoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-domyoji",
   "catchcopy": "後藤又兵衛と薄田兼相、最後の戦場",
   "body": [
@@ -48,6 +48,9 @@
       "h": "40年前の戦火",
       "p": "駅の近くの{{spot:domyoji-tenmangu}}は、その40年前にも戦火にあっています。天正3年（1575）、信長が{{castle:takaya}}を攻めたときに社殿や五重塔が焼けました。",
       "sources": [
+        {
+          "source": "kansai-u-domyoji"
+        },
         {
           "source": "wp-domyoji-tenmangu"
         }

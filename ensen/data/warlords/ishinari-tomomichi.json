@@ -1,7 +1,7 @@
 {
   "id": "ishinari-tomomichi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "石成友通",
   "kana": "いわなりともみち",
   "aliases": [
@@ -15,6 +15,9 @@
     {
       "p": "三好三人衆の一人。天正元年（1573）、織田信長と対立した将軍足利義昭に応じて淀古城に立てこもり、羽柴秀吉・細川藤孝らに攻められて討ち死にした。",
       "sources": [
+        {
+          "source": "takatsuki-genki4"
+        },
         {
           "source": "wp-ishinari-tomomichi"
         },
@@ -30,6 +33,9 @@
     },
     {
       "source": "wp-yodo-kojo"
+    },
+    {
+      "source": "takatsuki-genki4"
     }
   ]
 }

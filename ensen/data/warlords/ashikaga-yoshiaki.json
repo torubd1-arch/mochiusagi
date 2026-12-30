@@ -17,6 +17,9 @@
       "p": "室町幕府の第15代将軍。兄の義輝が討たれたあと、織田信長の力を借りて永禄11年（1568）に京へ入り、将軍になった。",
       "sources": [
         {
+          "source": "takatsuki-eiroku11"
+        },
+        {
           "source": "wp-ashikaga-yoshiaki"
         },
         {
@@ -67,6 +70,9 @@
     },
     {
       "source": "nantan-sengoku-map"
+    },
+    {
+      "source": "takatsuki-eiroku11"
     }
   ]
 }

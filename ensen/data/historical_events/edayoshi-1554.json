@@ -1,7 +1,7 @@
 {
   "id": "edayoshi-1554",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1554,
   "date_text": "天文23年（1554）11月",
   "title": "三好長慶が枝吉城を攻める",
@@ -12,6 +12,9 @@
     "castle:edayoshi"
   ],
   "sources": [
+    {
+      "source": "kobe-nishi-chusei"
+    },
     {
       "source": "wp-edayoshi-jo"
     }

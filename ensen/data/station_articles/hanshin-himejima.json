@@ -1,7 +1,7 @@
 {
   "id": "hanshin-himejima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-himejima",
   "catchcopy": "本願寺の支城から、信長の城へ",
   "body": [
@@ -9,6 +9,9 @@
       "h": "本願寺の支城",
       "p": "駅の北西約1.2kmに{{castle:owada}}がありました。{{battle:ishiyama-kassen}}で、大坂の本願寺が支城として築いた砦です。",
       "sources": [
+        {
+          "source": "osaka-yodogawa-eguchi"
+        },
         {
           "source": "wp-owada-jo"
         }

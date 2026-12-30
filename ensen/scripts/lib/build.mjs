@@ -95,7 +95,7 @@ export function buildSite({ root, dataDir, outDir, preview = false, cloudflare =
     ...P.pagesStation(model), P.pageWarlords(model), ...P.pagesWarlord(model), P.pageCastles(model), ...P.pagesCastle(model),
     P.pageBattles(model), ...P.pagesBattle(model), P.pageSpots(model), ...P.pagesSpot(model), P.pageFacts(model),
     ...P.pageFeatures(model), ...P.pagesFeature(model),
-    P.pageMap(model), P.pageSearch(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
+    P.pageMap(model), P.pageSearch(model), P.pageSources(model), P.pageAbout(model), P.pagePrivacy(model), P.page404(model),
   ];
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });

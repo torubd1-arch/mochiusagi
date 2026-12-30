@@ -10,6 +10,9 @@
       "p": "駅の北に{{spot:horyuji}}があります。戦国時代も大きな戦火をまぬがれ、天正2年（1574）には{{warlord:oda-nobunaga}}から、兵が泊まったり木を切ったりすることを禁じる文書を受けました。",
       "sources": [
         {
+          "source": "todai-horyuji"
+        },
+        {
           "source": "wp-horyuji"
         }
       ]

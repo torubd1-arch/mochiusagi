@@ -1,7 +1,7 @@
 {
   "id": "jr-obaku",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-obaku",
   "catchcopy": "信長が将軍の城を見下ろした高台",
   "body": [
@@ -32,6 +32,12 @@
       "h": "「自分が先に渡る」",
       "p": "川の水は多く、渡るのは大変でした。信長は「引き延ばすなら自分が先に渡る」と家臣をせき立てます。翌18日の朝、軍勢は二手に分かれて川を渡り、城を囲みました（{{battle:makishima}}）。",
       "sources": [
+        {
+          "source": "takatsuki-genki4"
+        },
+        {
+          "source": "ocu-makishima"
+        },
         {
           "source": "wp-makishima-battle"
         }

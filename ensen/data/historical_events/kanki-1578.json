@@ -1,7 +1,7 @@
 {
   "id": "kanki-1578",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1578,
   "date_text": "天正6年（1578）7月",
   "title": "神吉城が落ちる",
@@ -12,6 +12,9 @@
     "battle:miki-kassen"
   ],
   "sources": [
+    {
+      "source": "kakogawa-jorakuji"
+    },
     {
       "source": "wp-kanki-jo"
     }

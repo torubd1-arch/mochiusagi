@@ -1,7 +1,7 @@
 {
   "id": "edayoshi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "枝吉城",
   "kana": "えだよしじょう",
   "address": "兵庫県神戸市西区枝吉4丁目付近",
@@ -28,6 +28,9 @@
       "p": "播磨の国人・明石氏の城。南を山陽道、すぐそばを明石と三木を結ぶ街道が通る要所にあった。",
       "sources": [
         {
+          "source": "kobe-nishi-chusei"
+        },
+        {
           "source": "wp-edayoshi-jo"
         }
       ]
@@ -35,6 +38,9 @@
     {
       "p": "天文8年（1539）、明石に上陸した赤松晴政と細川持隆の軍に囲まれ、城主の明石正風は戦わずに和睦した。天文23年（1554）からは三好長慶の軍に攻められ、翌年1月に和睦した。",
       "sources": [
+        {
+          "source": "kobe-nishi-chusei"
+        },
         {
           "source": "wp-edayoshi-jo"
         }
@@ -53,13 +59,16 @@
       ]
     }
   ],
-  "notes": "神戸市西区の公式ページは旧URLのため確認できなかった。",
+  "notes": "明石氏の城だったことと、天文23年に三好長慶が攻めたことは、神戸市西区の資料で確かめた。西区の資料は「攻略した」とし、翌年の和睦には触れない。和睦と天文8年の戦い、街道の要所という点の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-edayoshi-jo"
     },
     {
       "source": "akashi-funage"
+    },
+    {
+      "source": "kobe-nishi-chusei"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "hanshin-chibune",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-chibune",
   "catchcopy": "父と祖父をあざむいて織田方に残った城主",
   "body": [
@@ -9,6 +9,9 @@
       "h": "本願寺の砦から、荒木村重の城へ",
       "p": "千船駅の南に広がる大和田には、{{castle:owada}}がありました。石山合戦のころ、大坂の本願寺がここに砦を築きます。天正3年（1575）、信長方の{{warlord:araki-murashige}}が本願寺軍を破り、大和田の砦を落としました。",
       "sources": [
+        {
+          "source": "osaka-yodogawa-eguchi"
+        },
         {
           "source": "wp-owada-jo"
         }
@@ -36,6 +39,12 @@
       "h": "いまの大和田",
       "p": "城の跡は残っておらず、正確な場所も分かっていません。大和田小学校の校庭に石碑が立っています。",
       "sources": [
+        {
+          "source": "osaka-yodogawa-eguchi"
+        },
+        {
+          "source": "nishiyodogawa-map"
+        },
         {
           "source": "wp-owada-jo"
         }

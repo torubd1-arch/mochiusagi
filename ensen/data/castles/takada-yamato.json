@@ -1,7 +1,7 @@
 {
   "id": "takada-yamato",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "高田城",
   "kana": "たかだじょう",
   "address": "奈良県大和高田市旭北町",
@@ -44,6 +44,9 @@
       "p": "永禄年間には松永久秀方につき、筒井方の布施氏に4年にわたって囲まれた。",
       "sources": [
         {
+          "source": "narakosen-tsutsui"
+        },
+        {
           "source": "wp-takada-jo-yamato"
         }
       ]
@@ -66,6 +69,9 @@
     },
     {
       "source": "wp-takada-jo-yamato"
+    },
+    {
+      "source": "narakosen-tsutsui"
     }
   ]
 }
