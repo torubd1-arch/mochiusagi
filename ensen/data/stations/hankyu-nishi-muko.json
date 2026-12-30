@@ -1,7 +1,7 @@
 {
   "id": "hankyu-nishi-muko",
-  "status": "unresearched",
-  "updated": "2026-12-28",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "西向日",
   "kana": "にしむこう",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.93994,
   "lng": 135.70272,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "山城国"
+  "old_province": "山城国",
+  "catchcopy": "国人たちが集まった「国の寄合」の神社"
 }

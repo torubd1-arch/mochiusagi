@@ -1,0 +1,38 @@
+{
+  "status": "published",
+  "updated": "2026-12-30",
+  "id": "gantokuji-kadoma",
+  "name": "願得寺",
+  "kana": "がんとくじ",
+  "kind": "寺院",
+  "address": "大阪府門真市御堂町7-16",
+  "lat": 34.7432,
+  "lng": 135.59721,
+  "background": [
+    {
+      "p": "永禄年間（1558〜1570）に、本願寺8世・蓮如の子の実悟が開いた真宗大谷派の寺。",
+      "sources": [
+        {
+          "source": "kadoma-meisho"
+        }
+      ]
+    },
+    {
+      "p": "実悟は若いころ加賀の願得寺の住職だったが、一向一揆の内輪もめ（享禄4年・1531）で寺を焼かれ、教団を追われた。許されたのは約20年後だった。",
+      "sources": [
+        {
+          "source": "wp-jitsugo"
+        }
+      ]
+    }
+  ],
+  "visible_now": "17世紀の本堂・鐘楼・山門（大阪府指定文化財）、玄関・書院・太鼓楼など（国の登録文化財）",
+  "sources": [
+    {
+      "source": "kadoma-meisho"
+    },
+    {
+      "source": "wp-jitsugo"
+    }
+  ]
+}

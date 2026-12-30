@@ -1,0 +1,29 @@
+{
+  "id": "jr-shioya",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-shioya",
+  "catchcopy": "秀吉が引き直した、摂津と播磨の国境",
+  "body": [
+    {
+      "h": "川ぞいの境目",
+      "p": "塩屋は、摂津国と播磨国が接する所です。天下を統一した{{warlord:toyotomi-hideyoshi}}は、塩屋川ぞいの多井畑村と下畑村の間などを、あらためて二つの国の境と定めました。",
+      "sources": [
+        {
+          "source": "kobe-nishi-kinsei"
+        }
+      ]
+    },
+    {
+      "h": "境目の西、右近の領地",
+      "p": "国境の西の明石には、天正13年（1585）にキリシタン大名の{{warlord:takayama-ukon}}が{{castle:funage}}の城主として入りました。しかし2年後、明石は秀吉の直轄領になります。",
+      "sources": [
+        {
+          "source": "kobe-nishi-kinsei"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

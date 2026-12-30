@@ -1,7 +1,7 @@
 {
   "id": "sanyo-shirahamanomiya",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "白浜の宮",
   "kana": "しらはまのみや",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.786855,
   "lng": 134.70714,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "播磨国"
+  "old_province": "播磨国",
+  "catchcopy": "官兵衛が救った「けんか祭り」の神社"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "ohmi-toriimoto",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:ohmi-toriimoto",
+  "catchcopy": "石田三成の家臣たちが住んだ谷",
+  "body": [
+    {
+      "h": "佐和山城の正面",
+      "p": "{{castle:sawayama}}というと彦根駅を思いうかべますが、城の正面は反対側、鳥居本の側でした。中山道に面した大手の土塁が、いまも山のふもとに残っています。",
+      "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        }
+      ]
+    },
+    {
+      "h": "掘り出された侍屋敷",
+      "p": "平成21年（2009）、近江鉄道の線路の近くの谷で発掘が行われました。見つかったのは、堀で20〜30mごとに区切られた屋敷の跡。{{warlord:ishida-mitsunari}}が城主だったころの、家臣の屋敷とみられています。",
+      "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        }
+      ]
+    },
+    {
+      "h": "三成の時代の暮らし",
+      "p": "漆のおわん、下駄、天目茶碗、鉄砲の玉。桐の花の形をした銅の金具も出ました。絵図にだけ描かれていた「侍屋敷」が、本当にあったことが分かったのです。",
+      "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        }
+      ]
+    },
+    {
+      "h": "石垣はどこへ",
+      "p": "城の石のほとんどは、{{castle:hikone}}を築くときに持ち去られました。",
+      "sources": [
+        {
+          "source": "shiga-bunkazai-sawayama-2009"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

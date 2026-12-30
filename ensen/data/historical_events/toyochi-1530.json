@@ -1,0 +1,22 @@
+{
+  "status": "published",
+  "updated": "2026-12-30",
+  "id": "toyochi-1530",
+  "year": 1530,
+  "date_text": "享禄3年（1530）",
+  "title": "依藤氏の城が大軍に攻められる",
+  "description": "依藤氏が、別所村治と{{warlord:yanagimoto-kataharu}}の大軍を退けた。攻められた城は{{castle:toyochi}}とも、近くの小沢城ともいわれる。",
+  "certainty": "theory",
+  "refs": [
+    "castle:toyochi",
+    "warlord:yanagimoto-kataharu"
+  ],
+  "sources": [
+    {
+      "source": "ono-toyochi"
+    },
+    {
+      "source": "wp-toyochi-jo"
+    }
+  ]
+}

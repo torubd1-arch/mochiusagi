@@ -1,0 +1,34 @@
+{
+  "status": "published",
+  "updated": "2026-12-30",
+  "id": "takatora-koen",
+  "name": "高虎公園",
+  "kana": "たかとらこうえん",
+  "kind": "その他",
+  "address": "滋賀県犬上郡甲良町在士808",
+  "lat": 35.20721,
+  "lng": 136.2605,
+  "background": [
+    {
+      "p": "藤堂高虎は、近江国犬上郡藤堂村（いまの甲良町）の出身。公園に高虎の像がある。",
+      "sources": [
+        {
+          "source": "shiga-takatora"
+        },
+        {
+          "source": "koura-takatora"
+        }
+      ]
+    }
+  ],
+  "visible_now": "藤堂高虎像",
+  "notes": "座標は住所から求めた地区の代表点。",
+  "sources": [
+    {
+      "source": "shiga-takatora"
+    },
+    {
+      "source": "koura-takatora"
+    }
+  ]
+}

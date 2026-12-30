@@ -1,0 +1,50 @@
+{
+  "id": "mikage-hirano",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "平野城（御影城）",
+  "kana": "ひらのじょう（みかげじょう）",
+  "address": "兵庫県神戸市東灘区御影",
+  "lat": 34.72457,
+  "lng": 135.251875,
+  "castle_type": "不明",
+  "current_state": "阪急御影駅の北側の広場に「御影城趾」の碑がある。「城之前」「大手筋」などの地名が残る。",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "平野忠勝",
+      "period": "南北朝時代",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は碑のある阪急御影駅の位置。",
+  "role": [
+    {
+      "p": "赤松円心の家臣だった平野忠勝の城とされる。忠勝は観応の戦い（1351年ごろ）に敗れたあと、御影にもどって農業をしたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    },
+    {
+      "p": "西は石屋川、東はがけと湿地に守られていたと考えられるが、くわしい記録は残っていない。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "higashinada-sanpo-chusei"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "higashinada-sanpo-chusei"
+    }
+  ]
+}

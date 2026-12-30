@@ -1,0 +1,47 @@
+{
+  "id": "ohmi-echigawa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:ohmi-echigawa",
+  "catchcopy": "安土山を信長にゆずった目賀田氏",
+  "body": [
+    {
+      "h": "山の上の先住者",
+      "p": "{{castle:azuchi}}が建つ前、安土山には目賀田氏の屋敷がありました。近江守護・六角氏に仕えた重臣です。",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        },
+        {
+          "source": "aisho-koho-202410"
+        }
+      ]
+    },
+    {
+      "h": "引っ越し先は愛知川のそば",
+      "p": "{{warlord:oda-nobunaga}}に立ちのきを求められ、目賀田氏は自分の領地だった目加田へ移ります。駅の北東約2.5kmの{{castle:megata}}です。代わりに愛知川などの村を与えられたともいわれます。",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        },
+        {
+          "source": "aisho-koho-202410"
+        },
+        {
+          "source": "wp-megata-shi"
+        }
+      ]
+    },
+    {
+      "h": "光秀に味方して",
+      "p": "天正10年（1582）の{{battle:honnoji-no-hen}}のあと、目賀田堅政は{{warlord:akechi-mitsuhide}}に味方しました。そのため秀吉に領地を取り上げられ、一族はちりぢりになります。いまは公園に堀の跡と土塁が残っています。",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

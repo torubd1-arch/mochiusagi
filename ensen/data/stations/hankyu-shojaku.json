@@ -1,7 +1,7 @@
 {
   "id": "hankyu-shojaku",
-  "status": "unresearched",
-  "updated": "2026-12-28",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "正雀",
   "kana": "しょうじゃく",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.775497,
   "lng": 135.545663,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "信長の弟、織田有楽斎の領地"
 }

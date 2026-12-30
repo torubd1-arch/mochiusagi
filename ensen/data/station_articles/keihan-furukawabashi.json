@@ -1,0 +1,50 @@
+{
+  "id": "keihan-furukawabashi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:keihan-furukawabashi",
+  "catchcopy": "蓮如の子が、寺を焼かれたあとにたどり着いた地",
+  "body": [
+    {
+      "h": "蓮如の10番目の息子",
+      "p": "駅の東約600mの{{spot:gantokuji-kadoma}}は、永禄年間（1558〜1570）に実悟が開いた寺です。本願寺を大きくした蓮如の子です。",
+      "sources": [
+        {
+          "source": "kadoma-meisho"
+        },
+        {
+          "source": "wp-jitsugo"
+        }
+      ]
+    },
+    {
+      "h": "追われた20年",
+      "p": "実悟は加賀の願得寺の住職でしたが、享禄4年（1531）、一向一揆の内輪もめに巻きこまれます。寺を焼かれ、教団を追われました。許されたのは天文19年（1550）のことです。",
+      "sources": [
+        {
+          "source": "wp-jitsugo"
+        }
+      ]
+    },
+    {
+      "h": "父の言葉を残す",
+      "p": "実悟は、父の蓮如の言葉やふるまいを書き残した人としても知られます。加賀を「百姓の持ちたる国のよう」と評した言葉も、実悟が書いたものです。",
+      "sources": [
+        {
+          "source": "wp-jitsugo"
+        }
+      ]
+    },
+    {
+      "h": "いまの願得寺",
+      "p": "本堂や山門など、17世紀の建物が残っています。",
+      "sources": [
+        {
+          "source": "kadoma-meisho"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

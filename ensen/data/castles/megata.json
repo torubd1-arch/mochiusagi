@@ -1,0 +1,59 @@
+{
+  "id": "megata",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "目賀田城",
+  "kana": "めがたじょう",
+  "address": "滋賀県愛知郡愛荘町目加田",
+  "lat": 35.18573,
+  "lng": 136.23755,
+  "castle_type": "館",
+  "abandoned": "慶長2年（1597）",
+  "current_state": "公園に、周りの堀の跡と高さ3mの土塁の一部が残る。",
+  "remains": "堀跡・土塁",
+  "remains_exist": "一部あり",
+  "lords": [
+    {
+      "name": "目賀田貞政・堅政",
+      "period": "天正年間",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        }
+      ]
+    }
+  ],
+  "notes": "愛荘町のページは移った年を「天正四年（1578）」と書くが、天正4年は1576年。広報は元亀年間（1570〜1573）とする。座標は住所から求めた地区の代表点。",
+  "role": [
+    {
+      "p": "六角氏の重臣だった目賀田氏の城。織田信長が安土城を築くことになり、安土山にあった目賀田氏の屋敷を、所領の光明寺野（いまの目加田）に移した。",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        },
+        {
+          "source": "aisho-koho-202410"
+        }
+      ]
+    },
+    {
+      "p": "天正10年（1582）の本能寺の変のあと、目賀田堅政は明智光秀に味方したため、秀吉に所領を取り上げられた。城は慶長2年（1597）になくなった。",
+      "sources": [
+        {
+          "source": "aisho-mekata"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "aisho-mekata"
+    },
+    {
+      "source": "aisho-koho-202410"
+    },
+    {
+      "source": "shiga-100jo-map"
+    }
+  ]
+}

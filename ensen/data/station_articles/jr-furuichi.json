@@ -1,0 +1,41 @@
+{
+  "id": "jr-furuichi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-furuichi",
+  "catchcopy": "五つの山城に囲まれた、酒井氏の里",
+  "body": [
+    {
+      "h": "酒井氏の村",
+      "p": "古市のあたりは、鎌倉時代から安土桃山時代まで、酒井氏が治めたといわれます。地区には5つの山城の跡があります。",
+      "sources": [
+        {
+          "source": "sasayama-keikaku-3"
+        }
+      ]
+    },
+    {
+      "h": "ならび立つ国人たち",
+      "p": "戦国時代の多紀郡には、多くの国人がいました。酒井氏は{{castle:yui}}や高仙寺城に、中沢氏は{{castle:oyama-tamba}}に城を構えています。中心にいたのは、{{castle:yakami}}の波多野氏でした。",
+      "sources": [
+        {
+          "source": "sasayama-keikaku-1"
+        }
+      ]
+    },
+    {
+      "h": "光秀の時代へ",
+      "p": "天正7年（1579）、{{warlord:akechi-mitsuhide}}が八上城を落とし、多紀郡は明智方が治めるようになります。古市は江戸時代、宿場町として栄えました。",
+      "sources": [
+        {
+          "source": "sasayama-keikaku-1"
+        },
+        {
+          "source": "sasayama-keikaku-3"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

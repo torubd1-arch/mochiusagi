@@ -1,0 +1,57 @@
+{
+  "id": "ayai",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "綾井城",
+  "kana": "あやいじょう",
+  "address": "大阪府高石市綾園2-2-17",
+  "lat": 34.51997,
+  "lng": 135.43733,
+  "castle_type": "不明",
+  "current_state": "跡地は専称寺。",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "綾井伝内",
+      "period": "年代不明",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    },
+    {
+      "name": "沼間一族",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "岸和田城主・和田義明の弟、綾井伝内の城だったとされる。戦国時代には沼間一族が城主となったが、戦の火で焼けた。",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    },
+    {
+      "p": "城の跡には専称寺が建つ。玄誉上人がお告げを受け、堀から見つけた阿弥陀如来を本尊にして開いたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "takaishi-kanko"
+    }
+  ]
+}

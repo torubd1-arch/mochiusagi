@@ -1,0 +1,41 @@
+{
+  "id": "jr-tambaoyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-tambaoyama",
+  "catchcopy": "平安時代からの荘園が終わった谷",
+  "body": [
+    {
+      "h": "東寺の村",
+      "p": "大山は、平安時代から京都の東寺が治めた荘園でした。百姓たちが年貢の額を寺とかけあい、自分たちで納めるしくみをつくったことでも知られます。",
+      "sources": [
+        {
+          "source": "sasayama-oyama"
+        }
+      ]
+    },
+    {
+      "h": "地頭・中沢氏",
+      "p": "承久の乱（1221）のあと、武蔵国から中沢氏が地頭としてやって来て、力をのばします。戦国時代には{{castle:oyama-tamba}}の城主でした。",
+      "sources": [
+        {
+          "source": "sasayama-oyama"
+        },
+        {
+          "source": "sasayama-keikaku-1"
+        }
+      ]
+    },
+    {
+      "h": "村人の訴え",
+      "p": "永正5年（1508）、中沢日向守が討ち死にします。代官の職は波多野氏のものになると聞いた村人は、東寺へ飛脚を送り、「そうなれば、この谷はほろびた土地になる」と訴えました。東寺の荘園としての大山荘は、こうして終わりました。",
+      "sources": [
+        {
+          "source": "sasayama-oyama"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

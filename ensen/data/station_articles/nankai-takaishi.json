@@ -1,0 +1,39 @@
+{
+  "id": "nankai-takaishi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:nankai-takaishi",
+  "catchcopy": "お堀から仏さまが見つかった城の跡",
+  "body": [
+    {
+      "h": "寺になった城",
+      "p": "駅の東約400mに{{castle:ayai|専称寺}}があります。もとは綾井城という城で、岸和田城主・和田義明の弟の綾井伝内が住んだとされています。",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    },
+    {
+      "h": "戦の火で消える",
+      "p": "戦国時代には沼間一族の城になりましたが、戦の火で焼けてしまいました。",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    },
+    {
+      "h": "お告げと阿弥陀さま",
+      "p": "のちに玄誉上人がお告げを受け、城の堀から阿弥陀如来を見つけたと伝わります。これを本尊にしたのが、専称寺の始まりです。寺では御城印も出しています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "takaishi-kanko"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

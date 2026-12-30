@@ -1,0 +1,41 @@
+{
+  "id": "hankyu-shojaku",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:hankyu-shojaku",
+  "catchcopy": "信長の弟、織田有楽斎の領地",
+  "body": [
+    {
+      "h": "秀吉がくれた2千石",
+      "p": "正雀のあたりは、昔「味舌」といいました。織田信長の弟、{{warlord:oda-nagamasu}}の領地です。信長が死んだあと、有楽斎は豊臣秀吉の話し相手となり、ここに2千石をもらいました。",
+      "sources": [
+        {
+          "source": "settsu-mashita"
+        },
+        {
+          "source": "wp-oda-nagamasu"
+        }
+      ]
+    },
+    {
+      "h": "幕末まで続いた織田家",
+      "p": "有楽斎は関ヶ原で徳川方につき、3万石の大名になります。大坂の陣のあとは領地を息子たちに分け、京都で茶の湯の日々を送りました。味舌は幕末まで織田家が治めています。",
+      "sources": [
+        {
+          "source": "settsu-mashita"
+        }
+      ]
+    },
+    {
+      "h": "息子が建てた社",
+      "p": "五男の尚長は、いまの正雀3丁目あたりで生まれたといいます。寛永12年（1635）に建てた{{spot:mashita-tenmangu}}の社殿が残り、らんかんの飾りに尚長の名が刻まれています。",
+      "sources": [
+        {
+          "source": "settsu-mashita"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}
