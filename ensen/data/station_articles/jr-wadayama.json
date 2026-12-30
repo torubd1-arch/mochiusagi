@@ -1,0 +1,37 @@
+{
+  "id": "jr-wadayama",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-wadayama",
+  "catchcopy": "寺を守るために、秀吉からもらった札",
+  "body": [
+    {
+      "h": "おそわない約束の札",
+      "p": "{{castle:takeda-tajima}}攻めのとき、秀吉が出した札（制札）が、朝来市の法宝寺に残っています。いまはない室尾寺がお金を出し、寺や人々が兵に荒らされないよう、約束してもらったものです。",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    },
+    {
+      "h": "秀吉軍の陣はどこに",
+      "p": "室尾寺があった場所の近くには、但馬攻めの陣があった可能性が高いとされています。室尾という地名は、いまも駅の北にあります。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    },
+    {
+      "h": "道の集まる所",
+      "p": "和田山は、姫路から城崎へ向かう但馬道の町の一つでした。生野の銀を運ぶ「銀の道」でもあります。",
+      "sources": [
+        {
+          "source": "rekihaku-tajimamichi"
+        }
+      ]
+    }
+  ]
+}

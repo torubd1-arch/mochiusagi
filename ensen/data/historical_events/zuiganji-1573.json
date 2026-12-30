@@ -1,0 +1,22 @@
+{
+  "id": "zuiganji-1573",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1573,
+  "date_text": "天正元年（1573）",
+  "title": "随願寺が別所長治に攻められて焼ける",
+  "description": "小寺氏と対立していた三木城の{{warlord:bessho-nagaharu}}が増位山を攻め、{{spot:zuiganji}}が焼けた。",
+  "refs": [
+    "spot:zuiganji",
+    "warlord:bessho-nagaharu"
+  ],
+  "sources": [
+    {
+      "source": "himeji-masuisan"
+    },
+    {
+      "source": "himejikanko-shirakuni"
+    }
+  ],
+  "certainty": "fact"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ikuno-ginzan",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "生野銀山",
+  "kana": "いくのぎんざん",
+  "kind": "その他",
+  "address": "兵庫県朝来市生野町小野",
+  "lat": 35.171678,
+  "lng": 134.81965,
+  "background": [
+    {
+      "p": "天文11年（1542）に本格的な採掘が始まった。但馬の守護{{warlord:yamana-suketoyo}}が、石見銀山から掘り方と製錬の技術を取り入れたとされる。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        },
+        {
+          "source": "bunka-ikuno-keikan"
+        }
+      ]
+    },
+    {
+      "p": "山名氏のあとは竹田城主の太田垣氏が治め、さらに織田・豊臣・徳川へと移った。昭和48年（1973）に閉山した。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    }
+  ],
+  "visible_now": "約1kmの坑道を歩いて見学できる。江戸時代のノミの跡が残る。",
+  "sources": [
+    {
+      "source": "asago-ikuno-ginzan"
+    },
+    {
+      "source": "bunka-ikuno-keikan"
+    },
+    {
+      "source": "kyoto-ikuno-ginzan"
+    }
+  ],
+  "notes": "座標は Wikipedia「生野銀山」の記載。"
+}

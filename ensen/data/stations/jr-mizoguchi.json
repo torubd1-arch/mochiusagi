@@ -1,0 +1,17 @@
+{
+  "id": "jr-mizoguchi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "溝口",
+  "kana": "みぞぐち",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "姫路市",
+  "lat": 34.92792,
+  "lng": 134.74239,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "早くから瓦を使っていた、恒屋氏の山城"
+}

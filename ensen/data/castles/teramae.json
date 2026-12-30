@@ -1,0 +1,61 @@
+{
+  "id": "teramae",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "寺前城",
+  "kana": "てらまえじょう",
+  "address": "兵庫県神崎郡神河町寺前",
+  "lat": 35.074471,
+  "lng": 134.731735,
+  "castle_type": "山城",
+  "remains": "曲輪・石積み、ふもとの館の跡（寺前構）",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "本郷伊豆守",
+      "period": "嘉吉の乱のころまでと伝えられる",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "「口の城」と「奥の城」の二つに分かれ、間を細長い曲輪が通路のようにつないでいる。",
+      "sources": [
+        {
+          "source": "kamikawa-takaramono"
+        }
+      ]
+    },
+    {
+      "p": "ふもとの寺前構は、同じころの館の跡と考えられている。ふだんは館で暮らし、いざというときに山の城へ登ったとみられる。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "kamikawa-takaramono"
+        }
+      ]
+    },
+    {
+      "p": "赤松氏に従う本郷伊豆守の城で、嘉吉の乱（1441年）のとき、山名氏に攻められて落ちたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kamikawa-takaramono"
+    },
+    {
+      "source": "kamikawa-shiryohen"
+    }
+  ],
+  "notes": "座標は神河町寺前の代表点。正確な城跡の位置ではない。"
+}

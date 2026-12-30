@@ -1,0 +1,40 @@
+{
+  "id": "jr-niino",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-niino",
+  "catchcopy": "「商売を続けてよい」秀吉が市場に立てた札",
+  "body": [
+    {
+      "h": "柏尾の市場",
+      "p": "駅の北の柏尾には、中世から市場がありました。播磨と但馬を最も短く結ぶ但馬街道の、大事な場所にあり、いろいろな品物が集まりました。",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    },
+    {
+      "h": "秀吉の札",
+      "p": "天正8年（1580）2月12日、{{warlord:toyotomi-hideyoshi|羽柴秀吉}}は市場に札を出しました。前と同じように商売をしてよい、言いがかりをつける者はきびしく罰する、という内容です。",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        }
+      ]
+    },
+    {
+      "h": "戦のあとの立て直し",
+      "p": "{{castle:miki}}が落ちたのは、この前の月です。戦でつかれた土地の商売を、もとに戻すための札だったと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "kamikawa-shiryohen"
+        },
+        {
+          "source": "kyoto-ikuno-ginzan"
+        }
+      ]
+    }
+  ]
+}

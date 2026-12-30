@@ -1,0 +1,63 @@
+{
+  "id": "jr-takeda",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-takeda",
+  "catchcopy": "雲の上の石垣と、慕われた最後の城主",
+  "body": [
+    {
+      "h": "山名氏の城",
+      "p": "駅の西の山の上に、{{castle:takeda-tajima}}の石垣が広がります。但馬の守護{{warlord:yamana-sozen}}が、家臣の太田垣氏に築かせたのが始まりと伝えられています。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "3年で2度の落城",
+      "p": "天正5年（1577）、{{warlord:toyotomi-hidenaga|羽柴秀長}}が城を落として城代になります。その後、いったん取り返されますが、天正8年（1580）に秀長がまた攻め落としました。太田垣氏の時代は、ここで終わります。",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        },
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "石垣を整えた赤松広秀",
+      "p": "{{warlord:kuwayama-shigeharu}}のあと、天正13年（1585）に入ったのが{{warlord:akamatsu-hirohide}}です。いまの石垣は、広秀のころに整えられたと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "rekihaku-takeda"
+        }
+      ]
+    },
+    {
+      "h": "「仁政の主君」",
+      "p": "広秀は養蚕や漆器づくりをすすめ、領民に慕われたといいます。学問も好み、儒学者の藤原惺窩を助け、朝鮮から来た学者の姜沆にも教えを受けました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "h": "鳥取での最期",
+      "p": "関ヶ原の戦いで、広秀ははじめ西軍に付きます。敗戦を知ると、東軍の亀井玆矩にたのまれて鳥取城を攻めました。しかし、城下町を焼いた罪を問われ、自害します。竹田城も、このとき使われなくなりました。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    }
+  ]
+}

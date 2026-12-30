@@ -11,7 +11,8 @@
   "born": "永禄5年（1562）",
   "died": "慶長5年（1600）",
   "residences": [
-    "castle:tatsuno"
+    "castle:tatsuno",
+    "castle:takeda-tajima"
   ],
   "career": [
     {
@@ -23,18 +24,27 @@
       ]
     },
     {
-      "p": "その後は秀吉のもとで働き、天正13年（1585）に但馬の竹田城主になった。",
+      "p": "天正13年（1585）、但馬の{{castle:takeda-tajima}}の城主になった。領地は2万石で、のちに2万2千石。いま残る石垣は、このころに整えられたと考えられている。",
       "sources": [
         {
-          "source": "wp-saimura-masahiro"
+          "source": "asago-takeda-rekishi"
         }
       ]
     },
     {
-      "p": "関ヶ原の戦いでは、はじめ西軍に付き、のちに東軍へ降った。鳥取城攻めで城下を焼いたことをとがめられ、切腹した。",
+      "p": "養蚕や漆器づくりをすすめ、領民に慕われたとされる。儒学者の藤原惺窩を助け、朝鮮から来た学者の姜沆に教えを受けた。",
+      "certainty": "tradition",
       "sources": [
         {
-          "source": "wp-saimura-masahiro"
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いでは、はじめ西軍に付いて丹後の田辺城を攻めた。西軍の敗戦のあと、東軍の亀井玆矩にたのまれて鳥取城を攻めたが、城下を焼いた罪を問われて自害した。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
         }
       ]
     }
@@ -42,6 +52,9 @@
   "sources": [
     {
       "source": "nishiharima-tatsuno"
+    },
+    {
+      "source": "asago-takeda-rekishi"
     },
     {
       "source": "wp-saimura-masahiro"

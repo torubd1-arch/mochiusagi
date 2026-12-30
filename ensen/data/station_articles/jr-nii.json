@@ -1,0 +1,30 @@
+{
+  "id": "jr-nii",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-nii",
+  "catchcopy": "竹田城の前に落とされた、もう一つの城",
+  "body": [
+    {
+      "h": "山口の岩州城",
+      "p": "駅の南東の山口には、{{castle:iwasu}}がありました。天正5年（1577）11月、播磨から但馬に入った羽柴軍は、まずこの城を落とし、つづいて{{castle:takeda-tajima}}を落とします。",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        },
+        {
+          "source": "kyoto-ikuno-ginzan"
+        }
+      ]
+    },
+    {
+      "h": "秀長の出発点",
+      "p": "この但馬攻めで、秀吉の弟の{{warlord:toyotomi-hidenaga|羽柴秀長}}は竹田城の城代になりました。但馬の戦いは、秀長が一人前の武将として活躍し始めるきっかけだったとされます。",
+      "sources": [
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    }
+  ]
+}

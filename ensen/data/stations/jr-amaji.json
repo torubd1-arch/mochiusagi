@@ -1,0 +1,17 @@
+{
+  "id": "jr-amaji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "甘地",
+  "kana": "あまじ",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "市川町",
+  "lat": 34.98815,
+  "lng": 134.75856,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "敵から見えない道と、10本の竪堀"
+}

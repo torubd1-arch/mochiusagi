@@ -1,0 +1,29 @@
+{
+  "id": "jr-tsurui",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-tsurui",
+  "catchcopy": "赤松円心の孫が築いた、標高433mの城",
+  "body": [
+    {
+      "h": "稲荷山城",
+      "p": "駅の西にそびえる城山の頂上に、{{castle:inariyama-ichikawa}}の跡があります。南北朝時代の後半、赤松円心の孫の永良三郎則綱が築いたといわれます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ichikawa-turui"
+        }
+      ]
+    },
+    {
+      "h": "1560年ごろまで",
+      "p": "城は、戦国時代の1560年ごろまで使われたといいます。いまは登山道が整えられ、天気がよければ頂上から播磨灘や淡路島まで見えます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ichikawa-turui"
+        }
+      ]
+    }
+  ]
+}

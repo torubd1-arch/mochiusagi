@@ -1,0 +1,115 @@
+{
+  "id": "takeda-tajima",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "竹田城",
+  "kana": "たけだじょう",
+  "aliases": [
+    "虎臥城",
+    "天空の城"
+  ],
+  "address": "兵庫県朝来市和田山町竹田",
+  "lat": 35.3,
+  "lng": 134.828889,
+  "castle_type": "山城",
+  "abandoned": "慶長5年（1600）",
+  "remains": "山頂に広がる石垣",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "太田垣氏（7代）",
+      "period": "15世紀の中ごろから",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "period": "城代。但馬を攻めたあと",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "asago-hidenaga"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:kuwayama-shigeharu",
+      "period": "天正13年（1585）まで",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:akamatsu-hirohide",
+      "from": 1585,
+      "to": 1600,
+      "period": "天正13年（1585）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "但馬の守護{{warlord:yamana-sozen}}が、家臣の太田垣氏に命じて築かせたと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "太田垣氏が7代にわたって城主をつとめ、羽柴秀吉の但馬攻めで城を失った。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    },
+    {
+      "p": "いま残る石垣は、天正13年（1585）に入った{{warlord:akamatsu-hirohide}}のころに整えられたと考えられている。但馬のほかの城より石垣の工事が大きく、豊臣氏の支えがあったとみられる。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "rekihaku-takeda"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）、関ヶ原の戦いのあとに広秀が自害し、城は使われなくなった。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "asago-takeda-rekishi"
+    },
+    {
+      "source": "rekihaku-takeda"
+    },
+    {
+      "source": "asago-hidenaga"
+    },
+    {
+      "source": "wp-takedajo"
+    }
+  ],
+  "notes": "座標は Wikipedia の記載。築城と落城の年は資料によって違う。"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "tajima-1569",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1569,
+  "date_text": "永禄12年（1569）",
+  "title": "木下秀吉が但馬に攻めこむ",
+  "description": "{{warlord:toyotomi-hideyoshi|木下秀吉}}の軍が、生野から此隅山城まで、10日間で18の城を落とした。",
+  "refs": [
+    "spot:ikuno-ginzan",
+    "warlord:toyotomi-hideyoshi",
+    "warlord:yamana-suketoyo"
+  ],
+  "sources": [
+    {
+      "source": "asago-takeda-rekishi"
+    },
+    {
+      "source": "kamikawa-shiryohen"
+    }
+  ],
+  "certainty": "fact"
+}

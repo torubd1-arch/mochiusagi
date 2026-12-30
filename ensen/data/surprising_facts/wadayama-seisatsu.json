@@ -1,0 +1,18 @@
+{
+  "id": "wadayama-seisatsu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "title": "寺がお金を出して買った「おそわない約束」",
+  "body": "朝来市の法宝寺に、竹田城攻めのときに{{warlord:toyotomi-hideyoshi|秀吉}}が出した札が残る。室尾寺という寺がお金を用意し、兵に荒らされないよう約束してもらったものだという。",
+  "refs": [
+    "station:jr-wadayama",
+    "warlord:toyotomi-hideyoshi",
+    "castle:takeda-tajima"
+  ],
+  "sources": [
+    {
+      "source": "asago-hidenaga"
+    }
+  ],
+  "certainty": "fact"
+}

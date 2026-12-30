@@ -1,0 +1,46 @@
+{
+  "id": "inariyama-ichikawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "稲荷山城",
+  "kana": "いなりやまじょう",
+  "aliases": [
+    "鶴居の城山"
+  ],
+  "address": "兵庫県神崎郡市川町鶴居",
+  "lat": 35.030743,
+  "lng": 134.745834,
+  "castle_type": "山城",
+  "built": "南北朝時代の後半",
+  "builder": "永良則綱",
+  "abandoned": "1560年ごろ",
+  "remains_exist": "不明",
+  "lords": [
+    {
+      "name": "永良三郎則綱",
+      "period": "最初の城主と伝えられる",
+      "sources": [
+        {
+          "source": "ichikawa-turui"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "標高433mの城山の頂上にある。赤松円心の孫の永良三郎則綱が築き、1560年ごろまで使われたといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ichikawa-turui"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ichikawa-turui"
+    }
+  ],
+  "notes": "座標は市川町鶴居の代表点。正確な城跡の位置ではない。"
+}

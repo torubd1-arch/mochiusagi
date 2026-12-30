@@ -1,0 +1,46 @@
+{
+  "id": "tani-ichikawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "谷城",
+  "kana": "たにじょう",
+  "address": "兵庫県神崎郡市川町谷",
+  "lat": 35.018307,
+  "lng": 134.726593,
+  "castle_type": "山城",
+  "remains": "本丸跡・井戸跡・堀切・竪堀・曲輪",
+  "remains_exist": "あり",
+  "role": [
+    {
+      "p": "市川町谷の山の上にある城。町の史跡に指定されている。",
+      "sources": [
+        {
+          "source": "ichikawa-bunkazai"
+        },
+        {
+          "source": "ichikawa-tani"
+        }
+      ]
+    },
+    {
+      "p": "尾根の道は、東の平野から兵の動きが見えないように、尾根より少し西に下げて造られている。",
+      "sources": [
+        {
+          "source": "ichikawa-tani-guide"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ichikawa-bunkazai"
+    },
+    {
+      "source": "ichikawa-tani"
+    },
+    {
+      "source": "ichikawa-tani-guide"
+    }
+  ],
+  "notes": "座標は市川町谷の代表点。正確な城跡の位置ではない。"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "kasugayama-fukusaki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "春日山城",
+  "kana": "かすがやまじょう",
+  "address": "兵庫県神崎郡福崎町八千種",
+  "lat": 34.929729,
+  "lng": 134.781128,
+  "castle_type": "山城",
+  "built": "建武年間（1334〜1336年ごろ）とされる",
+  "abandoned": "天正6年（1578）",
+  "remains": "曲輪・食糧の倉の跡など",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "name": "後藤基明",
+      "period": "最初の城主と伝えられる",
+      "sources": [
+        {
+          "source": "fukusaki-ogura"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "標高198mの春日山（飯盛山）にある。赤松氏に従った後藤氏の城で、最初の城主は後藤基明と伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "fukusaki-ogura"
+        },
+        {
+          "source": "fukusaki-harima"
+        }
+      ]
+    },
+    {
+      "p": "天正6年（1578）、{{warlord:toyotomi-hideyoshi|羽柴秀吉}}の播磨攻めで落城した。",
+      "sources": [
+        {
+          "source": "fukusaki-ogura"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "fukusaki-ogura"
+    },
+    {
+      "source": "fukusaki-keikaku"
+    },
+    {
+      "source": "fukusaki-harima"
+    }
+  ],
+  "notes": "座標は福崎町八千種の代表点。正確な城跡の位置ではない。"
+}

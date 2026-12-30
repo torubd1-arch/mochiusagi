@@ -1,0 +1,33 @@
+{
+  "id": "jr-bantan",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "JR播但線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#8e3b8e",
+  "prefectures": [
+    "兵庫県"
+  ],
+  "stations": [
+    "station:jr-himeji",
+    "station:jr-kyoguchi",
+    "station:jr-nozato",
+    "station:jr-tohori",
+    "station:jr-nibuno",
+    "station:jr-koro",
+    "station:jr-mizoguchi",
+    "station:jr-fukusaki",
+    "station:jr-amaji",
+    "station:jr-tsurui",
+    "station:jr-niino",
+    "station:jr-teramae",
+    "station:jr-hase",
+    "station:jr-ikuno",
+    "station:jr-nii",
+    "station:jr-aokura",
+    "station:jr-takeda",
+    "station:jr-wadayama"
+  ],
+  "data_source": "JR西日本 播但線の姫路〜和田山の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

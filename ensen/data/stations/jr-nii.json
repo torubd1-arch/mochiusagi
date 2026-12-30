@@ -1,0 +1,17 @@
+{
+  "id": "jr-nii",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "新井",
+  "kana": "にい",
+  "lines": [
+    "line:jr-bantan"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "朝来市",
+  "lat": 35.23658,
+  "lng": 134.79521,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "但馬国",
+  "catchcopy": "竹田城の前に落とされた、もう一つの城"
+}

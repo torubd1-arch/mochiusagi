@@ -1,0 +1,44 @@
+{
+  "id": "yamana-suketoyo",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "山名祐豊",
+  "kana": "やまなすけとよ",
+  "born": "永正8年（1511）",
+  "died": "天正8年（1580）5月21日",
+  "career": [
+    {
+      "p": "但馬の守護。天文11年（1542）、銀山を手に入れるために生野へ進出し、{{castle:ikuno}}を築いた。",
+      "sources": [
+        {
+          "source": "asago-ikuno-ginzan"
+        }
+      ]
+    },
+    {
+      "p": "永禄12年（1569）、木下秀吉（のちの{{warlord:toyotomi-hideyoshi}}）たちに攻められて但馬を追われた。堺の商人の今井宗久がなかだちをして、その冬に帰ることができた。",
+      "sources": [
+        {
+          "source": "wp-yamana-suketoyo"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）、{{warlord:toyotomi-hidenaga|羽柴秀長}}に出石の有子山城を落とされ、5日後に城の中で病死したという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-yamana-suketoyo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "asago-ikuno-ginzan"
+    },
+    {
+      "source": "wp-yamana-suketoyo"
+    }
+  ]
+}

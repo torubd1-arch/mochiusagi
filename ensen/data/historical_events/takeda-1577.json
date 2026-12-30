@@ -1,0 +1,23 @@
+{
+  "id": "takeda-1577",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1577,
+  "date_text": "天正5年（1577）",
+  "title": "羽柴軍が竹田城を落とす",
+  "description": "{{warlord:toyotomi-hidenaga|羽柴秀長}}たちが播磨から但馬へ入り、{{castle:iwasu}}、{{castle:takeda-tajima}}の順に落とした。",
+  "refs": [
+    "castle:takeda-tajima",
+    "castle:iwasu",
+    "warlord:toyotomi-hidenaga"
+  ],
+  "sources": [
+    {
+      "source": "asago-hidenaga"
+    },
+    {
+      "source": "kyoto-ikuno-ginzan"
+    }
+  ],
+  "certainty": "fact"
+}
