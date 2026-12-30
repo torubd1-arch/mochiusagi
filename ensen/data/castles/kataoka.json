@@ -1,12 +1,12 @@
 {
   "id": "kataoka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "片岡城",
   "kana": "かたおかじょう",
   "address": "奈良県北葛城郡上牧町下牧",
-  "lat": 34.57207,
-  "lng": 135.72115,
+  "lat": 34.577139,
+  "lng": 135.70775,
   "castle_type": "山城",
   "builder": "片岡国春",
   "abandoned": "天正5年（1577）",
@@ -50,7 +50,7 @@
       ]
     }
   ],
-  "notes": "座標は住所検索による下牧の代表点で、城の位置ではない。",
+  "notes": "座標は Wikipedia の記事にある城跡の位置。",
   "sources": [
     {
       "source": "kanmaki-kataoka"

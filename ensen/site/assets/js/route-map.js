@@ -86,12 +86,25 @@
     });
     if (!base) return;
     // 城は中くらいから（よく出てくる城を先に）、寺社と古戦場はくわしい図で
+    var crowded = [];
     base.sites.forEach(function (s) {
       if (s !== site && (k < MID || (k < NEAR && (s.t !== "c" || s.r < 4)))) return;
       var x = s.x * k, y = s.y * k, b = [x - 11, y - 11, x + 11, y + 11];
-      if (hit(b)) { if (s === site) L.sites.push([s, null]); return; }
+      if (hit(b)) { if (s === site) L.sites.push([s, null, 0, 0]); else if (s.t === "c") crowded.push(s); return; }
       hit(b, true);
-      L.sites.push([s, place(x, y, s.w * 13, 14, 14)]);
+      L.sites.push([s, place(x, y, s.w * 13, 14, 14), 0, 0]);
+    });
+    // 駅のすぐそばの城は、印を少し横へずらし、もとの場所と線で結ぶ
+    crowded.forEach(function (s) {
+      for (var n = 0; n < (s.r < 10 ? 24 : 48); n++) { // よく出てくる城は、少し遠くまで空きをさがす
+        var a = n * Math.PI / 4, d = 26 + Math.floor(n / 8) * 12, dx = Math.cos(a) * d, dy = Math.sin(a) * d, x = s.x * k + dx, y = s.y * k + dy;
+        if (hit([x - 11, y - 11, x + 11, y + 11])) continue;
+        var o = place(x, y, s.w * 13, 14, 14);
+        if (!o) continue;
+        hit([x - 11, y - 11, x + 11, y + 11], true);
+        L.sites.push([s, o, dx, dy]);
+        return;
+      }
     });
     var gs = Math.max(26, Math.min(46, 24 + k * 14));
     base.provinces.forEach(function (v) {
@@ -197,9 +210,13 @@
     // 城・史跡
     g.font = "700 13px " + MINCHO;
     L.sites.forEach(function (v) {
-      var s = v[0], x = s.x * k + tx, y = s.y * k + ty;
+      var s = v[0], x = s.x * k + tx + v[2], y = s.y * k + ty + v[3];
       if (x < -140 || y < -20 || x > W + 140 || y > H + 20) return;
       if (s === site) { g.beginPath(); g.arc(x, y, 17, 0, 7); g.fillStyle = "rgba(144,39,29,.2)"; g.fill(); }
+      if (v[2] || v[3]) {
+        g.beginPath(); g.moveTo(x - v[2], y - v[3]); g.lineTo(x, y); g.lineWidth = 1.2; g.strokeStyle = "#40362a"; g.stroke();
+        g.beginPath(); g.arc(x - v[2], y - v[3], 2, 0, 7); g.fillStyle = "#40362a"; g.fill();
+      }
       g.save(); g.translate(x, y); g.scale(0.95, 0.95); g.lineWidth = 3; g.strokeStyle = PAPER; g.stroke(ICON[s.t]); g.fillStyle = s === site ? RED : "#40362a"; g.fill(ICON[s.t], "evenodd"); g.restore();
       if (v[1]) text(s.n, x + v[1][0], y + v[1][1], BROWN);
     });
@@ -368,7 +385,7 @@
     if (near.length > 4 && k < kMax * 0.6) return zoomAt(2.4, x, y);
     if (near.length > 1) return askStation(near);
     var s = L.sites.map(function (v) {
-      var a = v[0], l = a.x * k + tx, t = a.y * k + ty, o = v[1];
+      var a = v[0], l = a.x * k + tx + v[2], t = a.y * k + ty + v[3], o = v[1];
       return [Math.hypot(l - x, t - y), a, o && x >= l + o[0] && x <= l + o[0] + a.w * 13 && y >= t + o[1] - 5 && y <= t + o[1] + 19];
     }).filter(function (v) { return v[0] < 22 || v[2]; }).sort(function (a, b) { return a[0] - b[0]; })[0];
     if (s && (!c.length || s[2] || s[0] < d[c[0]])) return showSite(s[1]);

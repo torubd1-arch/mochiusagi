@@ -166,7 +166,7 @@ export function pageRouteMap(model) {
   <div class="rm-zoom"><button type="button" data-zoom="1.6" aria-label="広げる">＋</button><button type="button" data-zoom="0.625" aria-label="ちぢめる">−</button></div>
   <div id="rm-panel" class="rm-panel" aria-live="polite"></div></div>
 <ul class="rm-legend"><li><i class="d1"></i>記事のある駅</li><li><i class="d0"></i>まだ記事のない駅</li><li><i class="d1 dx"></i>乗りかえ駅</li><li>${mark(ROUTE_ICONS.c)}城</li><li>${mark(ROUTE_ICONS.t)}寺</li><li>${mark(ROUTE_ICONS.s)}神社</li><li>${mark(ROUTE_ICONS.b)}古戦場</li><li><i class="dw"></i>海・湖・川</li></ul>
-<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
+<p class="note">駅の位置をもとにした図です。駅と駅はなめらかな線で結んでいて、実際の線路の形とはちがいます。海岸線・湖・川は今のもので、戦国時代とはちがう所があります。城と史跡は、位置を確かめられたものだけを出しています。駅に近い城は、印を横にずらし、もとの場所と線で結んでいます。旧国名は、その国にあった駅のそばに置いた目安で、国境ではありません。${esc(WASHI_NOTE)}</p>
 <details class="rm-all"><summary>路線の一覧（${lines.length}路線）</summary><ul class="list">${lines.map((l) => `<li>${ctx.link("line:" + l.id, l.company + " " + l.name)}</li>`).join("")}</ul></details>`;
   return { path: "route-map.html", html: layout(ctx, { path: "route-map.html", title: "路線図から探す", description: `${lines.length}路線・${stations.length}駅の路線図から、駅のまわりの戦国時代の歴史を探せます。指で動かして、駅を押すだけです。`, body, breadcrumbs: [[null, "路線図"]], bodyClass: "rm-page", scripts: ["assets/js/route-map.js"] }) };
 }

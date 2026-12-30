@@ -1,12 +1,12 @@
 {
   "id": "yamashina-honganji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "山科本願寺",
   "kana": "やましなほんがんじ",
   "address": "京都府京都市山科区西野阿芸沢町ほか",
-  "lat": 34.98407,
-  "lng": 135.81114,
+  "lat": 34.98464,
+  "lng": 135.812919,
   "castle_type": "城郭寺院",
   "built": "文明10年（1478）",
   "builder": "蓮如",
@@ -60,7 +60,7 @@
       ]
     }
   ],
-  "notes": "座標は西野阿芸沢町の住所から求めた代表点。",
+  "notes": "座標は、いま残る土塁の位置（国土地理院の地名情報「山科本願寺土塁跡」）。",
   "sources": [
     {
       "source": "bunka-yamashina"

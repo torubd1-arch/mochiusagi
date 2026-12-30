@@ -1,12 +1,12 @@
 {
   "id": "miyake-omi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三宅城（近江）",
   "kana": "みやけじょう",
   "address": "滋賀県守山市三宅町（蓮生寺）",
-  "lat": 35.06184,
-  "lng": 135.97401,
+  "lat": 35.055516,
+  "lng": 135.971493,
   "castle_type": "城郭寺院",
   "current_state": "蓮生寺に土塁が残る。",
   "remains": "土塁",
@@ -37,7 +37,7 @@
       ]
     }
   ],
-  "notes": "座標は三宅町の住所から求めた町の代表点。",
+  "notes": "座標は、土塁が残る蓮生寺（国土地理院の地名情報）。",
   "sources": [
     {
       "source": "shiga-100jo"

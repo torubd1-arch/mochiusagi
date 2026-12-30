@@ -1,12 +1,12 @@
 {
   "id": "takami-tanba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "高見城（丹波国）",
   "kana": "たかみじょう",
   "address": "兵庫県丹波市柏原町大新屋",
-  "lat": 35.13021,
-  "lng": 135.04524,
+  "lat": 35.125785,
+  "lng": 135.033228,
   "castle_type": "山城",
   "aliases": [
     "佐野城"
@@ -60,7 +60,7 @@
       ]
     }
   ],
-  "notes": "位置は「柏原町大新屋」の代表点で、山頂の城跡ではない。",
+  "notes": "座標は国土地理院の地名情報「高見城山」。",
   "sources": [
     {
       "source": "tamba-takami"

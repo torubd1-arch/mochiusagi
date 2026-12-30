@@ -1,12 +1,12 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "ibaraki",
   "name": "茨木城",
   "kana": "いばらきじょう",
   "address": "大阪府茨木市片桐町（茨木小学校付近）",
-  "lat": 34.820183,
-  "lng": 135.570999,
+  "lat": 34.820744,
+  "lng": 135.571166,
   "castle_type": "不明",
   "lords": [
     {
@@ -90,5 +90,5 @@
       "source": "wp-ibaraki-jo"
     }
   ],
-  "notes": "座標は国土地理院の住所検索（茨木市片桐町）による町の代表点。"
+  "notes": "座標は Wikipedia の記事にある城跡の位置。"
 }
