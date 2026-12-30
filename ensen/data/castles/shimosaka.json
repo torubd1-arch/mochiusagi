@@ -1,12 +1,12 @@
 {
   "id": "shimosaka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "下坂氏館",
   "kana": "しもさかしやかた",
   "address": "滋賀県長浜市下坂中町",
-  "lat": 35.36667,
-  "lng": 136.29002,
+  "lat": 35.365932,
+  "lng": 136.285207,
   "castle_type": "館",
   "current_state": "国の史跡。",
   "remains": "堀・土塁",
@@ -32,7 +32,7 @@
       ]
     }
   ],
-  "notes": "座標は下坂中町の住所から求めた町の代表点。",
+  "notes": "座標は国土地理院の地名情報「北近江城館跡群下坂氏館跡」。",
   "sources": [
     {
       "source": "shiga-100jo"

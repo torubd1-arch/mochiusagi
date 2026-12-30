@@ -1,12 +1,12 @@
 {
   "id": "sakamoto",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "坂本城",
   "kana": "さかもとじょう",
   "address": "滋賀県大津市下阪本三丁目",
-  "lat": 35.060993,
-  "lng": 135.87532,
+  "lat": 35.059826,
+  "lng": 135.877151,
   "castle_type": "平城",
   "built": "元亀2年（1571）",
   "builder": "明智光秀",
@@ -118,7 +118,7 @@
       ]
     }
   ],
-  "notes": "座標は本丸の跡が見つかった下阪本三丁目の中心で、おおよその位置。",
+  "notes": "座標は Wikipedia の記事にある城跡の位置。",
   "sources": [
     {
       "source": "shiga-guide2"

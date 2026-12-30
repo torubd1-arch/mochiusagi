@@ -5,8 +5,8 @@
   "name": "朝倉城（但馬）",
   "kana": "あさくらじょう",
   "address": "兵庫県養父市八鹿町朝倉",
-  "lat": 35.39285,
-  "lng": 134.7654,
+  "lat": 35.38925,
+  "lng": 134.759917,
   "castle_type": "山城",
   "remains_exist": "一部あり",
   "remains": "曲輪、堀切、土塁",
@@ -32,7 +32,7 @@
       ]
     }
   ],
-  "notes": "座標は朝倉地区の代表点。",
+  "notes": "座標は Wikipedia の記事にある城跡の位置。",
   "sources": [
     {
       "source": "yabu-asakura"

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "takatsuki",
   "name": "高槻城",
   "kana": "たかつきじょう",
@@ -91,5 +91,5 @@
       "source": "wp-takatsuki-jo"
     }
   ],
-  "notes": "大阪府指定史跡（昭和25年）。座標は OpenStreetMap（© OpenStreetMap contributors）の城跡公園の位置。"
+  "notes": "座標は城跡公園（© OpenStreetMap contributors）。大阪府指定史跡（昭和25年）。"
 }
