@@ -1,6 +1,6 @@
 {
   "id": "jr-shin-hikida",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-shin-hikida",
   "catchcopy": "越前の入口を守った疋壇城",
@@ -37,5 +37,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

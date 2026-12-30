@@ -1,6 +1,6 @@
 {
   "id": "jr-takatsuki-shiga",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-takatsuki-shiga",
   "catchcopy": "戦火から観音さまを守った村",
@@ -27,5 +27,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

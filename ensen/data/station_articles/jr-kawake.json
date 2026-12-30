@@ -1,6 +1,6 @@
 {
   "id": "jr-kawake",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kawake",
   "catchcopy": "浅井三代の夢の跡、小谷城",
@@ -65,5 +65,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
