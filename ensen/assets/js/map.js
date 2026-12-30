@@ -6,17 +6,13 @@
   var root = window.SITE_ROOT || "";
   var $ = function (id) { return document.getElementById(id); };
   var range = $("map-year"), out = $("map-year-text"), legend = $("map-factions"), panel = $("map-panel"), events = $("map-events");
-  var OTHER = { id: "", name: "そのほかの城主", color: "#6b5a8a" };
+  var rules = window.FactionRules, OTHER = rules.OTHER, holderAt = rules.holderAt; // 決まりは faction-rules.js
   var data, map, L, year, only = null, picked = null, layers = {}, castles = [];
 
   function make(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
   function link(name, url, cls) { var a = make("a", name, cls); a.href = root + url; return a; }
   function button(cls, fn) { var b = make("button", "", cls); b.type = "button"; b.addEventListener("click", fn); return b; }
-  function faction(id) { return data.factions.find(function (f) { return f.id === id; }) || OTHER; }
-  // 同じ年に2人いるときは、その年に入った城主を先に出す
-  function holderAt(c, y) {
-    return c.holders.filter(function (h) { return h.from <= y && y <= h.to; }).sort(function (a, b) { return b.from - a.from; })[0] || null;
-  }
+  function faction(id) { return rules.faction(data, id); }
   function short(f) { return f.name.replace(/（.*/, ""); }
   function small() { return map.getZoom() < 9.5; }
   function km(a, b) { var r = Math.PI / 180; return Math.hypot((a.lat - b.lat) * 111, (a.lng - b.lng) * 111 * Math.cos(a.lat * r)); }
@@ -136,7 +132,7 @@
     var draw = render;
     render = function () { data.territories.forEach(function (t) { if (t.year === year) t.layer.addTo(map); else t.layer.remove(); }); draw(); };
     // 開いたときは、城主の分かる城がいちばん多い年にする
-    setYear(data.years.map(function (y) { return [data.castles.filter(function (c) { return holderAt(c, y); }).length, y]; }).sort(function (a, b) { return b[0] - a[0]; })[0][1]);
+    setYear(rules.startYear(data));
     fitKnown();
     toggleLayer("map-stations", "stations", "station"); toggleLayer("map-spots", "spots", "spot");
     $("map-unknown").addEventListener("change", render);

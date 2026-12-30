@@ -45,7 +45,7 @@ test("トップ：特集の画像は、ファイルを置くと出て、無け�
   fs.mkdirSync(path.join(root, "assets/img/features"), { recursive: true });
   fs.writeFileSync(path.join(root, "assets/img/features/mihon-tokushu.webp"), "x");
   const { html, dir } = build({ root });
-  assert.ok(html.includes('src="assets/img/features/mihon-tokushu.webp"') && html.includes("と特集の絵"));
+  assert.ok(html.includes('src="assets/img/features/mihon-tokushu.webp"') && html.includes("特集の絵も、AI生成"));
   assert.deepEqual(checkLinks(dir).broken, []);
 });
 
@@ -55,8 +55,9 @@ test("地図の小さな図は、データの駅・路線の色・城主の勢�
   assert.ok(svg.includes("#112233") && svg.includes("#445566") && svg.includes("乙駅"));
   assert.ok(!/NaN|undefined/.test(svg));
   const castle = (lat, holders) => ({ lat, lng: 135, holders });
-  const f = factionPreview({ years: [1560, 1580], factions: [{ id: "a", color: "#aa0000" }], castles: [castle(34.5, [{ faction: "a", from: 1570, to: 1590 }]), castle(34.9, [{ faction: "a", from: 1580, to: 1580 }]), castle(35, [])] }, [[[134, 34], [136, 34], [136, 36], [134, 36]]]);
+  const f = factionPreview({ years: [1560, 1580], factions: [{ id: "a", color: "#aa0000" }], castles: [castle(34.5, [{ faction: "a", from: 1570, to: 1590 }]), castle(34.9, [{ faction: "a", from: 1580, to: 1580 }]), castle(35, [])] }, { land: [[[134, 34], [136, 34], [136, 36], [134, 36]]], lakes: [[[134.9, 34.6], [135.1, 34.6], [135, 34.8]], [[140, 36], [141, 36], [141, 37]]] });
   assert.equal(f.year, 1580);
+  assert.equal(f.svg.match(/class="lake" d="([^"]+)"/)[1].split("M").length - 1, 1); // 枠の中の湖だけ描く
   assert.ok(f.svg.includes("#aa0000") && !/NaN/.test(f.svg));
   assert.equal(factionPreview({ years: [1560], castles: [], factions: [] }), null);
   assert.equal(routePreview({ stations: [], lines: [] }), "");
@@ -67,4 +68,26 @@ test("意外な事実の JSON で、城や人の名前が抜けない", () => {
   const list = JSON.parse(fs.readFileSync(path.join(dir, "data/facts.json"), "utf8"));
   const f = list.find((x) => x.id === "mihon-fact");
   assert.ok(f.body.startsWith(`${model.get("spot:mihon-ji").name}は${model.get("battle:mihon-kassen").name}で`), f.body);
+});
+
+test("全部のページが、同じヘッダーとメニューを使う", () => {
+  const { dir } = build();
+  const links = (f) => {
+    const nav = fs.readFileSync(path.join(dir, f), "utf8").match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0];
+    assert.ok(nav, f);
+    return nav.replaceAll('href="../', 'href="').replace(/ aria-current="page"| is-here/g, "");
+  };
+  const top = links("index.html");
+  const files = fs.readdirSync(dir, { recursive: true }).filter((f) => f.endsWith(".html"));
+  assert.ok(files.length > 20);
+  for (const f of files) assert.equal(links(f), top, f);
+  assert.ok(fs.readFileSync(path.join(dir, "map.html"), "utf8").includes('href="map.html" aria-current="page"'));
+  // トップ以外は、ヘッダーから検索へ進める
+  assert.ok(fs.readFileSync(path.join(dir, "station/mihon-b.html"), "utf8").includes('class="head-search" href="../search.html"'));
+});
+
+test("琵琶湖の形が入っていて、湖の位置が合っている", () => {
+  const { lakes } = JSON.parse(fs.readFileSync(path.join(ROOT, "data/meta/coastline.json"), "utf8"));
+  const xs = lakes[0].map((p) => p[0]), ys = lakes[0].map((p) => p[1]);
+  assert.ok(Math.min(...xs) > 135.8 && Math.max(...xs) < 136.4 && Math.min(...ys) > 34.9 && Math.max(...ys) < 35.6);
 });

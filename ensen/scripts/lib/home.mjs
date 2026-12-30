@@ -1,9 +1,11 @@
 // トップページ。デザインの見本は design/top-a/（PC・スマホの完成図と DESIGN.md）。
 import { refOf } from "./data.mjs";
 import { esc, layout, makeCtx, emptyNote, statusBadge, pathOf, SITE_NAME, CATCHCOPY } from "./html.mjs";
-import { INTRO_PARAGRAPHS, SITE_CONCEPT, usedSources, prefIdByName } from "./pages.mjs";
+import "../../assets/js/faction-rules.js"; // 勢力図のページと同じ決まりを使う
+import { INTRO_PARAGRAPHS, SITE_CONCEPT, HERO_NOTE, usedSources, prefIdByName } from "./pages.mjs";
 import { plainText, clip } from "./seo.mjs";
 
+const rules = globalThis.FactionRules;
 const W = 220, H = 160; // 地図の小さな図の大きさ
 const r1 = (n) => Math.round(n * 10) / 10;
 
@@ -43,27 +45,26 @@ function clipToBox(points) {
   }), points);
 }
 
-// 勢力図の一部。城主の分かる城がいちばん多い年（勢力図のページを開いたときと同じ年）を描く
-export function factionPreview({ years, castles, factions }, land = []) {
-  const holder = (c, y) => c.holders.filter((h) => h.faction && h.from <= y && y <= h.to).sort((a, b) => b.from - a.from)[0];
-  const at = (y) => castles.map((c) => ({ c, h: holder(c, y) })).filter((x) => x.h);
-  const best = years.map((y) => [y, castles.filter((c) => c.holders.some((h) => h.from <= y && y <= h.to)).length]).sort((a, b) => b[1] - a[1])[0];
-  const list = best ? at(best[0]) : [];
+// 勢力図の小さな図。勢力図のページと同じデータ（map.json）・同じ年・同じ色・同じ範囲を、作るたびに描き直す
+export function factionPreview(data, { land = [], lakes = [] } = {}) {
+  const year = data.castles.length ? rules.startYear(data) : 0;
+  const list = data.castles.map((c) => ({ c, h: rules.holderAt(c, year) })).filter((x) => x.h);
   if (!list.length) return null;
-  const color = (id) => factions.find((f) => f.id === id)?.color || "#6b5a8a";
+  const color = (id) => rules.faction(data, id).color;
   const xs = list.map((x) => x.c.lng), ys = list.map((x) => x.c.lat);
   const mid = (a) => (Math.min(...a) + Math.max(...a)) / 2;
   const cx = mid(xs), cy = mid(ys), kx = Math.cos((cy * Math.PI) / 180);
   const k = Math.min((W - 36) / Math.max(0.2, (Math.max(...xs) - Math.min(...xs)) * kx), (H - 36) / Math.max(0.2, Math.max(...ys) - Math.min(...ys)));
   const pos = (lng, lat) => [(lng - cx) * kx * k + W / 2, (cy - lat) * k + H / 2];
-  const shore = land.map((p) => clipToBox(p.map(([x, y]) => pos(x, y)))).filter((p) => p.length > 2)
+  const area = (polys) => polys.map((p) => clipToBox(p.map(([x, y]) => pos(x, y)))).filter((p) => p.length > 2)
     .map((p) => "M" + p.map((q) => q.map(r1).join(" ")).join("L") + "Z").join("");
-  const pts = list.map((x) => ({ p: pos(x.c.lng, x.c.lat).map(r1), f: x.h.faction }));
-  const groups = [...new Set(pts.map((x) => x.f))];
+  const shore = area(land), lake = area(lakes), water = "#9cc6d2", edge = ' stroke="#5f97a6" stroke-width=".8" stroke-linejoin="round"';
+  const pts = list.map((x) => ({ p: pos(x.c.lng, x.c.lat).map(r1), f: rules.faction(data, x.h.faction).id }));
+  const groups = [...new Set(pts.map((x) => x.f))].filter(Boolean); // 勢力が分からない城は、丸だけ
   // 城のまわりの色は、城の位置を見やすくするためのもの。領地の境ではない
-  const halo = groups.map((f) => `<g fill="${esc(color(f))}" opacity=".42">${pts.filter((x) => x.f === f).map((x) => `<circle cx="${x.p[0]}" cy="${x.p[1]}" r="21"/>`).join("")}</g>`).join("");
-  const svg = `<svg class="map-thumb" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${best[0]}年の城と、城主の勢力"><rect width="${W}" height="${H}" fill="${shore ? "#adcbd3" : "#e9dfc6"}"/>${shore ? `<clipPath id="shore"><path d="${shore}"/></clipPath><path d="${shore}" fill="#e9dfc6"/>` : ""}<g${shore ? ' clip-path="url(#shore)"' : ""}>${halo}</g><g stroke="#fff" stroke-width="2">${pts.map((x) => `<circle cx="${x.p[0]}" cy="${x.p[1]}" r="5" fill="${esc(color(x.f))}"/>`).join("")}</g></svg>`;
-  return { svg, year: best[0] };
+  const halo = groups.map((f) => `<g fill="${esc(color(f))}" opacity=".3">${pts.filter((x) => x.f === f).map((x) => `<circle cx="${x.p[0]}" cy="${x.p[1]}" r="17"/>`).join("")}</g>`).join("");
+  const svg = `<svg class="map-thumb" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${year}年の城と、城主の勢力"><rect width="${W}" height="${H}" fill="${shore ? water : "#e9dfc6"}"/>${shore ? `<clipPath id="shore"><path d="${shore}"/></clipPath><path d="${shore}" fill="#e9dfc6"/>` : ""}<g${shore ? ' clip-path="url(#shore)"' : ""}>${halo}</g>${lake ? `<path class="lake" d="${lake}" fill="${water}"${edge}/>` : ""}${shore ? `<path d="${shore}" fill="none"${edge}/>` : ""}<g stroke="#fff" stroke-width="1.5">${pts.map((x) => `<circle cx="${x.p[0]}" cy="${x.p[1]}" r="4.2" fill="${esc(color(x.f))}"/>`).join("")}</g></svg>`;
+  return { svg, year };
 }
 
 // 「今日の一駅」の候補。承認した記事のキャッチコピーと、書き出しだけを使う。並びは id から決める（毎回同じ）
@@ -106,7 +107,7 @@ export function pageIndex(model, { routeMap, map }) {
   const featured = researched.filter((s) => s.featured).concat(researched.filter((s) => !s.featured)).slice(0, 6);
   const recent = ["features", "station_articles", "warlords", "castles", "battles", "historical_spots", "surprising_facts"]
     .flatMap((c) => model.list(c)).filter((r) => r.updated).sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 8);
-  const today = todayList(model)[0], features = model.features().slice(0, 3), faction = factionPreview(map, model.db.meta.coastline?.land);
+  const today = todayList(model)[0], features = model.features().slice(0, 3), faction = factionPreview(map, model.db.meta.coastline);
   const mapCard = (cls, h, title, text, go, svg) => `<article class="map-card ${cls}"><div><h3>${esc(title)}</h3><p>${esc(text)}</p><a class="go" href="${h}">${esc(go)}</a></div>${svg}</article>`;
 
   const body = `
@@ -150,7 +151,7 @@ ${block("recent", "最近追加された歴史コンテンツ", recent.length ? 
 
 ${block("originals", "もとの資料を、自分の目で", `<p>このサイトの出典は、自治体・博物館・寺社などがネットで公開している資料<b>${usedSources(model).length}件</b>へ直接つながっています。気になった話は、ぜひもとの資料も開いてみてください。</p><p>${more("sources.html", "公開資料を探す")}</p>`)}
 
-${block("about", "このサイトについて・編集方針", `${[...INTRO_PARAGRAPHS.slice(0, 2), SITE_CONCEPT].map((p) => `<p>${esc(p)}</p>`).join("")}<p class="note">いちばん上の絵${features.some((f) => model.featureImage?.(f.id)) ? "と特集の絵" : ""}は、AIで作った想像の風景です。勢力図の小さな絵は、${faction ? `${faction.year}年に城主の勢力が分かる城のまわりに色をつけた略図で、` : "略図で、"}領地の境を示すものではありません。</p><p>${more("about.html", "続きと編集方針を読む")}</p>`)}
+${block("about", "このサイトについて・編集方針", `${[...INTRO_PARAGRAPHS.slice(0, 2), SITE_CONCEPT].map((p) => `<p>${esc(p)}</p>`).join("")}<p class="note">${esc(HERO_NOTE)}${features.some((f) => model.featureImage?.(f.id)) ? "特集の絵も、AI生成のイメージイラストです。" : ""}</p>${faction ? `<p class="note">勢力図の小さな絵は、${faction.year}年の城主が分かる城に印をつけ、勢力ごとに色分けした略図で、領地の境を示すものではありません。</p>` : ""}<p>${more("about.html", "続きと編集方針を読む")}</p>`)}
 </div>`;
   return { path: "index.html", html: layout(ctx, { path: "index.html", title: "", description: `${lines.length}路線・${stations.length}駅から、駅のまわりの城跡・合戦・寺社・武将など戦国時代の歴史を探せるサイト。出典つきで紹介します。`, body, home: true, scripts: ["assets/js/facts.js", "assets/js/today.js"], bodyClass: "home" }) };
 }
