@@ -1,6 +1,6 @@
 {
   "id": "shintetsu-ono",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:shintetsu-ono",
   "catchcopy": "秀吉の胴服が伝わる、一柳家の町",
@@ -50,5 +50,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

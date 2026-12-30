@@ -1,6 +1,6 @@
 {
   "id": "ohmi-toriimoto",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:ohmi-toriimoto",
   "catchcopy": "石田三成の家臣たちが住んだ谷",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

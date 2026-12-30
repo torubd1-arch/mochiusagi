@@ -1,6 +1,6 @@
 {
   "id": "ohmi-echigawa",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:ohmi-echigawa",
   "catchcopy": "安土山を信長にゆずった目賀田氏",
@@ -41,5 +41,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

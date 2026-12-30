@@ -1,6 +1,6 @@
 {
   "id": "hankyu-saiin",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:hankyu-saiin",
   "catchcopy": "三好長慶の死後、明け渡された西院の城",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

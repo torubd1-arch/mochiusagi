@@ -1,6 +1,6 @@
 {
   "id": "sanyo-shirahamanomiya",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:sanyo-shirahamanomiya",
   "catchcopy": "官兵衛が救った「けんか祭り」の神社",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

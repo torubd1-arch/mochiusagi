@@ -1,6 +1,6 @@
 {
   "id": "nankai-takaishi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:nankai-takaishi",
   "catchcopy": "お堀から仏さまが見つかった城の跡",
@@ -33,5 +33,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

@@ -1,6 +1,6 @@
 {
   "id": "kintetsu-shimoda",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:kintetsu-shimoda",
   "catchcopy": "松永久秀に味方した岡氏の地",
@@ -47,5 +47,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

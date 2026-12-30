@@ -1,6 +1,6 @@
 {
   "id": "hankyu-shojaku",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:hankyu-shojaku",
   "catchcopy": "信長の弟、織田有楽斎の領地",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

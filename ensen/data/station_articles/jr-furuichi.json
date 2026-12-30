@@ -1,6 +1,6 @@
 {
   "id": "jr-furuichi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-furuichi",
   "catchcopy": "五つの山城に囲まれた、酒井氏の里",
@@ -35,5 +35,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

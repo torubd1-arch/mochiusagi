@@ -1,6 +1,6 @@
 {
   "id": "keihan-furukawabashi",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:keihan-furukawabashi",
   "catchcopy": "蓮如の子が、寺を焼かれたあとにたどり着いた地",
@@ -44,5 +44,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

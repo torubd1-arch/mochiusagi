@@ -1,6 +1,6 @@
 {
   "id": "jr-shioya",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-shioya",
   "catchcopy": "秀吉が引き直した、摂津と播磨の国境",
@@ -23,5 +23,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

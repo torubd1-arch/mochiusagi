@@ -1,6 +1,6 @@
 {
   "id": "shintetsu-ao",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:shintetsu-ao",
   "catchcopy": "秀吉の軍勢を渡した、加古川の船頭",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }

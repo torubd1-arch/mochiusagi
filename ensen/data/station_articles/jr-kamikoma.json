@@ -1,6 +1,6 @@
 {
   "id": "jr-kamikoma",
-  "status": "review",
+  "status": "published",
   "updated": "2026-12-30",
   "station": "station:jr-kamikoma",
   "catchcopy": "国一揆の村が、堀ごと残る",
@@ -38,5 +38,7 @@
         }
       ]
     }
-  ]
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
 }
