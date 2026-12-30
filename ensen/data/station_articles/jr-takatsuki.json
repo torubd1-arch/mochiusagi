@@ -1,7 +1,7 @@
 {
   "id": "jr-takatsuki",
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "station": "station:jr-takatsuki",
   "catchcopy": "和田惟政と高山右近の城、石垣は鉄道に生まれ変わった",
   "body": [
@@ -11,6 +11,18 @@
       "sources": [
         {
           "source": "takatsuki-castle-history"
+        }
+      ]
+    },
+    {
+      "h": "畿内の中心だった山城",
+      "p": "駅の北西約4kmの三好山には、摂津で最も大きい山城の{{castle:akutagawasan}}があります。天文22年（1553）に{{warlord:miyoshi-nagayoshi}}が城主となり、本拠としました。それから約7年間、ここが畿内の政治の中心になります。",
+      "sources": [
+        {
+          "source": "takatsuki-akutagawajo"
+        },
+        {
+          "source": "bunka-akutagawajo"
         }
       ]
     },

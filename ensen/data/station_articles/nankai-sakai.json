@@ -1,7 +1,7 @@
 {
   "id": "nankai-sakai",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-sakai",
   "catchcopy": "大坂夏の陣の前に焼かれた、自治の町",
   "body": [
@@ -44,6 +44,15 @@
         },
         {
           "source": "wp-ono-harutane"
+        }
+      ]
+    },
+    {
+      "h": "いまの港は江戸時代から",
+      "p": "駅の西の{{spot:sakai-kyuko}}は、江戸時代に造り直された港がもとになっています。海外との貿易で栄えた、戦国時代の港そのものではありません。",
+      "sources": [
+        {
+          "source": "sakai-tcb-kyuko"
         }
       ]
     }

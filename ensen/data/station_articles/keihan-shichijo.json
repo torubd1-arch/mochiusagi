@@ -1,7 +1,7 @@
 {
   "id": "keihan-shichijo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:keihan-shichijo",
   "catchcopy": "豊臣家の栄えと滅びを見た大仏",
   "body": [
@@ -41,6 +41,18 @@
         },
         {
           "source": "wp-toyokuni-jinja"
+        }
+      ]
+    },
+    {
+      "h": "山の上に眠る秀吉",
+      "p": "駅の東約1.3kmの山の上には、秀吉の墓所の{{spot:toyokuni-byo}}があります。慶長3年（1598）に伏見城で亡くなった秀吉は、遺言でここ阿弥陀ヶ峰に葬られました。豊臣氏が滅びると廟は荒れ、明治になって建て直されました。",
+      "sources": [
+        {
+          "source": "kyotonavi-toyokunibyo"
+        },
+        {
+          "source": "mlit-toyokunibyo"
         }
       ]
     }

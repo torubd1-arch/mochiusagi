@@ -1,7 +1,7 @@
 {
   "id": "ashiura-kannonji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "芦浦観音寺",
   "kana": "あしうらかんのんじ",
   "kind": "寺院",
@@ -18,8 +18,11 @@
       ]
     },
     {
-      "p": "境内は堀や土塁で囲まれ、城のような姿をしている。",
+      "p": "豊臣秀吉のもとでは、住職の詮舜が近江にある豊臣家の領地の代官と船奉行を兼ねた。当時の堀や土塁がよく残り、城のような姿をしている。",
       "sources": [
+        {
+          "source": "kusatsu-keikaku"
+        },
         {
           "source": "wp-ashiura-kannonji"
         }

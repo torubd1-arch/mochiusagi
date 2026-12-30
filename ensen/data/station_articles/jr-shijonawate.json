@@ -1,7 +1,7 @@
 {
   "id": "jr-shijonawate",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-shijonawate",
   "catchcopy": "三好長慶が天下を治めた、飯盛城のふもと",
   "body": [
@@ -42,6 +42,15 @@
         },
         {
           "source": "daito-iimori-plan"
+        }
+      ]
+    },
+    {
+      "h": "墓碑に会える資料館",
+      "p": "この墓碑は、駅の北約700mの資料館で見られます（{{spot:tawara-reiman-bohi}}）。刻まれた「礼幡」は、洗礼名のレイマンと読みます。宣教師フロイスの手紙にも、同じ名の田原の城主が出てきます。",
+      "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
         }
       ]
     },

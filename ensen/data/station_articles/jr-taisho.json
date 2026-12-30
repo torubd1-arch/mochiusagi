@@ -7,7 +7,7 @@
   "body": [
     {
       "h": "本願寺への海の道",
-      "p": "大正駅のそばを流れる木津川は、大坂の本願寺へ物を運ぶ、大事な海の入口でした。天正4年（1576）7月、この河口で{{battle:kizugawaguchi-1576}}が起こります。",
+      "p": "大正駅のそばを流れる木津川は（{{spot:kizugawaguchi}}）、大坂の本願寺へ物を運ぶ、大事な海の入口でした。天正4年（1576）7月、この河口で{{battle:kizugawaguchi-1576}}が起こります。",
       "sources": [
         {
           "source": "wakayama-saika-guide"

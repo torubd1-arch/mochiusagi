@@ -1,7 +1,7 @@
 {
   "id": "subway-kuramaguchi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:subway-kuramaguchi",
   "catchcopy": "戦国時代は、この森の戦いから始まった",
   "body": [
@@ -31,6 +31,15 @@
         },
         {
           "source": "kyoto-ishibumi-onin"
+        }
+      ]
+    },
+    {
+      "h": "両軍がぶつかった橋",
+      "p": "駅の南西約700mには{{spot:dodobashi}}があります。応仁の乱では、東の{{spot:hana-no-gosho|花の御所}}の東軍と、西の{{warlord:yamana-sozen}}邸の西軍が、このあたりで激しく戦いました。",
+      "sources": [
+        {
+          "source": "kyoto-arc-leaflet304"
         }
       ]
     },
