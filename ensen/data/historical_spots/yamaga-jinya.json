@@ -1,0 +1,34 @@
+{
+  "id": "yamaga-jinya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "山家陣屋跡",
+  "kana": "やまがじんやあと",
+  "kind": "城跡",
+  "address": "京都府綾部市広瀬町（山家城址公園）",
+  "lat": 35.30315,
+  "lng": 135.32667,
+  "background": [
+    {
+      "p": "天正10年（1582）、1万6千石で入った{{warlord:tani-moritomo}}が、落城した{{castle:yamaga}}のふもとに築いた。谷氏の山家藩は明治維新まで続いた。",
+      "sources": [
+        {
+          "source": "ayabe-yamagajinya"
+        },
+        {
+          "source": "ayabe-tani"
+        }
+      ]
+    }
+  ],
+  "visible_now": "山家城址公園になっている。",
+  "notes": "座標は広瀬町の代表点。",
+  "sources": [
+    {
+      "source": "ayabe-yamagajinya"
+    },
+    {
+      "source": "ayabe-tani"
+    }
+  ]
+}

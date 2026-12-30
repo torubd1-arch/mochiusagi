@@ -1,0 +1,49 @@
+{
+  "id": "yoida",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "宵田城",
+  "kana": "よいだじょう",
+  "address": "兵庫県豊岡市日高町宵田（城山公園）",
+  "lat": 35.46523,
+  "lng": 134.77447,
+  "castle_type": "山城",
+  "remains_exist": "不明",
+  "current_state": "城山公園。日高の市街地と国府平野が見わたせる。",
+  "lords": [
+    {
+      "name": "垣屋氏",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "toyooka-takara"
+        },
+        {
+          "source": "yabu-yagijo-pdf"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "山名氏の四天王の一つ、垣屋氏の城。",
+      "sources": [
+        {
+          "source": "toyooka-takara"
+        },
+        {
+          "source": "yabu-yagijo-pdf"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は宵田地区の代表点。",
+  "sources": [
+    {
+      "source": "toyooka-takara"
+    },
+    {
+      "source": "yabu-yagijo-pdf"
+    }
+  ]
+}

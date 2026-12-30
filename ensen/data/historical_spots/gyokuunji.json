@@ -1,0 +1,29 @@
+{
+  "id": "gyokuunji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "玉雲寺",
+  "kana": "ぎょくうんじ",
+  "kind": "寺院",
+  "address": "京都府船井郡京丹波町市森滝見9",
+  "lat": 35.14384,
+  "lng": 135.44049,
+  "background": [
+    {
+      "p": "戦国時代に焼けたが、{{warlord:akechi-mitsuhide}}が再建したと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    }
+  ],
+  "visible_now": "{{castle:shuchi}}へ登る入口の近くにある。",
+  "notes": "座標は市森地区の代表点。",
+  "sources": [
+    {
+      "source": "kyotamba-nanadai"
+    }
+  ]
+}

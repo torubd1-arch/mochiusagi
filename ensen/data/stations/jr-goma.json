@@ -1,0 +1,16 @@
+{
+  "id": "jr-goma",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "胡麻",
+  "kana": "ごま",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "南丹市",
+  "lat": 35.195295,
+  "lng": 135.468615,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国"
+}

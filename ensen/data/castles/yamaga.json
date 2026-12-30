@@ -1,0 +1,54 @@
+{
+  "id": "yamaga",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "山家城（甲ヶ峯城）",
+  "kana": "やまがじょう（こうがみねじょう）",
+  "address": "京都府綾部市広瀬町（甲ヶ峯）",
+  "lat": 35.30315,
+  "lng": 135.32667,
+  "castle_type": "山城",
+  "remains_exist": "一部あり",
+  "remains": "土塁、空堀",
+  "current_state": "山家城址公園の近くの伊也神社から登れる。",
+  "lords": [
+    {
+      "name": "和久左衛門佐",
+      "to": 1580,
+      "period": "〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "ayabe-kougamine"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "由良川と上林川が合わさる所の、標高236mの山にある城。和久左衛門佐が住んだと伝えられる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ayabe-kougamine"
+        }
+      ]
+    },
+    {
+      "p": "{{warlord:akechi-mitsuhide}}に降伏し、城をこわす約束で許された。しかし「城ではない、寺だ」と言ってこわさず、天正8年（1580）6月20日に攻め落とされた。",
+      "sources": [
+        {
+          "source": "ayabe-kougamine"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は広瀬町の代表点。",
+  "sources": [
+    {
+      "source": "ayabe-kougamine"
+    },
+    {
+      "source": "ayabe-yamagajinya"
+    }
+  ]
+}

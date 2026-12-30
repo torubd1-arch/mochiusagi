@@ -1,0 +1,63 @@
+{
+  "id": "konosumiyama",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "此隅山城",
+  "kana": "このすみやまじょう",
+  "address": "兵庫県豊岡市出石町宮内",
+  "lat": 35.487722,
+  "lng": 134.872806,
+  "castle_type": "山城",
+  "remains_exist": "一部あり",
+  "remains": "曲輪",
+  "current_state": "国の史跡。標高140mの山に城の跡が残る。",
+  "lords": [
+    {
+      "warlord": "warlord:yamana-suketoyo",
+      "name": "山名祐豊",
+      "to": 1569,
+      "period": "〜永禄12年（1569）",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "但馬の守護、山名氏の本拠。文中年間（1372〜1374）に山名師義が築いたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "p": "永正元年（1504）には、対立した家臣の垣屋続成に攻められ、ふもとの出石神社も焼けたという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "p": "永禄12年（1569）、{{warlord:toyotomi-hideyoshi|木下秀吉}}たちの織田軍に落とされた。",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "bunka-yamanashi-jo"
+    },
+    {
+      "source": "toyooka-ariko"
+    }
+  ]
+}

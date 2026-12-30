@@ -1,0 +1,45 @@
+{
+  "id": "miyabe-keijun",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "宮部継潤（善祥房）",
+  "kana": "みやべけいじゅん",
+  "died": "慶長4年（1599）3月25日",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "もとは比叡山の僧で、近江の浅井長政につかえた。元亀2年（1571）に羽柴秀吉の味方になった。",
+      "sources": [
+        {
+          "source": "wp-miyabe-keijun"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）、豊岡に城を築き、城下町をつくり始めたとされる。",
+      "sources": [
+        {
+          "source": "toyooka-machi"
+        }
+      ]
+    },
+    {
+      "p": "天正9年（1581）、いくさのてがらで鳥取城をまかされ、のちに城主になった。",
+      "sources": [
+        {
+          "source": "wp-miyabe-keijun"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "toyooka-machi"
+    },
+    {
+      "source": "wp-miyabe-keijun"
+    }
+  ]
+}

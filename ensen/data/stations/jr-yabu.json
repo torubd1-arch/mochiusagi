@@ -1,0 +1,17 @@
+{
+  "id": "jr-yabu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "養父",
+  "kana": "やぶ",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "養父市",
+  "lat": 35.370808,
+  "lng": 134.81181,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "但馬国",
+  "catchcopy": "税なし、押し売り禁止の市場町"
+}

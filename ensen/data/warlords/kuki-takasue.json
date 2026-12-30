@@ -1,0 +1,33 @@
+{
+  "id": "kuki-takasue",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "九鬼隆季",
+  "kana": "くきたかすえ",
+  "born": "慶長13年（1608）",
+  "died": "延宝6年（1678）5月30日",
+  "career": [
+    {
+      "p": "水軍で知られる{{warlord:kuki-yoshitaka}}の孫。父の守隆のあとつぎを弟の久隆と争い、志摩の鳥羽をはなれて、丹波の綾部で2万石の藩主になった。",
+      "sources": [
+        {
+          "source": "ayabe-kuki"
+        },
+        {
+          "source": "ayabe-kankou-kuki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ayabe-kuki"
+    },
+    {
+      "source": "ayabe-kankou-kuki"
+    },
+    {
+      "source": "wp-kuki-takasue"
+    }
+  ]
+}

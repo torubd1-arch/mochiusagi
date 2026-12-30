@@ -1,0 +1,27 @@
+{
+  "id": "jr-wachi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-wachi",
+  "catchcopy": "負けて逃げる光秀を助けた、山里の武士",
+  "body": [
+    {
+      "h": "武蔵の国から来た一族",
+      "p": "和知は、片山氏が治めた土地です。もとは武蔵の国（埼玉県新座市のあたり）の武士でした。承久3年（1221）の承久の乱のあと、幕府から和知の荘園をまかされ、移ってきました。",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    },
+    {
+      "h": "光秀の退却",
+      "p": "天正3年（1575）、{{warlord:akechi-mitsuhide}}は{{castle:kuroi}}を攻めました。しかし味方だった波多野氏が急に敵になり、東へ逃げます。片山氏や須知氏など京丹波の武士が助け、光秀は都へもどれました。",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-isa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "石原",
+  "kana": "いさ",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "福知山市",
+  "lat": 35.300885,
+  "lng": 135.180165,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "寺の境内を、城の土塁がぐるりと囲む"
+}

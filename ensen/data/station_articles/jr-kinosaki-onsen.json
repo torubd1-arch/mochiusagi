@@ -1,0 +1,39 @@
+{
+  "id": "jr-kinosaki-onsen",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kinosaki-onsen",
+  "catchcopy": "戦国の世も、湯の里の寺は記録を伝えた",
+  "body": [
+    {
+      "h": "湯を守る寺",
+      "p": "駅の西の山に、城崎温泉を守る{{spot:onsenji-kinosaki}}があります。本堂は至徳4年（1387）ごろの建物で、但馬に残る木造の建物ではいちばん古いものです。",
+      "sources": [
+        {
+          "source": "wp-onsenji-toyooka"
+        },
+        {
+          "source": "toyooka-rekibun-8"
+        }
+      ]
+    },
+    {
+      "h": "戦国時代に写された記録",
+      "p": "寺の始まりを記した「温泉寺縁起帳」のうち、いちばん古いものは、大永8年（1528）に書き写されたとされます。戦国時代の寺の様子を伝えています。",
+      "sources": [
+        {
+          "source": "toyooka-rekibun-8"
+        }
+      ]
+    },
+    {
+      "h": "河口の海の武将",
+      "p": "駅の北、円山川の河口の津居山は、奈佐日本之介という海の武将の根拠地でした。山陰の海で力をもち、毛利方として織田軍と戦います。天正9年（1581）、鳥取城が降伏するときに切腹しました。",
+      "sources": [
+        {
+          "source": "wp-nasa-yamatonosuke"
+        }
+      ]
+    }
+  ]
+}

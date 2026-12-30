@@ -1,0 +1,40 @@
+{
+  "id": "tainosho-koreyoshi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "田結庄是義",
+  "kana": "たいのしょうこれよし",
+  "died": "天正3年（1575）10月17日",
+  "career": [
+    {
+      "p": "但馬の鶴城主。山名氏の四天王の一人。織田方につき、元亀元年（1570）に毛利方の垣屋続成を急に襲って討った。",
+      "sources": [
+        {
+          "source": "wp-tainosho-koreyoshi"
+        },
+        {
+          "source": "wp-noda-kassen"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）、続成の子の{{warlord:kakiya-mitsunari}}たちに野田で敗れ、菩提寺の正福寺で自害した。",
+      "sources": [
+        {
+          "source": "wp-tainosho-koreyoshi"
+        },
+        {
+          "source": "wp-noda-kassen"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-tainosho-koreyoshi"
+    },
+    {
+      "source": "wp-noda-kassen"
+    }
+  ]
+}

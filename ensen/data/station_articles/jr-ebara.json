@@ -1,0 +1,49 @@
+{
+  "id": "jr-ebara",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-ebara",
+  "catchcopy": "川の漁師に届いた、秀長のお礼状",
+  "body": [
+    {
+      "h": "山名四天王、垣屋氏の城",
+      "p": "駅の近くにある城山公園は、{{castle:yoida}}の跡です。山名氏の四天王の一つ、垣屋氏の城でした。垣屋氏は、いまの日高町のほぼ全域を治めていました。",
+      "sources": [
+        {
+          "source": "toyooka-takara"
+        },
+        {
+          "source": "toyooka-machi"
+        }
+      ]
+    },
+    {
+      "h": "鮎をとってよい",
+      "p": "天正8年（1580）5月、{{warlord:toyotomi-hidenaga|羽柴秀長}}は、駅の近くの岩中村の4人に、鮎の漁を認める書状を与えました。いくさのとき、川の舟で荷物を運んだごほうびと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "yabu-hidenaga"
+        }
+      ]
+    },
+    {
+      "h": "「長秀」という名",
+      "p": "秀長はこのころ「長秀」と名乗っていました。信長から「長」の字をもらった名です。天正12年（1584）ごろに「秀長」と改めました。",
+      "sources": [
+        {
+          "source": "yabu-hidenaga"
+        }
+      ]
+    },
+    {
+      "h": "二つだけの楽市",
+      "p": "江戸時代、出石藩が楽市を認めた町は、養父の{{spot:hirotani|広谷}}と、ここ宵田の二つだけでした。",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    }
+  ]
+}

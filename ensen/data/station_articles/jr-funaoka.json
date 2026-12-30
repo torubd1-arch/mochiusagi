@@ -1,0 +1,38 @@
+{
+  "id": "jr-funaoka",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-funaoka",
+  "catchcopy": "西の山に、府内最大級の高石垣が残る",
+  "body": [
+    {
+      "h": "となり町の大きな山城",
+      "p": "駅の西約5km、京丹波町の山に{{castle:shuchi}}があります。長さ300m近い、町でいちばん大きい山城です。本丸の背後の高石垣は、中世の城では京都府内で最大級とされます。",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    },
+    {
+      "h": "味方だったのか、敵だったのか",
+      "p": "城主の須知氏は、{{warlord:akechi-mitsuhide}}の丹波攻めに味方したと考えられています。一方で、城は光秀に落とされたという説もあり、くわしいことは分かっていません。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    },
+    {
+      "h": "光秀が建て直した寺",
+      "p": "城の登り口に近い{{spot:gyokuunji}}は、戦国時代に焼け、光秀が再建したと伝えられます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    }
+  ]
+}

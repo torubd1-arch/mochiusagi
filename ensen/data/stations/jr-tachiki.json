@@ -1,0 +1,17 @@
+{
+  "id": "jr-tachiki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "立木",
+  "kana": "たちき",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京丹波町",
+  "lat": 35.27428,
+  "lng": 135.33725,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "「逃げた城主をさがせ」と命じられた武士の城"
+}

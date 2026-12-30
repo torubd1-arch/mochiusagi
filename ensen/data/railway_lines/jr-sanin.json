@@ -1,0 +1,42 @@
+{
+  "id": "jr-sanin",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "JR山陰線",
+  "company": "JR西日本",
+  "company_id": "jr-west",
+  "color": "#3b5b92",
+  "prefectures": [
+    "京都府",
+    "兵庫県"
+  ],
+  "stations": [
+    "station:jr-sonobe",
+    "station:jr-funaoka",
+    "station:jr-hiyoshi",
+    "station:jr-shinkyu-daigaku-mae",
+    "station:jr-goma",
+    "station:jr-shimoyama",
+    "station:jr-wachi",
+    "station:jr-aseri",
+    "station:jr-tachiki",
+    "station:jr-yamaga",
+    "station:jr-ayabe",
+    "station:jr-takatsu",
+    "station:jr-isa",
+    "station:jr-fukuchiyama",
+    "station:jr-kamikawaguchi",
+    "station:jr-shimo-yakuno",
+    "station:jr-kami-yakuno",
+    "station:jr-yanase",
+    "station:jr-wadayama",
+    "station:jr-yabu",
+    "station:jr-yoka",
+    "station:jr-ebara",
+    "station:jr-kokufu",
+    "station:jr-toyooka",
+    "station:jr-genbudo",
+    "station:jr-kinosaki-onsen"
+  ],
+  "data_source": "JR西日本 山陰本線の園部〜城崎温泉の駅順。駅の位置は国土数値情報（鉄道データ 2024年度）"
+}

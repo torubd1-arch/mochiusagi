@@ -1,0 +1,52 @@
+{
+  "id": "jr-yoka",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-yoka",
+  "catchcopy": "越前朝倉氏のふるさとと、石垣の八木城",
+  "body": [
+    {
+      "h": "朝倉氏が出た村",
+      "p": "駅の南西約3kmの朝倉は、越前（福井県）の戦国大名、朝倉氏の出身地です。延元元年（1336）、朝倉広景が但馬から越前へ移りました。村の丘に{{castle:asakura-tajima}}の跡が残っています。",
+      "sources": [
+        {
+          "source": "yabu-asakura"
+        }
+      ]
+    },
+    {
+      "h": "小田野の合戦",
+      "p": "駅の北の下小田では、天正5年（1577）に合戦があったと伝えられます。羽柴秀長の2,000騎あまりに、但馬の武士が二手に分かれて向かい、敗れました。江戸時代後期の読み物『掃部狼婦物語』にある話です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "yabu-odano"
+        }
+      ]
+    },
+    {
+      "h": "戦わなかった八木氏",
+      "p": "駅の南西約6kmの{{castle:yagi-tajima}}は、山名氏の四天王、八木氏の城です。城主の{{warlord:yagi-toyonobu}}は毛利方でしたが、羽柴秀吉と戦った記録はありません。天正8年（1580）5月に秀吉の部下になりました。",
+      "sources": [
+        {
+          "source": "yabu-tajimazeme"
+        },
+        {
+          "source": "yabu-yagijo-pdf"
+        }
+      ]
+    },
+    {
+      "h": "石の城と土の城",
+      "p": "そのあと{{warlord:bessho-shigemune}}が城主になり、子の吉治が高い石垣を築いたとみられます。石垣は本丸の表側だけで、裏側は土のままです。関ヶ原の戦いで吉治は西軍につき、城は廃されました。",
+      "sources": [
+        {
+          "source": "yabu-shigemune"
+        },
+        {
+          "source": "yabu-yagijo"
+        }
+      ]
+    }
+  ]
+}

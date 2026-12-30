@@ -1,0 +1,19 @@
+{
+  "id": "yamaga-1580",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1580,
+  "date_text": "天正8年（1580）6月20日",
+  "title": "光秀が山家城を落とす",
+  "description": "城をこわす約束を守らなかった和久左衛門佐を、{{warlord:akechi-mitsuhide}}の軍が攻めた。左衛門佐は城から逃げた。",
+  "refs": [
+    "castle:yamaga",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "ayabe-kougamine"
+    }
+  ],
+  "certainty": "fact"
+}
