@@ -1,0 +1,16 @@
+{
+  "id": "jr-nishi-katsumada",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "西勝間田",
+  "kana": "にしかつまだ",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "勝央町",
+  "lat": 35.043445,
+  "lng": 134.089515,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国"
+}

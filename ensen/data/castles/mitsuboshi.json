@@ -1,0 +1,58 @@
+{
+  "id": "mitsuboshi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "三星城",
+  "kana": "みつぼしじょう",
+  "address": "岡山県美作市明見",
+  "lat": 35.011306,
+  "lng": 134.144194,
+  "castle_type": "山城",
+  "remains": "土塁など",
+  "remains_exist": "あり",
+  "lords": [
+    {
+      "warlord": "warlord:goto-katsumoto",
+      "period": "天正7年（1579）まで",
+      "sources": [
+        {
+          "source": "wp-goto-katsumoto"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "三つの峰に分かれた山の城で、名前もそこから付いたといわれる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "okakan-mitsuboshi"
+        }
+      ]
+    },
+    {
+      "p": "美作の東に力をもった後藤氏の城。備前の{{warlord:ukita-naoie|宇喜多氏}}に攻められ、後藤氏は滅びた。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "okayama-tenka"
+    },
+    {
+      "source": "okakan-mitsuboshi"
+    },
+    {
+      "source": "wp-mitsuboshijo"
+    },
+    {
+      "source": "wp-goto-katsumoto"
+    }
+  ],
+  "notes": "座標は Wikipedia の記載。"
+}

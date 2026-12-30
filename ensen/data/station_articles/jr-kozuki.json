@@ -1,0 +1,57 @@
+{
+  "id": "jr-kozuki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kozuki",
+  "catchcopy": "2度落ちた、三つの国の境の城",
+  "body": [
+    {
+      "h": "国境の城",
+      "p": "{{castle:kozuki}}は、播磨・備前・美作の境にある山城です。だれがいつ築いたのかは、よく分かっていません。天正5年（1577）、織田氏と毛利氏の戦いで、この城が大事な場所になりました。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    },
+    {
+      "h": "1度目の落城",
+      "p": "11月28日、毛利方だった城を{{warlord:toyotomi-hideyoshi}}が攻めます。柵を三重にめぐらせ、水も取れないようにしました。城は話し合いを求めましたが、秀吉は応じません。12月3日に落城します。秀吉は手紙に、城兵の首をすべて切り、女性や子どもまで殺して国境に並べたと書いています。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    },
+    {
+      "h": "尼子勝久と山中幸盛",
+      "p": "秀吉は城を{{warlord:amago-katsuhisa}}に預けました。毛利氏にほろぼされた尼子氏を立て直そうと、{{warlord:yamanaka-yukimori|山中鹿介（幸盛）}}たちが立てた主君です。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        },
+        {
+          "source": "wp-amago-katsuhisa"
+        }
+      ]
+    },
+    {
+      "h": "見捨てられた城",
+      "p": "天正6年（1578）4月18日、毛利軍が城を囲みます。秀吉と{{warlord:araki-murashige}}は高倉山に陣を置きましたが、信長は三木城攻めを先にするよう命じました。6月26日、秀吉は兵を引きます。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    },
+    {
+      "h": "2度目の落城",
+      "p": "7月5日、城は開きました。勝久は切腹し、鹿介は備中松山へ送られる途中、高梁川の渡しで切られます。{{battle:kozuki-kassen}}のあと、この城が歴史の表舞台に出ることはありませんでした。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    }
+  ]
+}

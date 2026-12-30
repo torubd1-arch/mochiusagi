@@ -1,0 +1,16 @@
+{
+  "id": "jr-tajibe",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "丹治部",
+  "kana": "たじべ",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "新見市",
+  "lat": 35.04634,
+  "lng": 133.553705,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "備中国"
+}

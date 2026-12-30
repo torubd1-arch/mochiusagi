@@ -1,0 +1,50 @@
+{
+  "id": "jr-sayo",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-sayo",
+  "catchcopy": "1日で落ちた福原城と、雲をつく利神城",
+  "body": [
+    {
+      "h": "秀吉の手紙にのこる戦い",
+      "p": "天正5年（1577）11月27日、{{warlord:toyotomi-hideyoshi}}は{{castle:fukuhara-sayo}}へ、竹中半兵衛と{{warlord:kuroda-yoshitaka|小寺官兵衛}}（のちの黒田官兵衛）を送りました。秀吉の手紙によると、城から兵が出てきたため、城下で戦いになりました。城は1日で落ちます。",
+      "sources": [
+        {
+          "source": "sayo-fukuhara"
+        }
+      ]
+    },
+    {
+      "h": "わざと逃げ道をあける",
+      "p": "黒田家の記録『黒田家譜』は、官兵衛の計略で落ちたと伝えます。三方を囲み、うしろの一方だけをあけておく、中国の兵法の作戦でした。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sayo-fukuhara-kanbei"
+        }
+      ]
+    },
+    {
+      "h": "かくまわれた四男",
+      "p": "城主は討ち取られたとも、福円寺で家臣とともに自害したともいわれます。四男の藤松丸は美作の村でかくまわれ、大人になって佐用へ帰ったそうです。城跡の福原霊社は「こうべさん」と呼ばれ、いまもお参りの人がいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "sayo-fukuhara"
+        }
+      ]
+    },
+    {
+      "h": "雲突城とよばれた利神城",
+      "p": "駅の北の平福には{{castle:rikan}}があります。関ヶ原の戦いのあと、{{warlord:ikeda-terumasa}}のおいの池田由之が大きく造りかえました。高くそびえる姿から「雲突城」と呼ばれます。いまは石垣がくずれる危険があり、ガイドツアーでだけ登れます。",
+      "sources": [
+        {
+          "source": "sayo-rikan"
+        },
+        {
+          "source": "sayo-rikan-keikaku"
+        }
+      ]
+    }
+  ]
+}

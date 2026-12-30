@@ -1,0 +1,53 @@
+{
+  "id": "yamanaka-yukimori",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "山中幸盛",
+  "kana": "やまなかゆきもり",
+  "aliases": [
+    "山中鹿介",
+    "山中鹿之助"
+  ],
+  "born": "天文14年（1545）とされる",
+  "died": "天正6年（1578）7月",
+  "residences": [
+    "castle:kozuki"
+  ],
+  "career": [
+    {
+      "p": "尼子氏の家臣。通称の鹿介で知られる。主君の家がほろびたあと、{{warlord:amago-katsuhisa}}を立てて毛利氏と戦い続けた。",
+      "sources": [
+        {
+          "source": "wp-yamanaka-yukimori"
+        }
+      ]
+    },
+    {
+      "p": "天正5年（1577）の冬から{{castle:kozuki}}を守った。翌年7月、降伏を申し入れて城を開いた。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        },
+        {
+          "source": "wp-yamanaka-yukimori"
+        }
+      ]
+    },
+    {
+      "p": "捕らえられて備中松山へ送られる途中、高梁川の合の渡しで切られた。",
+      "sources": [
+        {
+          "source": "sayo-kozuki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "sayo-kozuki"
+    },
+    {
+      "source": "wp-yamanaka-yukimori"
+    }
+  ]
+}

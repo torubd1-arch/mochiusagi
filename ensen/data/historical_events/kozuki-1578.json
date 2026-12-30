@@ -1,0 +1,20 @@
+{
+  "id": "kozuki-1578",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1578,
+  "date_text": "天正6年（1578）7月5日",
+  "title": "上月城が開城し、尼子勝久が切腹する",
+  "description": "毛利氏に囲まれた{{castle:kozuki}}が開城し、{{warlord:amago-katsuhisa}}が切腹した。",
+  "refs": [
+    "castle:kozuki",
+    "warlord:amago-katsuhisa",
+    "warlord:yamanaka-yukimori"
+  ],
+  "sources": [
+    {
+      "source": "sayo-kozuki"
+    }
+  ],
+  "certainty": "fact"
+}

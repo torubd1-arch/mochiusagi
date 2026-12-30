@@ -1,0 +1,16 @@
+{
+  "id": "jinyama-250",
+  "status": "review",
+  "updated": "2026-12-30",
+  "title": "曲輪が約250もある、毛利軍の陣",
+  "body": "{{castle:jinyama}}には大小約250の曲輪が並ぶ。岡山県の山城の中でも、けたちがいの数だという。",
+  "refs": [
+    "castle:jinyama"
+  ],
+  "sources": [
+    {
+      "source": "okayama-jinyama"
+    }
+  ],
+  "certainty": "fact"
+}

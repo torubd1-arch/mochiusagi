@@ -1,0 +1,17 @@
+{
+  "id": "jr-harima-shingu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "播磨新宮",
+  "kana": "はりましんぐう",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "たつの市",
+  "lat": 34.92139,
+  "lng": 134.54587,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "69人が果てた山を、尼子氏が本拠にした"
+}

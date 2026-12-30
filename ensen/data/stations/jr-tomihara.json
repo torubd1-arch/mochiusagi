@@ -1,0 +1,16 @@
+{
+  "id": "jr-tomihara",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "富原",
+  "kana": "とみはら",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "真庭市",
+  "lat": 35.05492,
+  "lng": 133.61239,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国"
+}

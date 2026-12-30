@@ -5,7 +5,8 @@
   "name": "姫路",
   "kana": "ひめじ",
   "lines": [
-    "line:jr-kobe"
+    "line:jr-kobe",
+    "line:jr-kishin"
   ],
   "prefecture": "兵庫県",
   "municipality": "姫路市",

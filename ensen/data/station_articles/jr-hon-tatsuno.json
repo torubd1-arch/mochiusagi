@@ -1,0 +1,48 @@
+{
+  "id": "jr-hon-tatsuno",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-hon-tatsuno",
+  "catchcopy": "戦国の城は、町を見おろす山の上",
+  "body": [
+    {
+      "h": "鶏籠山の山城",
+      "p": "たつの市の{{castle:tatsuno}}は、もとは標高211mの鶏籠山の上にありました。築いたのは赤松村秀です。龍野の赤松氏は、播磨の西の八つの郡で守護代をつとめた家で、この城に4代続きました。",
+      "sources": [
+        {
+          "source": "nishiharima-tatsuno"
+        }
+      ]
+    },
+    {
+      "h": "信長と結んだ政秀",
+      "p": "2代目の{{warlord:akamatsu-masahide}}は、備前の浦上宗景と対立します。政秀は、将軍になる{{warlord:ashikaga-yoshiaki}}を奉じて京に入った{{warlord:oda-nobunaga}}と結び、宗景に対抗しようとしました。",
+      "sources": [
+        {
+          "source": "okayama-ukita-naoie"
+        }
+      ]
+    },
+    {
+      "h": "秀吉に明け渡す",
+      "p": "天正5年（1577）、{{warlord:toyotomi-hideyoshi}}が播磨に攻めこむと、4代目の{{warlord:akamatsu-hirohide}}は城を明け渡しました。そのあとの城主は、蜂須賀正勝や{{warlord:fukushima-masanori}}など、秀吉方の武将です。",
+      "sources": [
+        {
+          "source": "nishiharima-tatsuno"
+        },
+        {
+          "source": "tatsuno-tatsunojo"
+        }
+      ]
+    },
+    {
+      "h": "山からふもとへ",
+      "p": "寛文12年（1672）に脇坂安政が入ったころには、城は山のふもとに移っていました。いまある本丸御殿などは、昭和54年に復元されたものです。山の上には、土塁や竪堀が残っています。",
+      "sources": [
+        {
+          "source": "nishiharima-tatsuno"
+        }
+      ]
+    }
+  ]
+}

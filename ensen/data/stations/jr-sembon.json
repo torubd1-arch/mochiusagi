@@ -1,0 +1,16 @@
+{
+  "id": "jr-sembon",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "千本",
+  "kana": "せんぼん",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "たつの市",
+  "lat": 34.942495,
+  "lng": 134.49436,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国"
+}

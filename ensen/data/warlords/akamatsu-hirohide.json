@@ -1,0 +1,50 @@
+{
+  "id": "akamatsu-hirohide",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "赤松広秀",
+  "kana": "あかまつひろひで",
+  "aliases": [
+    "斎村政広",
+    "赤松広英"
+  ],
+  "born": "永禄5年（1562）",
+  "died": "慶長5年（1600）",
+  "residences": [
+    "castle:tatsuno"
+  ],
+  "career": [
+    {
+      "p": "{{castle:tatsuno}}の4代目の城主。天正5年（1577）、{{warlord:toyotomi-hideyoshi}}が播磨へ攻めこんだときに城を明け渡した。",
+      "sources": [
+        {
+          "source": "nishiharima-tatsuno"
+        }
+      ]
+    },
+    {
+      "p": "その後は秀吉のもとで働き、天正13年（1585）に但馬の竹田城主になった。",
+      "sources": [
+        {
+          "source": "wp-saimura-masahiro"
+        }
+      ]
+    },
+    {
+      "p": "関ヶ原の戦いでは、はじめ西軍に付き、のちに東軍へ降った。鳥取城攻めで城下を焼いたことをとがめられ、切腹した。",
+      "sources": [
+        {
+          "source": "wp-saimura-masahiro"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nishiharima-tatsuno"
+    },
+    {
+      "source": "wp-saimura-masahiro"
+    }
+  ]
+}

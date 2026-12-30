@@ -1,0 +1,37 @@
+{
+  "id": "goto-katsumoto",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "後藤勝基",
+  "kana": "ごとうかつもと",
+  "died": "天正7年（1579）",
+  "residences": [
+    "castle:mitsuboshi"
+  ],
+  "career": [
+    {
+      "p": "美作の{{castle:mitsuboshi}}の城主。美作の東に力を広げた。",
+      "sources": [
+        {
+          "source": "wp-goto-katsumoto"
+        }
+      ]
+    },
+    {
+      "p": "{{warlord:ukita-naoie}}に抵抗したが、天正7年（1579）5月に城が落ち、逃れる途中で自害した。",
+      "sources": [
+        {
+          "source": "wp-goto-katsumoto"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-goto-katsumoto"
+    },
+    {
+      "source": "okayama-tenka"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-kozuki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "上月",
+  "kana": "こうづき",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "佐用町",
+  "lat": 34.983475,
+  "lng": 134.32252,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "播磨国",
+  "catchcopy": "2度落ちた、三つの国の境の城"
+}

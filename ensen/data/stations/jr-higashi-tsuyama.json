@@ -1,0 +1,16 @@
+{
+  "id": "jr-higashi-tsuyama",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "東津山",
+  "kana": "ひがしつやま",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "津山市",
+  "lat": 35.058707,
+  "lng": 134.03205,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国"
+}

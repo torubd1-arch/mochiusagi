@@ -1,0 +1,55 @@
+{
+  "id": "ukita-naoie",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "宇喜多直家",
+  "kana": "うきたなおいえ",
+  "career": [
+    {
+      "p": "備前の武将。浦上宗景に仕え、備前の西へ力を広げた。",
+      "sources": [
+        {
+          "source": "okayama-ukita-naoie"
+        }
+      ]
+    },
+    {
+      "p": "永禄9年（1566）、備中の三村家親を興禅寺で討った。翌年には、かたきを討とうとした子の三村元親も破った。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        },
+        {
+          "source": "okayama-ukita-naoie"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）、毛利氏の助けを受けて主君の宗景を天神山城から追い、備前と美作の一部を治めた。",
+      "sources": [
+        {
+          "source": "okayama-ukita-naoie"
+        },
+        {
+          "source": "okayama-tenka"
+        }
+      ]
+    },
+    {
+      "p": "天正7年（1579）、毛利氏から離れて{{warlord:oda-nobunaga}}に付いた。このあと美作や備中で、毛利氏との戦いが続いた。",
+      "sources": [
+        {
+          "source": "okayama-tenka"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "okayama-ukita-naoie"
+    },
+    {
+      "source": "okayama-tenka"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-komi",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "古見",
+  "kana": "こみ",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "真庭市",
+  "lat": 35.04921,
+  "lng": 133.760725,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国",
+  "catchcopy": "遠くからも見分けられる、三つの峰の城"
+}

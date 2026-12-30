@@ -1,0 +1,17 @@
+{
+  "id": "jr-chugoku-katsuyama",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "中国勝山",
+  "kana": "ちゅうごくかつやま",
+  "lines": [
+    "line:jr-kishin"
+  ],
+  "prefecture": "岡山県",
+  "municipality": "真庭市",
+  "lat": 35.08061,
+  "lng": 133.69476,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美作国",
+  "catchcopy": "落ちては取り返した、三浦氏の高田城"
+}
