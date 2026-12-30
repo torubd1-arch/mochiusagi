@@ -6,8 +6,8 @@
   "kana": "ぎょくうんじ",
   "kind": "寺院",
   "address": "京都府船井郡京丹波町市森滝見9",
-  "lat": 35.14384,
-  "lng": 135.44049,
+  "lat": 35.137482,
+  "lng": 135.437057,
   "background": [
     {
       "p": "戦国時代に焼けたが、{{warlord:akechi-mitsuhide}}が再建したと伝えられる。",
@@ -20,7 +20,7 @@
     }
   ],
   "visible_now": "{{castle:shuchi}}へ登る入口の近くにある。",
-  "notes": "座標は市森地区の代表点。",
+  "notes": "座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "kyotamba-nanadai"

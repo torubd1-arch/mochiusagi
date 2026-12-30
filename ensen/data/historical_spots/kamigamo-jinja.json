@@ -1,7 +1,7 @@
 {
   "id": "kamigamo-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "上賀茂神社",
   "kana": "かみがもじんじゃ",
   "kind": "神社",
@@ -20,7 +20,7 @@
   ],
   "visible_now": "社殿と、門前の社家の町並み。",
   "visitable": true,
-  "notes": "位置は「上賀茂本山339番地」の住所検索による。",
+  "notes": "座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "kyoto-area-kamigamo"

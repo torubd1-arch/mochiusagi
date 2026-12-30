@@ -1,13 +1,13 @@
 {
   "id": "suzuki-yashiki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鈴木屋敷",
   "kana": "すずきやしき",
   "kind": "その他",
   "address": "和歌山県海南市藤白486",
-  "lat": 34.14489,
-  "lng": 135.208298,
+  "lat": 34.144905,
+  "lng": 135.210815,
   "background": [
     {
       "p": "藤白の鈴木氏の屋敷。平安時代の終わりごろに熊野から移り住み、熊野の信仰を全国に広めた。全国の鈴木姓のルーツとされる。",
@@ -28,7 +28,7 @@
   ],
   "visible_now": "庭園と建物",
   "visitable": true,
-  "notes": "座標は、となりの藤白神社（藤白466）の位置。",
+  "notes": "座標は所在地の番地（国土地理院）。",
   "sources": [
     {
       "source": "kainan-suzuki-yashiki"

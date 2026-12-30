@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-01",
+  "updated": "2026-12-30",
   "id": "kiyoshikojin-seichoji",
   "name": "清荒神清澄寺",
   "kana": "きよしこうじんせいちょうじ",
@@ -48,5 +48,5 @@
       "source": "kiyoshikojin-access"
     }
   ],
-  "notes": "所在地は寺の交通案内、座標は国土地理院の住所検索による。"
+  "notes": "座標は所在地の番地（国土地理院）。所在地は寺の交通案内。"
 }

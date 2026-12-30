@@ -1,13 +1,13 @@
 {
   "id": "kotokuji-amagasaki",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "広徳寺",
   "kana": "こうとくじ",
   "kind": "寺院",
   "address": "兵庫県尼崎市寺町8",
-  "lat": 34.71777,
-  "lng": 135.41339,
+  "lat": 34.719237,
+  "lng": 135.413794,
   "background": [
     {
       "p": "明徳元年（1390）の開基と伝わる寺。享禄4年（1531）、大物崩れで敗れた細川高国は、当時大物にあったこの寺で自害した。",
@@ -39,7 +39,7 @@
     }
   ],
   "visitable": true,
-  "notes": "座標は住所から求めた寺町の代表点。",
+  "notes": "座標は国土地理院の地名情報「広徳寺」。",
   "sources": [
     {
       "source": "amagasaki-kotokuji"

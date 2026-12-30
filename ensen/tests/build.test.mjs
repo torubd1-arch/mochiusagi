@@ -4,7 +4,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { buildSite, normalize, placeKnown } from "../scripts/lib/build.mjs";
+import { buildSite, normalize } from "../scripts/lib/build.mjs";
+import { placeKnown, placeLevel } from "../scripts/lib/place.mjs";
 import { checkLinks } from "../scripts/lib/links.mjs";
 import { usedSources } from "../scripts/lib/pages.mjs";
 import { esc, isPublicSource } from "../scripts/lib/html.mjs";
@@ -187,9 +188,28 @@ test("路線図：地形・城は駅と同じ位置の計算で、位置のあ�
   assert.ok(b.sites.every((s) => fs.existsSync(path.join(dir, s.u))), "城・史跡のリンク先がある");
   assert.ok(b.provinces.some((p) => p.n === "摂津"));
   const html = read(dir, "route-map.html");
-  assert.equal(html.match(/<svg viewBox="-11/g).length, 4); // 凡例の印
+  assert.equal(html.match(/<svg viewBox="-11/g).length, 5); // 凡例の印
   assert.ok(html.includes("今のもので、戦国時代とはちがう") && html.includes('value="co:阪急電鉄"') && read(dir, "about.html").includes("L03-b-2021"));
   for (const p of ["route-map.html", "about.html"]) assert.ok(read(dir, p).includes("和紙と山水の絵は、AI生成のイメージイラストです")); // 背景の説明
   assert.ok(read(dir, "index.html").includes("map-thumb is-washi"));
   assert.ok(!fs.existsSync(path.join(dir, "design")) && !fs.existsSync(path.join(dir, "assets/img/rail-B.png"))); // 見本は配らない
+});
+
+test("路線図：駅の史跡は、駅の記事で取り上げた場所だけ。位置があいまいな場所は図に出さず、名前だけ伝える", () => {
+  const dir = out();
+  buildSite({ root: ROOT, dataDir: path.join(ROOT, "data"), outDir: dir, quiet: true });
+  const [d, b, x] = ["", "-base", "-spots"].map((n) => JSON.parse(read(dir, `data/route-map${n}.json`)));
+  assert.equal(x.s.length, b.sites.length);
+  const itami = d.stations.findIndex((s) => s.id === "hankyu-itami");
+  const told = b.sites.filter((_, n) => x.s[n].st.some(([i, , t]) => i === itami && t));
+  assert.ok(told.some((s) => s.n === "有岡城"));
+  assert.ok(x.s.some((s) => s.st.some(([, , t]) => !t)), "近いだけの駅は、記事で取り上げた駅と分けてある");
+  const names = new Set(b.sites.map((s) => s.u));
+  for (const list of Object.values(x.hide)) for (const [, u, level] of list) assert.ok(!names.has(u) && /だいたいの位置|未確認/.test(level));
+  for (const s of x.s) for (const [, u] of s.w) assert.ok(fs.existsSync(path.join(dir, u)));
+  assert.deepEqual(["大阪", "京都", "神戸", "奈良", "和歌山", "大津", "姫路", "名古屋"].filter((n) => !d.cities.some((c) => c.n === n)), []);
+  assert.equal(placeLevel({ notes: "位置は推定。" }), "unknown");
+  assert.equal(placeLevel({ notes: "座標は町の代表点。" }), "approx");
+  assert.equal(placeLevel({}), "plain");
+  assert.ok(read(dir, "castle/arioka.html").includes("確認済み。座標は国土地理院の地名情報"));
 });

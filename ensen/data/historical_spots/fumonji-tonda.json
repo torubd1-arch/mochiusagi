@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-03",
+  "updated": "2026-12-30",
   "id": "fumonji-tonda",
   "name": "普門寺（富田）",
   "kana": "ふもんじ",
@@ -24,5 +24,5 @@
       "source": "takatsuki-fumonji"
     }
   ],
-  "notes": "拝観可（志納金要）。座標は国土地理院の住所検索による。"
+  "notes": "座標は所在地の番地（国土地理院）。拝観可（志納金要）。"
 }
