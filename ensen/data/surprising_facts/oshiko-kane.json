@@ -1,0 +1,16 @@
+{
+  "id": "oshiko-kane",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "播磨の神社の鐘が、なぜか大垣の寺にある",
+  "body": "高砂の{{spot:oshiko-jinja}}の名を刻んだ応永26年（1419）の鐘が、岐阜県大垣市の安楽寺にある。関ヶ原で大谷吉継が陣鐘に使い、徳川家康が寺に寄進したという説があるが、移った理由は謎のまま。",
+  "certainty": "theory",
+  "refs": [
+    "spot:oshiko-jinja"
+  ],
+  "sources": [
+    {
+      "source": "takasago-shiwa-12"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "jr-nate",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-nate",
+  "catchcopy": "天正の兵火で焼けた、名手庄の守り神",
+  "body": [
+    {
+      "h": "11か村の神社",
+      "p": "名手駅の東約1kmの穴伏に{{spot:nate-hachiman}}があります。このあたりは昔「名手庄」という荘園で、その11か村を守る神社でした。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-524"
+        }
+      ]
+    },
+    {
+      "h": "天正の兵火",
+      "p": "社殿は「天正の兵火」で焼けました。県の解説は、だれの軍の火かまでは書いていません。西の{{spot:kokawadera}}は、天正13年（1585）に{{warlord:toyotomi-hideyoshi|秀吉}}の軍に焼かれています。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-524"
+        },
+        {
+          "source": "kokawadera-history"
+        },
+        {
+          "source": "wakayama-museum-kishuzeme"
+        }
+      ]
+    },
+    {
+      "h": "三つ並ぶ本殿",
+      "p": "江戸時代に復興し、明治にまた火事にあいました。それでも、三つ並ぶ本殿のうち丹生神社は、17世紀の中ごろの建物が残っています。",
+      "sources": [
+        {
+          "source": "wakayama-bunkazai-524"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

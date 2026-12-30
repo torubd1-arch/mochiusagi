@@ -1,0 +1,42 @@
+{
+  "id": "jr-nishinomiyanajio",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-nishinomiyanajio",
+  "catchcopy": "蓮如が来て始まった、紙の里",
+  "body": [
+    {
+      "h": "蓮如が来た村",
+      "p": "駅の北に名塩の古い町があります。西宮市は、この町は本願寺の第八代、蓮如が来たことをきっかけに始まったと紹介しています。その足跡が、今も町に色濃く残っています。",
+      "sources": [
+        {
+          "source": "nishinomiya-najio"
+        }
+      ]
+    },
+    {
+      "h": "紙すきはどこから来た？",
+      "p": "名塩は、手すきの和紙の里としても知られます。技術は越前（福井県）から伝わったといわれますが、起源には八つもの説があります。文明7年（1475）に蓮如について来た職人が伝えたという話もあれば、天正3年（1575）に{{warlord:oda-nobunaga|信長}}が越前の一向一揆を鎮めたとき、逃れた人びとが伝えたという説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-najio-ganpishi"
+        }
+      ]
+    },
+    {
+      "h": "大名のお札に",
+      "p": "名塩の紙は、江戸時代には諸国の藩が出すお札にも使われました。いまも手すきの技が受けつがれています。",
+      "sources": [
+        {
+          "source": "nishinomiya-najio"
+        },
+        {
+          "source": "wp-najio-ganpishi"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

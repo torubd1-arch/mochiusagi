@@ -1,7 +1,7 @@
 {
   "id": "hankyu-okamoto",
-  "status": "unresearched",
-  "updated": "2026-12-02",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "岡本",
   "kana": "おかもと",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.729175,
   "lng": 135.27594,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "「梅は岡本」、秀吉も見に来た？"
 }

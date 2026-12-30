@@ -1,0 +1,38 @@
+{
+  "id": "gayain",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "伽耶院",
+  "kana": "がやいん",
+  "kind": "寺院",
+  "address": "兵庫県三木市志染町大谷410",
+  "lat": 34.80841,
+  "lng": 135.05647,
+  "background": [
+    {
+      "p": "修験道の寺。大化年間（7世紀半ばごろ）に法道仙人が開いたと伝わる。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "miki-gayain"
+        }
+      ]
+    },
+    {
+      "p": "秀吉の三木城攻めのとき、丹生山の明要寺とともに兵火で焼けたと伝わる。江戸時代に池田輝政や小笠原忠真らが信仰し、一部が建て直された。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "miki-gayain"
+        }
+      ]
+    }
+  ],
+  "visible_now": "本堂、多宝塔、三坂明神社本殿（いずれも国の重要文化財）",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "miki-gayain"
+    }
+  ]
+}

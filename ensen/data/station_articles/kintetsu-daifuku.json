@@ -1,0 +1,41 @@
+{
+  "id": "kintetsu-daifuku",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:kintetsu-daifuku",
+  "catchcopy": "信長の調べの年に消えた、戒重氏",
+  "body": [
+    {
+      "h": "戒重の武士",
+      "p": "大福駅の東約700m、戒重のあたりに{{castle:kaiju}}がありました。文明13年（1481）には、多武峯の衆徒（寺の武装した僧たち）と越智方の争いで攻められ、多くの人が討死しました。",
+      "sources": [
+        {
+          "source": "sakurai-rekishi-chusei"
+        }
+      ]
+    },
+    {
+      "h": "信長の調べと、寺での死",
+      "p": "天正8年（1580）9月、{{warlord:oda-nobunaga}}は大和の寺や武士に、領地の広さを申告させました。戒重は1500石と答えます。翌月28日、戒重氏は興福寺の中で殺され、領地を取り上げられました。大仏供氏という武士も、同じ日に殺されています。",
+      "sources": [
+        {
+          "source": "sakurai-rekishi-kinsei"
+        }
+      ]
+    },
+    {
+      "h": "有楽斎の子の陣屋",
+      "p": "大坂の陣のあと、{{warlord:oda-nagamasu|織田有楽斎}}は領地を子に分けました。子の長政は元和4年（1618）、古い戒重城を受けとって陣屋（大名の役所）を構えます。この家は、のちに北の芝村へ移りました。",
+      "sources": [
+        {
+          "source": "sakurai-rekishi-kinsei"
+        },
+        {
+          "source": "wp-shibamura-han"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

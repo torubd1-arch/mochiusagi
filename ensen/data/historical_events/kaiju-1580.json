@@ -1,0 +1,19 @@
+{
+  "id": "kaiju-1580",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1580,
+  "date_text": "天正8年（1580）10月28日",
+  "title": "大和の武士、戒重氏と大仏供氏が殺される",
+  "description": "信長が大和の領地を申告させた年に、戒重氏と大仏供氏が興福寺の中で殺され、領地を取り上げられた。",
+  "refs": [
+    "castle:kaiju",
+    "warlord:oda-nobunaga"
+  ],
+  "sources": [
+    {
+      "source": "sakurai-rekishi-kinsei"
+    }
+  ],
+  "certainty": "fact"
+}

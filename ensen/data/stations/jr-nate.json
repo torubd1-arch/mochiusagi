@@ -1,7 +1,7 @@
 {
   "id": "jr-nate",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "名手",
   "kana": "なて",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.272947,
   "lng": 135.433677,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "紀伊国"
+  "old_province": "紀伊国",
+  "catchcopy": "天正の兵火で焼けた、名手庄の守り神"
 }

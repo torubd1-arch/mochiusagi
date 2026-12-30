@@ -1,0 +1,39 @@
+{
+  "id": "kishibe-jinja",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "吉志部神社",
+  "kana": "きしべじんじゃ",
+  "kind": "神社",
+  "address": "大阪府吹田市岸部北4-18",
+  "lat": 34.78389,
+  "lng": 135.53107,
+  "background": [
+    {
+      "p": "もとの本殿は、慶長15年（1610）に吉志氏が建て直したもの。正面に柱の間が七つ並ぶ「七間社流造」で、国の重要文化財になっている。",
+      "sources": [
+        {
+          "source": "suita-kishibe"
+        }
+      ]
+    },
+    {
+      "p": "平成20年（2008）に火事の被害を受けた。",
+      "sources": [
+        {
+          "source": "wp-kishibe-jinja"
+        }
+      ]
+    }
+  ],
+  "visible_now": "神社と、街道からまっすぐ続く参道",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "suita-kishibe"
+    },
+    {
+      "source": "wp-kishibe-jinja"
+    }
+  ]
+}

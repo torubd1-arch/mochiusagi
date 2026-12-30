@@ -1,0 +1,37 @@
+{
+  "id": "saidera",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "佐井寺",
+  "kana": "さいでら",
+  "kind": "寺院",
+  "address": "大阪府吹田市佐井寺1丁目",
+  "lat": 34.78347,
+  "lng": 135.5186,
+  "notes": "位置は佐井寺1丁目17番の代表点。",
+  "background": [
+    {
+      "p": "寺に伝わる「月輪板」の裏に、天文2年（1533）、摂津国を巻きこんだ一向一揆の騒ぎで建物に火が移ったことが書かれている。",
+      "sources": [
+        {
+          "source": "suita-saidera"
+        }
+      ]
+    },
+    {
+      "p": "同じ年の11月に仮の建物ができ、12月に仏像などを移したとも記す。",
+      "sources": [
+        {
+          "source": "suita-saidera"
+        }
+      ]
+    }
+  ],
+  "visible_now": "境内、本堂裏の「佐井の清水」",
+  "visitable": true,
+  "sources": [
+    {
+      "source": "suita-saidera"
+    }
+  ]
+}

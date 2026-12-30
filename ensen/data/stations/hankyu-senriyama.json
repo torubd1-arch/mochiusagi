@@ -1,7 +1,7 @@
 {
   "id": "hankyu-senriyama",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "千里山",
   "kana": "せんりやま",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.77898,
   "lng": 135.50551,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "摂津国"
+  "old_province": "摂津国",
+  "catchcopy": "板の裏に残った、一向一揆の火"
 }

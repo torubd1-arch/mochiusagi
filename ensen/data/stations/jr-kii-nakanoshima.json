@@ -1,7 +1,7 @@
 {
   "id": "jr-kii-nakanoshima",
-  "status": "unresearched",
-  "updated": "2026-12-29",
+  "status": "published",
+  "updated": "2026-12-30",
   "name": "紀伊中ノ島",
   "kana": "きいなかのしま",
   "lines": [
@@ -12,5 +12,6 @@
   "lat": 34.24285,
   "lng": 135.19019,
   "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
-  "old_province": "紀伊国"
+  "old_province": "紀伊国",
+  "catchcopy": "紀州攻めで社殿を失った、中之島の神社"
 }
