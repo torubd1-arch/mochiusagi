@@ -1,0 +1,36 @@
+{
+  "id": "hirotani",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "広谷の市場町",
+  "kana": "ひろたにのいちばまち",
+  "kind": "集落",
+  "address": "兵庫県養父市広谷",
+  "lat": 35.37538,
+  "lng": 134.77115,
+  "background": [
+    {
+      "p": "天正13年（1585）、出石城主の{{warlord:maeno-nagayasu}}が楽市の決まりを出した。税を免除し、押し売りや、むりな買い取りを禁じた。",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    },
+    {
+      "p": "今の町は、元和元年（1615）に小出吉英が移して整えたもの。",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    }
+  ],
+  "visible_now": "直角に何度も曲がる道が、町づくりのあとを伝える。",
+  "notes": "座標は広谷地区の代表点。",
+  "sources": [
+    {
+      "source": "yabu-rakuichi"
+    }
+  ]
+}

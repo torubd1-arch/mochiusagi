@@ -1,0 +1,17 @@
+{
+  "id": "jr-kamikawaguchi",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "上川口",
+  "kana": "かみかわぐち",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "福知山市",
+  "lat": 35.329465,
+  "lng": 135.07318,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "光秀が「ここに陣を置くな」と守った寺"
+}

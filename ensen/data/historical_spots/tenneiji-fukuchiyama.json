@@ -1,0 +1,41 @@
+{
+  "id": "tenneiji-fukuchiyama",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "天寧寺",
+  "kana": "てんねいじ",
+  "kind": "寺院",
+  "address": "京都府福知山市大呂1474",
+  "lat": 35.361833,
+  "lng": 135.08825,
+  "background": [
+    {
+      "p": "貞治4年（1365）、この地の地頭の金山氏が、愚中周及という僧を招いて開いた。",
+      "sources": [
+        {
+          "source": "wp-tenneiji-fukuchiyama"
+        }
+      ]
+    },
+    {
+      "p": "{{warlord:akechi-mitsuhide}}が、寺に陣を置くことや竹木を切ることを禁じた書状が残る。",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    }
+  ],
+  "visible_now": "開山堂と薬師堂が残る。",
+  "sources": [
+    {
+      "source": "fukuchiyama-tenneiji"
+    },
+    {
+      "source": "fukuchiyama-mitsuhide2"
+    },
+    {
+      "source": "wp-tenneiji-fukuchiyama"
+    }
+  ]
+}

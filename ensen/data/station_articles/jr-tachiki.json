@@ -1,0 +1,30 @@
+{
+  "id": "jr-tachiki",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-tachiki",
+  "catchcopy": "「逃げた城主をさがせ」と命じられた武士の城",
+  "body": [
+    {
+      "h": "神社になった城",
+      "p": "駅の東約2kmの出野に、{{castle:ideno}}の跡があります。片山氏が築いたと伝えられ、戦国時代は一族の出野氏が住みました。本丸はいま、神社の境内です。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    },
+    {
+      "h": "光秀からの命令",
+      "p": "天正8年（1580）、綾部の{{castle:yamaga}}が落ち、城主の和久左衛門佐が逃げました。{{warlord:akechi-mitsuhide}}は、出野左衛門助と片山兵内に、さがして捕らえるよう命じています。",
+      "sources": [
+        {
+          "source": "ayabe-kougamine"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

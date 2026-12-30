@@ -1,0 +1,50 @@
+{
+  "id": "isa",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "石原城",
+  "kana": "いさじょう",
+  "address": "京都府福知山市石原1256（洞玄寺）",
+  "lat": 35.29574,
+  "lng": 135.18503,
+  "castle_type": "館",
+  "remains_exist": "あり",
+  "remains": "土塁、空堀",
+  "current_state": "洞玄寺の境内。三方を囲む土塁と空堀がよく残る。",
+  "lords": [
+    {
+      "name": "大槻安芸守",
+      "period": "天文年間（1532〜1555）",
+      "sources": [
+        {
+          "source": "fukuchiyama-isajo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天文年間に大槻安芸守が築いたと、寺の記録が伝える。安芸守の法名「洞玄」が、寺の名のもとになったという。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "fukuchiyama-isajo"
+        }
+      ]
+    },
+    {
+      "p": "土塁の高さは3.4〜3.9m。囲まれた境内は約3,400平方メートルある。",
+      "sources": [
+        {
+          "source": "fukuchiyama-isajo"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は石原地区の代表点。",
+  "sources": [
+    {
+      "source": "fukuchiyama-isajo"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "kakiya-toyotsugu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "垣屋豊続",
+  "kana": "かきやとよつぐ",
+  "career": [
+    {
+      "p": "但馬の竹野（豊岡市の海ぞい）を本拠とした武将。但馬の毛利方の中心として、羽柴軍に抵抗した。",
+      "sources": [
+        {
+          "source": "tottori-kakiya"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）に降伏したが、秀吉から竹野をふくむ2,000石を与えられた。ほかの但馬の武将が領地を失うなかで、特別なあつかいだった。",
+      "sources": [
+        {
+          "source": "tottori-kakiya"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tottori-kakiya"
+    }
+  ]
+}

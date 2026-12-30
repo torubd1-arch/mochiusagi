@@ -1,0 +1,17 @@
+{
+  "id": "yamaga-tera",
+  "status": "published",
+  "updated": "2026-12-30",
+  "title": "「城ではない、寺です」は通じなかった",
+  "body": "丹波の和久左衛門佐は、城をこわす約束で{{warlord:akechi-mitsuhide}}に許されました。ところが中に照福寺があるのを理由に「寺だ」と言って城を残し、攻め落とされました。",
+  "refs": [
+    "castle:yamaga",
+    "warlord:akechi-mitsuhide"
+  ],
+  "sources": [
+    {
+      "source": "ayabe-kougamine"
+    }
+  ],
+  "certainty": "fact"
+}

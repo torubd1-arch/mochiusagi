@@ -1,0 +1,41 @@
+{
+  "id": "asakura-tajima",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "朝倉城（但馬）",
+  "kana": "あさくらじょう",
+  "address": "兵庫県養父市八鹿町朝倉",
+  "lat": 35.39285,
+  "lng": 134.7654,
+  "castle_type": "山城",
+  "remains_exist": "一部あり",
+  "remains": "曲輪、堀切、土塁",
+  "current_state": "登り口に「越前の大名朝倉氏発祥の地」の案内板がある。",
+  "lords": [
+    {
+      "name": "朝倉氏",
+      "period": "中世",
+      "sources": [
+        {
+          "source": "yabu-asakura"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "越前（福井県）の戦国大名、朝倉氏が出た土地の城。標高152mの丘に、8段の曲輪と3本の堀切が残る。",
+      "sources": [
+        {
+          "source": "yabu-asakura"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は朝倉地区の代表点。",
+  "sources": [
+    {
+      "source": "yabu-asakura"
+    }
+  ]
+}

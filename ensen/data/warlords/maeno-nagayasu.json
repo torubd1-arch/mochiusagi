@@ -1,0 +1,39 @@
+{
+  "id": "maeno-nagayasu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "前野長康",
+  "kana": "まえのながやす",
+  "factions": [
+    "faction:toyotomi"
+  ],
+  "career": [
+    {
+      "p": "天正13年（1585）、5万石で但馬の出石（有子山城）に入った。同じ年、広谷の町に楽市の決まりを出した。",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        },
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    },
+    {
+      "p": "文禄4年（1595）、{{warlord:toyotomi-hidetsugu}}の事件にまきこまれて、領地を失った。",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "bunka-yamanashi-jo"
+    },
+    {
+      "source": "yabu-rakuichi"
+    }
+  ]
+}

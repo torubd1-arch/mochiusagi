@@ -1,0 +1,16 @@
+{
+  "id": "jr-takatsu",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "高津",
+  "kana": "たかつ",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "綾部市",
+  "lat": 35.30492,
+  "lng": 135.207055,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-funaoka",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "船岡",
+  "kana": "ふなおか",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "南丹市",
+  "lat": 35.13349,
+  "lng": 135.491805,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国",
+  "catchcopy": "西の山に、府内最大級の高石垣が残る"
+}

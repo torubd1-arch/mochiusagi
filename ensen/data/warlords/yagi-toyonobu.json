@@ -1,0 +1,36 @@
+{
+  "id": "yagi-toyonobu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "八木豊信",
+  "kana": "やぎとよのぶ",
+  "career": [
+    {
+      "p": "但馬の八木城主。山名氏の四天王に数えられた八木氏の武将。",
+      "sources": [
+        {
+          "source": "yabu-yagijo"
+        }
+      ]
+    },
+    {
+      "p": "毛利方の吉川元春と手を結んだが、天正8年（1580）5月に羽柴秀吉の部下になった。6月には因幡の若桜鬼ヶ城（鳥取県若桜町）をまかされた。",
+      "sources": [
+        {
+          "source": "yabu-tajimazeme"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "yabu-yagijo"
+    },
+    {
+      "source": "yabu-tajimazeme"
+    },
+    {
+      "source": "tottori-kakiya"
+    }
+  ]
+}

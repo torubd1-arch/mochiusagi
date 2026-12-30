@@ -1,0 +1,47 @@
+{
+  "id": "jr-kami-yakuno",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-kami-yakuno",
+  "catchcopy": "応仁の乱、丹波と但馬の国境の戦い",
+  "body": [
+    {
+      "h": "細川の国と山名の国",
+      "p": "夜久野は丹波の西の端で、西どなりは但馬です。応仁の乱では、丹波の守護の細川氏と、但馬の守護の山名氏が、敵と味方に分かれました。",
+      "sources": [
+        {
+          "source": "wp-otagaki-shi"
+        },
+        {
+          "source": "wp-takedajo"
+        },
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "h": "夜久野の合戦",
+      "p": "応仁2年（1468）、細川方の軍が但馬へ攻めこもうとしました。{{castle:takeda-tajima}}の太田垣宗近が夜久野で迎え撃ちます。少ない軍で、敵の大将二人を討ち取ったとされます。",
+      "sources": [
+        {
+          "source": "asago-takeda-rekishi"
+        },
+        {
+          "source": "wp-takedajo"
+        }
+      ]
+    },
+    {
+      "h": "高原に残る塚",
+      "p": "夜久野高原には、討たれた内藤軍の大将をとむらう「内藤塚」が残っています。",
+      "sources": [
+        {
+          "source": "wp-takedajo"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

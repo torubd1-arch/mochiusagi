@@ -1,0 +1,39 @@
+{
+  "id": "jr-yabu",
+  "status": "published",
+  "updated": "2026-12-30",
+  "station": "station:jr-yabu",
+  "catchcopy": "税なし、押し売り禁止の市場町",
+  "body": [
+    {
+      "h": "広谷の楽市",
+      "p": "駅の西約4kmの{{spot:hirotani}}は、戦国時代からの市場町です。天正13年（1585）、出石城主の{{warlord:maeno-nagayasu}}が楽市の決まりを出しました。税を免除し、押し売りや、むりな買い取りを禁じています。",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    },
+    {
+      "h": "280年続いた約束",
+      "p": "この権利は、そのあとの出石城主も認め、明治維新まで続きました。江戸時代の初めまでは、月に6回の市が立っていたようです。",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    },
+    {
+      "h": "秀長からのごほうび",
+      "p": "薮崎村の太郎左衛門には、天正8年（1580）8月に{{warlord:toyotomi-hidenaga|羽柴秀長}}が税を免除した書状があります。但馬を攻めるときに協力した、ごほうびと考えられています。",
+      "certainty": "inference",
+      "sources": [
+        {
+          "source": "yabu-hidenaga"
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "サイト管理者",
+  "reviewed_on": "2026-12-30"
+}

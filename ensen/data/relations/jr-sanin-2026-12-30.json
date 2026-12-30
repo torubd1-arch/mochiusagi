@@ -1,0 +1,239 @@
+{
+  "id": "jr-sanin-2026-12-30",
+  "status": "published",
+  "updated": "2026-12-30",
+  "edges": [
+    {
+      "from": "station:jr-funaoka",
+      "to": "castle:shuchi",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-funaoka",
+      "to": "spot:gyokuunji",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-tachiki",
+      "to": "castle:ideno",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamaga",
+      "to": "castle:yamaga",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yamaga",
+      "to": "spot:yamaga-jinya",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ayabe",
+      "to": "spot:ayabe-jinya",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-isa",
+      "to": "castle:isa",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kamikawaguchi",
+      "to": "spot:tenneiji-fukuchiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yabu",
+      "to": "spot:hirotani",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yoka",
+      "to": "castle:asakura-tajima",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-yoka",
+      "to": "castle:yagi-tajima",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-ebara",
+      "to": "castle:yoida",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kokufu",
+      "to": "castle:konosumiyama",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kokufu",
+      "to": "castle:ariko",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-toyooka",
+      "to": "castle:toyooka",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-toyooka",
+      "to": "castle:tsuru-tajima",
+      "type": "nearby"
+    },
+    {
+      "from": "station:jr-kinosaki-onsen",
+      "to": "spot:onsenji-kinosaki",
+      "type": "nearby"
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "castle:yamaga",
+      "type": "besieged",
+      "note": "天正8年（1580）6月20日に攻め落とした",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "ayabe-kougamine"
+        }
+      ]
+    },
+    {
+      "from": "warlord:tani-moritomo",
+      "to": "spot:yamaga-jinya",
+      "type": "built",
+      "note": "落城した山家城のふもとに築いた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "ayabe-yamagajinya"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kuki-takasue",
+      "to": "spot:ayabe-jinya",
+      "type": "built",
+      "note": "慶安4年（1651）、火事のあと上野の台地に移した",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "ayabe-kuki"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "spot:gyokuunji",
+      "type": "rebuilt",
+      "note": "焼けた寺を再建したと伝えられる",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "kyotamba-nanadai"
+        }
+      ]
+    },
+    {
+      "from": "warlord:akechi-mitsuhide",
+      "to": "spot:tenneiji-fukuchiyama",
+      "type": "other",
+      "note": "陣を置くことや竹木を切ることを禁じ、寺を保護した",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "fukuchiyama-mitsuhide2"
+        }
+      ]
+    },
+    {
+      "from": "warlord:maeno-nagayasu",
+      "to": "spot:hirotani",
+      "type": "other",
+      "note": "天正13年（1585）に楽市の決まりを出した",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "yabu-rakuichi"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hideyoshi",
+      "to": "castle:konosumiyama",
+      "type": "besieged",
+      "note": "永禄12年（1569）に落とした",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "from": "warlord:toyotomi-hidenaga",
+      "to": "castle:ariko",
+      "type": "besieged",
+      "note": "天正8年（1580）に落とした",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "toyooka-rekibun-4"
+        }
+      ]
+    },
+    {
+      "from": "warlord:yamana-suketoyo",
+      "to": "castle:ariko",
+      "type": "built",
+      "note": "天正2年（1574）ごろに築いた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        },
+        {
+          "source": "toyooka-ariko"
+        }
+      ]
+    },
+    {
+      "from": "warlord:miyabe-keijun",
+      "to": "castle:toyooka",
+      "type": "built",
+      "note": "天正8年（1580）に築き、城下町をつくり始めたとされる",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "toyooka-machi"
+        }
+      ]
+    },
+    {
+      "from": "warlord:kakiya-mitsunari",
+      "to": "warlord:tainosho-koreyoshi",
+      "type": "fought",
+      "note": "天正3年（1575）、野田の合戦で父のかたきを討った",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "wp-noda-kassen"
+        }
+      ]
+    },
+    {
+      "from": "warlord:bessho-shigemune",
+      "to": "warlord:bessho-nagaharu",
+      "type": "other",
+      "note": "叔父とおい。三木城攻めで敵と味方に分かれた",
+      "certainty": "fact",
+      "sources": [
+        {
+          "source": "yabu-shigemune"
+        }
+      ]
+    }
+  ]
+}

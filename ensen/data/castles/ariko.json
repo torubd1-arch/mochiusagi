@@ -1,0 +1,103 @@
+{
+  "id": "ariko",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "有子山城",
+  "kana": "ありこやまじょう",
+  "address": "兵庫県豊岡市出石町（有子山）",
+  "lat": 35.455447,
+  "lng": 134.878119,
+  "castle_type": "山城",
+  "remains_exist": "一部あり",
+  "remains": "石垣、曲輪、大堀切、竪堀",
+  "current_state": "国の史跡。標高321mの山頂まで、有子山稲荷神社の参道から約40分。",
+  "lords": [
+    {
+      "warlord": "warlord:yamana-suketoyo",
+      "name": "山名祐豊",
+      "from": 1574,
+      "to": 1580,
+      "period": "天正2年（1574）ごろ〜天正8年（1580）",
+      "sources": [
+        {
+          "source": "toyooka-ariko"
+        },
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:toyotomi-hidenaga",
+      "name": "羽柴秀長",
+      "faction": "faction:oda",
+      "from": 1580,
+      "period": "天正8年（1580）〜",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:maeno-nagayasu",
+      "name": "前野長康",
+      "faction": "faction:toyotomi",
+      "from": 1585,
+      "to": 1595,
+      "period": "天正13年（1585）〜文禄4年（1595）",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "{{castle:konosumiyama}}を落とされた山名祐豊が、天正2年（1574）ごろに築いた。",
+      "sources": [
+        {
+          "source": "bunka-yamanashi-jo"
+        },
+        {
+          "source": "toyooka-ariko"
+        }
+      ]
+    },
+    {
+      "p": "天正8年（1580）、{{warlord:toyotomi-hidenaga|羽柴秀長}}の攻撃で落ちた。",
+      "sources": [
+        {
+          "source": "toyooka-rekibun-4"
+        },
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    },
+    {
+      "p": "山頂の石垣は、山名氏のあとの城主が築いたもの。{{warlord:todo-takatora}}が手がけたという説もある。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "toyooka-ariko"
+        },
+        {
+          "source": "bunka-yamanashi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "toyooka-ariko"
+    },
+    {
+      "source": "bunka-yamanashi-jo"
+    },
+    {
+      "source": "toyooka-rekibun-4"
+    }
+  ]
+}

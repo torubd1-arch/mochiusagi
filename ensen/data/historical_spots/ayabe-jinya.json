@@ -1,0 +1,28 @@
+{
+  "id": "ayabe-jinya",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "綾部陣屋跡",
+  "kana": "あやべじんやあと",
+  "kind": "城跡",
+  "address": "京都府綾部市本宮町・上野町",
+  "lat": 35.29476,
+  "lng": 135.26186,
+  "background": [
+    {
+      "p": "{{warlord:kuki-takasue}}は、はじめ下市場に館を築いたが、火事で焼けた。慶安4年（1651）、上野の台地に陣屋を移し、新しい城下町をつくった。",
+      "sources": [
+        {
+          "source": "ayabe-kuki"
+        }
+      ]
+    }
+  ],
+  "visible_now": "跡は大本の境内。田町・本町・西町・広小路などの町の名が残る。",
+  "notes": "座標は本宮町の代表点。",
+  "sources": [
+    {
+      "source": "ayabe-kuki"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jr-ebara",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "江原",
+  "kana": "えばら",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "兵庫県",
+  "municipality": "豊岡市",
+  "lat": 35.46942,
+  "lng": 134.775685,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "但馬国",
+  "catchcopy": "川の漁師に届いた、秀長のお礼状"
+}

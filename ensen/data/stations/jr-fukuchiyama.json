@@ -5,7 +5,8 @@
   "name": "福知山",
   "kana": "ふくちやま",
   "lines": [
-    "line:jr-fukuchiyama"
+    "line:jr-fukuchiyama",
+    "line:jr-sanin"
   ],
   "prefecture": "京都府",
   "municipality": "福知山市",

@@ -1,0 +1,59 @@
+{
+  "id": "tsuru-tajima",
+  "status": "published",
+  "updated": "2026-12-30",
+  "name": "鶴城",
+  "kana": "つるじょう",
+  "address": "兵庫県豊岡市山本・船町（愛宕山）",
+  "lat": 35.55913,
+  "lng": 134.82954,
+  "castle_type": "山城",
+  "remains_exist": "一部あり",
+  "current_state": "標高115mの愛宕山。山頂まで遊歩道があり、豊岡の市街地が見わたせる。",
+  "lords": [
+    {
+      "warlord": "warlord:tainosho-koreyoshi",
+      "name": "田結庄是義",
+      "to": 1575,
+      "period": "〜天正3年（1575）",
+      "sources": [
+        {
+          "source": "wp-tainosho-koreyoshi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "山名氏の四天王の一つ、田結庄氏の城。",
+      "sources": [
+        {
+          "source": "yabu-yagijo-pdf"
+        }
+      ]
+    },
+    {
+      "p": "天正3年（1575）の{{event:noda-1575}}で敗れた{{warlord:tainosho-koreyoshi}}は、ここへもどったあと、菩提寺で自害した。",
+      "sources": [
+        {
+          "source": "wp-noda-kassen"
+        }
+      ]
+    }
+  ],
+  "notes": "座標は山本地区の代表点。",
+  "sources": [
+    {
+      "source": "toyooka-takara"
+    },
+    {
+      "source": "yabu-yagijo-pdf"
+    },
+    {
+      "source": "wp-tainosho-koreyoshi"
+    },
+    {
+      "source": "wp-noda-kassen"
+    }
+  ]
+}

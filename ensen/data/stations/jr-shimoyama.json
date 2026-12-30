@@ -1,0 +1,16 @@
+{
+  "id": "jr-shimoyama",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "下山",
+  "kana": "しもやま",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "京丹波町",
+  "lat": 35.212195,
+  "lng": 135.422745,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国"
+}

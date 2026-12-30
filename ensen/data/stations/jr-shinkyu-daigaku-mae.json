@@ -1,0 +1,16 @@
+{
+  "id": "jr-shinkyu-daigaku-mae",
+  "status": "unresearched",
+  "updated": "2026-12-30",
+  "name": "鍼灸大学前",
+  "kana": "しんきゅうだいがくまえ",
+  "lines": [
+    "line:jr-sanin"
+  ],
+  "prefecture": "京都府",
+  "municipality": "南丹市",
+  "lat": 35.179527,
+  "lng": 135.489523,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "丹波国"
+}

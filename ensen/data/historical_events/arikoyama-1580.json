@@ -1,0 +1,23 @@
+{
+  "id": "arikoyama-1580",
+  "status": "published",
+  "updated": "2026-12-30",
+  "year": 1580,
+  "date_text": "天正8年（1580）",
+  "title": "羽柴秀長が有子山城を落とす",
+  "description": "{{warlord:toyotomi-hidenaga|羽柴秀長}}の攻撃で、山名氏の本拠の{{castle:ariko}}が落ちた。5月のうちに、但馬はすべて羽柴方のものになった。",
+  "refs": [
+    "castle:ariko",
+    "warlord:toyotomi-hidenaga",
+    "warlord:yamana-suketoyo"
+  ],
+  "sources": [
+    {
+      "source": "toyooka-rekibun-4"
+    },
+    {
+      "source": "tottori-kakiya"
+    }
+  ],
+  "certainty": "fact"
+}
