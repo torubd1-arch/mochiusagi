@@ -1,0 +1,60 @@
+{
+  "id": "saito-tatsuoki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "斎藤龍興",
+  "kana": "さいとうたつおき",
+  "aliases": [
+    "一色龍興"
+  ],
+  "died": "天正元年（1573）8月14日",
+  "factions": [
+    "faction:saito"
+  ],
+  "residences": [
+    "castle:gifu"
+  ],
+  "career": [
+    {
+      "p": "道三の孫。永禄4年（1561）に父の義龍が急死し、14歳ごろで美濃を継いだ。永禄7年（1564）には、家臣の竹中半兵衛らに稲葉山城を奪われている。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "wp-saito-tatsuoki"
+        }
+      ]
+    },
+    {
+      "p": "永禄10年（1567）に織田信長に城を落とされ、舟で長良川を下って伊勢の長島へ逃れた。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "wp-inabayama-battle"
+        }
+      ]
+    },
+    {
+      "p": "その後は朝倉義景の軍に加わり、天正元年（1573）、刀根坂で織田軍に追われて討ち死にした。生きのびたという言い伝えもある。",
+      "sources": [
+        {
+          "source": "wp-saito-tatsuoki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "wp-saito-tatsuoki"
+    },
+    {
+      "source": "wp-inabayama-battle"
+    }
+  ]
+}

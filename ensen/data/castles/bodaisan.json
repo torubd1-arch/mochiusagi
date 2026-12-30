@@ -1,0 +1,94 @@
+{
+  "id": "bodaisan",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "菩提山城",
+  "kana": "ぼだいさんじょう",
+  "address": "岐阜県不破郡垂井町岩手",
+  "lat": 35.395245,
+  "lng": 136.482758,
+  "castle_type": "山城",
+  "abandoned": "慶長13年（1608）",
+  "remains_exist": "あり",
+  "remains": "曲輪・土塁・堀切・竪堀",
+  "notes": "位置は大字岩手の代表点。城跡は標高402mの菩提山の頂上。",
+  "lords": [
+    {
+      "name": "岩手氏",
+      "to": 1558,
+      "period": "永禄元年（1558）まで",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    },
+    {
+      "name": "竹中重元",
+      "from": 1558,
+      "to": 1562,
+      "period": "永禄元年（1558）〜5年（1562）",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        },
+        {
+          "source": "tarui-hanbei"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:takenaka-shigeharu",
+      "from": 1562,
+      "to": 1579,
+      "period": "永禄5年（1562）〜天正7年（1579）",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        },
+        {
+          "source": "tarui-hanbei"
+        }
+      ]
+    },
+    {
+      "name": "竹中重門",
+      "to": 1608,
+      "period": "慶長13年（1608）まで",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "天文13年（1544）の土岐頼芸の書状に名が見える。守護の頼芸は、浅井氏と六角氏が美濃へ入らないよう、岩手四郎にこの城を守らせようとした。",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    },
+    {
+      "p": "永禄元年（1558）に竹中重元が岩手氏を追い出し、翌年に築き直した。子の半兵衛もここを拠点にした。石垣はなく、すべて土塁でできている。",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tarui-bodaisan"
+    },
+    {
+      "source": "tarui-hanbei"
+    },
+    {
+      "source": "gk-bodaisan"
+    }
+  ]
+}

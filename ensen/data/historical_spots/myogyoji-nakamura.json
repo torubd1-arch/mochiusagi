@@ -1,0 +1,29 @@
+{
+  "id": "myogyoji-nakamura",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "妙行寺",
+  "kana": "みょうぎょうじ",
+  "kind": "寺院",
+  "address": "愛知県名古屋市中村区中村町木下屋敷",
+  "lat": 35.173569,
+  "lng": 136.85614,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "加藤清正が、名古屋城の天守を造ったときの普請小屋を移して、本堂にしたという寺。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-nakamura-koen"
+        }
+      ]
+    }
+  ],
+  "visible_now": "清正の銅像と生誕地の碑。",
+  "sources": [
+    {
+      "source": "nagoya-nakamura-koen"
+    }
+  ]
+}

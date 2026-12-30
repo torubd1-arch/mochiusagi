@@ -1,0 +1,29 @@
+{
+  "id": "josenji-nakamura",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "常泉寺",
+  "kana": "じょうせんじ",
+  "kind": "寺院",
+  "address": "愛知県名古屋市中村区中村町木下屋敷",
+  "lat": 35.173843,
+  "lng": 136.855453,
+  "notes": "位置は地区の代表点。",
+  "background": [
+    {
+      "p": "秀吉の没後に、加藤清正が太閤屋敷の跡に建てたと伝わる寺。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-nakamura-koen"
+        }
+      ]
+    }
+  ],
+  "visible_now": "秀吉が植えたというヒイラギ、秀吉の銅像。",
+  "sources": [
+    {
+      "source": "nagoya-nakamura-koen"
+    }
+  ]
+}

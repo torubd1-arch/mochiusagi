@@ -1,0 +1,53 @@
+{
+  "id": "takenaka-jinya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "竹中氏陣屋",
+  "kana": "たけなかしじんや",
+  "address": "岐阜県不破郡垂井町岩手614-1",
+  "lat": 35.395245,
+  "lng": 136.482758,
+  "castle_type": "館",
+  "built": "慶長13年（1608）ごろ",
+  "builder": "竹中重門",
+  "remains_exist": "あり",
+  "remains": "櫓門・石垣",
+  "notes": "位置は大字岩手の代表点。",
+  "aliases": [
+    "岩手城"
+  ],
+  "lords": [
+    {
+      "name": "竹中重門",
+      "faction": "faction:tokugawa",
+      "from": 1608,
+      "period": "慶長13年（1608）〜",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "竹中半兵衛の子の重門が、山の上の菩提山城をやめて、ふもとに築いた館。白壁の櫓門と石垣が残る。",
+      "sources": [
+        {
+          "source": "tarui-bodaisan"
+        },
+        {
+          "source": "gk-takenaka-jinya"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "tarui-bodaisan"
+    },
+    {
+      "source": "gk-takenaka-jinya"
+    }
+  ]
+}

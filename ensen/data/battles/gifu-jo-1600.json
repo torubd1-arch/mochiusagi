@@ -1,0 +1,107 @@
+{
+  "id": "gifu-jo-1600",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "岐阜城の戦い",
+  "kana": "ぎふじょうのたたかい",
+  "start": "慶長5年（1600）8月22日",
+  "end": "慶長5年（1600）8月23日",
+  "place": "美濃国 岐阜城",
+  "sides": [
+    {
+      "name": "東軍",
+      "commanders": [
+        "福島正則",
+        "池田輝政"
+      ]
+    },
+    {
+      "name": "西軍",
+      "commanders": [
+        "織田秀信",
+        "百々綱家",
+        "木造長政"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "岐阜城主の織田秀信は石田三成の西軍につき、木曽川を守りの線にした。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "8月22日、池田輝政らの東軍が河田から木曽川を渡り、米野で秀信の兵を破った。福島正則は下流から渡り、竹ヶ鼻城を落とした。",
+      "sources": [
+        {
+          "source": "gk-koda"
+        },
+        {
+          "source": "gk-komeno"
+        },
+        {
+          "source": "wp-gifu-battle-1600"
+        }
+      ]
+    },
+    {
+      "p": "23日、東軍は岐阜城へ攻めかかった。輝政はもとの城主で、城の造りをよく知っていた。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "城はその日のうちに落ちた。秀信は自害しようとしたが、輝政や家臣に説き伏せられて降伏した。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "wp-gifu-battle-1600"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "秀信は円徳寺で出家し、高野山へ送られた。城は廃され、かわりに{{castle:kano}}が築かれた。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "gifu-shi-chiiki"
+    },
+    {
+      "source": "gk-koda"
+    },
+    {
+      "source": "gk-komeno"
+    },
+    {
+      "source": "wp-gifu-battle-1600"
+    }
+  ]
+}

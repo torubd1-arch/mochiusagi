@@ -1,0 +1,62 @@
+{
+  "id": "jr-nagoya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-nagoya",
+  "catchcopy": "信長の那古野城、秀吉と清正の中村",
+  "body": [
+    {
+      "h": "今川氏の城を奪う",
+      "p": "今の名古屋城の二之丸のあたりには、{{castle:nagono}}がありました。城主は、駿河の今川氏の一族です。天文7年（1538）ごろ、信長の父の{{warlord:oda-nobuhide}}がこの城を奪い、のちに{{warlord:oda-nobunaga}}へ譲りました。",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "h": "庄内川を渡る信長",
+      "p": "駅の西の{{castle:inabaji}}のあたりは、庄内川の渡り口でした。天文21年（1552）、信長は那古野城からここまで出陣し、川を渡って清須城の軍勢に勝ちました。尾張統一への一歩です。",
+      "sources": [
+        {
+          "source": "nagoya-inabaji"
+        }
+      ]
+    },
+    {
+      "h": "秀吉と清正のふるさと",
+      "p": "駅の西の中村は、{{warlord:toyotomi-hideyoshi}}と{{warlord:kato-kiyomasa}}のふるさとです。中村公園には秀吉をまつる{{spot:toyokuni-nakamura|豊国神社}}があり、近くの{{spot:josenji-nakamura}}は、清正が太閤屋敷の跡に建てたと伝わります。秀吉の生まれた所は、ここから南へ約800mの中村中町だとする説もあります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-nakamura-koen"
+        }
+      ]
+    },
+    {
+      "h": "家康の名古屋城",
+      "p": "慶長15年（1610）、{{warlord:tokugawa-ieyasu}}は20の大名に命じて{{castle:nagoya}}を築かせました。清正も加わっています。使われなくなっていた那古野城の形は受けつがず、新しい城と、碁盤の目の町を造りました。",
+      "sources": [
+        {
+          "source": "nagoyajo-gaiyo"
+        },
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "h": "引っ越してきた町",
+      "p": "このとき、尾張の中心だった清須から、町がまるごと移ってきました。この「清須越」が、今の名古屋の街の始まりです。{{spot:myogyoji-nakamura}}には、清正が天守を造ったときの小屋を本堂にしたという話が残ります。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoyajo-gaiyo"
+        },
+        {
+          "source": "nagoya-nakamura-koen"
+        }
+      ]
+    }
+  ]
+}

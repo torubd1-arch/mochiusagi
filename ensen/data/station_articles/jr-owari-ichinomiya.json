@@ -1,0 +1,37 @@
+{
+  "id": "jr-owari-ichinomiya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-owari-ichinomiya",
+  "catchcopy": "信長の尾張統一、浮野の合戦",
+  "body": [
+    {
+      "h": "浮野の合戦",
+      "p": "一宮駅の東の千秋町は、{{warlord:oda-nobunaga}}の尾張統一の山場になった所です。永禄元年（1558）、清須の信長は岩倉城を攻めようとし、城主の織田信賢が迎え撃ちました。犬山城の織田信清も信長に味方し、浮野でぶつかります（{{battle:ukino}}）。",
+      "sources": [
+        {
+          "source": "ichinomiya-chiaki"
+        }
+      ]
+    },
+    {
+      "h": "岩倉城の落城",
+      "p": "信賢の軍は千人をこえる死者を出して敗れ、岩倉城へ引きました。信長は翌年に城を囲み、数か月で降伏させます。この戦いと落城は、それぞれ1年早かったとする説もあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-ukino"
+        }
+      ]
+    },
+    {
+      "h": "首塚の跡",
+      "p": "{{spot:ukino-kosenjo}}には、討ち死にした人をとむらった首塚がありました。今は「浮野合戦場趾」の碑が立っています。",
+      "sources": [
+        {
+          "source": "ichinomiya-chiaki"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jr-kisogawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-kisogawa",
+  "catchcopy": "山内一豊が生まれたという黒田城",
+  "body": [
+    {
+      "h": "国境の黒田城",
+      "p": "木曽川駅の近くにあった{{castle:kuroda-owari}}は、尾張と美濃の境を流れる木曽川を見張る城でした。天文年間には、岩倉城の織田氏の家老だった山内盛豊が城代を務めたとされます。",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "h": "一豊の生まれた城",
+      "p": "盛豊の子の{{warlord:yamauchi-kazutoyo}}は、この城で生まれたといいます。ただし、岩倉で生まれたとする説もあります。弘治3年（1557）、黒田城は盗賊におそわれ、一豊の兄の十郎が討ち死にしました。岩倉と争っていた信長の手勢だったと考えられています。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        },
+        {
+          "source": "wp-yamauchi-kazutoyo"
+        }
+      ]
+    },
+    {
+      "h": "父と兄の墓",
+      "p": "{{spot:yamauchi-moritoyo-haka|盛豊と十郎の墓}}と、黒田城の跡は、一宮市の史跡になっています。家を失った一豊は豊臣秀吉に仕え、のちに土佐一国の大名になりました。",
+      "sources": [
+        {
+          "source": "ichinomiya-bunkazai"
+        },
+        {
+          "source": "wp-yamauchi-kazutoyo"
+        }
+      ]
+    },
+    {
+      "h": "関ヶ原の前の渡河",
+      "p": "慶長5年（1600）8月22日、{{warlord:ikeda-terumasa}}や一豊らの東軍は、黒田の東の河田から木曽川を渡りました。対岸の米野で{{warlord:oda-hidenobu}}の兵を破り、翌日には{{castle:gifu}}を攻め落とします。",
+      "sources": [
+        {
+          "source": "gk-koda"
+        },
+        {
+          "source": "gk-komeno"
+        },
+        {
+          "source": "wp-gifu-battle-1600"
+        }
+      ]
+    }
+  ]
+}

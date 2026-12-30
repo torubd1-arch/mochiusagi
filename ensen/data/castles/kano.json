@@ -1,0 +1,49 @@
+{
+  "id": "kano",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "加納城",
+  "kana": "かのうじょう",
+  "address": "岐阜県岐阜市加納丸之内",
+  "lat": 35.399606,
+  "lng": 136.760339,
+  "castle_type": "平城",
+  "built": "慶長6年（1601）",
+  "builder": "徳川家康",
+  "remains_exist": "あり",
+  "current_state": "国の史跡。",
+  "lords": [
+    {
+      "name": "奥平信昌",
+      "faction": "faction:tokugawa",
+      "from": 1601,
+      "period": "慶長6年（1601）〜",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "関ヶ原の戦いに勝った徳川家康が、岐阜城をやめて、中山道ぞいの平地に築かせた城。最初の城主は、家康の娘婿の奥平信昌。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-chiiki"
+    },
+    {
+      "source": "gifu-shi-seibi"
+    }
+  ]
+}

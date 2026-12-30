@@ -1,0 +1,69 @@
+{
+  "id": "godogawa",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "合渡川の戦い",
+  "kana": "ごうどがわのたたかい",
+  "aliases": [
+    "河渡の戦い"
+  ],
+  "start": "慶長5年（1600）8月23日",
+  "place": "美濃国 河渡",
+  "sides": [
+    {
+      "name": "東軍",
+      "commanders": [
+        "黒田長政",
+        "田中吉政",
+        "藤堂高虎"
+      ]
+    },
+    {
+      "name": "西軍",
+      "commanders": [
+        "舞兵庫"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "米野での敗戦を聞いた石田三成は、岐阜城を助けるため、家臣の舞兵庫を長良川の右岸の河渡へ送った。",
+      "sources": [
+        {
+          "source": "gk-godogawa"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "23日、黒田長政・田中吉政・藤堂高虎らが川を渡って攻めかかり、西軍は不意をつかれた。",
+      "sources": [
+        {
+          "source": "gk-godogawa"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "西軍は敗れて大垣城へ引いた。岐阜城も同じ日に落ちた。",
+      "sources": [
+        {
+          "source": "gk-godogawa"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gk-godogawa"
+    },
+    {
+      "source": "gifu-shi-chiiki"
+    }
+  ]
+}

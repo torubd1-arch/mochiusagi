@@ -1,0 +1,66 @@
+{
+  "id": "jr-ogaki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-ogaki",
+  "catchcopy": "西軍の本拠地、関ヶ原前夜の大垣城",
+  "body": [
+    {
+      "h": "秀吉が「かなめ」と呼んだ城",
+      "p": "駅の南にある{{castle:ogaki}}は、天文4年（1535）に美濃守護の土岐氏の一族が築いたと伝わります。{{warlord:toyotomi-hideyoshi}}は家臣への書状でこの城を「かなめの所」と呼び、秀次・秀長・秀勝が城主だった記録もあります。豊臣の一門だけが使えた金箔瓦も見つかっています。",
+      "sources": [
+        {
+          "source": "ogaki-shi-jo"
+        },
+        {
+          "source": "ogaki-toyotomi-ten"
+        }
+      ]
+    },
+    {
+      "h": "三成が入る",
+      "p": "慶長5年（1600）、{{warlord:ishida-mitsunari}}ら西軍の武将が大垣城に集まりました。そのころの城には、本丸・二の丸・三の丸を囲む堀しかありませんでした。町を囲む大きな堀は、慶長18年（1613）に造られたものです。",
+      "sources": [
+        {
+          "source": "ogaki-shi-jo"
+        },
+        {
+          "source": "gifu-ken-ogaki-ezu"
+        }
+      ]
+    },
+    {
+      "h": "左近の伏兵",
+      "p": "東軍は、城の北西の赤坂に集まります。9月14日、西軍の{{warlord:shima-kiyooki}}らは杭瀬川を渡って東軍の中村一栄の隊を挑発しました。負けたふりをして引き、追ってきた敵を伏兵で破ります（{{battle:kuisegawa}}）。関ヶ原の戦いの前日の、西軍の勝利でした。",
+      "sources": [
+        {
+          "source": "gk-kuisegawa"
+        },
+        {
+          "source": "wp-kuisegawa"
+        }
+      ]
+    },
+    {
+      "h": "本戦のあとも続いた城攻め",
+      "p": "その夜、西軍の主力は関ヶ原へ向かい、城には福原長堯らが残りました。東軍は15日から大垣城を攻めます。主力が敗れたあとに裏切りも出て、23日ごろに城は開きました（{{battle:ogaki-jo-1600}}）。",
+      "sources": [
+        {
+          "source": "wp-ogaki-battle"
+        },
+        {
+          "source": "gk-ogaki-jo"
+        }
+      ]
+    },
+    {
+      "h": "一鉄の曽根城",
+      "p": "駅の北にある{{castle:sone-mino}}は、西美濃三人衆の{{warlord:inaba-yoshimichi|稲葉一鉄}}がいた城です。関ヶ原のときは東軍の城で、大垣城を攻める拠点になりました。今は花菖蒲の咲く公園です。",
+      "sources": [
+        {
+          "source": "gk-sone-jo"
+        }
+      ]
+    }
+  ]
+}

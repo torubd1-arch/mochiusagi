@@ -1,0 +1,26 @@
+{
+  "id": "takenaka-inabayama-1564",
+  "status": "review",
+  "updated": "2026-12-30",
+  "year": 1564,
+  "date_text": "永禄7年（1564）2月",
+  "title": "竹中半兵衛、稲葉山城を奪う",
+  "description": "竹中半兵衛が、しゅうとの安藤守就とともに、主君の斎藤龍興の稲葉山城を奪った。城は8月に龍興の手に戻った。",
+  "refs": [
+    "warlord:takenaka-shigeharu",
+    "castle:gifu",
+    "warlord:saito-tatsuoki"
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "tarui-hanbei"
+    },
+    {
+      "source": "wp-takenaka-shigeharu"
+    }
+  ],
+  "certainty": "fact"
+}

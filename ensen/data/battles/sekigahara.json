@@ -1,0 +1,139 @@
+{
+  "id": "sekigahara",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "関ヶ原の戦い",
+  "kana": "せきがはらのたたかい",
+  "start": "慶長5年（1600）9月15日",
+  "place": "美濃国 関ヶ原",
+  "sides": [
+    {
+      "name": "東軍",
+      "commanders": [
+        "徳川家康",
+        "福島正則",
+        "井伊直政",
+        "黒田長政"
+      ]
+    },
+    {
+      "name": "西軍",
+      "commanders": [
+        "石田三成",
+        "宇喜多秀家",
+        "大谷吉継",
+        "小西行長"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "豊臣秀吉の死後、徳川家康と石田三成らが対立した。慶長5年（1600）、家康が会津の上杉景勝を討ちに向かったすきに、三成らが毛利輝元を総大将に立てて兵を挙げた。",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    },
+    {
+      "p": "西軍は{{castle:ogaki}}を本拠にしたが、8月に{{castle:gifu}}を落とされる。9月14日に家康が大垣に近い赤坂の岡山に着くと、その夜、西軍の主力は関ヶ原へ移った。",
+      "sources": [
+        {
+          "source": "ogaki-shi-jo"
+        },
+        {
+          "source": "gk-momokubari"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "15日、東軍の先頭の福島正則が、宇喜多秀家の陣に攻めかかって戦いが始まった。",
+      "sources": [
+        {
+          "source": "bunka-sekigahara"
+        }
+      ]
+    },
+    {
+      "p": "松尾山の小早川秀秋が西軍を離れて大谷吉継の陣を攻め、ほかの隊も続いて寝返った。吉継は自刃し、西軍はくずれた。",
+      "sources": [
+        {
+          "source": "bunka-sekigahara"
+        },
+        {
+          "source": "gk-otani-haka"
+        },
+        {
+          "source": "wp-kobayakawa-hideaki"
+        }
+      ]
+    },
+    {
+      "p": "始まった時刻や秀秋が動いた時は、史料によって違う。くわしい筋書きの多くは、後の時代の軍記による。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "戦いは一日で東軍の勝ちに終わった。南宮山の毛利秀元らは、吉川広家が家康と通じていたため、戦いに加わらなかった。",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "家康はその日のうちに{{castle:sawayama}}へ向かい、2日後には三成の兄たちが守る城を攻めた。三成は逃げた先で捕らえられ、処刑された。",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        },
+        {
+          "source": "gk-sasaoyama"
+        }
+      ]
+    }
+  ],
+  "notes": "両軍の兵の数は推計で、資料により幅があるため書いていない。",
+  "sources": [
+    {
+      "source": "bunka-sekigahara"
+    },
+    {
+      "source": "gk-sasaoyama"
+    },
+    {
+      "source": "gk-otani-haka"
+    },
+    {
+      "source": "gk-momokubari"
+    },
+    {
+      "source": "wp-sekigahara"
+    },
+    {
+      "source": "wp-kobayakawa-hideaki"
+    },
+    {
+      "source": "ogaki-shi-jo"
+    },
+    {
+      "source": "gifu-shi-chiiki"
+    }
+  ]
+}

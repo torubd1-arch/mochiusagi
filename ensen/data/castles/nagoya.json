@@ -1,0 +1,61 @@
+{
+  "id": "nagoya",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "名古屋城",
+  "kana": "なごやじょう",
+  "address": "愛知県名古屋市中区本丸1-1",
+  "lat": 35.183643,
+  "lng": 136.90155,
+  "castle_type": "平城",
+  "built": "慶長15年（1610）〜",
+  "builder": "徳川家康",
+  "remains_exist": "あり",
+  "current_state": "国の特別史跡。天守と本丸御殿は戦災で焼けた。",
+  "notes": "位置は二の丸の住所の点。",
+  "lords": [
+    {
+      "name": "徳川義直",
+      "faction": "faction:tokugawa",
+      "from": 1610,
+      "period": "慶長15年（1610）の築城のあと",
+      "sources": [
+        {
+          "source": "nagoyajo-gaiyo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "徳川家康が加藤清正・福島正則ら西国と北国の大名20家に命じて築かせた。東海道の守りを固め、大名をおさえる狙いもあった。",
+      "sources": [
+        {
+          "source": "nagoyajo-gaiyo"
+        }
+      ]
+    },
+    {
+      "p": "築城に合わせて、尾張の中心だった清須の町をまるごと移した。これを「清須越」という。",
+      "sources": [
+        {
+          "source": "nagoyajo-gaiyo"
+        },
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagoyajo-gaiyo"
+    },
+    {
+      "source": "nagoyajo-zenshi"
+    },
+    {
+      "source": "kiyosu-shi-jo"
+    }
+  ]
+}

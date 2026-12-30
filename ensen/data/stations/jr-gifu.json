@@ -1,0 +1,17 @@
+{
+  "id": "jr-gifu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "岐阜",
+  "kana": "ぎふ",
+  "lines": [
+    "line:jr-tokaido"
+  ],
+  "prefecture": "岐阜県",
+  "municipality": "岐阜市",
+  "lat": 35.409532,
+  "lng": 136.75656,
+  "coord_source": "国土数値情報（鉄道データ 2024年度）国土交通省 をもとに駅の中心を計算",
+  "old_province": "美濃国",
+  "catchcopy": "道三が開き、信長が名づけた城下町"
+}

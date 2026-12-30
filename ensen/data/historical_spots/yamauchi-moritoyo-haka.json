@@ -1,0 +1,34 @@
+{
+  "id": "yamauchi-moritoyo-haka",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "山内盛豊・十郎父子の墓",
+  "kana": "やまうちもりとよ・じゅうろうふしのはか",
+  "kind": "墓所",
+  "address": "愛知県一宮市木曽川町黒田",
+  "lat": 35.34399,
+  "lng": 136.780334,
+  "notes": "一宮市の文化財一覧に名がある。所在地の番地は未確認で、位置は木曽川町黒田の代表点。",
+  "background": [
+    {
+      "p": "山内一豊の父の盛豊と、兄の十郎の墓。昭和48年（1973）に一宮市の史跡になった。",
+      "sources": [
+        {
+          "source": "ichinomiya-bunkazai"
+        },
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    }
+  ],
+  "visible_now": "墓が残る。",
+  "sources": [
+    {
+      "source": "ichinomiya-bunkazai"
+    },
+    {
+      "source": "wp-kuroda-jo-owari"
+    }
+  ]
+}

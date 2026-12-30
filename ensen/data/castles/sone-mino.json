@@ -1,0 +1,72 @@
+{
+  "id": "sone-mino",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "曽根城",
+  "kana": "そねじょう",
+  "address": "岐阜県大垣市曽根町1丁目",
+  "lat": 35.403191,
+  "lng": 136.619614,
+  "castle_type": "平城",
+  "remains_exist": "一部あり",
+  "current_state": "曽根城公園と華渓寺になっている。",
+  "lords": [
+    {
+      "warlord": "warlord:inaba-yoshimichi",
+      "to": 1579,
+      "period": "天正7年（1579）まで",
+      "sources": [
+        {
+          "source": "gk-sone-jo"
+        },
+        {
+          "source": "wp-inaba-yoshimichi"
+        }
+      ]
+    },
+    {
+      "name": "稲葉貞通",
+      "from": 1579,
+      "period": "天正7年（1579）〜",
+      "sources": [
+        {
+          "source": "wp-inaba-yoshimichi"
+        }
+      ]
+    },
+    {
+      "name": "西尾光教",
+      "from": 1588,
+      "period": "天正16年（1588）〜慶長5年（1600）ごろ",
+      "sources": [
+        {
+          "source": "gk-sone-jo"
+        },
+        {
+          "source": "wp-sone-jo-mino"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "西美濃三人衆の一人、稲葉一鉄の城。関ヶ原の戦いのときの城主は西尾光教で、東軍の松平康長・水野勝成らが入り、大垣城を攻める拠点になった。",
+      "sources": [
+        {
+          "source": "gk-sone-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gk-sone-jo"
+    },
+    {
+      "source": "wp-sone-jo-mino"
+    },
+    {
+      "source": "wp-inaba-yoshimichi"
+    }
+  ]
+}

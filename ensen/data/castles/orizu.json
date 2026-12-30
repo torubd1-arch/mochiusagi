@@ -1,0 +1,57 @@
+{
+  "id": "orizu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "下津城",
+  "kana": "おりづじょう",
+  "address": "愛知県稲沢市下津高戸町",
+  "lat": 35.26056,
+  "lng": 136.82778,
+  "castle_type": "平城",
+  "abandoned": "文明8年（1476）に焼失",
+  "remains_exist": "一部あり",
+  "current_state": "「下津城址」の碑がある。",
+  "lords": [
+    {
+      "name": "斯波義重",
+      "from": 1400,
+      "period": "応永7年（1400）ごろ〜",
+      "sources": [
+        {
+          "source": "wp-orizu-jo"
+        },
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    },
+    {
+      "name": "織田敏広",
+      "to": 1476,
+      "period": "文明8年（1476）まで",
+      "sources": [
+        {
+          "source": "wp-orizu-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "清須に移る前に、尾張の守護所が置かれていた城。文明8年（1476）の戦乱で焼け、2年後に守護所は清須へ移った。",
+      "sources": [
+        {
+          "source": "kiyosu-shi-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "kiyosu-shi-jo"
+    },
+    {
+      "source": "wp-orizu-jo"
+    }
+  ]
+}

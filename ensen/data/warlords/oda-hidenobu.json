@@ -1,0 +1,62 @@
+{
+  "id": "oda-hidenobu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "織田秀信",
+  "kana": "おだひでのぶ",
+  "aliases": [
+    "三法師"
+  ],
+  "born": "天正8年（1580）",
+  "died": "慶長10年（1605）5月27日",
+  "factions": [
+    "faction:oda",
+    "faction:toyotomi"
+  ],
+  "residences": [
+    "castle:gifu"
+  ],
+  "career": [
+    {
+      "p": "織田信忠の長男で、信長の孫。幼名は三法師。天正10年（1582）の清須会議で、3歳で織田家の跡継ぎになった。",
+      "sources": [
+        {
+          "source": "wp-oda-hidenobu"
+        },
+        {
+          "source": "wp-kiyosu-kaigi"
+        }
+      ]
+    },
+    {
+      "p": "文禄元年（1592）、岐阜城主になった。町・川・年貢の奉行を置いて町を治め、長良川の鏡島湊を保護した。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）に西軍につき、8月23日に岐阜城を落とされた。円徳寺で出家し、高野山へ送られ、若くして亡くなった。",
+      "sources": [
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "wp-oda-hidenobu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-chiiki"
+    },
+    {
+      "source": "wp-oda-hidenobu"
+    },
+    {
+      "source": "wp-kiyosu-kaigi"
+    }
+  ]
+}

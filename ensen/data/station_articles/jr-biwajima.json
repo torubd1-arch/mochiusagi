@@ -1,0 +1,62 @@
+{
+  "id": "jr-biwajima",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-biwajima",
+  "catchcopy": "信長と弟が争った、稲生の戦い",
+  "body": [
+    {
+      "h": "小田井の織田氏",
+      "p": "駅の北東の{{castle:otai}}は、清須の織田氏の支城でした。城主だった織田常寛の墓は、近くの{{spot:tounji-nagoya}}にあります。寺には、{{warlord:oda-nobunaga}}の守り役だった平手政秀の首塚もあります。",
+      "sources": [
+        {
+          "source": "wp-otai-jo"
+        },
+        {
+          "source": "nagoya-shonai-sansaku"
+        },
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    },
+    {
+      "h": "弟を立てる家臣たち",
+      "p": "信長の父の{{warlord:oda-nobuhide}}が亡くなると、家臣の中には、弟の信行を跡継ぎにしようとする人たちが出ました。{{warlord:shibata-katsuie}}や林秀貞らです。弘治2年（1556）8月、信長は庄内川のそばの名塚に砦を築いて備えました。",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    },
+    {
+      "h": "稲生の戦い",
+      "p": "8月24日、信長の軍700人は、倍以上の信行方と戦いました（{{battle:ino}}）。初めは押されましたが、信長が大声で怒鳴ると、柴田の兵は逃げていったといいます。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    },
+    {
+      "h": "庚申塚",
+      "p": "戦いのあった稲生原は、{{spot:inohara-kosenjo|庚申塚}}のあたりです。討ち死にした人をあわれんだ村の人が、塚を造って葬ったといわれます。敗れた勝家は許され、のちに信長の重臣になりました。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "nagoya-shonai-sansaku"
+        },
+        {
+          "source": "wp-ino-battle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "inabayama-1567",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "稲葉山城の戦い",
+  "kana": "いなばやまじょうのたたかい",
+  "start": "永禄10年（1567）",
+  "place": "美濃国 稲葉山城",
+  "sides": [
+    {
+      "name": "織田方",
+      "commanders": [
+        "織田信長"
+      ]
+    },
+    {
+      "name": "斎藤方",
+      "commanders": [
+        "斎藤龍興"
+      ]
+    }
+  ],
+  "background": [
+    {
+      "p": "斎藤道三の死後、織田信長と美濃の斎藤氏は敵どうしになった。龍興の代には、家臣の竹中半兵衛らに城を奪われるなど、混乱が続いた。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "course": [
+    {
+      "p": "8月1日、稲葉良通・安藤守就・氏家直元の西美濃三人衆が、信長に味方すると申し出た。信長はすぐに兵を出し、城のまわりを柵で囲んだ。",
+      "sources": [
+        {
+          "source": "wp-inabayama-battle"
+        }
+      ]
+    }
+  ],
+  "result": [
+    {
+      "p": "8月15日に美濃の人々が降参し、龍興は舟で長良川を下って伊勢の長島へ逃れた。",
+      "sources": [
+        {
+          "source": "wp-inabayama-battle"
+        }
+      ]
+    },
+    {
+      "p": "江戸時代の書物には、落城を永禄7年（1564）とするものが多い。残っている文書を調べた研究から、今は永禄10年とされている。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-inabayama-battle"
+        },
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "aftermath": [
+    {
+      "p": "信長は小牧山から移り、町の名を井口から岐阜に改めたとされる。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "gifu-shi-seibi"
+    },
+    {
+      "source": "wp-inabayama-battle"
+    }
+  ]
+}

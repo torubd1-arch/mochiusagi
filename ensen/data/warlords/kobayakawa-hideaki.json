@@ -1,0 +1,50 @@
+{
+  "id": "kobayakawa-hideaki",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "小早川秀秋",
+  "kana": "こばやかわひであき",
+  "born": "天正10年（1582）",
+  "died": "慶長7年（1602）10月18日",
+  "factions": [
+    "faction:toyotomi",
+    "faction:tokugawa"
+  ],
+  "career": [
+    {
+      "p": "豊臣秀吉の正室の高台院の甥。秀吉の養子になり、のちに小早川隆景の養子になった。",
+      "sources": [
+        {
+          "source": "wp-kobayakawa-hideaki"
+        }
+      ]
+    },
+    {
+      "p": "慶長5年（1600）の関ヶ原の戦いでは、前日に松尾山城へ入った。当日に西軍を離れて大谷吉継の陣へ攻めかかり、東軍の勝ちを決めた。",
+      "sources": [
+        {
+          "source": "wp-kobayakawa-hideaki"
+        },
+        {
+          "source": "gk-matsuoyama"
+        }
+      ]
+    },
+    {
+      "p": "戦後に備前の岡山で55万石を与えられたが、2年後に亡くなった。",
+      "sources": [
+        {
+          "source": "wp-kobayakawa-hideaki"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kobayakawa-hideaki"
+    },
+    {
+      "source": "gk-matsuoyama"
+    }
+  ]
+}

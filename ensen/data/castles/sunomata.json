@@ -1,0 +1,68 @@
+{
+  "id": "sunomata",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "墨俣城",
+  "kana": "すのまたじょう",
+  "address": "岐阜県大垣市墨俣町墨俣1742-1",
+  "lat": 35.366875,
+  "lng": 136.687698,
+  "castle_type": "平城",
+  "remains_exist": "なし",
+  "current_state": "天守の形をした墨俣歴史資料館が建つ。",
+  "aliases": [
+    "墨俣一夜城"
+  ],
+  "lords": [
+    {
+      "warlord": "warlord:oda-nobunaga",
+      "faction": "faction:oda",
+      "from": 1561,
+      "to": 1561,
+      "period": "永禄4年（1561）に修築",
+      "sources": [
+        {
+          "source": "wp-sunomata-jo"
+        }
+      ]
+    },
+    {
+      "name": "伊木忠次（池田恒興の家臣）",
+      "from": 1584,
+      "period": "天正12年（1584）に改修",
+      "sources": [
+        {
+          "source": "wp-sunomata-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "信長の美濃攻めのとき、木下藤吉郎（豊臣秀吉）が一夜で築いたと伝わる城。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "ogaki-toyotomi-ten"
+        }
+      ]
+    },
+    {
+      "p": "『信長公記』には、永禄4年（1561）に信長が「洲股要害」の修築を命じたとある。だれに任せたかは書かれておらず、一夜城の話は史実かどうか意見が分かれる。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sunomata-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "ogaki-toyotomi-ten"
+    },
+    {
+      "source": "wp-sunomata-jo"
+    }
+  ]
+}

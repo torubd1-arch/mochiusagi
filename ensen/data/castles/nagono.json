@@ -1,0 +1,84 @@
+{
+  "id": "nagono",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "那古野城",
+  "kana": "なごやじょう",
+  "address": "愛知県名古屋市中区二の丸",
+  "lat": 35.184306,
+  "lng": 136.902056,
+  "castle_type": "平城",
+  "abandoned": "天正10年（1582）ごろ",
+  "remains_exist": "不明",
+  "current_state": "今の名古屋城の二之丸のあたり。",
+  "lords": [
+    {
+      "name": "今川氏豊",
+      "to": 1538,
+      "period": "天文7年（1538）ごろまで",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:oda-nobuhide",
+      "faction": "faction:oda",
+      "from": 1538,
+      "period": "天文7年（1538）ごろ〜",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "warlord": "warlord:oda-nobunaga",
+      "faction": "faction:oda",
+      "to": 1555,
+      "period": "弘治元年（1555）まで",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "name": "織田信光",
+      "faction": "faction:oda",
+      "from": 1555,
+      "period": "弘治元年（1555）〜",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    },
+    {
+      "name": "林秀貞",
+      "faction": "faction:oda",
+      "period": "信光の死後",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "室町時代から今川氏の一族がいた城。天文7年（1538）ごろに織田信秀が奪い、のちに子の信長へ譲った。信長は弘治元年（1555）に清須城へ移るまで、ここにいた。",
+      "sources": [
+        {
+          "source": "nagoyajo-zenshi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "nagoyajo-zenshi"
+    }
+  ]
+}

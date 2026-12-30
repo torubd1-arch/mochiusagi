@@ -1,0 +1,80 @@
+{
+  "id": "jr-sekigahara",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-sekigahara",
+  "catchcopy": "慶長5年9月15日、天下分け目の一日",
+  "body": [
+    {
+      "h": "東西の軍が集まる",
+      "p": "{{battle:sekigahara}}は、慶長5年（1600）9月15日に、この盆地で起きました。前の夜、{{warlord:ishida-mitsunari}}らの西軍は{{castle:ogaki}}を出て関ヶ原へ移ります。三成は{{spot:sasaoyama|笹尾山}}に陣を置き、{{warlord:tokugawa-ieyasu}}は東の{{spot:momokubari|桃配山}}に陣を置きました。",
+      "sources": [
+        {
+          "source": "gk-sasaoyama"
+        },
+        {
+          "source": "gk-momokubari"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    },
+    {
+      "h": "開戦地と決戦地",
+      "p": "朝、東軍の先頭にいた{{warlord:fukushima-masanori}}が、宇喜多秀家の陣に攻めかかりました。{{spot:sekigahara-kosenjo}}には、その「開戦地」と、午後に三成が最後の戦いをした「決戦地」が残っています。どちらも駅の西の方です。",
+      "sources": [
+        {
+          "source": "bunka-sekigahara"
+        }
+      ]
+    },
+    {
+      "h": "松尾山の小早川秀秋",
+      "p": "勝ち負けを決めたのは、南西の{{castle:matsuoyama}}にいた{{warlord:kobayakawa-hideaki}}です。秀秋は戦いのさなかに西軍を離れ、{{warlord:otani-yoshitsugu}}の陣へ攻めかかりました。まわりの隊も続いて寝返り、西軍はくずれます。",
+      "sources": [
+        {
+          "source": "gk-matsuoyama"
+        },
+        {
+          "source": "wp-kobayakawa-hideaki"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    },
+    {
+      "h": "戦いの時刻には諸説",
+      "p": "戦いがいつ始まり、どのくらい続いたかは、よく分かっていません。その日のことを書いた手紙はわずかで、多くの話は後の時代の軍記によるものです。朝の8時ごろに始まったとするものも、10時ごろとするものもあります。",
+      "certainty": "theory",
+      "sources": [
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    },
+    {
+      "h": "隠された吉継の首",
+      "p": "病をおして戦った吉継は、自刃しました。家臣の湯浅五助は、主人の首を土に埋めて隠します。五助は藤堂家の藤堂仁右衛門につかまりますが、首の場所を正直に話し、供養を頼んだうえで討たれたといいます。二人の墓は、並んで残っています（{{spot:otani-yoshitsugu-haka}}）。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "gk-otani-haka"
+        }
+      ]
+    },
+    {
+      "h": "三成の敗走",
+      "p": "敗れた三成は伊吹山の方へ逃れましたが、のちに捕らえられて処刑されました。関ヶ原の2日後には、近江の{{castle:sawayama}}も攻められ、落城します。",
+      "sources": [
+        {
+          "source": "gk-sasaoyama"
+        },
+        {
+          "source": "wp-sekigahara"
+        }
+      ]
+    }
+  ]
+}

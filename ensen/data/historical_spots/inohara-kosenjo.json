@@ -1,0 +1,45 @@
+{
+  "id": "inohara-kosenjo",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "庚申塚（稲生原古戦場跡）",
+  "kana": "こうしんづか（いのうはらこせんじょうあと）",
+  "kind": "古戦場",
+  "address": "愛知県名古屋市西区名塚町1丁目",
+  "lat": 35.206039,
+  "lng": 136.888718,
+  "background": [
+    {
+      "p": "弘治2年（1556）8月、織田信長が弟の信行を立てる柴田勝家らの軍を破った場所。",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "nagoya-shonai-sansaku"
+        }
+      ]
+    },
+    {
+      "p": "討ち死にした人をあわれんだ住民が、塚を造って葬ったといわれる。もとは庚申信仰のなごりでもある。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "nagoya-shonai"
+        },
+        {
+          "source": "nagoya-shonai-sansaku"
+        }
+      ]
+    }
+  ],
+  "visible_now": "庚申塚。",
+  "sources": [
+    {
+      "source": "nagoya-shonai"
+    },
+    {
+      "source": "nagoya-shonai-sansaku"
+    }
+  ]
+}

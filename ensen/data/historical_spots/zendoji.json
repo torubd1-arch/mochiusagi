@@ -1,0 +1,39 @@
+{
+  "id": "zendoji",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "禅幢寺",
+  "kana": "ぜんどうじ",
+  "kind": "寺院",
+  "address": "岐阜県不破郡垂井町岩手1038-1",
+  "lat": 35.395245,
+  "lng": 136.482758,
+  "notes": "位置は大字岩手の代表点。",
+  "background": [
+    {
+      "p": "竹中氏の菩提寺。天正7年（1579）に播磨の三木の陣で亡くなった半兵衛の墓を、子の重門がここへ移した。",
+      "sources": [
+        {
+          "source": "gk-zendoji"
+        }
+      ]
+    },
+    {
+      "p": "黒田官兵衛と長政の戒名を並べた位牌もある。",
+      "sources": [
+        {
+          "source": "tarui-hanbei"
+        }
+      ]
+    }
+  ],
+  "visible_now": "竹中半兵衛の墓。",
+  "sources": [
+    {
+      "source": "gk-zendoji"
+    },
+    {
+      "source": "tarui-hanbei"
+    }
+  ]
+}

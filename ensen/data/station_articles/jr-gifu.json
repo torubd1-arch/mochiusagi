@@ -1,0 +1,81 @@
+{
+  "id": "jr-gifu",
+  "status": "review",
+  "updated": "2026-12-30",
+  "station": "station:jr-gifu",
+  "catchcopy": "道三が開き、信長が名づけた城下町",
+  "body": [
+    {
+      "h": "道三の城",
+      "p": "駅の北東にそびえる金華山は、もとは稲葉山といいました。天文8年（1539）ごろ、{{warlord:saito-dosan}}が山に城を構え、ふもとに町を整えます。これが{{castle:gifu}}の始まりです。道三はやがて守護の土岐氏を追い、美濃の主になりました。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    },
+    {
+      "h": "父と子の戦い",
+      "p": "油売りから一代で大名になったという道三の話は、今では、父と子の二代の話がまざったものと考えられています。その道三も、弘治2年（1556）に子の義龍と戦って討たれました。",
+      "sources": [
+        {
+          "source": "wp-saito-dosan"
+        },
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    },
+    {
+      "h": "「岐阜」の名づけ",
+      "p": "永禄10年（1567）、{{warlord:oda-nobunaga}}は義龍の子の{{warlord:saito-tatsuoki}}を追い出し、小牧山から移りました（{{battle:inabayama-1567}}）。町の名を井口から岐阜に改めたとされ、このころから「天下布武」の印を使いはじめます。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        }
+      ]
+    },
+    {
+      "h": "楽市場と巨石の館",
+      "p": "信長は、{{spot:entokuji-gifu}}の寺内町に、楽市場を続けることを認めました。その制札が寺に残っています。山のふもとの{{spot:nobunaga-yakata|館}}からは、巨石を並べた入口や、金箔瓦、庭園の跡が見つかりました。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "gk-nobunaga-yakata"
+        }
+      ]
+    },
+    {
+      "h": "一日で落ちた城",
+      "p": "慶長5年（1600）、城主の{{warlord:oda-hidenobu}}は西軍につきました。8月23日、{{warlord:fukushima-masanori}}や、もとの城主の{{warlord:ikeda-terumasa}}らに攻められて落城します（{{battle:gifu-jo-1600}}）。秀信は円徳寺で出家し、高野山へ送られました。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        },
+        {
+          "source": "wp-gifu-battle-1600"
+        }
+      ]
+    },
+    {
+      "h": "加納城へ",
+      "p": "勝った{{warlord:tokugawa-ieyasu}}は岐阜城をやめ、駅の南の平地に{{castle:kano}}を築かせました。岐阜城の櫓や石垣が、新しい城に使われています。最初の城主は、家康の娘婿の奥平信昌でした。",
+      "sources": [
+        {
+          "source": "gifu-shi-seibi"
+        },
+        {
+          "source": "gifu-shi-chiiki"
+        }
+      ]
+    }
+  ]
+}

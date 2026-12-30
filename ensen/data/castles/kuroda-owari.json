@@ -1,0 +1,95 @@
+{
+  "id": "kuroda-owari",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "黒田城",
+  "kana": "くろだじょう",
+  "address": "愛知県一宮市木曽川町黒田古城",
+  "lat": 35.34533,
+  "lng": 136.78133,
+  "castle_type": "平城",
+  "remains_exist": "なし",
+  "current_state": "城跡の一部が一宮市の史跡。多くは黒田小学校になっている。",
+  "lords": [
+    {
+      "name": "山内盛豊",
+      "period": "天文年間（1532〜1555）ごろ",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "name": "織田広良",
+      "to": 1562,
+      "period": "永禄5年（1562）まで",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "name": "和田新助",
+      "faction": "faction:oda",
+      "from": 1562,
+      "period": "永禄5年（1562）〜",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "name": "沢井雄重",
+      "from": 1582,
+      "to": 1590,
+      "period": "天正10年（1582）〜18年（1590）",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "name": "一柳直盛",
+      "faction": "faction:toyotomi",
+      "from": 1590,
+      "to": 1600,
+      "period": "天正18年（1590）〜慶長5年（1600）",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "木曽川の近く、尾張と美濃の境にあった城。岩倉城の織田氏の家老、山内盛豊が城代だったとされ、子の一豊が生まれた城という。",
+      "certainty": "tradition",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    },
+    {
+      "p": "天正12年（1584）の小牧の戦いでは、織田信雄の家老の沢井雄重が守りぬいた。",
+      "sources": [
+        {
+          "source": "wp-kuroda-jo-owari"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-kuroda-jo-owari"
+    },
+    {
+      "source": "ichinomiya-bunkazai"
+    }
+  ]
+}

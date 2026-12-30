@@ -1,0 +1,55 @@
+{
+  "id": "otai",
+  "status": "review",
+  "updated": "2026-12-30",
+  "name": "小田井城",
+  "kana": "おたいじょう",
+  "address": "愛知県清須市西枇杷島町古城",
+  "lat": 35.20611,
+  "lng": 136.86875,
+  "castle_type": "平城",
+  "abandoned": "天正12年（1584）ごろ",
+  "remains_exist": "なし",
+  "lords": [
+    {
+      "name": "織田常寛",
+      "period": "戦国時代の初めごろ",
+      "sources": [
+        {
+          "source": "nagoya-shonai-sansaku"
+        },
+        {
+          "source": "wp-otai-jo"
+        }
+      ]
+    },
+    {
+      "name": "織田信張",
+      "faction": "faction:oda",
+      "period": "戦国時代",
+      "sources": [
+        {
+          "source": "wp-otai-jo"
+        }
+      ]
+    }
+  ],
+  "role": [
+    {
+      "p": "清須の守護代、織田氏の支城として築かれたという。守護代の一族の織田藤左衛門家が代々の城主だった。",
+      "sources": [
+        {
+          "source": "wp-otai-jo"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "wp-otai-jo"
+    },
+    {
+      "source": "nagoya-shonai-sansaku"
+    }
+  ]
+}
