@@ -1,7 +1,7 @@
 {
   "id": "hankyu-arashiyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-arashiyama",
   "catchcopy": "渡月橋を見下ろした、戦国の山城",
   "body": [
@@ -19,6 +19,12 @@
       "p": "永正4年（1507）、管領の細川政元が暗殺されました。山城の守護代だった香西元長は、敵に備えてここに立てこもる準備をしましたが、2か月後に討ち死にします。",
       "sources": [
         {
+          "source": "takamatsu-u-sanuki2"
+        },
+        {
+          "source": "koka-joukaku-forum"
+        },
+        {
           "source": "wp-arashiyama-jo"
         }
       ]
@@ -27,6 +33,9 @@
       "h": "対岸の天龍寺",
       "p": "橋の向こうの{{spot:tenryuji}}も、応仁の乱で焼けました。のちに{{warlord:toyotomi-hideyoshi}}が領地を寄せ、復興を助けています。",
       "sources": [
+        {
+          "source": "kyoto-arc-leaflet303"
+        },
         {
           "source": "wp-tenryuji"
         }

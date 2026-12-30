@@ -1,7 +1,7 @@
 {
   "id": "katsuoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "勝尾寺",
   "kana": "かつおうじ",
   "kind": "寺院",
@@ -21,6 +21,9 @@
       "p": "慶長8年（1603）に豊臣秀頼が山門を建て直し、本堂も慶長年間に秀頼が再建した。",
       "sources": [
         {
+          "source": "kashiwara-tamate"
+        },
+        {
           "source": "wp-katsuoji"
         }
       ]
@@ -28,10 +31,13 @@
   ],
   "visible_now": "秀頼が再建した本堂と山門。",
   "visitable": true,
-  "notes": "箕面駅から歩くと遠い。",
+  "notes": "箕面駅から歩くと遠い。秀頼が勝尾寺を直したことは、柏原市のページで確かめた。年と建物の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-katsuoji"
+    },
+    {
+      "source": "kashiwara-tamate"
     }
   ]
 }

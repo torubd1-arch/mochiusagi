@@ -1,7 +1,7 @@
 {
   "id": "koizumi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "小泉城",
   "kana": "こいずみじょう",
   "address": "奈良県大和郡山市小泉町",
@@ -42,6 +42,9 @@
       "p": "興福寺の衆徒、小泉氏の館がもと。長禄3年（1459）に筒井順永に攻められ、一族の多くが自害した。のちに小泉氏は筒井氏の家臣になった。",
       "sources": [
         {
+          "source": "koriyama-koizumi"
+        },
+        {
           "source": "wp-koizumi-jo"
         }
       ]
@@ -49,6 +52,9 @@
     {
       "p": "豊臣秀長の家臣の羽田長門が4万石で入って広げ、そのあと片桐且元の弟、貞隆の城になった。元和9年（1623）に貞隆が茨木から戻り、小泉藩の陣屋として明治まで続いた。",
       "sources": [
+        {
+          "source": "koriyama-koizumi"
+        },
         {
           "source": "wp-koizumi-jo"
         }
@@ -63,8 +69,11 @@
       ]
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "長禄3年の城攻めと、羽田長門・片桐貞隆のことは、大和郡山市の資料で確かめた。元和9年に戻ったことと石州流の出典は Wikipedia だけ。",
   "sources": [
+    {
+      "source": "koriyama-koizumi"
+    },
     {
       "source": "wp-koizumi-jo"
     }

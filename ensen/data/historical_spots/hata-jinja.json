@@ -1,7 +1,7 @@
 {
   "id": "hata-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "波太神社",
   "kana": "はたじんじゃ",
   "kind": "神社",
@@ -22,6 +22,9 @@
       "p": "天正13年（1585）の秀吉の紀州攻めで焼け、慶長5年（1600）に豊臣秀頼が片桐且元を奉行として再建したが、大坂夏の陣でまた焼けたという。",
       "sources": [
         {
+          "source": "hannan-hata"
+        },
+        {
           "source": "wp-hata-jinja"
         }
       ]
@@ -35,6 +38,9 @@
     },
     {
       "source": "wp-hata-jinja"
+    },
+    {
+      "source": "hannan-hata"
     }
   ]
 }

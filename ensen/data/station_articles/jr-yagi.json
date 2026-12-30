@@ -34,6 +34,9 @@
       "p": "子の{{warlord:naito-joan}}は、キリスト教の洗礼を受けた武将です。天正2年（1574）には、宣教師のルイス・フロイスらを丹波へ招きました。",
       "sources": [
         {
+          "source": "nantan-sengoku-map"
+        },
+        {
           "source": "wp-naito-joan"
         }
       ]

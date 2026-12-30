@@ -1,7 +1,7 @@
 {
   "id": "jr-namba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-namba",
   "catchcopy": "信長の大将を討った、木津の戦い",
   "body": [
@@ -19,6 +19,9 @@
       "p": "5月3日の早朝、織田方が木津の砦を攻めます。本願寺方は約1万人で打って出て、数千丁の鉄砲で囲みました。織田方の大将の塙直政が、討ち死にします。",
       "sources": [
         {
+          "source": "nara-shishi-kinsei"
+        },
+        {
           "source": "wp-tennoji-1576"
         }
       ]
@@ -27,6 +30,9 @@
       "h": "信長が動く",
       "p": "この負けを知って、{{warlord:oda-nobunaga}}は、わずかな兵で天王寺の味方を助けに向かいました。",
       "sources": [
+        {
+          "source": "crd-tennoji-kassen"
+        },
         {
           "source": "wp-tennoji-1576"
         }

@@ -19,6 +19,9 @@
       "p": "駅の南東の{{spot:fujiidera-tera}}は、西国三十三所の札所です。明応2年（1493）、河内の守護、畠山氏の争いで多くの建物を失いました。",
       "sources": [
         {
+          "source": "fujiidera-kannon"
+        },
+        {
           "source": "wp-fujiidera-temple"
         }
       ]

@@ -1,7 +1,7 @@
 {
   "id": "miyoshi-yoshitsugu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三好義継",
   "kana": "みよしよしつぐ",
   "died": "天正元年（1573）11月",
@@ -38,6 +38,9 @@
       "p": "天正元年（1573）、信長に追われた足利義昭を城に迎えたため、佐久間信盛の軍に攻められた。重臣が敵を城に引き入れ、義継は自害した。",
       "sources": [
         {
+          "source": "hiroshima-miyoshi"
+        },
+        {
           "source": "wp-wakae-jo"
         },
         {
@@ -61,6 +64,9 @@
     },
     {
       "source": "kyoto-ishibumi-buei"
+    },
+    {
+      "source": "hiroshima-miyoshi"
     }
   ]
 }

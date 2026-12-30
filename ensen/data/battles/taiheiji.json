@@ -1,7 +1,7 @@
 {
   "id": "taiheiji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "太平寺の戦い",
   "kana": "たいへいじのたたかい",
   "start": "天文11年（1542）3月17日",
@@ -27,6 +27,9 @@
       "p": "木沢長政は約10年にわたって畿内で力をふるったが、将軍や細川晴元と対立して孤立した。高屋城も畠山稙長と遊佐長教に押さえられた。",
       "sources": [
         {
+          "source": "daito-kizawa-koen"
+        },
+        {
           "source": "wp-taiheiji-battle"
         },
         {
@@ -39,6 +42,9 @@
     {
       "p": "二上山城にいた長政は、高屋城から出た軍と先手どうしがぶつかると、約7,000の兵で加勢した。戦いは午後3時ごろに始まり、途中で三好軍が横から攻めかかった。",
       "sources": [
+        {
+          "source": "daito-kizawa-koen"
+        },
         {
           "source": "wp-taiheiji-battle"
         }
@@ -58,7 +64,7 @@
       ]
     }
   ],
-  "notes": "戦いの経過は Wikipedia（優先度C）による。",
+  "notes": "戦いの経過は Wikipedia（優先度C）による。遊佐長教と三好長慶らの軍が長政を討ったことは、大東市の講演資料で確かめた。兵の数や時刻の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-taiheiji-battle"
@@ -68,6 +74,9 @@
     },
     {
       "source": "pref-nara-shigisan"
+    },
+    {
+      "source": "daito-kizawa-koen"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "kannonji-1568",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "観音寺城の戦い",
   "kana": "かんのんじじょうのたたかい",
   "start": "永禄11年（1568）9月",
@@ -37,6 +37,9 @@
       "p": "信長は大軍で近江へ入り、高宮に陣を置いた。9月12日、六角方の箕作城を攻め、翌日の未明までに落とした。",
       "sources": [
         {
+          "source": "shiga-100jo"
+        },
+        {
           "source": "wp-kannonji-battle"
         }
       ]
@@ -66,6 +69,9 @@
     },
     {
       "source": "wp-kannonji-battle"
+    },
+    {
+      "source": "shiga-100jo"
     }
   ]
 }

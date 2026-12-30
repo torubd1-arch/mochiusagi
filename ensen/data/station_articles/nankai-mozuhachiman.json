@@ -1,7 +1,7 @@
 {
   "id": "nankai-mozuhachiman",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-mozuhachiman",
   "catchcopy": "大坂の陣で鐘を持ち去られた神社",
   "body": [
@@ -18,6 +18,9 @@
       "h": "滋賀県に渡った鐘",
       "p": "このとき、神社の鐘は幕府軍に持ち去られました。その鐘は今、滋賀県長浜市の勝福寺にあり、市の文化財になっています。",
       "sources": [
+        {
+          "source": "sakai-bonsho"
+        },
         {
           "source": "wp-mozu-hachimangu"
         }

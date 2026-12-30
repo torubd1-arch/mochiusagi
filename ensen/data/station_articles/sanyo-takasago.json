@@ -1,7 +1,7 @@
 {
   "id": "sanyo-takasago",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:sanyo-takasago",
   "catchcopy": "三木城へ兵糧を送った港",
   "body": [
@@ -16,8 +16,11 @@
     },
     {
       "h": "神社を動かした輝政",
-      "p": "慶長6年（1601）、姫路城主の{{warlord:ikeda-terumasa}}は、高砂神社の場所に新しい城を築くことにしました。神社は近くの松林へ移されます。",
+      "p": "慶長6年（1601）、姫路城主の{{warlord:ikeda-terumasa}}は、高砂神社の場所に新しい城を築くことにしました。神社は近くの松林へ移されます。市の資料は、城を築いたのを慶長17年（1612）としています。",
       "sources": [
+        {
+          "source": "takasago-annaiban"
+        },
         {
           "source": "wp-takasago-jinja"
         }
@@ -25,8 +28,11 @@
     },
     {
       "h": "もどってきた神社",
-      "p": "城は元和元年（1615）に廃城となり、神社は寛永2年（1625）に元の場所へもどりました。",
+      "p": "城は元和元年（1615）に廃城となり、神社は寛永2年（1625）、または3年に元の場所へもどりました。",
       "sources": [
+        {
+          "source": "takasago-annaiban"
+        },
         {
           "source": "wp-takasago-jinja"
         }

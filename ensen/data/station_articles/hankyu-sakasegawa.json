@@ -1,7 +1,7 @@
 {
   "id": "hankyu-sakasegawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-sakasegawa",
   "catchcopy": "村重の乱で焼けた、駅前の古い寺",
   "body": [
@@ -10,6 +10,9 @@
       "p": "駅の南約200mに{{spot:heirinji-takarazuka}}があります。聖徳太子が建てたと伝わる古い寺です。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "takarazuka-nishinomiya-kaido"
+        },
         {
           "source": "wp-heirinji-takarazuka"
         }

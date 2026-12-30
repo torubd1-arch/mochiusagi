@@ -1,7 +1,7 @@
 {
   "id": "ohmi-kibukawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-kibukawa",
   "catchcopy": "甲賀の武士が集まった社",
   "body": [
@@ -9,6 +9,9 @@
       "h": "話し合いで治める",
       "p": "駅の南約2kmに{{spot:yagawa-jinja}}があります。戦国時代の甲賀では、武士たちが話し合いで地域を治めました。「甲賀郡中惣」とよばれ、この神社が集まりの場でした。",
       "sources": [
+        {
+          "source": "koka-ninja-shigen"
+        },
         {
           "source": "wp-yagawa-jinja"
         }

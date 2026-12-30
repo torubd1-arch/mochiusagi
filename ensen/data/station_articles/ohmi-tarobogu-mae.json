@@ -1,7 +1,7 @@
 {
   "id": "ohmi-tarobogu-mae",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-tarobogu-mae",
   "catchcopy": "戦に巻き込まれた天狗の山",
   "body": [
@@ -9,6 +9,9 @@
       "h": "岩山の神社",
       "p": "駅の北にそびえる岩山の中腹に、{{spot:tarobogu}}があります。天狗の「太郎坊」が守ると伝わる神社です。",
       "sources": [
+        {
+          "source": "higashiomi-taro"
+        },
         {
           "source": "wp-tarobogu"
         }

@@ -1,7 +1,7 @@
 {
   "id": "hankyu-minoh",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-minoh",
   "catchcopy": "信長の兵火と、「宝くじ」の始まり",
   "body": [
@@ -28,6 +28,9 @@
       "h": "秀頼が建てた勝尾寺",
       "p": "さらに東の山中の{{spot:katsuoji}}では、慶長8年（1603）に{{warlord:toyotomi-hideyori}}が山門を建て直しました。いまの本堂も秀頼が再建したものです。",
       "sources": [
+        {
+          "source": "kashiwara-tamate"
+        },
         {
           "source": "wp-katsuoji"
         }

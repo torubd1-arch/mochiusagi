@@ -1,7 +1,7 @@
 {
   "id": "nankai-namba",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-namba",
   "catchcopy": "大坂の陣の前後に掘られた道頓堀",
   "body": [
@@ -34,6 +34,9 @@
       "p": "日本橋の北東には、{{spot:doton-hi}}があります。長く「安井道頓」とされてきましたが、いまは「成安道頓」とする説が有力です。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "crd-dotonbori"
+        },
         {
           "source": "wp-nariyasu-doton"
         }

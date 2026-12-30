@@ -1,7 +1,7 @@
 {
   "id": "jr-higashi-kakogawa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-higashi-kakogawa",
   "catchcopy": "三木合戦で、最初に落ちた支城",
   "body": [
@@ -18,6 +18,9 @@
       "h": "秀吉の作戦",
       "p": "天正6年（1578）、羽柴秀吉は堅い三木城を直接攻めず、周りの支城から落とす作戦をとりました。その最初のねらいが野口城です。4月のはじめ、数日の戦いで城は落ちました。",
       "sources": [
+        {
+          "source": "miki-tsukejiro"
+        },
         {
           "source": "wp-miki-kassen"
         },

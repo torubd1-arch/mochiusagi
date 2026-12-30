@@ -1,7 +1,7 @@
 {
   "id": "yuki-yaheiji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "結城弥平次",
   "kana": "ゆうきやへいじ",
   "born": "天文13年（1544年）",
@@ -9,6 +9,9 @@
     {
       "p": "河内の岡山城主、結城ジョアンのおじで、後見役。永禄7年（1564）に洗礼を受け、ジョルジと名乗った。天正4年（1576）ごろ、ジョアンとともに岡山の教会づくりに力をつくした。",
       "sources": [
+        {
+          "source": "crd-sanga"
+        },
         {
           "source": "wp-yuki-yaheiji"
         }
@@ -19,6 +22,9 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "neyagawa-nenpyo"
+        },
+        {
           "source": "wp-yuki-yaheiji"
         }
       ]
@@ -27,12 +33,24 @@
       "p": "ジョアンの戦死後は、{{warlord:takayama-ukon}}、小西行長、有馬晴信に仕えた。慶長18年（1613）、信仰を捨てることを断り、領地を取り上げられて追放された。",
       "sources": [
         {
+          "source": "yamato-yuki"
+        },
+        {
           "source": "wp-yuki-yaheiji"
         }
       ]
     }
   ],
   "sources": [
+    {
+      "source": "crd-sanga"
+    },
+    {
+      "source": "neyagawa-nenpyo"
+    },
+    {
+      "source": "yamato-yuki"
+    },
     {
       "source": "wp-yuki-yaheiji"
     }

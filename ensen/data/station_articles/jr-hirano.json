@@ -1,7 +1,7 @@
 {
   "id": "jr-hirano",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-hirano",
   "catchcopy": "堺と手を結んだ堀の町",
   "body": [
@@ -9,6 +9,9 @@
       "h": "年寄衆が治める町",
       "p": "平野は、戦国時代に堺とならぶ自治の町でした。町のまわりに二重の堀と土塁をめぐらせ、「年寄衆」と呼ばれる有力な人たちが町を治めました。",
       "sources": [
+        {
+          "source": "osaka-hirano-tetsudo"
+        },
         {
           "source": "wp-hirano"
         }

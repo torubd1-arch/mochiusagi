@@ -1,7 +1,7 @@
 {
   "id": "fushimi-castle",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "伏見城の戦い",
   "kana": "ふしみじょうのたたかい",
   "start": "慶長5年（1600）7月18日",
@@ -41,6 +41,9 @@
     {
       "p": "元忠らは約1,800人で立てこもり、西軍の大軍を相手に13日ほど戦い続けた。",
       "sources": [
+        {
+          "source": "crd-chitenjo"
+        },
         {
           "source": "wp-torii-mototada"
         }
@@ -104,7 +107,10 @@
     },
     {
       "source": "wp-torii-mototada"
+    },
+    {
+      "source": "crd-chitenjo"
     }
   ],
-  "notes": "兵数と日数、参加した武将の名は Wikipedia による。元忠の最期は、討ち死にとする資料と自害とする資料がある。"
+  "notes": "兵数（約1,800人と約4万人）は、レファレンス協同データベースの回答で確かめた。日数と参加した武将の名は Wikipedia による。元忠の最期は、討ち死にとする資料と自害とする資料がある。"
 }

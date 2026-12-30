@@ -1,7 +1,7 @@
 {
   "id": "hasedera-yamato",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "長谷寺",
   "kana": "はせでら",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "天正16年（1588）、秀吉の紀州攻めで根来寺を追われた僧の専誉が入り、真言宗豊山派の本山になっていった。",
       "sources": [
+        {
+          "source": "nara-hidenaga-11"
+        },
         {
           "source": "wp-hasedera"
         }
@@ -46,6 +49,9 @@
     },
     {
       "source": "hasedera-hidenaga"
+    },
+    {
+      "source": "nara-hidenaga-11"
     }
   ]
 }

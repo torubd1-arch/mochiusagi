@@ -1,15 +1,18 @@
 {
   "id": "jr-sonobe",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-sonobe",
   "catchcopy": "戦国の荒木氏、江戸の小出氏の城下町",
   "body": [
     {
       "h": "水を断たれた城",
-      "p": "天正6年（1578）4月、{{warlord:akechi-mitsuhide}}・滝川一益・丹羽長秀が、波多野氏の側についた荒木氏綱の城を囲みました。水の手を断たれた荒木氏は降伏します。この城が園部にあったとされますが、確かなことは分かっていません。",
+      "p": "天正6年（1578）4月、{{warlord:akechi-mitsuhide}}・滝川一益・丹羽長秀が、波多野氏の側についた荒木氏綱の城を囲みました。水の手を断たれた荒木氏は降伏します。この城が園部にあったとされますが、根拠は薄く、いまの丹波篠山市にある細工所城とみる研究もあります。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "maibun-sonobe"
+        },
         {
           "source": "wp-sonobe-jo"
         }

@@ -1,7 +1,7 @@
 {
   "id": "nankai-sumiyoshihigashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:nankai-sumiyoshihigashi",
   "catchcopy": "淀殿と秀頼が社殿を整えた住吉大社",
   "body": [
@@ -9,6 +9,9 @@
       "h": "秀頼の大工事",
       "p": "駅の西約350mに{{spot:sumiyoshi-taisha}}があります。慶長11年（1606）から翌年にかけて、{{warlord:toyotomi-hideyori}}が社殿や境内を建て直しました。",
       "sources": [
+        {
+          "source": "sumiyoshi-nenpyo"
+        },
         {
           "source": "wp-sumiyoshi-taisha"
         }

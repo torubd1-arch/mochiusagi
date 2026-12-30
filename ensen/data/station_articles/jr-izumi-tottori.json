@@ -1,7 +1,7 @@
 {
   "id": "jr-izumi-tottori",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-izumi-tottori",
   "catchcopy": "信長が陣を置いた波太神社",
   "body": [
@@ -19,6 +19,9 @@
       "h": "焼けて建って、また焼けて",
       "p": "その後、天正13年（1585）に{{warlord:toyotomi-hideyoshi}}の紀州攻めで焼け、慶長5年（1600）に{{warlord:toyotomi-hideyori}}が建て直しました。ところが慶長20年（1615）の大坂夏の陣で、また焼けたといいます。",
       "sources": [
+        {
+          "source": "hannan-hata"
+        },
         {
           "source": "wp-hata-jinja"
         }

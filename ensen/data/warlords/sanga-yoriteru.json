@@ -1,7 +1,7 @@
 {
   "id": "sanga-yoriteru",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三箇頼照",
   "kana": "さんがよりてる",
   "aliases": [
@@ -34,6 +34,9 @@
       "p": "のちに子の頼連へ家を譲り、教会にこもって祈りの日々を送った。天正10年（1582）、明智光秀に味方して敗れ、親子で領地を捨てて逃れた。",
       "sources": [
         {
+          "source": "daito-rekishi-shigen"
+        },
+        {
           "source": "wp-sangajo"
         }
       ]
@@ -46,6 +49,9 @@
     },
     {
       "source": "pref-osaka-miyoshi"
+    },
+    {
+      "source": "daito-rekishi-shigen"
     }
   ]
 }

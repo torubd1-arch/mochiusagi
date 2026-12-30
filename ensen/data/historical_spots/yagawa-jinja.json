@@ -1,7 +1,7 @@
 {
   "id": "yagawa-jinja",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "矢川神社",
   "kana": "やがわじんじゃ",
   "kind": "神社",
@@ -12,6 +12,9 @@
     {
       "p": "戦国時代、甲賀の武士たちが話し合いで地域を治めた「甲賀郡中惣」の集まりの場だった。境内は国の史跡になっている。",
       "sources": [
+        {
+          "source": "koka-ninja-shigen"
+        },
         {
           "source": "wp-yagawa-jinja"
         }
@@ -34,6 +37,9 @@
     },
     {
       "source": "bunka-mizukuchi"
+    },
+    {
+      "source": "koka-ninja-shigen"
     }
   ]
 }

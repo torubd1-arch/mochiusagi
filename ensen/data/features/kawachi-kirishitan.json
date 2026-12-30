@@ -1,7 +1,7 @@
 {
   "id": "kawachi-kirishitan",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "河内キリシタンの里を歩く",
   "lead": "三好長慶が飯盛城で布教を許し、武将たちが次々に洗礼を受けた河内。日本でいちばん古いキリシタンの墓碑や、池に船を浮かべた復活祭の里を、駅から10か所でたどります。",
   "intro": [
@@ -92,6 +92,12 @@
       "note": "深野池に浮かぶ島の城です。城主の{{warlord:sanga-yoriteru}}が聖堂を建て、復活祭には京や堺からも信者が集まりました。城の場所は分かっておらず、神社のそばに石碑があります。",
       "sources": [
         {
+          "source": "daito-rekishi-shigen"
+        },
+        {
+          "source": "crd-sanga"
+        },
+        {
           "source": "wp-sangajo"
         }
       ]
@@ -101,6 +107,12 @@
       "station": "station:kintetsu-wakaeiwata",
       "note": "長慶のあとをついだ{{warlord:miyoshi-yoshitsugu}}の城です。義継の死後、キリシタンの{{warlord:ikeda-norimasa}}らが城を預かり、教正は若江に教会を建てました。",
       "sources": [
+        {
+          "source": "hiroshima-miyoshi"
+        },
+        {
+          "source": "crd-sanga"
+        },
         {
           "source": "wp-wakae-jo"
         },
@@ -167,6 +179,12 @@
       "certainty": "tradition",
       "sources": [
         {
+          "source": "crd-sanga"
+        },
+        {
+          "source": "daito-rekishi-shigen"
+        },
+        {
           "source": "wp-yuki-tadamasa"
         }
       ]
@@ -194,6 +212,9 @@
       "p": "永禄8年（1565）、宣教師のヴィレラやフロイスは京都を追われます。このとき身を寄せたのが、{{castle:sanga|三箇}}でした。のちに主君の義継が仏教に戻るよう命じても、{{warlord:sanga-yoriteru}}は断り、一時は堺へ逃れています。",
       "sources": [
         {
+          "source": "daito-rekishi-shigen"
+        },
+        {
           "source": "wp-sangajo"
         }
       ]
@@ -202,6 +223,12 @@
       "h": "池に船を浮かべた復活祭",
       "p": "永禄10年（1567）の復活祭には、京や堺からも信者が集まりました。ミサのあと、たくさんの船を出して魚をとり、船の上で食事をしたと、フロイスが書いています。この祭りは、三箇氏がほろびるまで毎年続きました。",
       "sources": [
+        {
+          "source": "crd-sanga"
+        },
+        {
+          "source": "daito-rekishi-shigen"
+        },
         {
           "source": "wp-sangajo"
         }
@@ -212,6 +239,9 @@
       "p": "元亀元年（1570）、岡山の結城氏の武将、{{warlord:yuki-yaheiji}}は、河内の古橋で米を集めているとき、2,500の敵に襲われます。味方の大半が討たれるなか、金の十字架と「JESUS」の文字を付けた兜が、敵方のキリシタンの目にとまりました。弥平次は助けられ、命拾いしたといいます。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "neyagawa-nenpyo"
+        },
         {
           "source": "wp-yuki-yaheiji"
         }
@@ -239,6 +269,9 @@
       "h": "三箇の終わり",
       "p": "天正10年（1582）6月、本能寺の変が起きます。三箇氏は{{warlord:akechi-mitsuhide}}につき、{{battle:yamazaki}}のあと、城も教会も焼かれました。その後、三箇を治めた{{warlord:takayama-ukon}}が大坂に教会を作ると、熱心な信者も大坂へ移っていきます。",
       "sources": [
+        {
+          "source": "daito-rekishi-shigen"
+        },
         {
           "source": "wp-sangajo"
         }
@@ -273,6 +306,9 @@
       "h": "信仰を捨てなかった二人",
       "p": "教正が暇を願い出ると、主君の秀次は信仰を認めて引きとめました。弥平次は高山右近、小西行長、有馬晴信に仕えて九州へ渡ります。慶長18年（1613）、信仰を捨てるよう迫られて断り、領地を失って長崎へ追放されました。洗礼を受けてから、49年がたっていました。",
       "sources": [
+        {
+          "source": "yamato-yuki"
+        },
         {
           "source": "wp-ikeda-norimasa"
         },

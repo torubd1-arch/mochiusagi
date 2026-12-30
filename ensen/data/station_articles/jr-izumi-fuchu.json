@@ -1,7 +1,7 @@
 {
   "id": "jr-izumi-fuchu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-izumi-fuchu",
   "catchcopy": "秀頼が片桐且元に造らせた社殿",
   "body": [
@@ -9,6 +9,9 @@
       "h": "二つつながった本殿",
       "p": "駅の北西約1kmに{{spot:anashi-jinja}}があります。慶長7年（1602）、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}を奉行として建て直した神社です。二つの社殿をつないだ珍しい形の本殿が残り、重要文化財になっています。",
       "sources": [
+        {
+          "source": "izumiotsu-anashi"
+        },
         {
           "source": "wp-anashi-jinja"
         }

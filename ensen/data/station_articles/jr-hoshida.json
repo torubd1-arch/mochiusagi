@@ -1,7 +1,7 @@
 {
   "id": "jr-hoshida",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-hoshida",
   "catchcopy": "家康がひそんだと伝わる竹やぶ",
   "body": [
@@ -19,6 +19,9 @@
       "p": "星田には、逃げる途中の家康が身をかくしたという「ひそみの藪」の話が伝わります。妙見坂小学校の敷地に石碑があります。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "katano-bunkazai-6"
+        },
         {
           "source": "wp-katano-shi"
         }

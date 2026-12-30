@@ -1,7 +1,7 @@
 {
   "id": "shinomura-hachimangu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "篠村八幡宮",
   "kana": "しのむらはちまんぐう",
   "kind": "神社",
@@ -12,6 +12,9 @@
     {
       "p": "元弘3年（1333）、足利高氏（尊氏）が鎌倉幕府を倒すために兵を挙げた神社。歴代の足利将軍からも領地を寄せられて栄えた。",
       "sources": [
+        {
+          "source": "kameoka-takauji"
+        },
         {
           "source": "wp-shinomura-hachimangu"
         }
@@ -31,7 +34,11 @@
   "visitable": true,
   "sources": [
     {
+      "source": "kameoka-takauji"
+    },
+    {
       "source": "wp-shinomura-hachimangu"
     }
-  ]
+  ],
+  "notes": "足利高氏の挙兵と願文は、亀岡市文化資料館のページで確かめた。"
 }

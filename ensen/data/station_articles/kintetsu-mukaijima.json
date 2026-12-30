@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-mukaijima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-mukaijima",
   "catchcopy": "家康が移り住んだ、月見の城",
   "body": [
@@ -21,6 +21,9 @@
       "h": "秀吉の仮の住まい",
       "p": "地震で伏見城が倒れると、秀吉は新しい城ができるまで、ここに住みました。",
       "sources": [
+        {
+          "source": "kyoto-fushimi-azuchi"
+        },
         {
           "source": "wp-mukaijima-jo"
         }

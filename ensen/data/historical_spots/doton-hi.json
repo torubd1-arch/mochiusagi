@@ -1,7 +1,7 @@
 {
   "id": "doton-hi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "安井道頓・道卜の紀功碑",
   "kana": "やすいどうとん・どうぼくのきこうひ",
   "kind": "石碑",
@@ -33,6 +33,9 @@
       "certainty": "theory",
       "sources": [
         {
+          "source": "crd-dotonbori"
+        },
+        {
           "source": "wp-nariyasu-doton"
         }
       ]
@@ -47,6 +50,9 @@
     },
     {
       "source": "osaka-chuo-dotonbori"
+    },
+    {
+      "source": "crd-dotonbori"
     }
   ]
 }

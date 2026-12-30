@@ -1,7 +1,7 @@
 {
   "id": "namazue",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "鯰江城",
   "kana": "なまずえじょう",
   "address": "滋賀県東近江市鯰江町",
@@ -29,6 +29,9 @@
       "p": "城主の鯰江貞景は、堀を増やし、土塁を高くして備えた。天正元年（1573）9月、{{warlord:shibata-katsuie}}らの軍に攻められて落ちる。",
       "sources": [
         {
+          "source": "shiga-guide2"
+        },
+        {
           "source": "wp-namazue-jo"
         }
       ]
@@ -49,6 +52,10 @@
     },
     {
       "source": "wp-namazue-jo"
+    },
+    {
+      "source": "shiga-guide2"
     }
-  ]
+  ],
+  "notes": "天正元年9月に鯰江城が囲まれ、籠城が終わったことは、滋賀県の冊子で確かめた。県は六角義治の籠城として書く。"
 }

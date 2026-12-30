@@ -1,7 +1,7 @@
 {
   "id": "miyoshi-matsunaga",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "title": "三好長慶と松永久秀の足あと",
   "lead": "織田信長より前に京都と畿内を治め、近ごろは「天下人」とも呼ばれる三好長慶。その重臣から大和の主へとのし上がった松永久秀。堺から摂津、奈良、京都、河内へ、二人の栄えと滅びを16か所でたどります。",
   "subject": "warlord:miyoshi-nagayoshi",
@@ -248,6 +248,9 @@
       "note": "長年の敵だった{{warlord:tsutsui-junkei}}が、久秀の遺体を葬ったと伝わる寺です。境内に久秀の墓があります。",
       "sources": [
         {
+          "source": "pref-nara-hisahide-haka"
+        },
+        {
           "source": "wp-matsunaga-hisahide"
         },
         {
@@ -337,6 +340,9 @@
       "p": "久秀は茶の湯でも知られました。信貴山城を囲んだ織田方が、名高い「平蜘蛛」の釜を差し出すよう求めると、久秀は「釜も自分の首も信長には見せない」と断り、釜を打ち砕いたと語られます。釜とともに爆死したという話は、のちに作られたものです。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "pref-nara-shigisan"
+        },
         {
           "source": "wp-matsunaga-hisahide"
         }

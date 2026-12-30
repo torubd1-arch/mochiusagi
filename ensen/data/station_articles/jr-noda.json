@@ -11,6 +11,9 @@
       "certainty": "inference",
       "sources": [
         {
+          "source": "osaka-fukushima-meisho"
+        },
+        {
           "source": "wp-noda-jo"
         }
       ]

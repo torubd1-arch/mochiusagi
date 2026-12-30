@@ -1,7 +1,7 @@
 {
   "id": "jr-saga-arashiyama",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-saga-arashiyama",
   "catchcopy": "渡月橋を見下ろす、山の上の城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "嵐山は城だった",
       "p": "渡月橋の向こうの嵐山の頂には、{{castle:arashiyama}}がありました。永正4年（1507）、管領の細川政元が暗殺されると、香西元長は敵の軍勢に備えて、この城の守りを固めます。しかし2か月後に討ち死にしました。",
       "sources": [
+        {
+          "source": "takamatsu-u-sanuki2"
+        },
         {
           "source": "wp-arashiyama-jo"
         }

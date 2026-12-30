@@ -1,7 +1,7 @@
 {
   "id": "jr-sanda",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-sanda",
   "catchcopy": "三つの国の境で、城主が次々に代わった町",
   "body": [
@@ -42,6 +42,9 @@
       "h": "九鬼氏の陣屋へ",
       "p": "その後は山崎氏、有馬氏、松平氏と代わり、寛永10年（1633）に九鬼氏が入って明治まで続きました。城跡はいま、高校と小学校になっています。",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
         {
           "source": "wp-sanda-jo"
         }
