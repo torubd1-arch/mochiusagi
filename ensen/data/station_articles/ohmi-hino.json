@@ -1,7 +1,7 @@
 {
   "id": "ohmi-hino",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:ohmi-hino",
   "catchcopy": "信長の妻子を守った城",
   "body": [
@@ -9,6 +9,9 @@
       "h": "主君が逃げても",
       "p": "蒲生氏の本拠、{{castle:hino-nakano}}は駅の東約4kmにありました。永禄11年（1568）、主君の六角氏が逃げたあとも、{{warlord:gamo-katahide}}は約1,000人でこの城に立てこもります。",
       "sources": [
+        {
+          "source": "hino-ujisato"
+        },
         {
           "source": "wp-kannonji-battle"
         }

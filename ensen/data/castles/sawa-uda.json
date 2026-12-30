@@ -1,7 +1,7 @@
 {
   "id": "sawa-uda",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "沢城（宇陀）",
   "kana": "さわじょう",
   "address": "奈良県宇陀市榛原沢",
@@ -37,6 +37,9 @@
     {
       "p": "宇陀の国人、沢氏の本城。永禄3年（1560）11月に松永久秀が攻め落とし、家臣の高山飛騨守（友照）を城主にした。",
       "sources": [
+        {
+          "source": "pref-nara-sengoku"
+        },
         {
           "source": "wp-sawa-jo-uda"
         }

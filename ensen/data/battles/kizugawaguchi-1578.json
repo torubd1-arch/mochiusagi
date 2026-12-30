@@ -1,7 +1,7 @@
 {
   "id": "kizugawaguchi-1578",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木津川口の戦い（第二次）",
   "kana": "きづがわぐちのたたかい（だいにじ）",
   "start": "天正6年（1578）11月6日",
@@ -24,6 +24,9 @@
     {
       "p": "2年前に敗れた{{warlord:oda-nobunaga}}は、九鬼嘉隆に、大砲をのせた大船6隻を造らせた。鉄の板で守られていたとも伝わる。",
       "sources": [
+        {
+          "source": "toba-kuki-pdf"
+        },
         {
           "source": "wp-kizugawaguchi-1578"
         }

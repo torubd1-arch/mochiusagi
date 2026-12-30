@@ -1,7 +1,7 @@
 {
   "id": "rengeji-maibara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "蓮華寺",
   "kana": "れんげじ",
   "kind": "寺院",
@@ -12,6 +12,9 @@
     {
       "p": "元弘3年（1333）、京都から落ちのびた六波羅探題の北条仲時と432人が自害した寺。",
       "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
         {
           "source": "wp-rengeji-maibara"
         }
@@ -28,10 +31,13 @@
   ],
   "visible_now": "北条仲時らの墓と伝わる石塔群",
   "visitable": true,
-  "notes": "Wikipedia（優先度C）のみ。",
+  "notes": "北条仲時の一行がこの寺で自害したことは、白浜町の資料で確かめた。人数と、浅井亮政の復興の出典は Wikipedia だけ。",
   "sources": [
     {
       "source": "wp-rengeji-maibara"
+    },
+    {
+      "source": "shirahama-ataka-3"
     }
   ]
 }

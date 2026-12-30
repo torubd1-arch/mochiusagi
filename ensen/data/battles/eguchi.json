@@ -1,7 +1,7 @@
 {
   "id": "eguchi",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "name": "江口の戦い",
   "kana": "えぐちのたたかい",
   "aliases": [
@@ -31,6 +31,9 @@
     {
       "p": "細川晴元の家臣だった三好長慶は、晴元の側近で同族の三好政長と対立し、細川氏綱の側についた。天文18年（1549）3月には柴島城を落とし、榎並城を囲んだ。",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
         {
           "source": "wp-eguchi-battle"
         }

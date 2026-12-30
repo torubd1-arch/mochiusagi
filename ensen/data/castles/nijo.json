@@ -1,7 +1,7 @@
 {
   "id": "nijo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "二条城",
   "kana": "にじょうじょう",
   "address": "京都府京都市中京区二条通堀川西入二条城町",
@@ -39,6 +39,9 @@
       "p": "慶長16年（1611）、家康はこの城の御殿で、大坂城の豊臣秀頼と会った。大坂の陣の3年前のことである。",
       "sources": [
         {
+          "source": "rekihaku-himeji-nenpyo"
+        },
+        {
           "source": "wp-nijo-jo"
         }
       ]
@@ -61,6 +64,9 @@
     },
     {
       "source": "wp-nijo-jo"
+    },
+    {
+      "source": "rekihaku-himeji-nenpyo"
     }
   ]
 }

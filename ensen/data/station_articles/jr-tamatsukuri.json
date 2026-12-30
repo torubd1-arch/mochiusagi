@@ -1,7 +1,7 @@
 {
   "id": "jr-tamatsukuri",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "station": "station:jr-tamatsukuri",
   "catchcopy": "大坂冬の陣の激戦地「真田丸」のあたり",
   "body": [
@@ -9,6 +9,9 @@
       "h": "真田丸",
       "p": "慶長19年（1614）の大坂冬の陣で、豊臣方の{{warlord:sanada-nobushige}}は大坂城の南に出城{{castle:sanadamaru}}を築き、攻め寄せた前田利常・井伊直孝・松平忠直らの軍勢を退けたとされます。冬の陣の後、和議の条件によって取り壊されました。",
       "sources": [
+        {
+          "source": "osaka-tennoji-keikan"
+        },
         {
           "source": "wp-sanadamaru"
         }

@@ -1,7 +1,7 @@
 {
   "id": "otsu-jo",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "大津城の戦い",
   "kana": "おおつじょうのたたかい",
   "start": "慶長5年（1600）9月7日",
@@ -30,6 +30,9 @@
       "p": "西軍として北陸へ向かっていた京極高次は、途中で大津城へ引き返し、約3,000の兵で立てこもった。はじめから家康と通じていたとする説もある。",
       "certainty": "theory",
       "sources": [
+        {
+          "source": "rekihaku-note09"
+        },
         {
           "source": "wp-otsu-battle"
         }

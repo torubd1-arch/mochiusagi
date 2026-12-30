@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-taimadera",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-taimadera",
   "catchcopy": "大坂城へ行かなかった太閤石",
   "body": [
@@ -28,6 +28,9 @@
       "h": "二上山の城",
       "p": "寺の後ろにそびえる二上山にも、戦国時代には城がありました。天文11年（1542）、{{warlord:kizawa-nagamasa}}はこの城から出て{{battle:taiheiji}}で討ち死にしています。",
       "sources": [
+        {
+          "source": "daito-iimori-plan-3"
+        },
         {
           "source": "wp-taiheiji-battle"
         },

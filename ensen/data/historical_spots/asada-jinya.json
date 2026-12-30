@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "asada-jinya",
   "name": "麻田藩陣屋跡",
   "kana": "あさだはんじんやあと",
@@ -20,6 +20,9 @@
     {
       "p": "藩祖とされる青木一重は豊臣秀頼のもとで七手組の頭を務め、大坂の陣の後に徳川家康から旧領を認められて麻田に陣屋を構えた。",
       "sources": [
+        {
+          "source": "toyonaka-asada"
+        },
         {
           "source": "wp-asada-han"
         }

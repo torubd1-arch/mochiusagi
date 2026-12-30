@@ -1,7 +1,7 @@
 {
   "id": "yakami-castle",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "八上城の戦い",
   "kana": "やかみじょうのたたかい",
   "start": "天正6年（1578）〜天正7年（1579）6月1日",
@@ -50,6 +50,9 @@
       "p": "光秀は八上城と黒井城の間に金山城を築き、二つの城の連絡を断つ。12月には自ら出向いて包囲を固めた。",
       "sources": [
         {
+          "source": "sasayama-kinzan-jo"
+        },
+        {
           "source": "wp-kuroi-battle"
         },
         {
@@ -77,6 +80,9 @@
       "p": "天正7年（1579）6月1日に城は落ち、秀治ら兄弟は安土へ送られて処刑された。波多野氏は滅びた。",
       "sources": [
         {
+          "source": "fukuchiyama-jo-pdf"
+        },
+        {
           "source": "wp-hatano-hideharu"
         },
         {
@@ -101,6 +107,12 @@
     },
     {
       "source": "wp-obata-nagaaki"
+    },
+    {
+      "source": "fukuchiyama-jo-pdf"
+    },
+    {
+      "source": "sasayama-kinzan-jo"
     }
   ]
 }

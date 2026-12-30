@@ -1,7 +1,7 @@
 {
   "id": "jr-kyuhoji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kyuhoji",
   "catchcopy": "二年隠された三好長慶の死",
   "body": [
@@ -34,6 +34,9 @@
       "p": "永禄9年（1566）6月、三好三人衆が長慶の死を公にし、{{warlord:miyoshi-yoshitsugu}}を喪主として真観寺で葬儀を行います。{{warlord:matsunaga-hisahide}}と戦うために、三好家の当主が誰かを世に示すものでもありました。",
       "sources": [
         {
+          "source": "pref-osaka-miyoshi"
+        },
+        {
           "source": "wp-daibutsuden-battle"
         },
         {
@@ -54,6 +57,9 @@
       "h": "久宝寺の寺内町",
       "p": "駅の北東には、堀をめぐらせた寺内町、久宝寺（{{spot:kenshoji-yao}}）があります。",
       "sources": [
+        {
+          "source": "yao-mini-guide"
+        },
         {
           "source": "wp-kenshoji"
         }

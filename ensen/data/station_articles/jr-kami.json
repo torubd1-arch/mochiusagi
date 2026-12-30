@@ -1,7 +1,7 @@
 {
   "id": "jr-kami",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-kami",
   "catchcopy": "将軍が捕らえられた正覚寺の陣",
   "body": [
@@ -9,6 +9,9 @@
       "h": "戦国の幕開けの地",
       "p": "駅の北西に{{spot:shogakuji-hirano}}があります。明応2年（1493）、ここは戦国時代の幕開けともいわれる事件の舞台になりました。",
       "sources": [
+        {
+          "source": "osaka-hirano-masanaga"
+        },
         {
           "source": "wp-shogakuji-osaka"
         }
@@ -19,6 +22,9 @@
       "p": "この年、{{warlord:hatakeyama-masanaga}}は将軍足利義材とともに河内へ出陣し、正覚寺に陣を置いて、敵の畠山義豊がいる{{castle:takaya}}を攻めていました。",
       "sources": [
         {
+          "source": "osaka-hirano-masanaga"
+        },
+        {
           "source": "wp-shogakuji-osaka"
         }
       ]
@@ -27,6 +33,9 @@
       "h": "一夜で敵に回った味方",
       "p": "ところが4月、京に残っていた細川政元が、別の将軍を立てて義材を見捨てます。4万あまりいた味方の多くが敵に回り、正覚寺は攻め落とされました。政長は自害し、将軍は捕らえられます。",
       "sources": [
+        {
+          "source": "osaka-hirano-masanaga"
+        },
         {
           "source": "wp-shogakuji-osaka"
         }

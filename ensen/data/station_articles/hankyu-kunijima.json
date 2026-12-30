@@ -1,7 +1,7 @@
 {
   "id": "hankyu-kunijima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hankyu-kunijima",
   "catchcopy": "三好長慶が攻め落とした、川の中の城",
   "body": [
@@ -21,6 +21,9 @@
       "h": "長慶が落とす",
       "p": "天文18年（1549）3月、{{warlord:miyoshi-nagayoshi}}の軍が、敵対する{{warlord:miyoshi-masanaga}}方の細川晴賢がいたこの城を落とします。",
       "sources": [
+        {
+          "source": "osaka-kunijima-jo"
+        },
         {
           "source": "wp-kunijima-jo"
         },

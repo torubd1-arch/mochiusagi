@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "kawarabayashi",
   "name": "瓦林城",
   "kana": "かわらばやしじょう",
@@ -25,6 +25,9 @@
       "p": "瓦林氏の城とされ、瓦林正頼が越水城を築いて居城を移した後は、越水城の支城になったとされる。",
       "sources": [
         {
+          "source": "nishinomiya-tekuteku-koshimizu"
+        },
+        {
           "source": "wp-kawarabayashi-jo"
         }
       ]
@@ -45,7 +48,10 @@
   "sources": [
     {
       "source": "wp-kawarabayashi-jo"
+    },
+    {
+      "source": "nishinomiya-tekuteku-koshimizu"
     }
   ],
-  "notes": "Wikipedia（優先度C）のみ。西宮市の資料での裏付けが必要。座標は OpenStreetMap（Nominatim）の検索結果による。（日野神社）"
+  "notes": "瓦林正頼が越水城を築いたことは、西宮市の資料で確かめた。この城そのものについての出典は Wikipedia だけ。座標は OpenStreetMap（Nominatim）の検索結果による。（日野神社）"
 }

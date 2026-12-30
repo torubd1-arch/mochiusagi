@@ -1,7 +1,7 @@
 {
   "id": "kuroi-castle",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "黒井城の戦い",
   "kana": "くろいじょうのたたかい",
   "start": "天正3年（1575）10月〜天正4年（1576）1月／天正7年（1579）8月",
@@ -49,6 +49,9 @@
     {
       "p": "光秀は黒井城のまわりに12、3か所の陣を築いて囲んだ。八上城の波多野秀治など、丹波の武士の多くも光秀に従っていた。",
       "sources": [
+        {
+          "source": "sasayama-yakami-gaiyou"
+        },
         {
           "source": "wp-kuroi-battle"
         }
@@ -103,6 +106,9 @@
     },
     {
       "source": "bunka-kuroi"
+    },
+    {
+      "source": "sasayama-yakami-gaiyou"
     }
   ]
 }

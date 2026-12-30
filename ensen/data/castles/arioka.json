@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "arioka",
   "name": "有岡城",
   "kana": "ありおかじょう",
@@ -61,6 +61,9 @@
       "p": "天正6年（1578）、村重が織田信長に反旗を翻すと籠城の拠点となり、翌天正7年に落城した。",
       "sources": [
         {
+          "source": "itami-arioka-2"
+        },
+        {
           "source": "wp-arioka-battle"
         }
       ]
@@ -78,6 +81,9 @@
     },
     {
       "source": "itami-oshiro"
+    },
+    {
+      "source": "itami-arioka-2"
     }
   ],
   "notes": "座標は国土地理院の住所検索（伊丹市伊丹2丁目）による代表点。国史跡指定：昭和54年12月28日、昭和63年5月19日追加指定（伊丹市）。"

@@ -1,7 +1,7 @@
 {
   "id": "hankyu-kobe-sannomiya",
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "station": "station:hankyu-kobe-sannomiya",
   "catchcopy": "生田の森に、花隈城を攻める陣が置かれた",
   "body": [
@@ -22,6 +22,9 @@
       "p": "天正6年（1578）に織田信長にそむいた{{warlord:araki-murashige}}は、有岡城・尼崎城を失ったあと、駅の西1kmほどの花隈城を最後の拠点としました。{{warlord:ikeda-tsuneoki}}が子の元助・輝政らとともに攻め、城は天正8年に落城しました（{{battle:hanakuma-castle}}）。",
       "sources": [
         {
+          "source": "kobe-honnotana-72"
+        },
+        {
           "source": "wp-hanakuma-jo"
         }
       ]
@@ -31,6 +34,9 @@
       "p": "落城後、恒興が兵庫城を築いたため花隈城は廃城となり、部材は兵庫城に使われたと伝えられます。本丸跡はいま花隈公園になっていて、近くの福徳寺の門前に「花隈城天守閣跡」の碑があります。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "kobe-honnotana-72"
+        },
         {
           "source": "wp-hanakuma-jo"
         }

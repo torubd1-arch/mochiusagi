@@ -1,7 +1,7 @@
 {
   "id": "kongobuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "金剛峯寺",
   "kana": "こんごうぶじ",
   "kind": "寺院",
@@ -20,6 +20,9 @@
     {
       "p": "今の金剛峯寺の前身の一つ、青巌寺は、文禄4年（1595）に豊臣秀次が切腹した場所である。",
       "sources": [
+        {
+          "source": "omihachiman-hidetsugu"
+        },
         {
           "source": "wp-toyotomi-hidetsugu"
         },
@@ -40,6 +43,9 @@
     },
     {
       "source": "wp-toyotomi-hidetsugu"
+    },
+    {
+      "source": "omihachiman-hidetsugu"
     }
   ]
 }

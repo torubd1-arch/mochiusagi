@@ -1,7 +1,7 @@
 {
   "id": "kyogoku-takatsugu",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "京極高次",
   "kana": "きょうごくたかつぐ",
   "born": "永禄6年（1563）",
@@ -36,6 +36,12 @@
       "p": "慶長5年（1600）、関ヶ原の戦いの直前に大津城に籠城し、西軍1万5000の軍勢を引きつけた。城は開いたが、戦後に家康から若狭を与えられた。",
       "sources": [
         {
+          "source": "shiga-sengoku-nenpyo"
+        },
+        {
+          "source": "rekihaku-note09"
+        },
+        {
           "source": "wp-otsu-jo"
         },
         {
@@ -56,6 +62,12 @@
     },
     {
       "source": "wp-otsu-battle"
+    },
+    {
+      "source": "shiga-sengoku-nenpyo"
+    },
+    {
+      "source": "rekihaku-note09"
     }
   ]
 }

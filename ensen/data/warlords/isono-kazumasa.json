@@ -1,7 +1,7 @@
 {
   "id": "isono-kazumasa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "磯野員昌",
   "kana": "いそのかずまさ",
   "factions": [
@@ -23,6 +23,9 @@
       "p": "元亀2年（1571）2月に降伏して城を明け渡し、信長に仕えた。",
       "sources": [
         {
+          "source": "shiga-bunkazai-sawayama-2009"
+        },
+        {
           "source": "wp-isono-kazumasa"
         }
       ]
@@ -34,6 +37,9 @@
     },
     {
       "source": "wp-isono-kazumasa"
+    },
+    {
+      "source": "shiga-bunkazai-sawayama-2009"
     }
   ]
 }

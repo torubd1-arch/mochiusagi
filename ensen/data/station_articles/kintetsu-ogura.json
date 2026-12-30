@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-ogura",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-ogura",
   "catchcopy": "巨大な池の中に、秀吉が通した道",
   "body": [
@@ -9,6 +9,9 @@
       "h": "池をつらぬく堤",
       "p": "小倉の北には、かつて「巨椋池」という大きな池がありました。{{warlord:toyotomi-hideyoshi}}は伏見城を築くと、池の中をつらぬく堤「小倉堤」を造り、上を道にします。小倉と向島を結ぶ道でした。",
       "sources": [
+        {
+          "source": "uji-taikozutsumi"
+        },
         {
           "source": "wp-taikozutsumi"
         }

@@ -1,7 +1,7 @@
 {
   "id": "sanga",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三箇城",
   "kana": "さんがじょう",
   "address": "大阪府大東市三箇（推定地）",
@@ -53,8 +53,11 @@
       ]
     },
     {
-      "p": "城主の{{warlord:sanga-yoriteru|三箇頼照}}は、永禄5年（1562）に一族とともにキリスト教に入信し、城下に聖堂を建てた。三箇は、河内のキリシタンの中心地になる。",
+      "p": "城主の{{warlord:sanga-yoriteru|三箇頼照}}は、永禄5年（1562）に（大阪府の資料では永禄7年に）一族とともにキリスト教に入信し、城下に聖堂を建てた。三箇は、河内のキリシタンの中心地になる。",
       "sources": [
+        {
+          "source": "pref-osaka-miyoshi"
+        },
         {
           "source": "wp-sangajo"
         }
@@ -76,6 +79,9 @@
     },
     {
       "source": "wp-sangajo"
+    },
+    {
+      "source": "pref-osaka-miyoshi"
     }
   ]
 }

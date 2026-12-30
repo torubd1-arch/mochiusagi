@@ -1,7 +1,7 @@
 {
   "id": "jr-horyuji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-horyuji",
   "catchcopy": "家康が泊まり、秀頼が直した世界最古の木の寺",
   "body": [
@@ -18,6 +18,9 @@
       "h": "信貴山攻めの陣",
       "p": "天正5年（1577）の{{battle:shigisan}}では、{{warlord:tsutsui-junkei}}・{{warlord:akechi-mitsuhide}}・{{warlord:hosokawa-fujitaka}}の軍がここに集まり、信貴山へ向かいました。",
       "sources": [
+        {
+          "source": "kanmaki-kataoka"
+        },
         {
           "source": "wp-shigisan-battle"
         }

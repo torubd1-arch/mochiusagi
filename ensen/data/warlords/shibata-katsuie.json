@@ -1,7 +1,7 @@
 {
   "id": "shibata-katsuie",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "柴田勝家",
   "kana": "しばたかついえ",
   "died": "天正11年（1583）",
@@ -21,6 +21,9 @@
       "p": "水の手を断たれた長光寺城で、残った水を兵に飲ませて水がめを割り、決死の覚悟で打って出て勝ったという「瓶割り柴田」の話で知られる。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "shiga-100jo-map"
+        },
         {
           "source": "wp-chokoji-jo"
         }
@@ -44,6 +47,9 @@
     },
     {
       "source": "shiga-course6"
+    },
+    {
+      "source": "shiga-100jo-map"
     }
   ]
 }

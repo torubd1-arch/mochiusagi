@@ -1,7 +1,7 @@
 {
   "id": "akai-tadaie",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "赤井忠家",
   "kana": "あかいただいえ",
   "died": "慶長10年（1605）",
@@ -15,6 +15,9 @@
     {
       "p": "赤井氏の当主で、荻野直正のおい。幼いころに父の家清を亡くし、直正に支えられた。永禄13年（1570）、織田信長から領地を認められた。",
       "sources": [
+        {
+          "source": "kameoka-kirin-ogino"
+        },
         {
           "source": "wp-akai-tadaie"
         },
@@ -52,6 +55,9 @@
     },
     {
       "source": "tamba-takami"
+    },
+    {
+      "source": "kameoka-kirin-ogino"
     }
   ]
 }

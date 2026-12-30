@@ -1,7 +1,7 @@
 {
   "id": "kunijima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "柴島城",
   "kana": "くにじまじょう",
   "address": "大阪府大阪市東淀川区柴島",
@@ -20,6 +20,9 @@
     {
       "p": "神崎川と中津川に囲まれた中州「中島」にあった城。天文18年（1549）3月、三好長慶の軍が、三好政長方の細川晴賢がいたこの城を攻め落とした。続く江口の戦いの前哨戦にあたる。",
       "sources": [
+        {
+          "source": "osaka-kunijima-jo"
+        },
         {
           "source": "wp-kunijima-jo"
         },

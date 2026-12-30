@@ -1,7 +1,7 @@
 {
   "id": "keihan-chushojima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:keihan-chushojima",
   "catchcopy": "武将・脇坂安治の屋敷が、地名になった島",
   "body": [
@@ -9,6 +9,9 @@
       "h": "武将の役職が地名に",
       "p": "川に囲まれたこの島に、文禄年間、{{warlord:toyotomi-hideyoshi}}の家臣の脇坂安治が屋敷を建てたと伝えます（{{spot:chushojima-yashiki}}）。安治の役職「中務少輔」を中国風に呼ぶと「中書」になるため、中書島の名が生まれたとされます。",
       "sources": [
+        {
+          "source": "kyoto-fushimi-mukashi-h1801"
+        },
         {
           "source": "wp-chushojima"
         }

@@ -1,7 +1,7 @@
 {
   "id": "jr-yao",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-yao",
   "catchcopy": "長宗我部盛親、最後の勝ちいくさ",
   "body": [
@@ -22,6 +22,9 @@
       "p": "相手は藤堂高虎の軍です。盛親は堤に兵を伏せ、引きつけて一気に突き崩しました。藤堂方では、もと長宗我部の家臣だった桑名吉成も討ち死にしています。",
       "sources": [
         {
+          "source": "yao-natsunojin"
+        },
+        {
           "source": "wp-yao-wakae"
         }
       ]
@@ -30,6 +33,9 @@
       "h": "勝ったのに退く",
       "p": "しかし、隣の若江で{{warlord:kimura-shigenari}}が討たれたと知らせが届き、盛親は大坂城へ退きます。落城の後に捕らえられ、処刑されました。",
       "sources": [
+        {
+          "source": "yao-natsunojin"
+        },
         {
           "source": "wp-yao-wakae"
         },

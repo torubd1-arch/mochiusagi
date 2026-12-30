@@ -1,7 +1,7 @@
 {
   "id": "jr-emmachi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-emmachi",
   "catchcopy": "秀吉の土塁と、千人の大茶会",
   "body": [
@@ -21,6 +21,9 @@
       "h": "だれでも来てよい茶会",
       "p": "駅の北約1.3kmの{{spot:kitano-tenmangu}}では、天正15年（1587）10月1日、秀吉が大茶会を開きました。身分も服装も問わず、釜や茶碗を持って来ればだれでも加われる会です。集まったのは約千人。秀吉や千利休が、くじで決まった客に茶をたてました。",
       "sources": [
+        {
+          "source": "kyoto-ishibumi-kitano"
+        },
         {
           "source": "wp-kitano-ochanoyu"
         }

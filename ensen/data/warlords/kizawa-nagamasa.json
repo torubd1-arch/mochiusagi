@@ -1,7 +1,7 @@
 {
   "id": "kizawa-nagamasa",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "木沢長政",
   "kana": "きざわながまさ",
   "died": "天文11年（1542）3月17日",
@@ -24,6 +24,9 @@
       "p": "三好長慶や遊佐長教と対立して孤立し、天文11年（1542）3月、河内の太平寺の戦いに敗れて討たれた。",
       "sources": [
         {
+          "source": "daito-iimori-plan-3"
+        },
+        {
           "source": "wp-kizawa-nagamasa"
         },
         {
@@ -41,6 +44,9 @@
     },
     {
       "source": "wp-taiheiji-battle"
+    },
+    {
+      "source": "daito-iimori-plan-3"
     }
   ]
 }

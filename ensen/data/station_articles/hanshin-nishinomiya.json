@@ -1,7 +1,7 @@
 {
   "id": "hanshin-nishinomiya",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:hanshin-nishinomiya",
   "catchcopy": "えびすの門前町に、寝返りの軍勢が着いた",
   "body": [
@@ -18,6 +18,9 @@
       "h": "赤松軍の着陣",
       "p": "享禄4年（1531）6月2日、播磨の赤松政祐（政村）の軍勢が、西宮の六湛寺に着き、まもなく神呪寺へ陣を移しました。細川高国を助ける援軍のはずでしたが、2日後、政祐は高国を裏切って背後から攻めかかります（{{battle:daimotsu-kuzure}}）。",
       "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        },
         {
           "source": "wp-daimotsu-kuzure"
         }

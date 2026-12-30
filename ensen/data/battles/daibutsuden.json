@@ -1,7 +1,7 @@
 {
   "id": "daibutsuden",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "東大寺大仏殿の戦い",
   "kana": "とうだいじだいぶつでんのたたかい",
   "start": "永禄10年（1567）4月18日",
@@ -31,6 +31,9 @@
       "p": "三好長慶の死後、松永久秀と三好三人衆が争うようになった。永禄10年（1567）、三好家の当主の義継が三人衆を離れて久秀についた。",
       "sources": [
         {
+          "source": "nara-shishi-kinsei"
+        },
+        {
           "source": "wp-daibutsuden-battle"
         }
       ]
@@ -48,6 +51,12 @@
     {
       "p": "10月10日の夜、久秀は東大寺の三人衆の本陣を襲った。戦いのなかで火が出て、日付が変わったころ大仏殿が焼け落ちた。",
       "sources": [
+        {
+          "source": "pref-nara-tamon"
+        },
+        {
+          "source": "nara-naramachi"
+        },
         {
           "source": "wp-daibutsuden-battle"
         }
@@ -82,6 +91,15 @@
     },
     {
       "source": "todaiji-edo"
+    },
+    {
+      "source": "pref-nara-tamon"
+    },
+    {
+      "source": "nara-naramachi"
+    },
+    {
+      "source": "nara-shishi-kinsei"
     }
   ]
 }

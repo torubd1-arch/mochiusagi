@@ -1,7 +1,7 @@
 {
   "id": "yamashina-honganji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "山科本願寺の戦い",
   "kana": "やましなほんがんじのたたかい",
   "start": "天文元年（1532）8月",
@@ -26,6 +26,9 @@
     {
       "p": "三好元長を倒すため一向一揆の力を借りた細川晴元は、勢いを増した一揆を恐れ、京都の法華宗徒や近江の六角定頼と結んだ。",
       "sources": [
+        {
+          "source": "kyoto-toshi15-hokke"
+        },
         {
           "source": "wp-yamashina-battle"
         }
@@ -61,6 +64,9 @@
     },
     {
       "source": "kyoto-yamashina-2014"
+    },
+    {
+      "source": "kyoto-toshi15-hokke"
     }
   ]
 }

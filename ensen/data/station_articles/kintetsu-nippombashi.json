@@ -1,7 +1,7 @@
 {
   "id": "kintetsu-nippombashi",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:kintetsu-nippombashi",
   "catchcopy": "道頓堀を掘り、大坂城で死んだ町人",
   "body": [
@@ -9,6 +9,9 @@
       "h": "橋のたもとの碑",
       "p": "日本橋のたもとに、「安井道頓・道卜の紀功碑」が立っています（{{spot:doton-hi}}）。道頓堀を開いた人たちをたたえた、大正4年（1915）の碑です。",
       "sources": [
+        {
+          "source": "osaka-chuo-dotonbori"
+        },
         {
           "source": "wp-nariyasu-doton"
         }

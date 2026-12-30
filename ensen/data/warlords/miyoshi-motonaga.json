@@ -1,7 +1,7 @@
 {
   "id": "miyoshi-motonaga",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "三好元長",
   "kana": "みよしもとなが",
   "factions": [
@@ -12,6 +12,9 @@
     {
       "p": "三好長慶・実休・十河一存らの父。主君の細川晴元（六郎）を支えて堺を拠点に戦ったが、対立して見捨てられた。",
       "sources": [
+        {
+          "source": "amagasaki-kita-tosho-2022"
+        },
         {
           "source": "wp-miyoshi-motonaga"
         }
@@ -46,6 +49,9 @@
     },
     {
       "source": "wp-miyoshi-motonaga"
+    },
+    {
+      "source": "amagasaki-kita-tosho-2022"
     }
   ]
 }

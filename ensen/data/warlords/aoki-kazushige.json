@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-02",
+  "updated": "2026-12-30",
   "id": "aoki-kazushige",
   "name": "青木一重",
   "kana": "あおきかずしげ",
@@ -21,6 +21,9 @@
       "p": "大坂冬の陣の和議の後、謝礼の使者として駿府に赴き、京都で留め置かれたため、大坂落城のときは京都にいた。元和元年（1615）、徳川家康から旧領をそのまま認められ、麻田に陣屋を構えた。これが麻田藩の始まりとされる。",
       "sources": [
         {
+          "source": "toyonaka-asada"
+        },
+        {
           "source": "wp-asada-han"
         }
       ]
@@ -32,6 +35,9 @@
     },
     {
       "source": "wp-asada-han"
+    },
+    {
+      "source": "toyonaka-asada"
     }
   ]
 }

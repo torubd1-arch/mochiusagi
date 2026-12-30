@@ -1,7 +1,7 @@
 {
   "id": "jr-maibara",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-maibara",
   "catchcopy": "信長についた堀氏の、境目の山城",
   "body": [
@@ -39,6 +39,9 @@
       "h": "番場の蓮華寺",
       "p": "ふもとの番場には{{spot:rengeji-maibara}}があります。鎌倉幕府の終わりに北条仲時ら432人が自害した寺で、天文8年（1539）、荒れていた寺の復興を浅井亮政が許しました。",
       "sources": [
+        {
+          "source": "shirahama-ataka-3"
+        },
         {
           "source": "wp-rengeji-maibara"
         }

@@ -1,6 +1,6 @@
 {
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "id": "miyoshi-nagayoshi",
   "name": "三好長慶",
   "kana": "みよしながよし",
@@ -45,6 +45,12 @@
       "p": "永禄3年（1560）に畠山高政を追って河内を手に入れ、飯盛城を居城にした。永禄5年（1562）の教興寺の戦いで畠山方を破り、河内と大和の支配を固めた。",
       "sources": [
         {
+          "source": "daito-iimori-plan-3"
+        },
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
+        {
           "source": "wp-kyokoji-battle"
         },
         {
@@ -88,6 +94,12 @@
     },
     {
       "source": "wp-shinkanji"
+    },
+    {
+      "source": "daito-iimori-plan-3"
+    },
+    {
+      "source": "ibaraki-miyake-kimura"
     }
   ]
 }

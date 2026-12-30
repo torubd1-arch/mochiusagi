@@ -1,7 +1,7 @@
 {
   "id": "yagi-1553",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "year": 1553,
   "date_text": "天文22年（1553）9月",
   "title": "内藤国貞が戦死し、松永長頼が八木城に入る",
@@ -12,6 +12,9 @@
     "warlord:naito-sosho"
   ],
   "sources": [
+    {
+      "source": "kameoka-hatano"
+    },
     {
       "source": "wp-matsunaga-nagayori"
     },

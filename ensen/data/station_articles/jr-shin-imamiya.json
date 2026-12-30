@@ -1,7 +1,7 @@
 {
   "id": "jr-shin-imamiya",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-shin-imamiya",
   "catchcopy": "秀頼が建てた、えべっさんの社",
   "body": [
@@ -9,6 +9,9 @@
       "h": "豊臣秀頼の寄進",
       "p": "駅の北約600mの{{spot:imamiya-ebisu}}は、「えべっさん」で親しまれる神社です。慶長年間に、{{warlord:toyotomi-hideyori}}が{{warlord:katagiri-katsumoto}}に命じて社殿を建てました。",
       "sources": [
+        {
+          "source": "imamiya-tokaebisu"
+        },
         {
           "source": "wp-imamiya-ebisu"
         }

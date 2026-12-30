@@ -1,7 +1,7 @@
 {
   "id": "keihan-noe",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:keihan-noe",
   "catchcopy": "三好政長の榎並城と、大坂冬の陣の今福",
   "body": [
@@ -22,6 +22,9 @@
       "h": "父の死で捨てられた城",
       "p": "政長は同族の{{warlord:miyoshi-nagayoshi}}と対立しました。榎並城は長慶方に囲まれても持ちこたえましたが、天文18年（1549）の{{battle:eguchi}}で政長が討ち死にすると、守っていた子の政勝は城を捨てました。",
       "sources": [
+        {
+          "source": "ibaraki-miyake-kimura"
+        },
         {
           "source": "wp-enami-jo"
         },

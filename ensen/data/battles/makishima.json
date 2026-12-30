@@ -1,7 +1,7 @@
 {
   "id": "makishima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "槇島城の戦い",
   "kana": "まきしまじょうのたたかい",
   "start": "元亀4年（1573）7月18日",
@@ -26,6 +26,9 @@
     {
       "p": "織田信長の力で将軍になった足利義昭は、しだいに信長と対立した。この年の2月に一度兵を挙げて和睦したが、7月3日、宇治川と巨椋池に囲まれた槇島城で再び兵を挙げた。",
       "sources": [
+        {
+          "source": "uji-kawagishi"
+        },
         {
           "source": "wp-makishima-battle"
         }
@@ -58,6 +61,9 @@
       "p": "義昭は幼い息子を人質に出して降伏し、京から追われた。これで室町幕府は事実上滅びたとされる。同じ月に元号が「天正」に変わった。",
       "sources": [
         {
+          "source": "shijonawate-momoyama"
+        },
+        {
           "source": "wp-makishima-battle"
         }
       ]
@@ -84,6 +90,9 @@
     },
     {
       "source": "wp-ashikaga-yoshiaki"
+    },
+    {
+      "source": "shijonawate-momoyama"
     }
   ]
 }

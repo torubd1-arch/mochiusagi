@@ -1,7 +1,7 @@
 {
   "id": "katsuragawara",
   "status": "published",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "name": "桂川原の戦い",
   "kana": "かつらかわらのたたかい",
   "aliases": [
@@ -32,6 +32,9 @@
     {
       "p": "管領の細川高国が家臣の香西元盛を自害させたため、元盛の兄弟の波多野元清・柳本賢治が丹波で挙兵した。阿波の細川晴元と結んだ三好勢も堺から上陸し、両軍は摂津の城を次々に落として京都へ迫った。",
       "sources": [
+        {
+          "source": "sasayama-yakami-gaiyou"
+        },
         {
           "source": "wp-katsuragawara"
         }
@@ -68,10 +71,13 @@
       ]
     }
   ],
-  "notes": "出典が Wikipedia だけなので、裏付けが必要。三好政長の参加は出陣の記述による。",
+  "notes": "大永7年に波多野氏と柳本賢治が高国を京都から追ったことは、丹波篠山市の資料で確かめた。陣の配置や経過の出典は Wikipedia だけ。三好政長の参加は出陣の記述による。",
   "sources": [
     {
       "source": "wp-katsuragawara"
+    },
+    {
+      "source": "sasayama-yakami-gaiyou"
     }
   ]
 }

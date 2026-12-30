@@ -1,7 +1,7 @@
 {
   "id": "jr-fukushima",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-fukushima",
   "catchcopy": "大坂冬の陣で、豊臣の水軍がいた川べり",
   "body": [
@@ -27,6 +27,9 @@
       "h": "二度の戦場",
       "p": "福島は、その44年前の元亀元年（1570）にも戦場になりました。三好三人衆が砦に立てこもり、{{warlord:oda-nobunaga}}と戦った{{battle:noda-fukushima}}です。",
       "sources": [
+        {
+          "source": "osaka-noda-jo"
+        },
         {
           "source": "wp-fukushima-jo"
         }

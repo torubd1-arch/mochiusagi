@@ -1,7 +1,7 @@
 {
   "id": "kuroda-mototaka",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "name": "黒田職隆",
   "kana": "くろだもとたか",
   "born": "大永4年（1524）",
@@ -10,6 +10,9 @@
     {
       "p": "{{warlord:kuroda-yoshitaka}}（官兵衛）の父。御着城の{{warlord:kodera-masamoto}}に仕え、姫路城をあずかった。",
       "sources": [
+        {
+          "source": "himeji-mototaka"
+        },
         {
           "source": "wp-kuroda-mototaka"
         }

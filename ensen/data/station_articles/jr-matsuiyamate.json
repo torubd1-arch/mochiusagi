@@ -1,7 +1,7 @@
 {
   "id": "jr-matsuiyamate",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-matsuiyamate",
   "catchcopy": "「洞ヶ峠を決めこむ」の峠",
   "body": [
@@ -19,6 +19,9 @@
       "p": "天正10年（1582）の{{battle:yamazaki}}で、大和の{{warlord:tsutsui-junkei}}は、ここで有利な側を見きわめていたといわれます。そこから「洞ヶ峠を決めこむ」という言葉が生まれました。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "koriyama-junkei"
+        },
         {
           "source": "wp-horagatoge"
         }

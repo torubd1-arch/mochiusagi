@@ -1,7 +1,7 @@
 {
   "id": "jr-oji",
   "status": "published",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "station": "station:jr-oji",
   "catchcopy": "松永久秀の墓と、滅びへの前ぶれの城",
   "body": [
@@ -44,6 +44,9 @@
       "p": "駅の北、平群の山には、{{warlord:shima-kiyooki}}の城と伝わる{{castle:tsubai}}があります。左近は順慶に仕え、のちに{{warlord:ishida-mitsunari}}の家臣になりました。",
       "certainty": "tradition",
       "sources": [
+        {
+          "source": "pref-nara-tsubai"
+        },
         {
           "source": "wp-tsubai-jo"
         },
