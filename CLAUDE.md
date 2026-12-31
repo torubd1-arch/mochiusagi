@@ -27,7 +27,7 @@
 | テンパズル | `10game_2/` |
 | ひきざんラッシュ19 | `hikizan/` |
 | マイアプリ工房、工房 | `appkobo/` |
-| ぶらり、沿線戦国史（公開ページの控えだけ） | `ensen/` |
+| ぶらり、沿線戦国史（新しい住所 burari-ensen.com への案内だけ） | `ensen/` |
 | 地球データバトル | `worlddata/` |
 | katarist（投資仮説の収集） | `katarist/` |
 | ぬいぐるみ村 | `nuigurumi/` |
@@ -52,6 +52,6 @@
 
 1. `burari-ensen` をセッションに追加（書きこみあり）して取得する。
 2. `burari-ensen` の `CLAUDE.md` と `docs/HANDOFF.md` を読み、その手順で進める。次の候補も `docs/HANDOFF.md` にある。
-3. ここの `ensen/site/` は自動で作った控え。手で直さず、公開のときに `burari-ensen` の `site/` から写す。
+3. ここの `ensen/site/` は、新しい住所 `https://burari-ensen.com/` の同じページへ移る案内。公開のときも触らない。少なくとも1年（2027年末まで）は消さない。
 
 開発の共通ルールは `.claude/skills/mochiusagi-dev/SKILL.md`。
