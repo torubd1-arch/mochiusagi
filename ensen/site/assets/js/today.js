@@ -1,2 +1,0 @@
-/*! (c) ぶらり沿線戦国史 無断転載禁止。利用ルールは rules のページ */
-(function(){"use strict";var e=document.querySelector(".today-card");e&&fetch(window.SITE_ROOT+e.getAttribute("data-src")).then(function(t){if(!t.ok)throw t.status;return t.json()}).then(function(t){if(t.length){var r=t[Math.floor((Date.now()+9*36e5)/864e5)%t.length];Array.prototype.forEach.call(e.querySelectorAll("[data-k]"),function(n){n.textContent=r[n.getAttribute("data-k")]}),e.querySelector("a").href=window.SITE_ROOT+r.u}}).catch(function(){})})();

@@ -166,7 +166,7 @@ apps:
     category: web
     platforms: [web]
     status: released
-    url: https://torubd1-arch.github.io/mochiusagi/ensen/site/
+    url: https://burari-ensen.com/
     first_release: 2026-12-01
 
   # ── 3DS（自作ソフト .3dsx） ──
