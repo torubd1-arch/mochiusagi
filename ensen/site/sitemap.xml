@@ -48,6 +48,8 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-gakkentoshi.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-hanwa.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-hokuriku.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-iida-tatsuno.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-iida-toyohashi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-ito.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-kakogawa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/line/jr-kansai-kameyama.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -243,11 +245,13 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ayabe.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-azuchi.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-biwajima.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chausuyama.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chigasaki.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chikusa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chino.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chiyokawa.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-chugoku-katsuyama.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-dashina.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-dojo.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-dojoji.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-doshishamae.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -316,6 +320,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-hodatsu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-hoden.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-hodogaya.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-hon-nagashino.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-hon-tatsuno.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-honkuroda.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-horyuji.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -329,11 +334,16 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ichijodani.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-idagawa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-iga-ueno.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-iida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ikuno.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-imai-nagano.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ina-hongo.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ina-kita.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ina-oshima.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-inae.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-inari.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-inariyama.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-inashi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-inazawa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-innosho.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-isa.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -391,6 +401,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kawarada.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kawasaki.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kawase.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kega.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kii-hiki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kii-miyahara.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kii-nakanoshima.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -401,6 +412,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kimiidera.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kinomoto.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kinosaki-onsen.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kinoshita.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kishibe.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kiso-fukushima.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-kisogawa.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -448,6 +460,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mihama.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mikata.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mikawa-shiotsu.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mikawa-togo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mikazuki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mimasaka-oiwake.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-minabe.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -465,8 +478,10 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-momoyama.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-morinomiya.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-moriyama.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-moto-zenkoji.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-motomachi.html</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mozu.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mukaichiba.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-mukomachi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-murai.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nachi.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -478,6 +493,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagaokakyo.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagasaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagashima.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagashinojo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagiso.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nagoya.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-naka-gifu.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -486,6 +502,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nakayamadera.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-namba.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-namikawa.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nanakubo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nanao.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nara.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-narai.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -507,6 +524,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nishinomiyanajio.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nishiwakishi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-noda.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nodajo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-noto-ninomiya.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-notogawa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-nozaki.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -530,6 +548,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-omi-hachiman.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-omi-imazu.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-omi-takashima.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-omi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-omori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-osakajokoen.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-otori.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -551,6 +570,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sango.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sannomiya.html</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sasayamaguchi.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sawando.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sayo.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-seki-mie.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-sekigahara.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -566,6 +586,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimizu-suruga.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimoaso.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimohyogo.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimoichida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimokoma.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimotaki.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shimotsu.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -585,6 +606,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shinobugaoka.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shinonoi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shinpu.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shinshiro.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shioya.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shirahama.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-shizumi.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -629,11 +651,13 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-toba.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tofukuji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tohori.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tokimata.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tokishi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tokyo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tomidahama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-tomura.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-torahime.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-torii.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-totsuka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-toyodacho.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-toyohashi.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -654,6 +678,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-uozumi.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-usami.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ushigahara.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-ushikubo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-utsubo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-wachi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/station/jr-wadayama.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -959,6 +984,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/egawa-hidenaga.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ema-terumori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/endo-yoshitaka.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/fujisawa-yorichika.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/fukushima-masanori.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/furuichi-choin.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/furuta-oribe.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1008,6 +1034,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/horie-munechika.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/horio-yoshiharu.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/horiuchi-ujiyoshi.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/hoshina-masanao.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/hosokawa-fujitaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/hosokawa-gracia.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/hosokawa-katsumoto.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1077,6 +1104,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/kutsuki-mototsuna.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/kuwayama-motoharu.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/kuwayama-shigeharu.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/kyogoku-takatomo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/kyogoku-takatsugu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/maeda-geni.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/maeda-hidetsugu.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1087,6 +1115,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/maeda-yasukatsu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/maeno-nagayasu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/makino-kohaku.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/makino-narisada.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mamiya-nobumori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mamiya-yasutoshi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/manabe-sadanari.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1121,6 +1150,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mizuno-nobumoto.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mizuno-tadamasa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mokujiki-ogo.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mori-hideyori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mori-nagayoshi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mori-tadamasa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/mori-yoshinari.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1139,6 +1169,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/naoe-kanetsugu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/natsuka-masaie.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/natsume-yoshinobu.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/nishina-morinobu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/niwa-nagahide.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/niwa-nagamasa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/niwa-nagashige.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1160,6 +1191,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/oda-nobuzumi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/odai.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ogasawara-nagatoki.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ogasawara-nobumine.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ogasawara-nobuoki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ogasawara-sadayoshi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ogino-naomasa.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1171,6 +1203,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/okubo-tadachika.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/okubo-tadasuke.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/okubo-tadayo.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/okudaira-nobumasa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/okumura-nagatomi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/ono-harutane.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/onogi-shigekatsu.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1217,6 +1250,8 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/shiokawa-nagamitsu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/shioya-akisada.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/sogo-kazumasa.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/suganuma-sadamitsu.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/suganuma-sadatoshi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/sugaya-nagayori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/susukida-kanesuke.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/suwa-umanosuke.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1250,6 +1285,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/tomita-nobutaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/tonda-nagashige.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/torii-mototada.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/torii-suneemon.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/toyama-naokage.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/toyama-tomomasa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/warlord/toyama-tomotada.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1316,6 +1352,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/azaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/azuchi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/bodaisan.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/chikudaira.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/chokoji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/daishoji.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/dohora.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1335,6 +1372,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/fukui.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/fukushima-echigo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/fukushima-kiso.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/fukuyo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/funagatayama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/funage.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/funaokayama.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1351,6 +1389,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hachimanyama-ataka.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hachimanyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hagiwara-suwa.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hajo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hakusan-kai.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hamada-ise.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/hamamatsu.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1388,6 +1427,8 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ideno.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/iga-ueno.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/igiyama.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/iida.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/iijima.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/iimori.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ikawa-matsumoto.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ikeda.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1399,6 +1440,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/inariyama.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/inayazuma.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/inuyama-ono.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/iojiyama-honjin.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/isa.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ishigakiyama.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ishiwaki.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1436,6 +1478,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kanegasaki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kanie.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kanki.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kannomine.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kannonji.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kano-izu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kano.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1443,6 +1486,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kasagi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kaseyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kashiwano-iga.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kasuga-ina.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kasugayama-echigo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/kasugayama-fukusaki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/katano.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1517,6 +1561,8 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsukura-hida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsumoto.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsune.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsuo-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsuoka-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsuoyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matsusaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/matto.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1526,7 +1572,9 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mikage-hirano.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mikageyama.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/miki.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/minamihonjo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mine-ise.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/minowa-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mitamura.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mitsuboshi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/mitsukuri.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1554,6 +1602,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nagamori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/naganuma-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nagashima-ise.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nagashino.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nagono.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nagoya.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nakano-kii.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1572,6 +1621,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nirengi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nobe-doi.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/nochiseyama.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/noda-mikawa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/noda.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/noguchi-hida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/noguchi.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1603,6 +1653,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ori.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/orizu.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/osaka.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/oshima-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ota-kii.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/otai.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/otate.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1649,6 +1700,8 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shingu-kii.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shinjo-yamato.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shinpu.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shinshiro-kojo.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shinshiro.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shiozaki-shinano.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shiratori-etchu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/shizugatake-toride.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1662,6 +1715,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/sunomata.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/sunpu.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/suwahara.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/suzuoka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/tagamiyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takada-echigo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takada-mimasaka.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1670,6 +1724,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takahama-wakasa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takahara-suwa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takami-tanba.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takane-totomi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takao-kaga.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takao.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takaoka-etchu.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1677,6 +1732,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takasago.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takashima-suwa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takatenjin.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takato.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takatori.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takatsuki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/takaya.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1713,6 +1769,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/tomatsu.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/tomomasa.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/tonohara.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/tonoshima.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/toragozeyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/toyajo.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/toyama.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1743,6 +1800,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/uozu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/uozumi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/usayama.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/ushikubo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/utsuyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/wakae.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/castle/wakaguri.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1855,8 +1913,10 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/miki-kassen.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/muraki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/nagashima-ikki.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/nagashino-1575.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/nanao-1576.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/nirayama-1590.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/noda-1573.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/noda-fukushima.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/noryoda.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/odaihara-1547.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -1888,6 +1948,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/takahama-1561.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/takanawahara-1524.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/takatenjin.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/takato-1582.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/tatsuichi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/tedorigawa-1577.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/battle/tenbun-hokke-no-ran.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -1943,12 +2004,14 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/atsuta-jingu.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ayabe-jinya.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/azukizaka-kosenjo.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/babosaku.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/baisetsu-haka.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/bakurofuchi-toride.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/bokusenji-itami.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/bomichi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/bunroku-tsutsumi.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/byodoin.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/chausuyama-nagashino.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/chausuyama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/chionin.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/chogosonshiji.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -1968,6 +2031,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/daionji-mito.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/dairyuji-wakayama.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/daishinji-yao.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/daishoji-ushikubo.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/daitokuji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/darumaji-oji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/dentoji.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -2010,6 +2074,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/guganji-tsubata.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/gyokuryuji.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/gyokuunji.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/hakkenmon-iida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/hana-no-gosho.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/hanagaike.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/hannyaji.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -2062,6 +2127,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/hyozu-nishiwaki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ichihara-namerikawa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ichijo-modoribashi.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ichiya-no-shiro-ina.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ieyasu-jinchi-odawara.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/igenoyama.html</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/ikeda-jinja.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -2103,6 +2169,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/jurinji-takasago.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kada-kasuga.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kaibara-hachiman.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kaizenji-iida.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kaizoji-hayakawa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kaizoji-tanabe.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/kajuji.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -2245,6 +2312,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/raigoji-tsuruga.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/raikoji-matsusaka.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/reisenji-okitsu.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/rendaiba.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/rengeji-maibara.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/richiin.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/rinsenji-kasugayama.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -2295,6 +2363,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/senbon-kubizuka.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/sengakuji.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/senjuji-ishinden.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/senninzuka-iijima.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/senyuji-nakiri.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/seta-karahashi.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shiba-daijingu.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -2306,14 +2375,17 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinagawa-jinja.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinganji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shingen-zutsumi.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shingenzuka-shinshiro.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinkanji-yao.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinkano-jinya.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinobugaoka-jinja.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinomura-hachimangu.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shinshoji.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shiojiri-toge.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shioya-senshi.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shirahige-jinja.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shiratori-jinja-tomi.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shitaragahara-shiryokan.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shitennoji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shoboji-sanso.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/shogakuji-hirano.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -2374,6 +2446,7 @@
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/tenshoan.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/teppo-kaji-yashiki.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/tobe-jinja.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/tobigasuyama.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/todaiji-daibutsuden.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/tofukuji.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://torubd1-arch.github.io/mochiusagi/ensen/site/spot/toji.html</loc><lastmod>2026-12-30</lastmod></url>
